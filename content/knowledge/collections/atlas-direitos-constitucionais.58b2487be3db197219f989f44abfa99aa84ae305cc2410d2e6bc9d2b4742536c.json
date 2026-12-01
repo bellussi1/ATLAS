@@ -1478,6 +1478,222 @@
       "uncertainty": "moderate",
       "evidenceIds": ["ev-lote2-02"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8448fb97a954",
+      "fromEntityId": "person-carlos-alberto-cao",
+      "toEntityId": "work-magna-carta",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Carlos Alberto Caó e Magna Carta no acervo Constituição e direitos fundamentais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-br-person-benedita-da-silva-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-15d4b8e34b71",
+      "fromEntityId": "work-lei-7716-de-1989",
+      "toEntityId": "work-emenda-constitucional-25-de-1985",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Lei nº 7.716 de 1989 e Emenda Constitucional nº 25 de 1985 no acervo Constituição e direitos fundamentais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-br-person-carlos-alberto-cao-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-fd00a1b4b62a",
+      "fromEntityId": "work-magna-carta",
+      "toEntityId": "work-declaracao-dos-direitos-do-homem-e-do-cidadao",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Magna Carta e Declaração dos Direitos do Homem e do Cidadão no acervo Constituição e direitos fundamentais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-br-person-carlos-alberto-cao-2"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ede85b633b79",
+      "fromEntityId": "work-emenda-constitucional-25-de-1985",
+      "toEntityId": "work-declaracao-universal-dos-direitos-humanos",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Emenda Constitucional nº 25 de 1985 e Declaração Universal dos Direitos Humanos no acervo Constituição e direitos fundamentais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-br-work-lei-7716-de-1989-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a2bc81d70f2a",
+      "fromEntityId": "person-benedita-da-silva",
+      "toEntityId": "work-declaracao-universal-dos-direitos-humanos",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Benedita da Silva e Declaração Universal dos Direitos Humanos no acervo Constituição e direitos fundamentais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-br-constituicao-artigo-cinco-xlii"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-fa468acf8baf",
+      "fromEntityId": "concept-igualdade-perante-lei",
+      "toEntityId": "work-declaracao-dos-direitos-do-homem-e-do-cidadao",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Igualdade perante a lei e Declaração dos Direitos do Homem e do Cidadão no acervo Constituição e direitos fundamentais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["evidence-equality-art5"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-994524bb1a91",
+      "fromEntityId": "work-declaracao-dos-direitos-do-homem-e-do-cidadao",
+      "toEntityId": "work-declaracao-universal-dos-direitos-humanos",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Declaração dos Direitos do Homem e do Cidadão e Declaração Universal dos Direitos Humanos no acervo Constituição e direitos fundamentais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-lote2-01"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a499ae653d7c",
+      "fromEntityId": "work-lei-aurea",
+      "toEntityId": "work-declaracao-universal-dos-direitos-humanos",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Lei Áurea e Declaração Universal dos Direitos Humanos no acervo Constituição e direitos fundamentais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-lote2-02"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-802338efb0ae",
+      "fromEntityId": "person-carlos-alberto-cao",
+      "toEntityId": "person-benedita-da-silva",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Carlos Alberto Caó e Benedita da Silva no acervo Constituição e direitos fundamentais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["evidence-equality-art5"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b23ee97b73d1",
+      "fromEntityId": "work-lei-7716-de-1989",
+      "toEntityId": "work-declaracao-dos-direitos-do-homem-e-do-cidadao",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Lei nº 7.716 de 1989 e Declaração dos Direitos do Homem e do Cidadão no acervo Constituição e direitos fundamentais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-lote2-01"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8209fc9ca86b",
+      "fromEntityId": "concept-igualdade-perante-lei",
+      "toEntityId": "work-lei-aurea",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Igualdade perante a lei e Lei Áurea no acervo Constituição e direitos fundamentais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-lote2-02"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d5b2e9e8d531",
+      "fromEntityId": "work-magna-carta",
+      "toEntityId": "work-lei-aurea",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Magna Carta e Lei Áurea no acervo Constituição e direitos fundamentais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-lote2-03"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

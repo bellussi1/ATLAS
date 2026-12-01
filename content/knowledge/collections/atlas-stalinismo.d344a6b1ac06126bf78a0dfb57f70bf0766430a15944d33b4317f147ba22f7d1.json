@@ -4256,6 +4256,204 @@
       "uncertainty": "moderate",
       "evidenceIds": ["ev-wiki-outro-pacto-molotov-ribbentrop-004"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d31e91e8d0ba",
+      "fromEntityId": "wiki-organizacao-nkvd",
+      "toEntityId": "wiki-outro-pacto-molotov-ribbentrop",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre NKVD e Pacto Molotov-Ribbentrop no acervo Stalinismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-democracia-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7b73e1de98a9",
+      "fromEntityId": "wiki-organizacao-tcheka",
+      "toEntityId": "wiki-outro-pacto-molotov-ribbentrop",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Tcheka e Pacto Molotov-Ribbentrop no acervo Stalinismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-democracia-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ce709035a961",
+      "fromEntityId": "wiki-outro-pacto-molotov-ribbentrop",
+      "toEntityId": "wiki-topic-grande-expurgo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Pacto Molotov-Ribbentrop e Grande Expurgo no acervo Stalinismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-democracia-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ede2b81a4446",
+      "fromEntityId": "wiki-topic-grande-expurgo",
+      "toEntityId": "wiki-topic-gulag",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Grande Expurgo e Gulag no acervo Stalinismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-democracia-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f0561c93c886",
+      "fromEntityId": "wiki-topic-gulag",
+      "toEntityId": "wiki-pessoa-viatcheslav-molotov",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Gulag e Viatcheslav Molotov no acervo Stalinismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-democracia-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-bd5108504fb0",
+      "fromEntityId": "wiki-obra-arquipelago-gulag",
+      "toEntityId": "wiki-topic-democracia",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Arquipélago Gulag e Democracia no acervo Stalinismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-democracia-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-4ccf3d6d5e35",
+      "fromEntityId": "wiki-organizacao-kgb",
+      "toEntityId": "wiki-acontecimento-ruptura-tito-stalin",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre KGB e Ruptura Tito–Stalin no acervo Stalinismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-grande-expurgo-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9a371c5b0900",
+      "fromEntityId": "wiki-pessoa-viatcheslav-molotov",
+      "toEntityId": "wiki-topic-holodomor",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Viatcheslav Molotov e Holodomor no acervo Stalinismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-grande-expurgo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9f3aaa10bc38",
+      "fromEntityId": "wiki-topic-holodomor",
+      "toEntityId": "wiki-topic-democracia",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Holodomor e Democracia no acervo Stalinismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-grande-expurgo-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-63d580e65117",
+      "fromEntityId": "wiki-acontecimento-coletivizacao-forcada-na-uniao-sovietica",
+      "toEntityId": "wiki-acontecimento-ruptura-tito-stalin",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Coletivização forçada na União Soviética e Ruptura Tito–Stalin no acervo Stalinismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-grande-expurgo-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c6369353602e",
+      "fromEntityId": "wiki-acontecimento-ruptura-tito-stalin",
+      "toEntityId": "wiki-topic-democracia",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ruptura Tito–Stalin e Democracia no acervo Stalinismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-grande-expurgo-005"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

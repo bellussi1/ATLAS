@@ -3682,6 +3682,384 @@
       "uncertainty": "moderate",
       "evidenceIds": ["ev-wiki-topic-jeremy-bentham-010"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6fe39d699a8a",
+      "fromEntityId": "wiki-topic-ali-latifiyan",
+      "toEntityId": "wiki-topic-igualitarismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ali Latifiyan e Igualitarismo no acervo Liberalismo (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-frederic-bastiat-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-619b6775de6d",
+      "fromEntityId": "wiki-topic-frederic-bastiat",
+      "toEntityId": "wiki-topic-igualitarismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Frédéric Bastiat e Igualitarismo no acervo Liberalismo (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-frederic-bastiat-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-22e88ed26fbc",
+      "fromEntityId": "wiki-topic-igualitarismo",
+      "toEntityId": "wiki-topic-mercado-livre",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Igualitarismo e Mercado livre no acervo Liberalismo (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-frederic-bastiat-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-95ac300a4ac7",
+      "fromEntityId": "wiki-topic-mary-wollstonecraft",
+      "toEntityId": "wiki-topic-mercado-livre",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Mary Wollstonecraft e Mercado livre no acervo Liberalismo (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-frederic-bastiat-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2e887a76a9ae",
+      "fromEntityId": "wiki-topic-mercado-livre",
+      "toEntityId": "wiki-topic-robert-nozick",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Mercado livre e Robert Nozick no acervo Liberalismo (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-frederic-bastiat-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-5daa281e5983",
+      "fromEntityId": "wiki-topic-robert-nozick",
+      "toEntityId": "wiki-topic-adamantios-korais",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Robert Nozick e Adamántios Koraís no acervo Liberalismo (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-frederic-bastiat-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-992cde21a188",
+      "fromEntityId": "wiki-topic-adam-ferguson",
+      "toEntityId": "wiki-topic-adamantios-korais",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Adam Ferguson e Adamántios Koraís no acervo Liberalismo (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-frederic-bastiat-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c3453cb41d67",
+      "fromEntityId": "wiki-topic-adamantios-korais",
+      "toEntityId": "wiki-topic-jeremy-bentham",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Adamántios Koraís e Jeremy Bentham no acervo Liberalismo (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-frederic-bastiat-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-429c60109b05",
+      "fromEntityId": "wiki-topic-jeremy-bentham",
+      "toEntityId": "wiki-topic-jose-ortega-y-gasset",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Jeremy Bentham e José Ortega y Gasset no acervo Liberalismo (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-frederic-bastiat-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2d4e1bbb5e4c",
+      "fromEntityId": "wiki-topic-jose-ortega-y-gasset",
+      "toEntityId": "wiki-topic-libertarianismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre José Ortega y Gasset e Libertarianismo no acervo Liberalismo (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-frederic-bastiat-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-4d6ec71149d4",
+      "fromEntityId": "wiki-topic-libertarianismo",
+      "toEntityId": "wiki-topic-david-hume",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Libertarianismo e David Hume no acervo Liberalismo (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-frederic-bastiat-rel-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-0826cce4c21d",
+      "fromEntityId": "wiki-topic-ali-latifiyan",
+      "toEntityId": "wiki-topic-robert-nozick",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ali Latifiyan e Robert Nozick no acervo Liberalismo (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-david-hume-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9e5ae0dec4ae",
+      "fromEntityId": "wiki-topic-frederic-bastiat",
+      "toEntityId": "wiki-topic-adam-ferguson",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Frédéric Bastiat e Adam Ferguson no acervo Liberalismo (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-david-hume-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8291e4acc133",
+      "fromEntityId": "wiki-topic-mary-wollstonecraft",
+      "toEntityId": "wiki-topic-adam-ferguson",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Mary Wollstonecraft e Adam Ferguson no acervo Liberalismo (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-david-hume-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-5d43fc44df61",
+      "fromEntityId": "wiki-topic-adam-ferguson",
+      "toEntityId": "wiki-topic-igualitarismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Adam Ferguson e Igualitarismo no acervo Liberalismo (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-david-hume-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-4b49941f7df3",
+      "fromEntityId": "wiki-topic-robert-nozick",
+      "toEntityId": "wiki-topic-igualitarismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Robert Nozick e Igualitarismo no acervo Liberalismo (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-david-hume-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b2494d46c970",
+      "fromEntityId": "wiki-topic-igualitarismo",
+      "toEntityId": "wiki-topic-jeremy-bentham",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Igualitarismo e Jeremy Bentham no acervo Liberalismo (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-david-hume-rel-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d5843084c842",
+      "fromEntityId": "wiki-topic-jeremy-bentham",
+      "toEntityId": "wiki-topic-david-hume",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Jeremy Bentham e David Hume no acervo Liberalismo (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-david-hume-rel-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-46baa1a2f432",
+      "fromEntityId": "wiki-topic-jose-ortega-y-gasset",
+      "toEntityId": "wiki-topic-david-hume",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre José Ortega y Gasset e David Hume no acervo Liberalismo (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-david-hume-rel-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a574fc1f3d2b",
+      "fromEntityId": "wiki-topic-mercado-livre",
+      "toEntityId": "wiki-topic-david-hume",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Mercado livre e David Hume no acervo Liberalismo (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-frederic-bastiat-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ab4a0661b693",
+      "fromEntityId": "wiki-topic-adamantios-korais",
+      "toEntityId": "wiki-topic-david-hume",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Adamántios Koraís e David Hume no acervo Liberalismo (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-frederic-bastiat-002"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

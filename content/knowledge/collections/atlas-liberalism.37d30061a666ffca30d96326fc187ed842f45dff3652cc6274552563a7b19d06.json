@@ -13845,6 +13845,1068 @@
       "uncertainty": "moderate",
       "evidenceIds": ["ev-wiki-ideology-green-liberalism-004"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-4840daf75877",
+      "fromEntityId": "event-american-revolution",
+      "toEntityId": "person-ion-c-bratianu",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Revolução Americana e Ion C. Brătianu no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-reading-lib-edge-smith-classical"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-fc6aa8783d38",
+      "fromEntityId": "person-ion-c-bratianu",
+      "toEntityId": "person-voltaire",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ion C. Brătianu e Voltaire no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-reading-lib-edge-montesquieu-classical"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-105a892f161b",
+      "fromEntityId": "person-voltaire",
+      "toEntityId": "work-leviata",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Voltaire e Leviatã no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-reading-lib-edge-mill-social"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-26ffd60d5996",
+      "fromEntityId": "work-leviata",
+      "toEntityId": "work-segundo-tratado-sobre-o-governo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Leviatã e Segundo Tratado sobre o Governo no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-reading-lib-edge-social-classical"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-cb1840349ff5",
+      "fromEntityId": "work-segundo-tratado-sobre-o-governo",
+      "toEntityId": "work-o-espirito-das-leis",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Segundo Tratado sobre o Governo e O Espírito das Leis no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-reading-lib-edge-hayek-neoliberal"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9d56aeddc748",
+      "fromEntityId": "work-o-espirito-das-leis",
+      "toEntityId": "work-sobre-a-liberdade",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre O Espírito das Leis e Sobre a Liberdade no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-reading-lib-edge-neoliberal-social"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-cbd241ed536e",
+      "fromEntityId": "work-sobre-a-liberdade",
+      "toEntityId": "person-rui-barbosa",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Sobre a Liberdade e Rui Barbosa no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-reading-lib-edge-marx-liberalism"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-400dc752ae53",
+      "fromEntityId": "person-rui-barbosa",
+      "toEntityId": "person-joaquim-nabuco",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Rui Barbosa e Joaquim Nabuco no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-liberalismo-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-0377f67adcdd",
+      "fromEntityId": "person-joaquim-nabuco",
+      "toEntityId": "event-glorious-revolution",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Joaquim Nabuco e Revolução Gloriosa no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-liberalismo-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b474ee535763",
+      "fromEntityId": "event-glorious-revolution",
+      "toEntityId": "ideology-cultural-liberalism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Revolução Gloriosa e Liberalismo cultural no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-liberalismo-rel-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-885d504a25a4",
+      "fromEntityId": "ideology-cultural-liberalism",
+      "toEntityId": "person-lorenz-von-stein",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Liberalismo cultural e Lorenz von Stein no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-liberalismo-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8dd0d637be40",
+      "fromEntityId": "person-lorenz-von-stein",
+      "toEntityId": "person-ion-i-c-bratianu",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Lorenz von Stein e Ion I. C. Brătianu no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-francesa-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-0d90069c99be",
+      "fromEntityId": "person-ion-i-c-bratianu",
+      "toEntityId": "person-john-rawls",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ion I. C. Brătianu e John Rawls no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-francesa-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a6636f8b8276",
+      "fromEntityId": "person-john-rawls",
+      "toEntityId": "work-do-contrato-social",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre John Rawls e Do Contrato Social no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-francesa-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-55c13c99deb1",
+      "fromEntityId": "work-do-contrato-social",
+      "toEntityId": "person-friedrich-hayek",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Do Contrato Social e Friedrich Hayek no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-francesa-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-789f69bdec22",
+      "fromEntityId": "person-friedrich-hayek",
+      "toEntityId": "ideology-green-liberalism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Friedrich Hayek e Liberalismo verde no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-wd-q9353-p737-q37621"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-316e5bb70532",
+      "fromEntityId": "ideology-green-liberalism",
+      "toEntityId": "person-isaiah-berlin",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Liberalismo verde e Isaiah Berlin no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-john-locke-rel-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c153295a0017",
+      "fromEntityId": "person-isaiah-berlin",
+      "toEntityId": "ideology-national-liberalism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Isaiah Berlin e Nacional-liberalismo no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-americana-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-5d11151af63c",
+      "fromEntityId": "ideology-national-liberalism",
+      "toEntityId": "ideology-conservative-liberalism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Nacional-liberalismo e Liberalismo conservador no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-americana-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ca2d97938516",
+      "fromEntityId": "ideology-conservative-liberalism",
+      "toEntityId": "person-emmanuel-joseph-sieyes",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Liberalismo conservador e Emmanuel Joseph Sieyès no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-americana-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9fd4b4370021",
+      "fromEntityId": "person-emmanuel-joseph-sieyes",
+      "toEntityId": "person-john-stuart-mill",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Emmanuel Joseph Sieyès e John Stuart Mill no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-americana-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9ef6fef55a37",
+      "fromEntityId": "person-john-stuart-mill",
+      "toEntityId": "ideology-ordoliberalism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre John Stuart Mill e Ordoliberalismo no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-americana-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ec3a2bc4238f",
+      "fromEntityId": "ideology-ordoliberalism",
+      "toEntityId": "event-french-revolution",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ordoliberalismo e Revolução Francesa no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-americana-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-46b7e5102330",
+      "fromEntityId": "event-french-revolution",
+      "toEntityId": "ideology-liberal-socialism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Revolução Francesa e Socialismo liberal no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-americana-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9e5153823bb7",
+      "fromEntityId": "ideology-liberal-socialism",
+      "toEntityId": "person-immanuel-kant",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Socialismo liberal e Immanuel Kant no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-americana-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f1f012194dde",
+      "fromEntityId": "person-immanuel-kant",
+      "toEntityId": "person-alexis-de-tocqueville",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Immanuel Kant e Alexis de Tocqueville no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-lote2-11"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-af53428a1736",
+      "fromEntityId": "person-alexis-de-tocqueville",
+      "toEntityId": "person-john-locke",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Alexis de Tocqueville e John Locke no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-lote2-12"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-0e1d83794cc5",
+      "fromEntityId": "ideology-social-liberalism",
+      "toEntityId": "ideology-economic-liberalism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Liberalismo social e Liberalismo económico no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-lote2-13"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2b7ea74b6a30",
+      "fromEntityId": "ideology-neoliberalism",
+      "toEntityId": "person-john-locke",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Neoliberalismo e John Locke no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-lote2-14"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b90b447f15e1",
+      "fromEntityId": "ideology-economic-liberalism",
+      "toEntityId": "person-john-locke",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Liberalismo económico e John Locke no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-lote2-15"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-260239d90ced",
+      "fromEntityId": "event-american-revolution",
+      "toEntityId": "person-voltaire",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Revolução Americana e Voltaire no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-person-emmanuel-joseph-sieyes-rel-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-464f1f8fdbb7",
+      "fromEntityId": "person-ion-c-bratianu",
+      "toEntityId": "work-leviata",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ion C. Brătianu e Leviatã no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-person-emmanuel-joseph-sieyes-rel-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-0064e6f9944f",
+      "fromEntityId": "person-voltaire",
+      "toEntityId": "work-segundo-tratado-sobre-o-governo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Voltaire e Segundo Tratado sobre o Governo no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-person-ion-c-bratianu-rel-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ebb2d9ab0579",
+      "fromEntityId": "work-leviata",
+      "toEntityId": "work-sobre-a-liberdade",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Leviatã e Sobre a Liberdade no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-person-john-rawls-rel-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-726bcea2c808",
+      "fromEntityId": "work-segundo-tratado-sobre-o-governo",
+      "toEntityId": "person-rui-barbosa",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Segundo Tratado sobre o Governo e Rui Barbosa no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-person-lorenz-von-stein-rel-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-adba1f04fb00",
+      "fromEntityId": "work-o-espirito-das-leis",
+      "toEntityId": "person-rui-barbosa",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre O Espírito das Leis e Rui Barbosa no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-isaiah-berlin-rel-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-32aec8e8dc4c",
+      "fromEntityId": "work-sobre-a-liberdade",
+      "toEntityId": "person-joaquim-nabuco",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Sobre a Liberdade e Joaquim Nabuco no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-john-stuart-mill-rel-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-278728a70063",
+      "fromEntityId": "person-rui-barbosa",
+      "toEntityId": "event-glorious-revolution",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Rui Barbosa e Revolução Gloriosa no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-liberalismo-rel-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c2bcffac3734",
+      "fromEntityId": "person-joaquim-nabuco",
+      "toEntityId": "ideology-cultural-liberalism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Joaquim Nabuco e Liberalismo cultural no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-reading-lib-edge-locke-classical"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-30519d9c02f8",
+      "fromEntityId": "event-glorious-revolution",
+      "toEntityId": "person-lorenz-von-stein",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Revolução Gloriosa e Lorenz von Stein no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-reading-lib-edge-smith-classical"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a0b3202011a7",
+      "fromEntityId": "ideology-cultural-liberalism",
+      "toEntityId": "person-john-rawls",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Liberalismo cultural e John Rawls no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-reading-lib-edge-montesquieu-classical"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c6e52cf37f31",
+      "fromEntityId": "person-lorenz-von-stein",
+      "toEntityId": "person-john-rawls",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Lorenz von Stein e John Rawls no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-reading-lib-edge-mill-social"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-fe207fbbe0ba",
+      "fromEntityId": "person-ion-i-c-bratianu",
+      "toEntityId": "person-friedrich-hayek",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ion I. C. Brătianu e Friedrich Hayek no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-reading-lib-edge-social-classical"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c1f40f569ccf",
+      "fromEntityId": "person-john-rawls",
+      "toEntityId": "person-friedrich-hayek",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre John Rawls e Friedrich Hayek no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-reading-lib-edge-hayek-neoliberal"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-1e2065dd6dbd",
+      "fromEntityId": "work-do-contrato-social",
+      "toEntityId": "ideology-green-liberalism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Do Contrato Social e Liberalismo verde no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-reading-lib-edge-neoliberal-social"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-e639f484c201",
+      "fromEntityId": "person-friedrich-hayek",
+      "toEntityId": "person-isaiah-berlin",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Friedrich Hayek e Isaiah Berlin no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-reading-lib-edge-marx-liberalism"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7be43edbfd06",
+      "fromEntityId": "ideology-green-liberalism",
+      "toEntityId": "ideology-national-liberalism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Liberalismo verde e Nacional-liberalismo no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-liberalismo-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9a8be015ec4e",
+      "fromEntityId": "person-isaiah-berlin",
+      "toEntityId": "ideology-conservative-liberalism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Isaiah Berlin e Liberalismo conservador no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-liberalismo-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-cdc2d63f94af",
+      "fromEntityId": "ideology-national-liberalism",
+      "toEntityId": "person-emmanuel-joseph-sieyes",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Nacional-liberalismo e Emmanuel Joseph Sieyès no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-liberalismo-rel-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-aa6d2761fc20",
+      "fromEntityId": "ideology-conservative-liberalism",
+      "toEntityId": "person-john-stuart-mill",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Liberalismo conservador e John Stuart Mill no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-liberalismo-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a31021b47580",
+      "fromEntityId": "person-emmanuel-joseph-sieyes",
+      "toEntityId": "ideology-ordoliberalism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Emmanuel Joseph Sieyès e Ordoliberalismo no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-francesa-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f1aefce05caf",
+      "fromEntityId": "person-john-stuart-mill",
+      "toEntityId": "event-french-revolution",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre John Stuart Mill e Revolução Francesa no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-francesa-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-973246e3d913",
+      "fromEntityId": "ideology-ordoliberalism",
+      "toEntityId": "ideology-liberal-socialism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ordoliberalismo e Socialismo liberal no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-francesa-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a2aaf2cc10e7",
+      "fromEntityId": "event-french-revolution",
+      "toEntityId": "person-immanuel-kant",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Revolução Francesa e Immanuel Kant no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-francesa-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ace3c1724271",
+      "fromEntityId": "ideology-liberal-socialism",
+      "toEntityId": "ideology-social-liberalism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Socialismo liberal e Liberalismo social no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-wd-q9353-p737-q37621"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c90b1dff3202",
+      "fromEntityId": "person-immanuel-kant",
+      "toEntityId": "ideology-social-liberalism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Immanuel Kant e Liberalismo social no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-john-locke-rel-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-76342287c9a1",
+      "fromEntityId": "ideology-social-liberalism",
+      "toEntityId": "person-john-locke",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Liberalismo social e John Locke no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-americana-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-eac1beb31774",
+      "fromEntityId": "ideology-neoliberalism",
+      "toEntityId": "ideology-classical-liberalism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Neoliberalismo e Liberalismo clássico no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-americana-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-953bcfc8bb5a",
+      "fromEntityId": "ideology-economic-liberalism",
+      "toEntityId": "ideology-classical-liberalism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Liberalismo económico e Liberalismo clássico no acervo Atlas do Liberalismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-americana-003"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

@@ -8838,6 +8838,420 @@
       "uncertainty": "moderate",
       "evidenceIds": ["ev-wiki-acontecimento-golpe-de-estado-no-chile-em-1973-001"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f3dac4e8ef22",
+      "fromEntityId": "wiki-topic-dalmo-dallari",
+      "toEntityId": "wiki-topic-jaime-ii-de-inglaterra",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Dalmo Dallari e Jaime II de Inglaterra no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-martin-tovar-y-tovar-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-95e40ee194ef",
+      "fromEntityId": "wiki-topic-jaime-ii-de-inglaterra",
+      "toEntityId": "wiki-topic-jurista",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Jaime II de Inglaterra e Jurista no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-martin-tovar-y-tovar-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-635a2816d12d",
+      "fromEntityId": "wiki-topic-jurista",
+      "toEntityId": "wiki-topic-nicolau-copernico",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Jurista e Nicolau Copérnico no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-miguel-angel-asturias-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-dbfe825f0640",
+      "fromEntityId": "wiki-topic-nicolau-copernico",
+      "toEntityId": "wiki-topic-plinio-correa-de-oliveira",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Nicolau Copérnico e Plinio Corrêa de Oliveira no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-miguel-angel-asturias-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c6058c72c8fe",
+      "fromEntityId": "wiki-topic-plinio-correa-de-oliveira",
+      "toEntityId": "wiki-topic-republica-islamica",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Plinio Corrêa de Oliveira e República islâmica no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-miguel-angel-asturias-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b54510d95baf",
+      "fromEntityId": "wiki-topic-republica-islamica",
+      "toEntityId": "wiki-topic-samuel-p-huntington",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre República islâmica e Samuel P. Huntington no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-miguel-angel-asturias-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-4f2e979a6015",
+      "fromEntityId": "wiki-topic-samuel-p-huntington",
+      "toEntityId": "wiki-topic-simon-bolivar",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Samuel P. Huntington e Simón Bolívar no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-miguel-angel-asturias-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-96d9a46c47c9",
+      "fromEntityId": "wiki-topic-simon-bolivar",
+      "toEntityId": "wiki-acontecimento-golpe-de-estado-no-chile-em-1973",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Simón Bolívar e Golpe de Estado no Chile em 1973 no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-miguel-angel-asturias-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b171e6cbf5d6",
+      "fromEntityId": "wiki-acontecimento-golpe-de-estado-no-chile-em-1973",
+      "toEntityId": "wiki-acontecimento-revolta-de-kronstadt",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Golpe de Estado no Chile em 1973 e Revolta de Kronstadt no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-miguel-angel-asturias-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f2a029d7d171",
+      "fromEntityId": "wiki-acontecimento-revolta-de-kronstadt",
+      "toEntityId": "wiki-acontecimento-revolucao-de-fevereiro",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Revolta de Kronstadt e Revolução de Fevereiro no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-miguel-angel-asturias-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f0acc75b26aa",
+      "fromEntityId": "wiki-acontecimento-revolucao-de-fevereiro",
+      "toEntityId": "wiki-pessoa-augusto-cesar-sandino",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Revolução de Fevereiro e Augusto César Sandino no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-miguel-angel-asturias-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-31e95c0a256d",
+      "fromEntityId": "wiki-pessoa-augusto-cesar-sandino",
+      "toEntityId": "wiki-topic-academia",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Augusto César Sandino e Academia no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-miguel-angel-asturias-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-adbe36238e49",
+      "fromEntityId": "wiki-topic-academia",
+      "toEntityId": "wiki-topic-batalha-de-ayacucho",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Academia e Batalha de Ayacucho no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-miguel-angel-asturias-011"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-eba496550e28",
+      "fromEntityId": "wiki-topic-amish",
+      "toEntityId": "wiki-topic-batalha-de-ayacucho",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Amish e Batalha de Ayacucho no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-miguel-angel-asturias-012"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c5e82fdb2019",
+      "fromEntityId": "wiki-topic-batalha-de-ayacucho",
+      "toEntityId": "wiki-topic-guerra-de-independencia-argelina",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Batalha de Ayacucho e Guerra de Independência Argelina no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-miguel-angel-asturias-013"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6d7624545fc4",
+      "fromEntityId": "wiki-topic-guerra-de-independencia-argelina",
+      "toEntityId": "wiki-topic-guerras-civis-afegas",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Guerra de Independência Argelina e Guerras Civis Afegãs no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-miguel-angel-asturias-014"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-54b89c977873",
+      "fromEntityId": "wiki-topic-guerras-civis-afegas",
+      "toEntityId": "wiki-topic-papa-francisco",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Guerras Civis Afegãs e Papa Francisco no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-miguel-angel-asturias-015"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7abedf645b9a",
+      "fromEntityId": "wiki-topic-martin-tovar-y-tovar",
+      "toEntityId": "wiki-topic-papa-francisco",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Martín Tovar y Tovar e Papa Francisco no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-papa-francisco-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7a1983f17855",
+      "fromEntityId": "wiki-topic-papa-francisco",
+      "toEntityId": "wiki-topic-revolucao-sandinista",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Papa Francisco e Revolução Sandinista no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-papa-francisco-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-4f99e7e56c72",
+      "fromEntityId": "wiki-topic-revolucao-sandinista",
+      "toEntityId": "wiki-topic-guilherme-iii-de-inglaterra",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Revolução Sandinista e Guilherme III de Inglaterra no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-papa-francisco-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c7a7e07dd872",
+      "fromEntityId": "wiki-topic-guilherme-iii-de-inglaterra",
+      "toEntityId": "wiki-topic-jose-de-san-martin",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Guilherme III de Inglaterra e José de San Martín no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-papa-francisco-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c8801c5dfeb6",
+      "fromEntityId": "wiki-topic-jose-de-san-martin",
+      "toEntityId": "wiki-topic-miguel-angel-asturias",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre José de San Martín e Miguel Ángel Asturias no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-papa-francisco-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b17b766c16b1",
+      "fromEntityId": "wiki-topic-maconaria",
+      "toEntityId": "wiki-topic-miguel-angel-asturias",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Maçonaria e Miguel Ángel Asturias no acervo Revolução: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-papa-francisco-006"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

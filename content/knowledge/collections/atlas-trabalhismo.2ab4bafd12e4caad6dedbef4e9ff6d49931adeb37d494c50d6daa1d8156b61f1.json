@@ -9118,6 +9118,348 @@
       "uncertainty": "moderate",
       "evidenceIds": ["ev-wiki-topic-partido-trabalhista-brasileiro-1945-004"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-40b8b13aa2c2",
+      "fromEntityId": "wiki-topic-cultura-politica",
+      "toEntityId": "wiki-topic-politica-do-brasil",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Cultura política e Política do Brasil no acervo Trabalhismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-09f6f246b16f",
+      "fromEntityId": "wiki-topic-politica-do-brasil",
+      "toEntityId": "work-consolidacao-das-leis-do-trabalho",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Política do Brasil e Consolidação das Leis do Trabalho no acervo Trabalhismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-70138d028e22",
+      "fromEntityId": "work-consolidacao-das-leis-do-trabalho",
+      "toEntityId": "wiki-topic-castilhismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Consolidação das Leis do Trabalho e Castilhismo no acervo Trabalhismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c0e8a675b672",
+      "fromEntityId": "wiki-topic-castilhismo",
+      "toEntityId": "wiki-topic-greve-geral-de-1917",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Castilhismo e Greve geral de 1917 no acervo Trabalhismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f4408f5b418a",
+      "fromEntityId": "wiki-topic-greve-geral-de-1917",
+      "toEntityId": "wiki-topic-neomercantilismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Greve geral de 1917 e Neomercantilismo no acervo Trabalhismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9139134dcdb0",
+      "fromEntityId": "wiki-topic-neomercantilismo",
+      "toEntityId": "wiki-topic-julio-de-castilhos",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Neomercantilismo e Júlio de Castilhos no acervo Trabalhismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d62ddee6e840",
+      "fromEntityId": "wiki-topic-solidarismo",
+      "toEntityId": "wiki-topic-julio-de-castilhos",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Solidarismo e Júlio de Castilhos no acervo Trabalhismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-36026b31da3b",
+      "fromEntityId": "wiki-topic-julio-de-castilhos",
+      "toEntityId": "wiki-topic-justica-do-trabalho",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Júlio de Castilhos e Justiça do Trabalho no acervo Trabalhismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-1f3054432577",
+      "fromEntityId": "wiki-topic-justica-do-trabalho",
+      "toEntityId": "wiki-topic-tenentismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Justiça do Trabalho e Tenentismo no acervo Trabalhismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-011"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-cafc97963bba",
+      "fromEntityId": "wiki-topic-tenentismo",
+      "toEntityId": "wiki-topic-periodo-populista",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Tenentismo e Período Populista no acervo Trabalhismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-012"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-eeed9e4cfae9",
+      "fromEntityId": "wiki-topic-periodo-populista",
+      "toEntityId": "wiki-topic-san-tiago-dantas",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Período Populista e San Tiago Dantas no acervo Trabalhismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-013"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-92e31e57821d",
+      "fromEntityId": "wiki-topic-san-tiago-dantas",
+      "toEntityId": "wiki-topic-alberto-pasqualini",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre San Tiago Dantas e Alberto Pasqualini no acervo Trabalhismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-014"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ff980c960ae2",
+      "fromEntityId": "wiki-topic-alberto-pasqualini",
+      "toEntityId": "wiki-topic-classe-trabalhadora",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Alberto Pasqualini e Classe trabalhadora no acervo Trabalhismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-015"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-55cdcfd76127",
+      "fromEntityId": "wiki-topic-classe-trabalhadora",
+      "toEntityId": "wiki-topic-exercito-brasileiro",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Classe trabalhadora e Exército Brasileiro no acervo Trabalhismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-016"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-47d46449e71b",
+      "fromEntityId": "wiki-topic-exercito-brasileiro",
+      "toEntityId": "wiki-topic-era-vargas",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Exército Brasileiro e Era Vargas no acervo Trabalhismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-017"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d018df7a4be2",
+      "fromEntityId": "wiki-topic-primeira-republica-brasileira",
+      "toEntityId": "wiki-topic-era-vargas",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Primeira República Brasileira e Era Vargas no acervo Trabalhismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-018"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9b733cf7c8dc",
+      "fromEntityId": "wiki-topic-era-vargas",
+      "toEntityId": "wiki-topic-partido-trabalhista-brasileiro-1945",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Era Vargas e Partido Trabalhista Brasileiro (1945) no acervo Trabalhismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-solidarismo-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-e23d0384d52a",
+      "fromEntityId": "wiki-topic-golpe-de-estado",
+      "toEntityId": "wiki-topic-partido-trabalhista-brasileiro-1945",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Golpe de Estado e Partido Trabalhista Brasileiro (1945) no acervo Trabalhismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-solidarismo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-0af60e1f360a",
+      "fromEntityId": "wiki-topic-partido-trabalhista-brasileiro-1945",
+      "toEntityId": "wiki-topic-estado",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Partido Trabalhista Brasileiro (1945) e Estado no acervo Trabalhismo: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-solidarismo-003"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

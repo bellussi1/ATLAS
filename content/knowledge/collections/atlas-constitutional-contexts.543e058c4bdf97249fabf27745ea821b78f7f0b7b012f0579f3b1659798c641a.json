@@ -6642,6 +6642,96 @@
       "uncertainty": "moderate",
       "evidenceIds": ["ev-wd-map-q862603-p159-q1726"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-610ba0c99702",
+      "fromEntityId": "regime-portugal-constitution-1976",
+      "toEntityId": "country-brazil",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Portugal: recorte constitucional de 1976 e Brasil no acervo Países e recortes constitucionais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wd-map-q1576143-p159-q2844"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7b26cb6ae24f",
+      "fromEntityId": "work-constitution-portugal-1976",
+      "toEntityId": "country-portugal",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Constituição da República Portuguesa de 1976 e Portugal no acervo Países e recortes constitucionais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wd-map-q42183-p159-q61"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-876936f4594a",
+      "fromEntityId": "regime-brazil-constitution-1988",
+      "toEntityId": "country-portugal",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Brasil: recorte constitucional de 1988 e Portugal no acervo Países e recortes constitucionais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wd-map-q108700-p17-q145"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-5f8b5c4b1d22",
+      "fromEntityId": "country-portugal",
+      "toEntityId": "country-brazil",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Portugal e Brasil no acervo Países e recortes constitucionais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wd-map-q210047-p159-q8678"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-eee8e90ffa13",
+      "fromEntityId": "work-constitution-portugal-1976",
+      "toEntityId": "country-brazil",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Constituição da República Portuguesa de 1976 e Brasil no acervo Países e recortes constitucionais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wd-map-q15717618-p17-q96"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

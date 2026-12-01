@@ -3104,6 +3104,258 @@
       "uncertainty": "moderate",
       "evidenceIds": ["ev-wiki-topic-tribunal-internacional-de-justica-004"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-e8b20fa8e4a9",
+      "fromEntityId": "institution-alto-comissariado-nacoes-unidas-refugiados",
+      "toEntityId": "work-pacto-internacional-direitos-civis-politicos",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Alto Comissariado das Nações Unidas para Refugiados e Pacto Internacional sobre Direitos Civis e Políticos no acervo Organização das Nações Unidas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-event-conferencia-de-dumbarton-oaks-02"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c2fcae736460",
+      "fromEntityId": "work-convencao-estatuto-refugiados-1951",
+      "toEntityId": "person-hansa-mehta",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Convenção Relativa ao Estatuto dos Refugiados e Hansa Mehta no acervo Organização das Nações Unidas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-event-conferencia-de-bandung-01"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-771fb6104205",
+      "fromEntityId": "work-pacto-internacional-direitos-civis-politicos",
+      "toEntityId": "work-pacto-internacional-direitos-economicos-sociais-culturais",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Pacto Internacional sobre Direitos Civis e Políticos e Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais no acervo Organização das Nações Unidas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-event-conferencia-de-bandung-02"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c44e11b2d2bb",
+      "fromEntityId": "work-pacto-internacional-direitos-economicos-sociais-culturais",
+      "toEntityId": "person-hansa-mehta",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais e Hansa Mehta no acervo Organização das Nações Unidas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-work-declaracao-independencia-paises-povos-coloniais-01"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f8c5091a29d4",
+      "fromEntityId": "person-hansa-mehta",
+      "toEntityId": "ideology-ujamaa",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Hansa Mehta e Ujamaa no acervo Organização das Nações Unidas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-work-declaracao-independencia-paises-povos-coloniais-02"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f0b705465e1e",
+      "fromEntityId": "person-julius-nyerere",
+      "toEntityId": "wiki-topic-declaracao-universal-dos-direitos-humanos",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Julius Nyerere e Declaração Universal dos Direitos Humanos no acervo Organização das Nações Unidas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-institution-comite-especial-descolonizacao-onu-01"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-74df1c3dbe9f",
+      "fromEntityId": "ideology-ujamaa",
+      "toEntityId": "wiki-topic-declaracao-universal-dos-direitos-humanos",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ujamaa e Declaração Universal dos Direitos Humanos no acervo Organização das Nações Unidas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-institution-comite-especial-descolonizacao-onu-02"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-baa989f01276",
+      "fromEntityId": "wiki-topic-declaracao-universal-dos-direitos-humanos",
+      "toEntityId": "event-conferencia-de-sao-francisco-1945",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Declaração Universal dos Direitos Humanos e Conferência de São Francisco de 1945 no acervo Organização das Nações Unidas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-institution-alto-comissariado-nacoes-unidas-refugiados-01"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ead1d666e859",
+      "fromEntityId": "event-conferencia-de-sao-francisco-1945",
+      "toEntityId": "event-conferencia-de-bandung",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Conferência de São Francisco de 1945 e Conferência de Bandung no acervo Organização das Nações Unidas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-institution-alto-comissariado-nacoes-unidas-refugiados-02"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-35c8d27be4c0",
+      "fromEntityId": "event-conferencia-de-bandung",
+      "toEntityId": "work-declaracao-independencia-paises-povos-coloniais",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Conferência de Bandung e Declaração sobre a Concessão da Independência aos Países e Povos Coloniais no acervo Organização das Nações Unidas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-work-convencao-estatuto-refugiados-1951-01"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b0fb7e5ad610",
+      "fromEntityId": "work-declaracao-independencia-paises-povos-coloniais",
+      "toEntityId": "wiki-topic-tribunal-internacional-de-justica",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Declaração sobre a Concessão da Independência aos Países e Povos Coloniais e Tribunal Internacional de Justiça no acervo Organização das Nações Unidas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-work-convencao-estatuto-refugiados-1951-02"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-dfbc9a1fcbdd",
+      "fromEntityId": "institution-comite-especial-descolonizacao-onu",
+      "toEntityId": "work-convencao-eliminacao-discriminacao-racial",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Comitê Especial de Descolonização da ONU e Convenção Internacional sobre a Eliminação de Todas as Formas de Discriminação Racial no acervo Organização das Nações Unidas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-work-convencao-estatuto-refugiados-1951-03"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-040104509a83",
+      "fromEntityId": "work-convencao-eliminacao-discriminacao-racial",
+      "toEntityId": "event-conferencia-de-dumbarton-oaks",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Convenção Internacional sobre a Eliminação de Todas as Formas de Discriminação Racial e Conferência de Dumbarton Oaks no acervo Organização das Nações Unidas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-work-convencao-prevencao-repressao-genocidio-01"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-344c1c95bc87",
+      "fromEntityId": "event-conferencia-de-dumbarton-oaks",
+      "toEntityId": "work-convencao-prevencao-repressao-genocidio",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Conferência de Dumbarton Oaks e Convenção para a Prevenção e a Repressão do Crime de Genocídio no acervo Organização das Nações Unidas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-work-convencao-prevencao-repressao-genocidio-02"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

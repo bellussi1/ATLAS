@@ -1809,6 +1809,348 @@
       "uncertainty": "moderate",
       "evidenceIds": ["ev-integracao-obra-956"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a1e0eeffdff7",
+      "fromEntityId": "concept-methodology",
+      "toEntityId": "person-ulysses-guimaraes",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Metodologia do ATLAS e Ulysses Guimarães no acervo Documentos, lugares e relações editoriais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-minsky-tradicao-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7aa5340b0461",
+      "fromEntityId": "concept-methodology",
+      "toEntityId": "institution-constituinte-1987",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Metodologia do ATLAS e Assembleia Nacional Constituinte de 1987–1988 no acervo Documentos, lugares e relações editoriais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-oxford-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-97cd356803b9",
+      "fromEntityId": "concept-methodology",
+      "toEntityId": "event-promulgacao-constituicao-1988",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Metodologia do ATLAS e Promulgação da Constituição Federal de 1988 no acervo Documentos, lugares e relações editoriais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-annandale-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-3b4c27199b23",
+      "fromEntityId": "concept-methodology",
+      "toEntityId": "place-plenario-camara",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Metodologia do ATLAS e Plenário da Câmara dos Deputados no acervo Documentos, lugares e relações editoriais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-annandale-2"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-91fa67086ec2",
+      "fromEntityId": "article-constituicao-1988",
+      "toEntityId": "person-ulysses-guimaraes",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre O caput do artigo 5º da Constituição de 1988 e Ulysses Guimarães no acervo Documentos, lugares e relações editoriais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-coon-autor-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-dc1b79711817",
+      "fromEntityId": "article-constituicao-1988",
+      "toEntityId": "institution-constituinte-1987",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre O caput do artigo 5º da Constituição de 1988 e Assembleia Nacional Constituinte de 1987–1988 no acervo Documentos, lugares e relações editoriais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-land-ethic-autor-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-cd6a1c7a9c12",
+      "fromEntityId": "article-constituicao-1988",
+      "toEntityId": "event-promulgacao-constituicao-1988",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre O caput do artigo 5º da Constituição de 1988 e Promulgação da Constituição Federal de 1988 no acervo Documentos, lugares e relações editoriais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-coon-lugar-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9e554438d5f6",
+      "fromEntityId": "work-histoire-des-bourses-du-travail",
+      "toEntityId": "place-aldo-leopold-shack",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre História das Bolsas do Trabalho e Aldo Leopold Shack no acervo Documentos, lugares e relações editoriais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-minsky-autor-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-43dd6f9068b9",
+      "fromEntityId": "place-aldo-leopold-shack",
+      "toEntityId": "work-mr-keynes-and-the-classics",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Aldo Leopold Shack e Mr. Keynes and the ‘Classics’ no acervo Documentos, lugares e relações editoriais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-hicks-keynes-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-503e5b5f920a",
+      "fromEntityId": "work-mr-keynes-and-the-classics",
+      "toEntityId": "work-the-financial-instability-hypothesis-1992",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Mr. Keynes and the ‘Classics’ e The Financial Instability Hypothesis no acervo Documentos, lugares e relações editoriais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-minsky-tradicao-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-e13f476a8a98",
+      "fromEntityId": "work-the-financial-instability-hypothesis-1992",
+      "toEntityId": "work-the-land-ethic-leopold",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre The Financial Instability Hypothesis e The Land Ethic no acervo Documentos, lugares e relações editoriais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-oxford-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-60df103b5c65",
+      "fromEntityId": "work-the-land-ethic-leopold",
+      "toEntityId": "place-amiens-franca",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre The Land Ethic e Amiens no acervo Documentos, lugares e relações editoriais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-annandale-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9d79fce1b57c",
+      "fromEntityId": "place-sao-francisco-california",
+      "toEntityId": "place-annandale-on-hudson",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre São Francisco e Annandale-on-Hudson no acervo Documentos, lugares e relações editoriais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-annandale-2"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-038f144d3822",
+      "fromEntityId": "place-amiens-franca",
+      "toEntityId": "place-coon-valley-wisconsin",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Amiens e Coon Valley no acervo Documentos, lugares e relações editoriais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-coon-autor-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8f6c0e27e709",
+      "fromEntityId": "place-annandale-on-hudson",
+      "toEntityId": "work-carta-de-amiens",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Annandale-on-Hudson e Carta de Amiens no acervo Documentos, lugares e relações editoriais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-land-ethic-autor-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a73d31a75761",
+      "fromEntityId": "place-coon-valley-wisconsin",
+      "toEntityId": "work-resolucao-956-conselho-seguranca-onu",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Coon Valley e Resolução 956 do Conselho de Segurança no acervo Documentos, lugares e relações editoriais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-coon-lugar-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-632153657254",
+      "fromEntityId": "work-resolucao-956-conselho-seguranca-onu",
+      "toEntityId": "place-oxford-inglaterra",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Resolução 956 do Conselho de Segurança e Oxford no acervo Documentos, lugares e relações editoriais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-shack-leopold-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-67d57e9ace74",
+      "fromEntityId": "work-carta-de-amiens",
+      "toEntityId": "work-coon-valley-cooperative-conservation",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Carta de Amiens e Coon Valley: An Adventure in Cooperative Conservation no acervo Documentos, lugares e relações editoriais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-palau-956-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-96dca2b82cdf",
+      "fromEntityId": "work-coon-valley-cooperative-conservation",
+      "toEntityId": "place-oxford-inglaterra",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Coon Valley: An Adventure in Cooperative Conservation e Oxford no acervo Documentos, lugares e relações editoriais.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-petroleo-rio-1"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

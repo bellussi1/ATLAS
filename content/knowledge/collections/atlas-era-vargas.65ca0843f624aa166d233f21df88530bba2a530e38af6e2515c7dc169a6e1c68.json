@@ -8606,6 +8606,366 @@
       "uncertainty": "moderate",
       "evidenceIds": ["ev-wiki-topic-filinto-muller-005"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-388911e32d75",
+      "fromEntityId": "wiki-topic-bolsa-de-valores",
+      "toEntityId": "wiki-topic-deodoro-da-fonseca",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Bolsa de valores e Deodoro da Fonseca no acervo Era Vargas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-sociedade-esportiva-palmeiras-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ca93a7b3c2c4",
+      "fromEntityId": "wiki-topic-deodoro-da-fonseca",
+      "toEntityId": "wiki-topic-julio-prestes",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Deodoro da Fonseca e Júlio Prestes no acervo Era Vargas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-sociedade-esportiva-palmeiras-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6479eb39780f",
+      "fromEntityId": "wiki-topic-julio-prestes",
+      "toEntityId": "wiki-topic-michel-temer",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Júlio Prestes e Michel Temer no acervo Era Vargas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-sociedade-esportiva-palmeiras-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-93b4f89feb1a",
+      "fromEntityId": "wiki-topic-michel-temer",
+      "toEntityId": "wiki-topic-pedro-ii-do-brasil",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Michel Temer e Pedro II do Brasil no acervo Era Vargas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-sociedade-esportiva-palmeiras-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-1c67b19653e7",
+      "fromEntityId": "wiki-topic-pedro-ii-do-brasil",
+      "toEntityId": "wiki-topic-poder-legislativo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Pedro II do Brasil e Poder legislativo no acervo Era Vargas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-sociedade-esportiva-palmeiras-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9f0c66c8e25d",
+      "fromEntityId": "wiki-topic-poder-legislativo",
+      "toEntityId": "wiki-topic-santos-dumont",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Poder legislativo e Santos Dumont no acervo Era Vargas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-sociedade-esportiva-palmeiras-011"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c072f3502a3d",
+      "fromEntityId": "wiki-topic-santos-dumont",
+      "toEntityId": "wiki-topic-washington-luis",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Santos Dumont e Washington Luís no acervo Era Vargas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-sociedade-esportiva-palmeiras-012"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-dd1af324c664",
+      "fromEntityId": "wiki-topic-washington-luis",
+      "toEntityId": "wiki-topic-alianca-nacional-libertadora",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Washington Luís e Aliança Nacional Libertadora no acervo Era Vargas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-washington-luis-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-da91577a89f5",
+      "fromEntityId": "wiki-topic-alianca-nacional-libertadora",
+      "toEntityId": "wiki-topic-constituicao-brasileira-de-1937",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Aliança Nacional Libertadora e Constituição brasileira de 1937 no acervo Era Vargas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-washington-luis-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-65e3b725ac60",
+      "fromEntityId": "wiki-topic-constituicao-brasileira-de-1937",
+      "toEntityId": "wiki-topic-departamento-administrativo-do-servico-publico",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Constituição brasileira de 1937 e Departamento Administrativo do Serviço Público no acervo Era Vargas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-washington-luis-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2706e4a223e9",
+      "fromEntityId": "wiki-topic-departamento-administrativo-do-servico-publico",
+      "toEntityId": "wiki-topic-intentona-comunista",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Departamento Administrativo do Serviço Público e Intentona Comunista no acervo Era Vargas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-washington-luis-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-4da9534a60ca",
+      "fromEntityId": "wiki-topic-departamento-de-imprensa-e-propaganda",
+      "toEntityId": "wiki-topic-intentona-comunista",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Departamento de Imprensa e Propaganda e Intentona Comunista no acervo Era Vargas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-washington-luis-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c839212cc9af",
+      "fromEntityId": "wiki-topic-intentona-comunista",
+      "toEntityId": "wiki-topic-o-petroleo-e-nosso",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Intentona Comunista e O petróleo é nosso no acervo Era Vargas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-washington-luis-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b8292c28e48c",
+      "fromEntityId": "wiki-topic-o-petroleo-e-nosso",
+      "toEntityId": "wiki-topic-plano-cohen",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre O petróleo é nosso e Plano Cohen no acervo Era Vargas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda6b-bolsa-nyse"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-bbdb0e05a158",
+      "fromEntityId": "wiki-topic-plano-cohen",
+      "toEntityId": "wiki-topic-revolucao-constitucionalista-de-1932",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Plano Cohen e Revolução Constitucionalista de 1932 no acervo Era Vargas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda6b-obelisco-egito"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-237c0a5613d0",
+      "fromEntityId": "wiki-topic-revolucao-constitucionalista-de-1932",
+      "toEntityId": "wiki-topic-bolsa-de-valores-de-nova-iorque",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Revolução Constitucionalista de 1932 e Bolsa de Valores de Nova Iorque no acervo Era Vargas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda16a-pedro-ii-guerra-paraguai"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-88a2c2966cdd",
+      "fromEntityId": "wiki-topic-bolsa-de-valores-de-nova-iorque",
+      "toEntityId": "wiki-topic-selecao-brasileira-de-futebol",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Bolsa de Valores de Nova Iorque e Seleção Brasileira de Futebol no acervo Era Vargas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-alianca-nacional-libertadora-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-fd6a20f57aef",
+      "fromEntityId": "wiki-topic-mauricio-macri",
+      "toEntityId": "wiki-topic-filinto-muller",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Mauricio Macri e Filinto Müller no acervo Era Vargas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-alianca-nacional-libertadora-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-42a7cd2dfa8d",
+      "fromEntityId": "wiki-topic-obelisco",
+      "toEntityId": "wiki-topic-selecao-brasileira-de-futebol",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Obelisco e Seleção Brasileira de Futebol no acervo Era Vargas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-alianca-nacional-libertadora-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-0eae6575c7ed",
+      "fromEntityId": "wiki-topic-selecao-brasileira-de-futebol",
+      "toEntityId": "wiki-topic-filinto-muller",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Seleção Brasileira de Futebol e Filinto Müller no acervo Era Vargas: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-alianca-nacional-libertadora-004"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []
