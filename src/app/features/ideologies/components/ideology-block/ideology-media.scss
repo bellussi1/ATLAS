@@ -7,5 +7,12 @@
   margin: -1.25rem -1.25rem 0.25rem;
   border-bottom: 3px solid var(--color-ink);
   object-fit: cover;
-  object-position: 50% 22%;
+  object-position: var(--card-image-position, 50% 20%);
+}
+
+@media (max-width: 40rem) {
+  .card-image {
+    height: 8.5rem;
+    max-width: calc(100% + 2.5rem);
+  }
 }
