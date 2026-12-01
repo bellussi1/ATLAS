@@ -1,4 +1,4 @@
-import { Component, computed, inject, input } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
 import { terms } from '@ideologies/data/knowledge-vocabulary';
 import { graphVocabulary } from '@ideologies/utils/graph-vocabulary';
@@ -16,6 +16,7 @@ let nextId = 0;
   imports: [KnowledgeContextDirective],
   templateUrl: './knowledge-text.component.html',
   styleUrl: './knowledge-text.component.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class KnowledgeTextComponent {
   private readonly repository = inject(ContentRepository);

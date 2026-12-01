@@ -971,11 +971,6 @@ summary::-webkit-details-marker {
   font: 500 var(--text-caption)/1 var(--font-numeric);
   color: var(--color-ink-muted);
 }
-@media (max-width: 40rem) {
-  .timeline-marker__place {
-    display: none;
-  }
-}
 
 /* Narrow dock (phone, or the study desk open beside it): years live in the marker bar. */
 @container (max-width: 38rem) {
@@ -1315,16 +1310,6 @@ th[aria-sort='descending'] .sort-btn::after {
     color: var(--color-canvas);
   }
 }
-@media (max-width: 40rem) {
-  .table-drawer {
-    inset: 4rem 0.5rem 0.5rem;
-    padding: 12px;
-  }
-  .list-filter,
-  .list-filter input {
-    width: 100%;
-  }
-}
 
 @media (max-width: 62rem) {
   .floating {
@@ -1384,6 +1369,17 @@ th[aria-sort='descending'] .sort-btn::after {
 }
 
 @media (max-width: 40rem) {
+  .timeline-marker__place {
+    display: none;
+  }
+  .table-drawer {
+    inset: 4rem 0.5rem 0.5rem;
+    padding: 12px;
+  }
+  .list-filter,
+  .list-filter input {
+    width: 100%;
+  }
   .floating {
     inset: 8px;
     gap: 8px;

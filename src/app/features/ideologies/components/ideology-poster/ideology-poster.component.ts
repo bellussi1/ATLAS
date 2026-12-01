@@ -1,4 +1,4 @@
-import { Component, computed, input } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { paletteOf } from '@ideologies/data/ideology-readings';
 import type { IdeologyPage } from '@ideologies/models/ideology-page.schema';
@@ -11,6 +11,7 @@ import { AtlasGeometricMosaicComponent } from '@shared/ui/geometric-mosaic/geome
   imports: [RouterLink, AtlasGeometricMosaicComponent],
   templateUrl: './ideology-poster.component.html',
   styleUrl: './ideology-poster.component.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class IdeologyPosterComponent {
   readonly page = input.required<IdeologyPage>();

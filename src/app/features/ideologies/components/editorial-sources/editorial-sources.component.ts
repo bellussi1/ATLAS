@@ -1,4 +1,4 @@
-import { Component, computed, inject, input, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject, input, signal } from '@angular/core';
 import { I18nService } from '@core/i18n/i18n.service';
 import { TranslatePipe } from '@core/i18n/translate.pipe';
 import type { EditorialReference } from '@ideologies/models/editorial-reference';
@@ -16,6 +16,7 @@ let nextSourcesId = 0;
   imports: [AtlasIconComponent, TranslatePipe],
   templateUrl: './editorial-sources.component.html',
   styleUrl: './editorial-sources.component.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class EditorialSourcesComponent {
   readonly references = input.required<readonly EditorialReference[]>();

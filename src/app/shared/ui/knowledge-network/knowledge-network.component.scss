@@ -815,10 +815,6 @@ summary::-webkit-details-marker {
     stroke: var(--signal);
     stroke-width: 1px;
   }
-  @media (forced-colors: active) {
-    fill: Canvas;
-    stroke: CanvasText;
-  }
 }
 .label-bg--edge {
   fill: color-mix(in srgb, var(--paper) 88%, transparent);
@@ -836,7 +832,13 @@ summary::-webkit-details-marker {
     fill: var(--ink);
     font-weight: 700;
   }
-  @media (forced-colors: active) {
+}
+@media (forced-colors: active) {
+  .label-bg {
+    fill: Canvas;
+    stroke: CanvasText;
+  }
+  .label {
     fill: CanvasText;
   }
 }

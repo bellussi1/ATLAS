@@ -1,4 +1,4 @@
-import { Component, computed, input } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
 import { type Entity, placeTypeOf } from '@core/content/models/content-schema';
 import { type KnowledgeContext } from '@core/content/models/knowledge-context';
 import { chronologyItemOf, entityKindLabel } from '@ideologies/utils/chronology-items';
@@ -54,6 +54,7 @@ const MAX_FALLBACK_HIGHLIGHTS = 4;
   imports: [KnowledgeContextDirective, AtlasRevealDirective],
   templateUrl: './era-chart.component.html',
   styleUrl: './era-chart.component.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class EraChartComponent {
   readonly epochs = input.required<EraChartEpoch[]>();

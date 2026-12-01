@@ -1,4 +1,4 @@
-import { Component, computed, inject, input } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { reproducibleAsset } from '@core/content/media/asset-license';
@@ -25,6 +25,7 @@ import { AtlasStudyExerciseComponent } from '@shared/ui/study-exercise/study-exe
   ],
   templateUrl: './value-debate.component.html',
   styleUrl: './value-debate.component.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ValueDebateComponent {
   readonly readingPath = readingPath;
