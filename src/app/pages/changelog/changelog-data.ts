@@ -47,7 +47,7 @@ export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
           },
           {
             scope: 'Grafo e mapa',
-            text: 'Enriquecimento das relações documentadas no grafo para as ondas 50 a 52 e inclusão das coordenadas verificadas para Palau.',
+            text: 'Enriquecimento profundo do grafo (todos os 1.510 nós com pelo menos 6 conexões, média 8,46) e inclusão das coordenadas verificadas para Palau.',
             route: '/rede',
           },
         ],
