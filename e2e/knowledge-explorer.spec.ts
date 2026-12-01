@@ -212,14 +212,14 @@ test('contextual exploration opens the matching permanent entity page', async ({
 
 test('book records offer a direct Amazon link and other works do not', async ({ page }) => {
   await page.goto('/verbete/o-capital/');
-  const buy = page.getByRole('link', { name: /Comprar na Amazon/ });
+  const buy = page.locator('a.book-recommendation-card');
   await expect(buy).toHaveAttribute('href', /^https:\/\/www\.amazon\.com\.br\/s\?/);
   await expect(buy).toHaveAttribute('href', /i=stripbooks/);
   await expect(buy).toHaveAttribute('target', '_blank');
   expect(await buy.getAttribute('rel')).toContain('noopener');
 
   await page.goto('/verbete/futebol/');
-  await expect(page.getByRole('link', { name: /Comprar na Amazon/ })).toHaveCount(0);
+  await expect(page.locator('a.book-recommendation-card')).toHaveCount(0);
 });
 
 test('a record opens the graph with its node selected and the URL restores it', async ({
