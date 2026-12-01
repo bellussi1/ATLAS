@@ -53,6 +53,14 @@ const ASSETS = {
   grafoLacunas: asset('grafo-lacunas.jpg'),
   privacidade: asset('privacidade.jpg'),
   itinerariosV2: asset('itinerarios-v2.jpg'),
+  homeV024: asset('home-v024.jpg'),
+  itinerariosV024: asset('itinerarios-v024.jpg'),
+  leituraEscuroV024: asset('leitura-escuro-v024.jpg'),
+  grafoVisaoV024: asset('grafo-visao-v024.jpg'),
+  grafoRotaV024: asset('grafo-rota-v024.jpg'),
+  privacidadeV024: asset('privacidade-v024.jpg'),
+  changelogV024: asset('changelog-v024.jpg'),
+  changelogDesempenhoV024: asset('changelog-desempenho-v024.jpg'),
 };
 
 const esc = (text) =>
@@ -500,6 +508,7 @@ const BASE_CSS = `
   .slide--green .callout-strip__kicker { color: var(--ochre); }
   .slide--green .accent-red { color: var(--ochre); }
   .stamp--green { background: var(--green); }
+  .stamp--bottom { top: auto; bottom: 22px; }
   .accent-green { color: var(--green); }
   .close-pill.close-pill--green { background: var(--green); }
   .callout-strip__kicker {
@@ -764,7 +773,7 @@ function renderCoverVisual(post) {
         <img src="${c.insetImage}" alt="" />
       </div>`
     : '';
-  const stamp = c.stamp ? `<div class="stamp${c.stampTone ? ` stamp--${c.stampTone}` : ''}">${c.stamp.map(esc).join('<br>')}</div>` : '';
+  const stamp = c.stamp ? `<div class="stamp${c.stampTone ? ` stamp--${c.stampTone}` : ''}${c.stampPos === 'bottom' ? ' stamp--bottom' : ''}">${c.stamp.map(esc).join('<br>')}</div>` : '';
 
   return `
     <div class="shot-frame">
@@ -926,7 +935,7 @@ function renderSlide3(post) {
         .map(
           (s, idx) => `
         <div class="mech-step">
-          <div class="mech-step__tag">ETAPA ${idx + 1}</div>
+          <div class="mech-step__tag">${esc(m.stepTag ?? "ETAPA")} ${idx + 1}</div>
           <div class="mech-step__title">${esc(s.title)}</div>
           <div class="mech-step__desc">${esc(s.desc)}</div>
         </div>`,
@@ -1113,70 +1122,58 @@ const POSTS = [
   },
   {
     dir: '03-grafos',
-    headerLabel: 'NOTAS DE CONSTRUÇÃO · #03',
-    footerCover: 'atlas.bellussi.dev/grafos/',
-    ctaTheme: 'red',
+    headerLabel: 'GRAFO DO ACERVO · v0.24.0',
+    footerCover: 'atlas.bellussi.dev/grafos',
+    ctaTheme: 'green',
     cover: {
-      image: ASSETS.grafoLocal,
-      pos: 'center center',
-      stamp: ['1.316 NÓS', '2.508 LIGAÇÕES'],
-      titleBefore: '2.508 ',
-      titleRed: 'ligações.',
-      subtitle:
-        'Como organizei 1.316 verbetes em rede usando Dijkstra ponderado por peso histórico e escala SVG em GPU.',
+      image: ASSETS.grafoVisaoV024,
+      pos: 'center 51%',
+      stamp: ['1.508 NÓS', '3.390 LIGAÇÕES'],
+      stampTone: 'green',
+      titleBefore: 'Como eles ',
+      titleRed: 'se ligam?',
+      subtitle: 'Da Revolução Francesa a Getúlio Vargas, seguindo as relações do acervo.',
     },
     evidence: {
       kind: 'screenshot',
-      titleBefore: 'Toda aresta tem ',
-      titleRed: 'peso.',
-      image: ASSETS.grafoDetalhe,
-      pos: 'center top',
-      noteKicker: 'GRAFO EM PRODUÇÃO · PAINEL DE CONEXÕES',
-      noteText:
-        'Ao clicar num verbete, conexões históricas e de atuação aparecem primeiro, com a frase citada logo abaixo.',
-      footer: 'Grafo v0.4.0 · 3.003 relações tipadas, 2.508 visíveis',
+      theme: 'green',
+      titleBefore: 'O caminho ',
+      titleRed: 'no grafo.',
+      image: ASSETS.grafoRotaV024,
+      pos: 'center 50%',
+      noteKicker: 'REVOLUÇÃO FRANCESA → GETÚLIO VARGAS',
+      noteText: 'A rota passa pelos verbetes Revolução e Golpe de Estado.',
+      footer: 'atlas.bellussi.dev/grafos',
     },
     mechanics: {
-      titleBefore: 'Caminho histórico ',
-      titleOchre: 'no Dijkstra.',
-      colA: 'PESO DA ARESTA',
-      colB: 'O QUE PRIORIZA NA ROTA',
+      theme: 'ink',
+      titleBefore: 'Como a rota ',
+      titleOchre: 'é escolhida.',
+      colA: 'NO MAPA',
+      colB: 'NO ACERVO',
       rows: [
-        { left: 'Histórico', right: 'influência e ruptura com citação' },
-        { left: 'Atuação e criação', right: 'fundou, escreveu, participou' },
-        { left: 'Administrativo', right: 'filiação, sede e sucessão' },
-        { left: 'Catálogo', right: 'contexto geral, sem forçar atalho' },
+        { left: '1.508 nós', right: 'Verbetes que aparecem no grafo' },
+        { left: '3.390 ligações', right: 'Relações visíveis e documentadas' },
+        { left: 'Peso da ligação', right: 'Ajuda a decidir o caminho' },
       ],
       steps: [
-        {
-          title: '1. Rota com sentido',
-          desc: 'Dijkstra ponderado liga pessoas e obras antes de cruzar por país.',
-        },
-        {
-          title: '2. Modo .stage--busy',
-          desc: 'Desliga non-scaling-stroke e halos enquanto você arrasta ou dá zoom.',
-        },
-        {
-          title: '3. Escala em GPU',
-          desc: 'translate3d move o mapa a 60 fps e reassenta rótulos no repouso.',
-        },
+        { title: 'Escolha', desc: 'Selecione um verbete de origem e outro de destino.' },
+        { title: 'Trace', desc: 'Dijkstra ponderado calcula a rota entre os dois.' },
+        { title: 'Confira', desc: 'Abra a fonte da relação que chamou sua atenção.' },
       ],
-      takeawayKicker: 'USO PRÁTICO NO DESKTOP E CELULAR',
-      takeaway:
-        'Testado a 60 fps no desktop e no meu Android, com vista em lista acessível para quem prefere navegar sem arrastar.',
-      footer: 'Angular + SVG + Dijkstra ponderado',
+      takeawayKicker: 'PESOS NO GRAFO',
+      takeaway: 'Uma relação de influência pode ter peso diferente de uma ligação por lugar.',
+      footer: 'Grafo em SVG · v0.24.0 em produção',
     },
     cta: {
-      titleBefore: '60 fps no desktop ',
-      titleOchre: 'e no Android.',
-      subtitle:
-        'Pesos semânticos evitam caminhos artificiais e o modo rápido mantém o mapa fluido até 1200% de zoom.',
-      scope:
-        'Validado a 60 fps no desktop e no Android, com vista em lista acessível para quem prefere navegar pelo teclado.',
-      cardTitle: 'Trace uma rota histórica no Knowledge Graph',
-      cardBody:
-        'Escolha dois personagens ou ideias distantes, teste o zoom até 1200% e abra as fontes de cada ligação.',
-      prodUrl: 'atlas.bellussi.dev/grafos/',
+      titleBefore: 'Quais você ',
+      titleOchre: 'ligaria?',
+      subtitle: 'Escolha duas pessoas, obras, ideias ou acontecimentos.',
+      scopeLabel: 'EXPLORE DO SEU JEITO',
+      scope: 'Dá pra navegar pelo mapa ou consultar os verbetes na vista em lista.',
+      cardTitle: 'Trace outro caminho',
+      cardBody: 'Abra o grafo, escolha os verbetes e veja por onde a rota passa.',
+      prodUrl: 'atlas.bellussi.dev/grafos',
       githubUrl: 'github.com/bellussi1/ATLAS',
       footer: 'ATLAS · código aberto',
     },
@@ -1497,79 +1494,58 @@ const POSTS = [
   },
   {
     dir: '08-estatico',
-    headerLabel: 'NOTAS DE CONSTRUÇÃO · #08',
-    footerCover: 'atlas.bellussi.dev/',
-    ctaTheme: 'red',
+    headerLabel: 'ARQUITETURA ESTÁTICA · v0.24.0',
+    footerCover: 'atlas.bellussi.dev/itinerarios',
+    ctaTheme: 'green',
     cover: {
-      image: ASSETS.home,
-      pos: 'center top',
-      stamp: ['1.260+ ROTAS', 'SEM BANCO'],
-      heroSize: 'display--xl',
-      titleBefore: '2 ',
-      titleRed: 'requisições.',
-      subtitle:
-        'Depois de bater 186 mil req/dia no Worker gratuito, redesenhei o delivery para ponteiro versionado + pacote imutável.',
+      image: ASSETS.itinerariosV024,
+      pos: 'center 18%',
+      stamp: ['110 ITINERÁRIOS', 'LISTAGEM · 309 KB'],
+      stampTone: 'green',
+      titleBefore: 'A lista ficou ',
+      titleRed: 'mais leve.',
+      subtitle: 'A listagem mostra os percursos. O conteúdo completo carrega quando alguém abre um.',
     },
     evidence: {
-      kind: 'table',
-      titleBefore: 'A página chega ',
-      titleRed: 'pronta.',
-      subtitle:
-        'O navegador recebe HTML pré-renderizado no build e baixa objetos SHA-256 do R2 apenas sob demanda.',
-      colA: 'ROTA / CARGA',
-      colB: 'OBJETOS · PESO',
-      rows: [
-        { title: 'Home (/)', right: '0 req de conteúdo · JSON no build' },
-        { title: 'Leitura direta', right: '1 req · pointer no prerender' },
-        { title: 'SPA -> Acervo / Leitura', right: '2 req · ~3,3 MB Brotli (35,1 MB)' },
-        { title: 'Grafo (/grafos/)', right: '2 req · só o networkBundle' },
-      ],
-      noteKicker: 'GANHO DE ESCALA NO CLOUDFLARE',
-      noteText:
-        'Cada navegação caiu de ~17 JSONs soltos para no máximo 2 chamadas; na mesma sessão cai para zero.',
-      footer: 'Cloudflare Pages + R2 imutável + Angular prerender',
+      kind: 'screenshot',
+      theme: 'green',
+      titleBefore: 'O ganho, ',
+      titleRed: 'em números.',
+      image: ASSETS.changelogDesempenhoV024,
+      pos: 'center top',
+      noteKicker: 'TAMANHO DA LISTAGEM · v0.24.0',
+      noteText: 'De 978 KB para 309 KB ao tirar os 110 percursos completos da listagem.',
+      footer: 'atlas.bellussi.dev/changelog',
     },
     mechanics: {
-      titleBefore: 'Dois objetos, ',
-      titleOchre: 'nenhum banco.',
-      colA: 'ARTEFATO',
-      colB: 'PAPEL NO CARREGAMENTO',
+      theme: 'ink',
+      titleBefore: 'O que chega ',
+      titleOchre: 'ao navegador.',
+      colA: 'O QUE É ENTREGUE',
+      colB: 'COMO',
       rows: [
-        { left: 'HTML estático', right: '1.260+ rotas pré-renderizadas' },
-        { left: 'pointer.json', right: 'aponta release v0.7.0 e hashes' },
-        { left: 'bundle', right: 'acervo, busca, leituras e layouts' },
-        { left: 'networkBundle', right: 'só o grafo + posições prontas' },
+        { left: 'Páginas públicas', right: 'HTML pré-renderizado no build' },
+        { left: 'Pacotes de conteúdo', right: 'Objetos no R2 com nome baseado no hash' },
+        { left: 'Entrega dos pacotes', right: 'CDN do ATLAS' },
       ],
       steps: [
-        {
-          title: '1. Zero servidor',
-          desc: 'Sem banco rodando nem custo por consulta do visitante.',
-        },
-        {
-          title: '2. TransferState',
-          desc: 'Evita baixar de novo na hidratação o que já veio no HTML.',
-        },
-        {
-          title: '3. Cache em memória',
-          desc: 'Depois da primeira carga, abrir novos verbetes custa 0 req.',
-        },
+        { title: 'Gerar', desc: 'O Angular monta o HTML antes da visita.' },
+        { title: 'Listar', desc: 'A listagem mostra o que ajuda a escolher um percurso.' },
+        { title: 'Abrir', desc: 'O conteúdo completo chega quando o percurso é aberto.' },
       ],
-      takeawayKicker: 'PRÓXIMO PASSO MAPEADO',
-      takeaway:
-        'Fatiar o pacote por catálogo mantendo verificação SHA-256 vai reduzir os 35,1 MB abertos em memória.',
-      footer: 'Arquitetura static-first · ContentRepository',
+      takeawayKicker: 'ARQUITETURA ESTÁTICA',
+      takeaway: 'O site público serve HTML e arquivos de conteúdo sem consultar um banco a cada visita.',
+      footer: 'Angular · Cloudflare R2 · cdn.bellussi.dev',
     },
     cta: {
-      titleBefore: '1.263 páginas ',
-      titleOchre: 'sem banco no ar.',
-      subtitle:
-        'Prerender em Angular e objetos imutáveis no R2 mantêm uma enciclopédia inteira rápida e gratuita de hospedar.',
-      scope:
-        'Com Brotli trafega ~3,3 MB na primeira carga completa; depois tudo fica em memória na sessão com 0 chamadas extras.',
-      cardTitle: 'Teste a velocidade static-first em produção',
-      cardBody:
-        'Confira pointer.json, build-content e ContentRepository com verificação criptográfica no código aberto.',
-      prodUrl: 'atlas.bellussi.dev/',
+      titleBefore: 'O que você ',
+      titleOchre: 'carregaria depois?',
+      subtitle: 'Quais dados precisam estar na primeira tela de uma listagem?',
+      scopeLabel: 'CÓDIGO ABERTO',
+      scope: 'O changelog registra a mudança da v0.24.0 e o GitHub traz a implementação.',
+      cardTitle: 'Abra os itinerários',
+      cardBody: 'Explore a listagem e escolha um percurso pra abrir.',
+      prodUrl: 'atlas.bellussi.dev/itinerarios',
       githubUrl: 'github.com/bellussi1/ATLAS',
       footer: 'ATLAS · código aberto',
     },
@@ -1769,6 +1745,71 @@ const POSTS = [
     },
   },
   {
+    dir: '19-crescimento-v024',
+    headerLabel: 'O QUE MUDOU · v0.24.0',
+    footerCover: 'atlas.bellussi.dev',
+    ctaTheme: 'green',
+    cover: {
+      image: ASSETS.homeV024,
+      pos: 'center 62%',
+      stamp: ['186 LEITURAS', '110 ITINERÁRIOS'],
+      stampTone: 'green',
+      heroSize: 'display--xl',
+      titleBefore: 'De 14 para ',
+      titleRed: '186 leituras.',
+      subtitle: 'Em uma semana, de 24 a 29/11. Mesmo site, mesma regra: a fonte fica do lado.',
+    },
+    evidence: {
+      kind: 'screenshot',
+      theme: 'green',
+      titleBefore: '110 ',
+      titleRed: 'itinerários.',
+      image: ASSETS.itinerariosV024,
+      pos: 'center top',
+      noteKicker: 'ITINERÁRIOS · v0.24.0 EM PRODUÇÃO',
+      noteText:
+        'Percursos por pergunta, com paradas marcadas como lidas durante a sessão. O selo avisa quando a conferência foi feita por IA.',
+      footer: 'atlas.bellussi.dev/itinerarios',
+    },
+    mechanics: {
+      theme: 'ink',
+      titleBefore: 'Antes e ',
+      titleOchre: 'agora.',
+      colA: 'AGORA · v0.24.0 · 29/11',
+      colB: 'ANTES · v0.16.0 · 24/11',
+      stepTag: 'NOVO',
+      rows: [
+        { left: '186 leituras', right: '14 leituras' },
+        { left: '2.232 capítulos', right: '168 capítulos' },
+        { left: '110 itinerários', right: '23 itinerários' },
+        { left: '4.339 relações', right: '3.442 relações' },
+        { left: '2.016 fontes', right: '1.658 fontes' },
+      ],
+      steps: [
+        { title: 'Modo escuro', desc: 'Nativo desde a v0.20.0, com contraste revisado.' },
+        { title: 'Guia de uso', desc: 'Página própria e tour guiado em cada tela.' },
+        { title: 'Páginas leves', desc: 'Itinerários até três vezes mais leves na v0.24.0.' },
+      ],
+      takeawayKicker: 'REVISÃO EM ABERTO',
+      takeaway:
+        'As 186 leituras estão no filtro Com fontes e têm revisão humana pendente, sinalizada em cada página.',
+      footer: 'Números conferidos em atlas.bellussi.dev em 01/12/2026',
+    },
+    cta: {
+      titleBefore: 'Por onde você ',
+      titleOchre: 'começaria?',
+      subtitle: 'Leituras, itinerários, grafo e mapa, de graça e sem cadastro.',
+      scopeLabel: 'CÓDIGO ABERTO',
+      scope: 'Revisão de leitura, correção de fonte e PR são bem-vindos no GitHub.',
+      cardTitle: 'Abra uma leitura',
+      cardBody: 'Escolha um tema, siga um itinerário ou clique em Surpreenda-me.',
+      prodUrl: 'atlas.bellussi.dev',
+      githubUrl: 'github.com/bellussi1/ATLAS',
+      hidePortfolio: true,
+      footer: 'ATLAS · código aberto',
+    },
+  },
+  {
     dir: '11-lacunas',
     headerLabel: 'GRAFO · #11',
     footerCover: 'atlas.bellussi.dev/grafos/',
@@ -1913,71 +1954,59 @@ const POSTS = [
   },
   {
     dir: '13-privacidade-changelog',
-    headerLabel: 'PRIVACIDADE · #13',
-    footerCover: 'atlas.bellussi.dev/privacidade/',
-    ctaTheme: 'indigo',
+    headerLabel: 'PRIVACIDADE · HISTÓRICO DE VERSÕES',
+    footerCover: 'atlas.bellussi.dev/privacidade',
+    ctaTheme: 'green',
     cover: {
-      image: ASSETS.privacidade,
+      image: ASSETS.privacidadeV024,
       pos: 'center top',
-      stamp: ['ZERO COOKIES', 'SEM LOGIN'],
-      heroSize: 'display--xl',
-      titleBefore: 'Zero ',
-      titleRed: 'cookies.',
-      subtitle:
-        'Sem banner invasivo, sem anúncio e sem perfil de leitor: uma página pública explica exatamente o que o ATLAS mede.',
+      stamp: ['SEM LOGIN', 'SEM ANÚNCIO'],
+      stampTone: 'green',
+      stampPos: 'bottom',
+      titleBefore: 'O que o site ',
+      titleRed: 'mede?',
+      subtitle: 'Dá pra ler sem cadastro e escolher se a medição será carregada.',
     },
     evidence: {
       kind: 'screenshot',
-      titleBefore: 'O que o ATLAS ',
-      titleRed: 'mede.',
-      image: ASSETS.privacidade,
-      pos: 'center 52%',
-      noteKicker: 'TELA EM PRODUÇÃO · /PRIVACIDADE/',
-      noteText:
-        'Apenas page views por rota, visitantes agregados por dia e cliques em links, sem gravar dados pessoais.',
-      footer: 'GoatCounter + Cloudflare Web Analytics',
+      theme: 'green',
+      titleBefore: 'O que mudou ',
+      titleRed: 'no site.',
+      image: ASSETS.changelogV024,
+      pos: 'center top',
+      noteKicker: 'CHANGELOG PÚBLICO · v0.24.0',
+      noteText: 'O histórico explica como os itinerários passaram a marcar as paradas lidas na sessão.',
+      footer: 'atlas.bellussi.dev/changelog',
     },
     mechanics: {
-      titleBefore: 'Medição leve e ',
-      titleOchre: 'releases claros.',
-      colA: 'CAMADA',
+      theme: 'ink',
+      titleBefore: 'O que fica ',
+      titleOchre: 'registrado.',
+      colA: 'MEDIÇÃO',
       colB: 'COMO FUNCIONA',
       rows: [
-        { left: 'GoatCounter', right: 'métricas agregadas sem cookie' },
-        { left: 'Cloudflare Analytics', right: 'desempenho real sem rastreio' },
-        { left: 'Cloudflare R2', right: 'releases imutáveis com SHA-256' },
-        { left: 'Rota /changelog/', right: 'histórico público no site e GitHub' },
+        { left: 'Visualizações', right: 'Contagem por rota' },
+        { left: 'Desempenho', right: 'Métricas agregadas' },
+        { left: 'Relatórios', right: 'Disponíveis por até 12 meses' },
       ],
       steps: [
-        {
-          title: '1. Sem banner chato',
-          desc: 'Leitura imediata sem pedir consentimento de rastreio.',
-        },
-        {
-          title: '2. Dado mínimo',
-          desc: 'Mede só o necessário para melhorar rotas e corrigir erros.',
-        },
-        {
-          title: '3. Código aberto',
-          desc: 'Qualquer pessoa pode auditar scripts e releases publicados.',
-        },
+        { title: 'Ler', desc: 'Abra o conteúdo sem conta.' },
+        { title: 'Escolher', desc: 'A medição carrega só com consentimento.' },
+        { title: 'Mudar de ideia', desc: 'Selecione Apenas essenciais para desligar a medição.' },
       ],
-      takeawayKicker: 'TRANSPARÊNCIA DE PRODUTO',
-      takeaway:
-        'Dá para entender o uso real de um produto web respeitando quem lê e publicando cada mudança às claras.',
-      footer: 'Privacidade sem cookies · /changelog/ no v0.5.0',
+      takeawayKicker: 'CLOUDFLARE WEB ANALYTICS',
+      takeaway: 'A medição agregada funciona sem cookies de rastreamento.',
+      footer: 'Política de privacidade em produção',
     },
     cta: {
-      titleBefore: 'Transparência ',
-      titleOchre: 'de ponta a ponta.',
-      subtitle:
-        'Leitura limpa sem rastreadores invasivos e histórico público de cada versão que vai ao ar.',
-      scope:
-        'A página /privacidade/ e o /changelog/ do v0.5.0 tornam métricas e mudanças públicos direto no site e no GitHub.',
-      cardTitle: 'Veja a página de privacidade e os releases do ATLAS',
-      cardBody:
-        'Confira o que é medido e conte nos comentários o que você considera essencial medir sem invadir privacidade.',
-      prodUrl: 'atlas.bellussi.dev/privacidade/',
+      titleBefore: 'O que você ',
+      titleOchre: 'quer saber?',
+      subtitle: 'O que você espera encontrar na página de privacidade de um site?',
+      scopeLabel: 'CONSULTE O HISTÓRICO',
+      scope: 'O changelog do ATLAS reúne o que mudou em cada versão pública.',
+      cardTitle: 'Veja a política de privacidade',
+      cardBody: 'Confira o que é medido e onde mudar sua escolha.',
+      prodUrl: 'atlas.bellussi.dev/privacidade',
       githubUrl: 'github.com/bellussi1/ATLAS/releases',
       footer: 'ATLAS · código aberto',
     },
