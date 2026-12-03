@@ -143,12 +143,14 @@ function cellOf(candidate: LabelCandidate, box: SpreadBox): string {
 /**
  * Picks a budget of candidates while keeping the map legible as a whole: the best candidate always
  * enters, then one per occupied area, then the rest by relevance under a per-area ceiling. Without
- * this, the highest-degree nodes of one community can fill every label slot.
+ * this, the highest-degree nodes of one community can fill every label slot. Reserves are tried
+ * after this spread, starting with the shortest names that fit more easily between nodes.
  */
 export function spreadCandidates(
   candidates: readonly LabelCandidate[],
   budget: number,
   box: SpreadBox,
+  reserve = 0,
 ): LabelCandidate[] {
   if (budget <= 0 || !candidates.length) return [];
   const byPriority = (a: LabelCandidate, b: LabelCandidate) =>
@@ -191,8 +193,26 @@ export function spreadCandidates(
     chosenIds.add(candidate.id);
     perCell.set(key, (perCell.get(key) ?? 0) + 1);
   }
-  return chosen.sort(byPriority).map((candidate, index) => ({ ...candidate, priority: index }));
+  chosen.sort(byPriority);
+  if (reserve > 0) {
+    const spare = ordered
+      .filter((candidate) => !chosenIds.has(candidate.id))
+      .sort((a, b) => a.text.length - b.text.length || byPriority(a, b));
+    chosen.push(...spare.slice(0, reserve));
+  }
+  return chosen.map((candidate, priority) => ({ ...candidate, priority }));
 }
+
+const LABEL_POSITIONS = [
+  ['start', 'center'],
+  ['middle', 'below'],
+  ['middle', 'above'],
+  ['end', 'center'],
+  ['start', 'below'],
+  ['start', 'above'],
+  ['end', 'below'],
+  ['end', 'above'],
+] as const;
 
 function insideBounds(box: Box, bounds: Box): boolean {
   return (
@@ -233,110 +253,40 @@ export function placeLabels(
     (a, b) => Number(!!b.forced) - Number(!!a.forced) || a.priority - b.priority,
   );
   for (const candidate of ordered) {
-    if (!candidate.forced && candidate.priority >= 0 && optional >= limit) continue;
+    if (!candidate.forced && candidate.priority >= 0 && optional >= limit) break;
     const width = labelWidth(candidate.text);
     const { x, y, radius } = candidate;
-    const options: { box: Box; dx: number; dy: number; anchor: PlacedLabel['anchor'] }[] = [
-      {
-        box: {
-          left: x + radius + GAP,
-          top: y - LABEL_HEIGHT / 2,
-          right: x + radius + GAP + width,
-          bottom: y + LABEL_HEIGHT / 2,
-        },
-        dx: radius + GAP + 3,
-        dy: 0,
-        anchor: 'start',
-      },
-      {
-        box: {
-          left: x - width / 2,
-          top: y + radius + GAP,
-          right: x + width / 2,
-          bottom: y + radius + GAP + LABEL_HEIGHT,
-        },
-        dx: 0,
-        dy: radius + GAP + LABEL_HEIGHT / 2,
-        anchor: 'middle',
-      },
-      {
-        box: {
-          left: x - width / 2,
-          top: y - radius - GAP - LABEL_HEIGHT,
-          right: x + width / 2,
-          bottom: y - radius - GAP,
-        },
-        dx: 0,
-        dy: -(radius + GAP + LABEL_HEIGHT / 2),
-        anchor: 'middle',
-      },
-      {
-        box: {
-          left: x - radius - GAP - width,
-          top: y - LABEL_HEIGHT / 2,
-          right: x - radius - GAP,
-          bottom: y + LABEL_HEIGHT / 2,
-        },
-        dx: -(radius + GAP + 3),
-        dy: 0,
-        anchor: 'end',
-      },
-      {
-        box: {
-          left: x + radius + GAP,
-          top: y + radius + GAP,
-          right: x + radius + GAP + width,
-          bottom: y + radius + GAP + LABEL_HEIGHT,
-        },
-        dx: radius + GAP + 3,
-        dy: radius + GAP + LABEL_HEIGHT / 2,
-        anchor: 'start',
-      },
-      {
-        box: {
-          left: x + radius + GAP,
-          top: y - radius - GAP - LABEL_HEIGHT,
-          right: x + radius + GAP + width,
-          bottom: y - radius - GAP,
-        },
-        dx: radius + GAP + 3,
-        dy: -(radius + GAP + LABEL_HEIGHT / 2),
-        anchor: 'start',
-      },
-      {
-        box: {
-          left: x - radius - GAP - width,
-          top: y + radius + GAP,
-          right: x - radius - GAP,
-          bottom: y + radius + GAP + LABEL_HEIGHT,
-        },
-        dx: -(radius + GAP + 3),
-        dy: radius + GAP + LABEL_HEIGHT / 2,
-        anchor: 'end',
-      },
-      {
-        box: {
-          left: x - radius - GAP - width,
-          top: y - radius - GAP - LABEL_HEIGHT,
-          right: x - radius - GAP,
-          bottom: y - radius - GAP,
-        },
-        dx: -(radius + GAP + 3),
-        dy: -(radius + GAP + LABEL_HEIGHT / 2),
-        anchor: 'end',
-      },
-    ];
-    const free = options.find((option) => {
+    const start = x + radius + GAP;
+    const end = x - radius - GAP;
+    const below = y + radius + GAP;
+    const above = y - radius - GAP;
+    const offsetX = radius + GAP + 3;
+    const offsetY = radius + GAP + LABEL_HEIGHT / 2;
+    const horizontal = {
+      start: { left: start, right: start + width, dx: offsetX },
+      middle: { left: x - width / 2, right: x + width / 2, dx: 0 },
+      end: { left: end - width, right: end, dx: -offsetX },
+    };
+    const vertical = {
+      center: { top: y - LABEL_HEIGHT / 2, bottom: y + LABEL_HEIGHT / 2, dy: 0 },
+      above: { top: above - LABEL_HEIGHT, bottom: above, dy: -offsetY },
+      below: { top: below, bottom: below + LABEL_HEIGHT, dy: offsetY },
+    };
+    const options = LABEL_POSITIONS.map(([anchor, side]) => {
+      const { left, right, dx } = horizontal[anchor];
+      const { top, bottom, dy } = vertical[side];
+      return { box: { left, right, top, bottom }, dx, dy, anchor };
+    });
+    let choice = options.find((option) => {
       if (bounds && !insideBounds(option.box, bounds)) return false;
       if (taken.some((box) => boxesOverlap(option.box, box))) return false;
       for (const node of nearbyObstacles(cells, option.box))
         if (node.id !== candidate.id && hitsCircle(option.box, node)) return false;
       return true;
     });
-    const inBounds = bounds
-      ? options.find((option) => insideBounds(option.box, bounds))
-      : options[0];
-    const choice = free ?? (candidate.forced ? inBounds : undefined);
+    if (!choice && candidate.forced) {
+      choice = bounds ? options.find((option) => insideBounds(option.box, bounds)) : options[0];
+    }
     if (!choice) continue;
     if (!candidate.forced && candidate.priority >= 0) optional++;
     taken.push(choice.box);

@@ -973,10 +973,10 @@ export class KnowledgeNetworkComponent {
     const byId = new Map(nodes.map((item) => [item.node.id, item]));
     const budget = lit ? Infinity : labelBudget(tier);
     const selected = Number.isFinite(budget)
-      ? spreadCandidates(optional, budget, { width, height })
+      ? spreadCandidates(optional, budget, { width, height }, budget * 4)
       : optional;
     const neighbours = this.neighbours();
-    const placed = placeLabels([...candidates, ...selected], obstacles, Infinity, bounds).flatMap(
+    const placed = placeLabels([...candidates, ...selected], obstacles, budget, bounds).flatMap(
       (label, order) => {
         const item = byId.get(label.id);
         return item
