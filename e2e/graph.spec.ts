@@ -2,7 +2,7 @@
 
 import AxeBuilder from '@axe-core/playwright';
 
-import { expect, test } from './content-fixture';
+import { expect, test, waitForHydration } from './content-fixture';
 
 test('the graph page fills the window without page scroll and explains its legend', async ({
   page,
@@ -185,6 +185,7 @@ test('floating panels keep a gap from the window edge', async ({ page }) => {
 test('on a phone the cards float above the map with a gap, and pinch zooms', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 780 });
   await page.goto('/grafos');
+  await waitForHydration(page);
   await expect(page.locator('[data-node]').first()).toBeVisible();
   await page.getByRole('button', { name: 'Legenda e filtros' }).click();
   const controls = page.locator('#graph-controls');
@@ -197,10 +198,18 @@ test('on a phone the cards float above the map with a gap, and pinch zooms', asy
   const cdp = await page.context().newCDPSession(page);
   const touch = (type: string, points: { x: number; y: number }[]) =>
     cdp.send('Input.dispatchTouchEvent', { type, touchPoints: points });
+  const world = page.locator('svg .world').first();
+  const transform = await world.getAttribute('style');
   await touch('touchStart', [
     { x: 150, y: 400 },
     { x: 240, y: 400 },
   ]);
+  await touch('touchMove', [
+    { x: 184, y: 426 },
+    { x: 274, y: 426 },
+  ]);
+  await expect.poll(() => world.getAttribute('style')).not.toBe(transform);
+  await expect(page.locator('.zoom__level')).toHaveText(before ?? '');
   await touch('touchMove', [
     { x: 100, y: 400 },
     { x: 290, y: 400 },
@@ -208,6 +217,87 @@ test('on a phone the cards float above the map with a gap, and pinch zooms', asy
   await touch('touchEnd', []);
   await expect(page.locator('.zoom__level')).not.toHaveText(before ?? '');
 });
+
+for (const mobile of [false, true]) {
+  test(`the 3D neighbourhood preserves the 2D state on ${mobile ? 'mobile' : 'desktop'}`, async ({
+    page,
+  }) => {
+    await page.setViewportSize(mobile ? { width: 390, height: 780 } : { width: 1280, height: 800 });
+    await page.goto('/grafos?no=person-karl-marx');
+    await waitForHydration(page);
+    await expect(page.locator('[data-node="person-karl-marx"]')).toBeVisible();
+    const legend = page.getByRole('complementary', { name: 'Legenda e filtros' });
+    const legendToggle = page.getByRole('button', { name: 'Legenda e filtros' });
+    if (!(await legend.isVisible())) await legendToggle.click();
+    await legend.locator('summary', { hasText: 'Tipos de nó' }).click();
+    const books = legend.getByRole('button', { name: /^Obras/ });
+    await books.click();
+    await expect(books).toHaveAttribute('aria-pressed', 'false');
+    await legendToggle.click();
+
+    const detail = page.getByRole('complementary', { name: 'Detalhes do verbete' });
+    await expect(detail.getByRole('heading', { name: 'Karl Marx', exact: true })).toBeVisible();
+    const explore = detail.getByRole('button', { name: 'Explorar em 3D' });
+    const zoom = page.locator('.zoom__level');
+    const initialScale = await zoom.innerText();
+    await explore.click();
+    const dialog = page.getByRole('dialog', { name: 'Explorar em 3D' });
+    await expect(dialog).toBeVisible();
+    await expect(dialog.getByRole('heading', { name: 'Karl Marx', exact: true })).toBeVisible();
+    const canvas = dialog.locator('canvas');
+    await expect(canvas).toBeVisible();
+    const image = () => canvas.evaluate((element: HTMLCanvasElement) => element.toDataURL());
+    const beforeDrag = await image();
+    const { x, y, width, height } = (await canvas.boundingBox())!;
+    const start = { x: Math.round(x + width / 2), y: Math.round(y + height / 2) };
+    const end = { x: start.x + 45, y: start.y + 20 };
+    if (mobile) {
+      const cdp = await page.context().newCDPSession(page);
+      await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [start] });
+      await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [end] });
+      await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+      await cdp.detach();
+    } else {
+      await page.mouse.move(start.x, start.y);
+      await page.mouse.down();
+      await page.mouse.move(end.x, end.y, { steps: 4 });
+      await page.mouse.up();
+    }
+    await expect.poll(image).not.toBe(beforeDrag);
+    const beforeZoom = await image();
+    if (mobile) {
+      const cdp = await page.context().newCDPSession(page);
+      await cdp.send('Input.dispatchTouchEvent', {
+        type: 'touchStart',
+        touchPoints: [
+          { x: start.x - 25, y: start.y },
+          { x: start.x + 25, y: start.y },
+        ],
+      });
+      await cdp.send('Input.dispatchTouchEvent', {
+        type: 'touchMove',
+        touchPoints: [
+          { x: start.x - 50, y: start.y },
+          { x: start.x + 50, y: start.y },
+        ],
+      });
+      await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+      await cdp.detach();
+    } else {
+      await page.mouse.move(start.x, start.y);
+      await page.mouse.wheel(0, -160);
+    }
+    await expect.poll(image).not.toBe(beforeZoom);
+    if (mobile) await dialog.getByRole('button', { name: 'Voltar ao 2D' }).click();
+    else await page.keyboard.press('Escape');
+    await expect(dialog).toBeHidden();
+    await expect(explore).toBeFocused();
+    await expect(detail.getByRole('heading', { name: 'Karl Marx', exact: true })).toBeVisible();
+    await expect(zoom).toHaveText(initialScale);
+    if (!(await legend.isVisible())) await legendToggle.click();
+    await expect(books).toHaveAttribute('aria-pressed', 'false');
+  });
+}
 
 const linkedNode =
   '[data-node]:not([aria-label$=", 0 ligações"]):not([aria-label$=", 1 ligação"]):not([aria-label$=", 2 ligações"]):not([aria-label$=", 3 ligações"])';
@@ -455,9 +545,11 @@ test('keyboard: search results walk with the arrows and Home reframes the map', 
   await expect(zoom).toHaveText(start ?? '');
 });
 
-test('the list alternative is one link away', async ({ page }) => {
+test('the archive is reachable from the sections menu', async ({ page }) => {
   await page.goto('/grafos');
-  await page.getByRole('link', { name: 'Ver como lista' }).click();
+  await expect(page.getByRole('link', { name: 'Ver como lista' })).toHaveCount(0);
+  await page.getByRole('button', { name: 'Seções' }).click();
+  await page.getByRole('link', { name: 'Acervo', exact: true }).click();
   await expect(page).toHaveURL(/\/acervo/);
 });
 

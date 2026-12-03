@@ -97,9 +97,6 @@
         >
           ?
         </button>
-        @if (!embedded()) {
-          <a class="chip bar__list" routerLink="/acervo">Ver como lista</a>
-        }
       </div>
     </header>
 
@@ -1006,6 +1003,7 @@
                     : 'Traçar caminho daqui'
                 }}
               </button>
+              <button type="button" class="chip" (click)="openSpace()">Explorar em 3D</button>
               @if (selectedMapParams(); as mp) {
                 <a class="chip" [routerLink]="['/mapa']" [queryParams]="mp">Ver no mapa</a>
               }
@@ -1149,3 +1147,26 @@
     }
   </div>
 </div>
+
+<dialog #spaceDialog class="space-dialog" aria-label="Explorar em 3D" (close)="onSpaceClosed()">
+  <header class="space-dialog__head">
+    <div>
+      @if (selected(); as node) {
+        <h2>{{ node.title }}</h2>
+      }
+      <p>Vizinhança em 3D · {{ selectedLinks().length }} ligações no recorte</p>
+    </div>
+    <button type="button" class="chip" (click)="closeSpace()">Voltar ao 2D</button>
+  </header>
+  @defer (when spatialOpen()) {
+    @if (spatialOpen() && selected(); as node) {
+      @if (selectedLinks().length) {
+        <app-network-space [title]="node.title" [links]="selectedLinks()" />
+      } @else {
+        <p>Nenhuma ligação visível com os filtros atuais.</p>
+      }
+    }
+  } @loading {
+    <p role="status">Abrindo a vista em 3D…</p>
+  }
+</dialog>

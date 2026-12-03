@@ -11,8 +11,9 @@ import { vi } from 'vitest';
 import { KnowledgeNetworkComponent } from './knowledge-network.component';
 
 describe('KnowledgeNetworkComponent', () => {
-  beforeEach(() =>
-    TestBed.configureTestingModule({
+  beforeEach(async () => {
+    await TestBed.configureTestingModule({
+      imports: [KnowledgeNetworkComponent],
       providers: [
         provideRouter([{ path: 'grafos', component: KnowledgeNetworkComponent }]),
         {
@@ -32,8 +33,8 @@ describe('KnowledgeNetworkComponent', () => {
           },
         },
       ],
-    }),
-  );
+    }).compileComponents();
+  });
 
   async function render() {
     const fixture = TestBed.createComponent(KnowledgeNetworkComponent);

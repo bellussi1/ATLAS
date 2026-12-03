@@ -85,6 +85,7 @@ import {
   type NetworkNextStep,
 } from './network-next/network-next.component';
 import { shapePath } from './network-shapes';
+import { NetworkSpaceComponent } from './network-space/network-space.component';
 import { SpatialNodeIndex } from './network-spatial-index';
 import {
   AtlasNetworkStartComponent,
@@ -213,6 +214,7 @@ const classificationLabels: Record<string, string> = {
     AtlasGeometricIllustrationComponent,
     AtlasNetworkNextComponent,
     AtlasNetworkStartComponent,
+    NetworkSpaceComponent,
     AtlasIconComponent,
     RelationEntryComponent,
     ContentMediaPipe,
@@ -240,6 +242,8 @@ export class KnowledgeNetworkComponent {
   protected readonly theme = inject(ThemeService);
   private readonly stage = viewChild<ElementRef<HTMLElement>>('stage');
   private readonly bar = viewChild<ElementRef<HTMLElement>>('bar');
+  private readonly spaceDialog = viewChild<ElementRef<HTMLDialogElement>>('spaceDialog');
+  readonly spatialOpen = signal(false);
   private readonly worldEl = viewChild<ElementRef<SVGGElement>>('world');
   private readonly runtime = runtimeForGraph(this.repository.knowledgeGraph);
   private readonly network = this.runtime.network;
@@ -335,8 +339,6 @@ export class KnowledgeNetworkComponent {
   private wheelTimer: ReturnType<typeof setTimeout> | undefined;
   /** Wheel events are coalesced into one view update per frame; trackpads emit dozens per frame. */
   private wheelFrame = 0;
-  private wheelFactor = 1;
-  private wheelAround: { x: number; y: number } | null = null;
   private wheelView: View | null = null;
   /** Slider drags use the same fast path as the wheel, one update per frame. */
   private slideTimer: ReturnType<typeof setTimeout> | undefined;
@@ -1146,7 +1148,7 @@ export class KnowledgeNetworkComponent {
   private pointer: { id: number; x: number; y: number; origin: View; moved: boolean } | null = null;
   private suppressClick = false;
   private readonly touches = new Map<number, { x: number; y: number }>();
-  private pinch: { distance: number; origin: View } | null = null;
+  private pinch: { distance: number; origin: View; midpoint: NetworkPoint } | null = null;
   /** The view follows window resizes until the reader moves or zooms it. */
   private autoFit = true;
   private stageRect: DOMRect | null = null;
@@ -1519,6 +1521,7 @@ export class KnowledgeNetworkComponent {
   }
   /** Shortcuts that work anywhere on the page, unless the reader is typing in a field. */
   globalKey(event: KeyboardEvent): void {
+    if (this.spatialOpen()) return;
     if (event.ctrlKey || event.metaKey || event.altKey) return;
     const target = event.target as HTMLElement | null;
     // Embedded in a reading page, the map listens only while the reader is inside it.
@@ -1963,6 +1966,23 @@ export class KnowledgeNetworkComponent {
     this.view.update(({ x, y, k }) => ({ k, x: x + dx, y: y + dy }));
   }
 
+  openSpace(): void {
+    const dialog = this.spaceDialog()?.nativeElement;
+    if (!dialog || dialog.open) return;
+    this.finishWheel();
+    this.stopGlide();
+    dialog.showModal();
+    this.spatialOpen.set(true);
+  }
+
+  closeSpace(): void {
+    this.spaceDialog()?.nativeElement.close();
+  }
+
+  onSpaceClosed(): void {
+    this.spatialOpen.set(false);
+  }
+
   wheel(event: WheelEvent): void {
     // In a chapter the page keeps the wheel; Ctrl/Meta or the zoom buttons operate the graph.
     if (this.embedded() && !event.ctrlKey && !event.metaKey) return;
@@ -1986,14 +2006,18 @@ export class KnowledgeNetworkComponent {
           ? event.deltaY * 240
           : event.deltaY;
     const clampedDelta = Math.max(-600, Math.min(600, rawDelta));
-    this.wheelFactor *= Math.exp(-clampedDelta * 0.0015);
-    this.wheelAround = { x: event.clientX - box.left, y: event.clientY - box.top };
+    const anchor = { x: event.clientX - box.left, y: event.clientY - box.top };
+    this.wheelView = this.zoomedView(
+      this.wheelView ?? this.view(),
+      Math.exp(-clampedDelta * 0.0015),
+      anchor,
+    );
     if (this.wheelFrame) return;
     this.wheelFrame = requestAnimationFrame(() => this.renderWheel());
   }
 
   pointerDown(event: PointerEvent): void {
-    if (event.pointerType === 'mouse' && event.button !== 0) return;
+    if (this.touches.size >= 2 || (event.pointerType === 'mouse' && event.button !== 0)) return;
     this.finishWheel();
     clearTimeout(this.dragSettleTimer);
     this.clearHover();
@@ -2001,8 +2025,17 @@ export class KnowledgeNetworkComponent {
     this.stopGlide();
     this.touches.set(event.pointerId, { x: event.clientX, y: event.clientY });
     if (this.touches.size === 2) {
+      const box = this.stageBox();
+      if (!box) return;
+      this.flushPan();
       const [a, b] = [...this.touches.values()];
-      this.pinch = { distance: Math.hypot(a.x - b.x, a.y - b.y) || 1, origin: this.view() };
+      this.pinch = {
+        distance: Math.hypot(a.x - b.x, a.y - b.y) || 1,
+        origin: this.view(),
+        midpoint: { x: (a.x + b.x) / 2 - box.left, y: (a.y + b.y) / 2 - box.top },
+      };
+      const target = event.currentTarget as Element;
+      for (const id of this.touches.keys()) target.setPointerCapture?.(id);
       this.pointer = null;
       this.dragging.set(true);
       return;
@@ -2028,14 +2061,17 @@ export class KnowledgeNetworkComponent {
       if (!box) return;
       const [a, b] = [...this.touches.values()];
       const ratio = (Math.hypot(a.x - b.x, a.y - b.y) || 1) / this.pinch.distance;
-      const { x, y, k } = this.pinch.origin;
+      const {
+        origin: { x, y, k },
+        midpoint,
+      } = this.pinch;
       const next = Math.min(this.fitK() * 12, Math.max(this.minK(), k * ratio));
       const mid = { x: (a.x + b.x) / 2 - box.left, y: (a.y + b.y) / 2 - box.top };
       this.autoFit = false;
       this.schedulePan({
         k: next,
-        x: mid.x - (mid.x - x) * (next / k),
-        y: mid.y - (mid.y - y) * (next / k),
+        x: mid.x - (midpoint.x - x) * (next / k),
+        y: mid.y - (midpoint.y - y) * (next / k),
       });
       return;
     }
@@ -2053,16 +2089,20 @@ export class KnowledgeNetworkComponent {
     this.schedulePan({ ...pointer.origin, x: pointer.origin.x + dx, y: pointer.origin.y + dy });
   }
   pointerUp(event: PointerEvent): void {
+    if (!this.touches.delete(event.pointerId)) return;
     this.flushPan();
     const target = event.currentTarget as Element | null;
     if (target?.hasPointerCapture?.(event.pointerId)) {
       target.releasePointerCapture(event.pointerId);
     }
-    this.touches.delete(event.pointerId);
     if (this.pinch) {
       if (this.touches.size < 2) {
         this.pinch = null;
-        this.settleDragEnd();
+        const remaining = this.touches.entries().next().value;
+        if (remaining && !this.embedded()) {
+          const [id, point] = remaining;
+          this.pointer = { id, ...point, origin: this.view(), moved: true };
+        } else this.settleDragEnd();
         this.suppressClick = true;
         setTimeout(() => (this.suppressClick = false));
       }
@@ -2183,12 +2223,8 @@ export class KnowledgeNetworkComponent {
   }
   private renderWheel(): void {
     this.wheelFrame = 0;
-    const around = this.wheelAround;
-    if (!around) return;
-    const next = this.zoomedView(this.wheelView ?? this.view(), this.wheelFactor, around);
-    this.wheelFactor = 1;
-    this.wheelAround = null;
-    this.wheelView = next;
+    const next = this.wheelView;
+    if (!next) return;
     const world = this.worldEl()?.nativeElement;
     // Zooming out exposes new nodes. Refresh the culling window when overscan runs out.
     if (!world || next.k < this.lastCullingView.k * 0.75) this.view.set(next);
