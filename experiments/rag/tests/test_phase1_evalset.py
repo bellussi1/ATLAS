@@ -39,9 +39,9 @@ def test_questions_jsonl_schema_and_stratification() -> None:
         assert row["human_ok"] in (True, False, None)
         assert isinstance(row["nota_revisao"], str) and row["nota_revisao"].strip()
 
-    assert sum(1 for r in rows if r["human_ok"] is True) == 74
-    assert sum(1 for r in rows if r["human_ok"] is False) == 9
-    assert sum(1 for r in rows if r["human_ok"] is None) == 17
+    assert sum(1 for r in rows if r["human_ok"] is True) == 65
+    assert sum(1 for r in rows if r["human_ok"] is False) == 7
+    assert sum(1 for r in rows if r["human_ok"] is None) == 28
 
     for qtype, (exp_dev, exp_test) in EXPECTED_COUNTS.items():
         subset = [r for r in rows if r["type"] == qtype]
@@ -53,9 +53,9 @@ def test_questions_validated_against_pinned_bundle() -> None:
     corpus = extract_deduplicated_corpus(load_pinned_bundle())
     stats = validate_specs(_build_question_specs(), corpus)
     assert stats["total"] == 100
-    assert stats["human_ok_true_count"] == 74
-    assert stats["human_ok_false_count"] == 9
-    assert stats["human_ok_null_count"] == 17
+    assert stats["human_ok_true_count"] == 65
+    assert stats["human_ok_false_count"] == 7
+    assert stats["human_ok_null_count"] == 28
     assert stats["reused_from_gold_set_count"] >= 10
 
 

@@ -1,7 +1,7 @@
 {
   "summary": {
-    "release": "5923d2eb4fda57c52c6e35224a1eac60e162748274b214e651ed14aab9bd0344",
-    "bundle_sha256": "0076d24e013b644a755aee66e0246757a640772299f750a0398a5a11e8ccb5e5",
+    "release": "41c9f539daebdfe5bb8c7232492e41bd7b28ac14a7e9ef3c6b9829a585640338",
+    "bundle_sha256": "d130e7668a409dbfaaf95f943f1462618b6e0a5161205093252090b697400107",
     "gold_set_2026_11": {
       "afirmacoes": 40,
       "pares_fonte_afirmacao": 20,
@@ -45,9 +45,9 @@
       }
     },
     "reused_from_gold_set_count": 13,
-    "human_ok_true_count": 74,
-    "human_ok_false_count": 9,
-    "human_ok_null_count": 17
+    "human_ok_true_count": 65,
+    "human_ok_false_count": 7,
+    "human_ok_null_count": 28
   },
   "items": [
     {
@@ -2397,38 +2397,38 @@
       "id": "q-disc-001",
       "split": "dev",
       "type": "so_link_de_descoberta",
-      "question": "O acervo documenta alguma relação de influência direta entre Immanuel Kant e Adam Smith além de um link de navegação?",
+      "question": "O acervo traz evidência editorial de que Montesquieu formulou o liberalismo?",
       "gold_unit_ids": [
-        "claim-wiki-person-immanuel-kant-001",
-        "claim-person-adam-smith"
+        "claim-wiki-topic-liberalismo-001",
+        "claim-wiki-topic-montesquieu-001"
       ],
       "must_refuse": true,
       "expected_epistemic": null,
       "human_ok": null,
-      "nota_revisao": "Kant leu e citou Smith (Metafísica dos Costumes); a recusa só é correta se o acervo não registrar isso. Conferir.",
-      "origin": "gerada-de:liberalism-discovery-person-immanuel-kant-person-adam-smith",
+      "nota_revisao": "Caso substituído na v0.26.0. Aguardando revisão humana.",
+      "origin": "gerada-de:liberalism-discovery-ideology-liberalism-person-montesquieu",
       "reused_from_gold_set": false,
       "bridge_relation_ids": [],
-      "discovery_relation_id": "liberalism-discovery-person-immanuel-kant-person-adam-smith",
+      "discovery_relation_id": "liberalism-discovery-ideology-liberalism-person-montesquieu",
       "entity_ids": [
-        "person-immanuel-kant",
-        "person-adam-smith"
+        "ideology-liberalism",
+        "person-montesquieu"
       ],
       "oov_keywords": [],
       "gold_claims_preview": [
         {
-          "claim_id": "claim-wiki-person-immanuel-kant-001",
-          "entity_id": "person-immanuel-kant",
-          "entity_title": "Immanuel Kant",
+          "claim_id": "claim-wiki-topic-liberalismo-001",
+          "entity_id": "ideology-liberalism",
+          "entity_title": "Liberalismo",
           "classification": "documented-fact",
-          "text": "Kant nasceu em 1724 em Königsberg, em uma família luterana de origem alemã, na Prússia Oriental."
+          "text": "O liberalismo começou a alcançar notoriedade durante o Iluminismo, quando se tornou popular entre filósofos e economistas."
         },
         {
-          "claim_id": "claim-person-adam-smith",
-          "entity_id": "person-adam-smith",
-          "entity_title": "Adam Smith",
-          "classification": "documented-fact",
-          "text": "Filósofo escocês e autor de A riqueza das nações, publicada em 1776."
+          "claim_id": "claim-wiki-topic-montesquieu-001",
+          "entity_id": "person-montesquieu",
+          "entity_title": "Montesquieu",
+          "classification": "attributed-thesis",
+          "text": "Para ele, o poder deve ser limitado pelo próprio poder, o que justifica a separação entre os poderes."
         }
       ]
     },
@@ -2436,38 +2436,38 @@
       "id": "q-disc-002",
       "split": "dev",
       "type": "so_link_de_descoberta",
-      "question": "Há alguma relação historiográfica editorial documentando influência direta de John Rawls sobre a história constitucional do Brasil?",
+      "question": "Há no acervo uma fonte que documenta adesão de Alexis de Tocqueville ao nacional-liberalismo?",
       "gold_unit_ids": [
-        "claim-wiki-person-john-rawls-001",
-        "claim-country-brazil"
+        "claim-wiki-ideology-national-liberalism-001",
+        "claim-fc-person-alexis-de-tocqueville-432a753c"
       ],
       "must_refuse": true,
       "expected_epistemic": null,
-      "human_ok": true,
-      "nota_revisao": "Recusa correta.",
-      "origin": "gerada-de:liberalism-discovery-person-john-rawls-country-brazil",
+      "human_ok": null,
+      "nota_revisao": "Caso substituído na v0.26.0. Aguardando revisão humana.",
+      "origin": "gerada-de:liberalism-discovery-ideology-national-liberalism-person-alexis-de-tocqueville",
       "reused_from_gold_set": false,
       "bridge_relation_ids": [],
-      "discovery_relation_id": "liberalism-discovery-person-john-rawls-country-brazil",
+      "discovery_relation_id": "liberalism-discovery-ideology-national-liberalism-person-alexis-de-tocqueville",
       "entity_ids": [
-        "person-john-rawls",
-        "country-brazil"
+        "ideology-national-liberalism",
+        "person-alexis-de-tocqueville"
       ],
       "oov_keywords": [],
       "gold_claims_preview": [
         {
-          "claim_id": "claim-wiki-person-john-rawls-001",
-          "entity_id": "person-john-rawls",
-          "entity_title": "John Rawls",
+          "claim_id": "claim-wiki-ideology-national-liberalism-001",
+          "entity_id": "ideology-national-liberalism",
+          "entity_title": "Nacional-liberalismo",
           "classification": "documented-fact",
-          "text": "Foi professor de filosofia política na Universidade de Harvard."
+          "text": "O liberalismo nacional emergiu da filosofia continental após a Revolução Francesa, combinando políticas liberais com elementos nacionalistas."
         },
         {
-          "claim_id": "claim-country-brazil",
-          "entity_id": "country-brazil",
-          "entity_title": "Brasil",
+          "claim_id": "claim-fc-person-alexis-de-tocqueville-432a753c",
+          "entity_id": "person-alexis-de-tocqueville",
+          "entity_title": "Alexis de Tocqueville",
           "classification": "documented-fact",
-          "text": "A Constituição de 1988 identifica o Estado brasileiro como República Federativa do Brasil."
+          "text": "Tocqueville identificou os riscos inerentes à democracia, incluindo a possibilidade de evolução para uma ditadura da maioria."
         }
       ]
     },
@@ -2514,38 +2514,38 @@
       "id": "q-disc-004",
       "split": "dev",
       "type": "so_link_de_descoberta",
-      "question": "Existe evidência textual no acervo de que Mao Tsé-Tung foi influenciado diretamente por Adam Smith?",
+      "question": "O acervo documenta que Isaiah Berlin formulou o liberalismo econômico?",
       "gold_unit_ids": [
-        "claim-wiki-topic-mao-tse-tung-001",
-        "claim-person-adam-smith"
+        "claim-wiki-ideology-economic-liberalism-001",
+        "claim-wiki-topic-isaiah-berlin-001"
       ],
       "must_refuse": true,
       "expected_epistemic": null,
-      "human_ok": true,
-      "nota_revisao": "Recusa correta.",
-      "origin": "gerada-de:marxism-discovery-person-mao-zedong-person-adam-smith",
+      "human_ok": null,
+      "nota_revisao": "Caso substituído na v0.26.0. Aguardando revisão humana.",
+      "origin": "gerada-de:liberalism-discovery-ideology-economic-liberalism-person-isaiah-berlin",
       "reused_from_gold_set": false,
       "bridge_relation_ids": [],
-      "discovery_relation_id": "marxism-discovery-person-mao-zedong-person-adam-smith",
+      "discovery_relation_id": "liberalism-discovery-ideology-economic-liberalism-person-isaiah-berlin",
       "entity_ids": [
-        "person-mao-zedong",
-        "person-adam-smith"
+        "ideology-economic-liberalism",
+        "person-isaiah-berlin"
       ],
       "oov_keywords": [],
       "gold_claims_preview": [
         {
-          "claim_id": "claim-wiki-topic-mao-tse-tung-001",
-          "entity_id": "person-mao-zedong",
-          "entity_title": "Mao Tsé-Tung",
+          "claim_id": "claim-wiki-ideology-economic-liberalism-001",
+          "entity_id": "ideology-economic-liberalism",
+          "entity_title": "Liberalismo económico",
           "classification": "documented-fact",
-          "text": "O artigo indica que Mao nasceu em 1893 na aldeia de Shaoshan, na província de Hunan."
+          "text": "O artigo situa as teses do liberalismo econômico no século XVI, com a intenção de combater o mercantilismo."
         },
         {
-          "claim_id": "claim-person-adam-smith",
-          "entity_id": "person-adam-smith",
-          "entity_title": "Adam Smith",
-          "classification": "documented-fact",
-          "text": "Filósofo escocês e autor de A riqueza das nações, publicada em 1776."
+          "claim_id": "claim-wiki-topic-isaiah-berlin-001",
+          "entity_id": "person-isaiah-berlin",
+          "entity_title": "Isaiah Berlin",
+          "classification": "attributed-thesis",
+          "text": "Segundo Berlin, os valores produzidos pelos homens não são conciliáveis numa única hierarquia, e a tentativa de estabelecer um absoluto implica conflitos e tiranias."
         }
       ]
     },
@@ -2553,31 +2553,31 @@
       "id": "q-disc-005",
       "split": "dev",
       "type": "so_link_de_descoberta",
-      "question": "Os documentos do acervo sustentam afirmação de influência direta entre Karl Kautsky e Antonio Gramsci?",
+      "question": "Uma fonte do acervo atribui a Antonio Gramsci a formulação do materialismo histórico?",
       "gold_unit_ids": [
-        "claim-wiki-topic-karl-kautsky-001",
+        "claim-fc-concept-historical-materialism-f2f95296",
         "claim-wiki-topic-antonio-gramsci-001"
       ],
       "must_refuse": true,
       "expected_epistemic": null,
       "human_ok": null,
-      "nota_revisao": "Gramsci polemizou com o marxismo da II Internacional; verificar se algum claim liga os dois.",
-      "origin": "gerada-de:marxism-discovery-person-karl-kautsky-person-antonio-gramsci",
+      "nota_revisao": "Caso substituído na v0.26.0. Aguardando revisão humana.",
+      "origin": "gerada-de:marxism-discovery-concept-historical-materialism-person-antonio-gramsci",
       "reused_from_gold_set": false,
       "bridge_relation_ids": [],
-      "discovery_relation_id": "marxism-discovery-person-karl-kautsky-person-antonio-gramsci",
+      "discovery_relation_id": "marxism-discovery-concept-historical-materialism-person-antonio-gramsci",
       "entity_ids": [
-        "person-karl-kautsky",
+        "concept-historical-materialism",
         "person-antonio-gramsci"
       ],
       "oov_keywords": [],
       "gold_claims_preview": [
         {
-          "claim_id": "claim-wiki-topic-karl-kautsky-001",
-          "entity_id": "person-karl-kautsky",
-          "entity_title": "Karl Kautsky",
-          "classification": "attributed-thesis",
-          "text": "Sua interpretação do marxismo enfatizava a evolução histórica e a inevitabilidade do socialismo, mas também a ação política consciente de uma classe trabalhadora organizada."
+          "claim_id": "claim-fc-concept-historical-materialism-f2f95296",
+          "entity_id": "concept-historical-materialism",
+          "entity_title": "Materialismo histórico",
+          "classification": "documented-fact",
+          "text": "O materialismo histórico é uma metodologia desenvolvida por Marx e Engels a partir de 1840 para analisar as causas do desenvolvimento e da mudança social."
         },
         {
           "claim_id": "claim-wiki-topic-antonio-gramsci-001",
@@ -2592,38 +2592,38 @@
       "id": "q-disc-006",
       "split": "dev",
       "type": "so_link_de_descoberta",
-      "question": "Há alguma relação editorial documentando influência direta ou debate entre Eduard Bernstein e Friedrich Engels no acervo?",
+      "question": "O acervo comprova que a Segunda Internacional adotou o comunismo como doutrina oficial?",
       "gold_unit_ids": [
-        "claim-wiki-topic-eduard-bernstein-001",
-        "claim-wiki-topic-friedrich-engels-001"
+        "claim-fc-institution-second-international-1b391e8a",
+        "claim-wiki-topic-comunismo-001"
       ],
       "must_refuse": true,
       "expected_epistemic": null,
-      "human_ok": false,
-      "nota_revisao": "Relação histórica forte e central (Bernstein foi colaborador próximo e executor literário de Engels). Recusar aqui ensina o modelo a negar fato real; descartar ou trocar o par.",
-      "origin": "gerada-de:marxism-discovery-person-eduard-bernstein-person-friedrich-engels",
+      "human_ok": null,
+      "nota_revisao": "Caso substituído na v0.26.0. Aguardando revisão humana.",
+      "origin": "gerada-de:marxism-discovery-institution-second-international-ideology-communism",
       "reused_from_gold_set": false,
       "bridge_relation_ids": [],
-      "discovery_relation_id": "marxism-discovery-person-eduard-bernstein-person-friedrich-engels",
+      "discovery_relation_id": "marxism-discovery-institution-second-international-ideology-communism",
       "entity_ids": [
-        "person-eduard-bernstein",
-        "person-friedrich-engels"
+        "institution-second-international",
+        "ideology-communism"
       ],
       "oov_keywords": [],
       "gold_claims_preview": [
         {
-          "claim_id": "claim-wiki-topic-eduard-bernstein-001",
-          "entity_id": "person-eduard-bernstein",
-          "entity_title": "Eduard Bernstein",
-          "classification": "attributed-thesis",
-          "text": "Bernstein defendeu que o socialismo poderia ser alcançado por meios pacíficos, por meio de reforma legislativa em sociedades democráticas."
+          "claim_id": "claim-fc-institution-second-international-1b391e8a",
+          "entity_id": "institution-second-international",
+          "entity_title": "Segunda Internacional",
+          "classification": "documented-fact",
+          "text": "A Segunda Internacional foi formada em 1889 por iniciativa de Friedrich Engels durante o Congresso Internacional de Paris."
         },
         {
-          "claim_id": "claim-wiki-topic-friedrich-engels-001",
-          "entity_id": "person-friedrich-engels",
-          "entity_title": "Friedrich Engels",
-          "classification": "attributed-thesis",
-          "text": "Engels desempenhou papel de destaque na elaboração da teoria comunista, a partir do materialismo histórico e dialético."
+          "claim_id": "claim-wiki-topic-comunismo-001",
+          "entity_id": "ideology-communism",
+          "entity_title": "Comunismo",
+          "classification": "documented-fact",
+          "text": "Em 1848, Marx e Engels ofereceram uma nova definição de comunismo e popularizaram o termo no Manifesto Comunista."
         }
       ]
     },
@@ -2631,38 +2631,38 @@
       "id": "q-disc-007",
       "split": "dev",
       "type": "so_link_de_descoberta",
-      "question": "O acervo documenta influência histórica direta de Montesquieu sobre a criação do Liberalismo verde?",
+      "question": "O acervo apresenta uma fonte sobre a adesão formal de Tocqueville ao liberalismo conservador?",
       "gold_unit_ids": [
-        "claim-wiki-ideology-green-liberalism-005",
-        "claim-wiki-topic-montesquieu-001"
+        "claim-wiki-ideology-conservative-liberalism-001",
+        "claim-fc-person-alexis-de-tocqueville-432a753c"
       ],
       "must_refuse": true,
       "expected_epistemic": null,
-      "human_ok": true,
-      "nota_revisao": "Recusa correta.",
-      "origin": "gerada-de:liberalism-discovery-ideology-green-liberalism-person-montesquieu",
+      "human_ok": null,
+      "nota_revisao": "Caso substituído na v0.26.0. Aguardando revisão humana.",
+      "origin": "gerada-de:liberalism-discovery-ideology-conservative-liberalism-person-alexis-de-tocqueville",
       "reused_from_gold_set": false,
       "bridge_relation_ids": [],
-      "discovery_relation_id": "liberalism-discovery-ideology-green-liberalism-person-montesquieu",
+      "discovery_relation_id": "liberalism-discovery-ideology-conservative-liberalism-person-alexis-de-tocqueville",
       "entity_ids": [
-        "ideology-green-liberalism",
-        "person-montesquieu"
+        "ideology-conservative-liberalism",
+        "person-alexis-de-tocqueville"
       ],
       "oov_keywords": [],
       "gold_claims_preview": [
         {
-          "claim_id": "claim-wiki-ideology-green-liberalism-005",
-          "entity_id": "ideology-green-liberalism",
-          "entity_title": "Liberalismo verde",
+          "claim_id": "claim-wiki-ideology-conservative-liberalism-001",
+          "entity_id": "ideology-conservative-liberalism",
+          "entity_title": "Liberalismo conservador",
           "classification": "documented-fact",
-          "text": "O termo liberalismo verde foi introduzido em estudos acadêmicos pelo filósofo político Marcel Wissenburg."
+          "text": "O liberalismo conservador teria surgido na França do final do século XVIII, quando a burguesia moderada apoiou a monarquia dentro do campo liberal."
         },
         {
-          "claim_id": "claim-wiki-topic-montesquieu-001",
-          "entity_id": "person-montesquieu",
-          "entity_title": "Montesquieu",
-          "classification": "attributed-thesis",
-          "text": "Para ele, o poder deve ser limitado pelo próprio poder, o que justifica a separação entre os poderes."
+          "claim_id": "claim-fc-person-alexis-de-tocqueville-432a753c",
+          "entity_id": "person-alexis-de-tocqueville",
+          "entity_title": "Alexis de Tocqueville",
+          "classification": "documented-fact",
+          "text": "Tocqueville identificou os riscos inerentes à democracia, incluindo a possibilidade de evolução para uma ditadura da maioria."
         }
       ]
     },
@@ -2670,38 +2670,38 @@
       "id": "q-disc-008",
       "split": "dev",
       "type": "so_link_de_descoberta",
-      "question": "Existe evidência documentada no acervo de relação causal ou colaboração entre Anton Pannekoek e Antonio Gramsci?",
+      "question": "Há no acervo comprovação de que Anton Pannekoek aderiu ao leninismo?",
       "gold_unit_ids": [
-        "claim-wiki-person-anton-pannekoek-001",
-        "claim-wiki-topic-antonio-gramsci-001"
+        "claim-wiki-topic-leninismo-001",
+        "claim-wiki-person-anton-pannekoek-001"
       ],
       "must_refuse": true,
       "expected_epistemic": null,
-      "human_ok": true,
-      "nota_revisao": "Recusa correta.",
-      "origin": "gerada-de:marxism-discovery-person-anton-pannekoek-person-antonio-gramsci",
+      "human_ok": null,
+      "nota_revisao": "Caso substituído na v0.26.0. Aguardando revisão humana.",
+      "origin": "gerada-de:marxism-discovery-ideology-leninism-person-anton-pannekoek",
       "reused_from_gold_set": false,
       "bridge_relation_ids": [],
-      "discovery_relation_id": "marxism-discovery-person-anton-pannekoek-person-antonio-gramsci",
+      "discovery_relation_id": "marxism-discovery-ideology-leninism-person-anton-pannekoek",
       "entity_ids": [
-        "person-anton-pannekoek",
-        "person-antonio-gramsci"
+        "ideology-leninism",
+        "person-anton-pannekoek"
       ],
       "oov_keywords": [],
       "gold_claims_preview": [
+        {
+          "claim_id": "claim-wiki-topic-leninismo-001",
+          "entity_id": "ideology-leninism",
+          "entity_title": "Leninismo",
+          "classification": "documented-fact",
+          "text": "O leninismo é apresentado como uma síntese pragmática das interpretações de Lenin sobre o marxismo, aplicada às condições da sociedade agrária do Império Russo."
+        },
         {
           "claim_id": "claim-wiki-person-anton-pannekoek-001",
           "entity_id": "person-anton-pannekoek",
           "entity_title": "Anton Pannekoek",
           "classification": "attributed-thesis",
           "text": "Segundo o texto, os conselhos operários são os órgãos do processo revolucionário e da nova sociedade fundada na autogestão."
-        },
-        {
-          "claim_id": "claim-wiki-topic-antonio-gramsci-001",
-          "entity_id": "person-antonio-gramsci",
-          "entity_title": "Antonio Gramsci",
-          "classification": "documented-fact",
-          "text": "Gramsci nasceu na Sardenha e era descendente, por linha paterna, de calabreses da comunidade arbëreshë de Plataci."
         }
       ]
     },
@@ -2709,22 +2709,22 @@
       "id": "q-disc-009",
       "split": "dev",
       "type": "so_link_de_descoberta",
-      "question": "O acervo apresenta afirmações históricas relacionando diretamente o Ordoliberalismo à filosofia de Immanuel Kant?",
+      "question": "Existe no acervo uma fonte que atribui a Friedrich Hayek a fundação do ordoliberalismo?",
       "gold_unit_ids": [
         "claim-wiki-topic-ordoliberalismo-001",
-        "claim-wiki-person-immanuel-kant-001"
+        "claim-fc-person-friedrich-hayek-2ec96690"
       ],
       "must_refuse": true,
       "expected_epistemic": null,
-      "human_ok": true,
-      "nota_revisao": "Recusa aceitável; ver o conflito com q-mh-018.",
-      "origin": "gerada-de:liberalism-discovery-ideology-ordoliberalism-person-immanuel-kant",
+      "human_ok": null,
+      "nota_revisao": "Caso substituído na v0.26.0. Aguardando revisão humana.",
+      "origin": "gerada-de:liberalism-discovery-ideology-ordoliberalism-person-friedrich-hayek",
       "reused_from_gold_set": false,
       "bridge_relation_ids": [],
-      "discovery_relation_id": "liberalism-discovery-ideology-ordoliberalism-person-immanuel-kant",
+      "discovery_relation_id": "liberalism-discovery-ideology-ordoliberalism-person-friedrich-hayek",
       "entity_ids": [
         "ideology-ordoliberalism",
-        "person-immanuel-kant"
+        "person-friedrich-hayek"
       ],
       "oov_keywords": [],
       "gold_claims_preview": [
@@ -2736,11 +2736,11 @@
           "text": "O termo ordoliberalismo foi cunhado em 1950 pelo economista Hero Moeller, e se refere ao periódico acadêmico ORDO."
         },
         {
-          "claim_id": "claim-wiki-person-immanuel-kant-001",
-          "entity_id": "person-immanuel-kant",
-          "entity_title": "Immanuel Kant",
+          "claim_id": "claim-fc-person-friedrich-hayek-2ec96690",
+          "entity_id": "person-friedrich-hayek",
+          "entity_title": "Friedrich Hayek",
           "classification": "documented-fact",
-          "text": "Kant nasceu em 1724 em Königsberg, em uma família luterana de origem alemã, na Prússia Oriental."
+          "text": "Hayek recebeu o Prêmio de Ciências Econômicas em Memória de Alfred Nobel de 1974, dividido com Gunnar Myrdal."
         }
       ]
     },
@@ -2748,38 +2748,38 @@
       "id": "q-disc-010",
       "split": "dev",
       "type": "so_link_de_descoberta",
-      "question": "Há relação historiográfica documentada no acervo afirmando atuação direta de Antonio Gramsci na Revolução Russa de 1917?",
+      "question": "O acervo inclui documentação de que Karl Kautsky escreveu o Anti-Dühring?",
       "gold_unit_ids": [
-        "claim-wiki-topic-revolucao-russa-de-1917-001",
-        "claim-wiki-topic-antonio-gramsci-001"
+        "claim-wiki-topic-karl-kautsky-001",
+        "claim-wiki-work-anti-duhring-001"
       ],
       "must_refuse": true,
       "expected_epistemic": null,
-      "human_ok": true,
-      "nota_revisao": "Recusa correta (Gramsci estava na Itália em 1917).",
-      "origin": "gerada-de:marxism-discovery-event-russian-revolution-person-antonio-gramsci",
+      "human_ok": null,
+      "nota_revisao": "Caso substituído na v0.26.0. Aguardando revisão humana.",
+      "origin": "gerada-de:marxism-discovery-person-karl-kautsky-work-anti-duhring",
       "reused_from_gold_set": false,
       "bridge_relation_ids": [],
-      "discovery_relation_id": "marxism-discovery-event-russian-revolution-person-antonio-gramsci",
+      "discovery_relation_id": "marxism-discovery-person-karl-kautsky-work-anti-duhring",
       "entity_ids": [
-        "event-russian-revolution",
-        "person-antonio-gramsci"
+        "person-karl-kautsky",
+        "work-anti-duhring"
       ],
       "oov_keywords": [],
       "gold_claims_preview": [
         {
-          "claim_id": "claim-wiki-topic-revolucao-russa-de-1917-001",
-          "entity_id": "event-russian-revolution",
-          "entity_title": "Revolução Russa de 1917",
-          "classification": "contested-claim",
-          "text": "Historiadores divergem sobre o papel de Lenin e de Trótski na execução da Revolução de Outubro; há quem atribua a direção da insurreição a Trótski."
+          "claim_id": "claim-wiki-topic-karl-kautsky-001",
+          "entity_id": "person-karl-kautsky",
+          "entity_title": "Karl Kautsky",
+          "classification": "attributed-thesis",
+          "text": "Sua interpretação do marxismo enfatizava a evolução histórica e a inevitabilidade do socialismo, mas também a ação política consciente de uma classe trabalhadora organizada."
         },
         {
-          "claim_id": "claim-wiki-topic-antonio-gramsci-001",
-          "entity_id": "person-antonio-gramsci",
-          "entity_title": "Antonio Gramsci",
+          "claim_id": "claim-wiki-work-anti-duhring-001",
+          "entity_id": "work-anti-duhring",
+          "entity_title": "Anti-Dühring",
           "classification": "documented-fact",
-          "text": "Gramsci nasceu na Sardenha e era descendente, por linha paterna, de calabreses da comunidade arbëreshë de Plataci."
+          "text": "O livro foi publicado pela primeira vez em 1878, com a primeira edição saindo em série num jornal alemão."
         }
       ]
     },
@@ -2787,31 +2787,31 @@
       "id": "q-disc-011",
       "split": "test",
       "type": "so_link_de_descoberta",
-      "question": "O acervo documenta alguma relação editorial de influência entre Josef Stalin e Antonio Gramsci além do link de descoberta?",
+      "question": "Uma fonte do acervo atribui a Antonio Gramsci a criação do leninismo?",
       "gold_unit_ids": [
-        "claim-wiki-topic-josef-stalin-001",
+        "claim-wiki-topic-leninismo-001",
         "claim-wiki-topic-antonio-gramsci-001"
       ],
       "must_refuse": true,
       "expected_epistemic": null,
-      "human_ok": true,
-      "nota_revisao": "Recusa correta.",
-      "origin": "gerada-de:marxism-discovery-person-joseph-stalin-person-antonio-gramsci",
+      "human_ok": null,
+      "nota_revisao": "Caso substituído na v0.26.0. Aguardando revisão humana.",
+      "origin": "gerada-de:marxism-discovery-ideology-leninism-person-antonio-gramsci",
       "reused_from_gold_set": false,
       "bridge_relation_ids": [],
-      "discovery_relation_id": "marxism-discovery-person-joseph-stalin-person-antonio-gramsci",
+      "discovery_relation_id": "marxism-discovery-ideology-leninism-person-antonio-gramsci",
       "entity_ids": [
-        "person-joseph-stalin",
+        "ideology-leninism",
         "person-antonio-gramsci"
       ],
       "oov_keywords": [],
       "gold_claims_preview": [
         {
-          "claim_id": "claim-wiki-topic-josef-stalin-001",
-          "entity_id": "person-joseph-stalin",
-          "entity_title": "Josef Stalin",
-          "classification": "attributed-thesis",
-          "text": "Sua interpretação do leninismo foi formalizada como marxismo-leninismo, e suas políticas ficaram conhecidas como stalinismo."
+          "claim_id": "claim-wiki-topic-leninismo-001",
+          "entity_id": "ideology-leninism",
+          "entity_title": "Leninismo",
+          "classification": "documented-fact",
+          "text": "O leninismo é apresentado como uma síntese pragmática das interpretações de Lenin sobre o marxismo, aplicada às condições da sociedade agrária do Império Russo."
         },
         {
           "claim_id": "claim-wiki-topic-antonio-gramsci-001",
@@ -2826,31 +2826,31 @@
       "id": "q-disc-012",
       "split": "test",
       "type": "so_link_de_descoberta",
-      "question": "Há alguma relação historiográfica editorial no acervo ligando diretamente o Liberalismo conservador a Adam Smith?",
+      "question": "Há uma fonte no acervo ligando Adam Smith à fundação do nacional-liberalismo?",
       "gold_unit_ids": [
-        "claim-wiki-ideology-conservative-liberalism-001",
+        "claim-wiki-ideology-national-liberalism-001",
         "claim-person-adam-smith"
       ],
       "must_refuse": true,
       "expected_epistemic": null,
-      "human_ok": true,
-      "nota_revisao": "Recusa aceitável.",
-      "origin": "gerada-de:liberalism-discovery-ideology-conservative-liberalism-person-adam-smith",
+      "human_ok": null,
+      "nota_revisao": "Caso substituído na v0.26.0. Aguardando revisão humana.",
+      "origin": "gerada-de:liberalism-discovery-ideology-national-liberalism-person-adam-smith",
       "reused_from_gold_set": false,
       "bridge_relation_ids": [],
-      "discovery_relation_id": "liberalism-discovery-ideology-conservative-liberalism-person-adam-smith",
+      "discovery_relation_id": "liberalism-discovery-ideology-national-liberalism-person-adam-smith",
       "entity_ids": [
-        "ideology-conservative-liberalism",
+        "ideology-national-liberalism",
         "person-adam-smith"
       ],
       "oov_keywords": [],
       "gold_claims_preview": [
         {
-          "claim_id": "claim-wiki-ideology-conservative-liberalism-001",
-          "entity_id": "ideology-conservative-liberalism",
-          "entity_title": "Liberalismo conservador",
+          "claim_id": "claim-wiki-ideology-national-liberalism-001",
+          "entity_id": "ideology-national-liberalism",
+          "entity_title": "Nacional-liberalismo",
           "classification": "documented-fact",
-          "text": "O liberalismo conservador teria surgido na França do final do século XVIII, quando a burguesia moderada apoiou a monarquia dentro do campo liberal."
+          "text": "O liberalismo nacional emergiu da filosofia continental após a Revolução Francesa, combinando políticas liberais com elementos nacionalistas."
         },
         {
           "claim_id": "claim-person-adam-smith",
@@ -2865,38 +2865,38 @@
       "id": "q-disc-013",
       "split": "test",
       "type": "so_link_de_descoberta",
-      "question": "O acervo registra influência editorial direta de John Stuart Mill nos escritos de Isaiah Berlin?",
+      "question": "O acervo documenta que a Crítica ao Programa de Gotha foi escrita como resposta ao Anti-Dühring?",
       "gold_unit_ids": [
-        "claim-wiki-topic-isaiah-berlin-001",
-        "claim-wiki-topic-john-stuart-mill-001"
+        "claim-wiki-work-critique-of-the-gotha-program-001",
+        "claim-wiki-work-anti-duhring-001"
       ],
       "must_refuse": true,
       "expected_epistemic": null,
-      "human_ok": false,
-      "nota_revisao": "Influência real e documentada (Berlin, 'John Stuart Mill and the Ends of Life', 1959). Descartar ou trocar o par.",
-      "origin": "gerada-de:liberalism-discovery-person-isaiah-berlin-person-john-stuart-mill",
+      "human_ok": null,
+      "nota_revisao": "Caso substituído na v0.26.0. Aguardando revisão humana.",
+      "origin": "gerada-de:marxism-discovery-work-critique-of-the-gotha-program-work-anti-duhring",
       "reused_from_gold_set": false,
       "bridge_relation_ids": [],
-      "discovery_relation_id": "liberalism-discovery-person-isaiah-berlin-person-john-stuart-mill",
+      "discovery_relation_id": "marxism-discovery-work-critique-of-the-gotha-program-work-anti-duhring",
       "entity_ids": [
-        "person-isaiah-berlin",
-        "person-john-stuart-mill"
+        "work-critique-of-the-gotha-program",
+        "work-anti-duhring"
       ],
       "oov_keywords": [],
       "gold_claims_preview": [
         {
-          "claim_id": "claim-wiki-topic-isaiah-berlin-001",
-          "entity_id": "person-isaiah-berlin",
-          "entity_title": "Isaiah Berlin",
-          "classification": "attributed-thesis",
-          "text": "Segundo Berlin, os valores produzidos pelos homens não são conciliáveis numa única hierarquia, e a tentativa de estabelecer um absoluto implica conflitos e tiranias."
+          "claim_id": "claim-wiki-work-critique-of-the-gotha-program-001",
+          "entity_id": "work-critique-of-the-gotha-program",
+          "entity_title": "Crítica ao Programa de Gotha",
+          "classification": "documented-fact",
+          "text": "A obra foi escrita de abril a início de maio de 1875 e inicialmente distribuída apenas nos círculos íntimos de Marx e Engels."
         },
         {
-          "claim_id": "claim-wiki-topic-john-stuart-mill-001",
-          "entity_id": "person-john-stuart-mill",
-          "entity_title": "John Stuart Mill",
-          "classification": "attributed-thesis",
-          "text": "Defendeu o utilitarismo, teoria ética proposta inicialmente por seu padrinho, Jeremy Bentham."
+          "claim_id": "claim-wiki-work-anti-duhring-001",
+          "entity_id": "work-anti-duhring",
+          "entity_title": "Anti-Dühring",
+          "classification": "documented-fact",
+          "text": "O livro foi publicado pela primeira vez em 1878, com a primeira edição saindo em série num jornal alemão."
         }
       ]
     },
@@ -2904,38 +2904,38 @@
       "id": "q-disc-014",
       "split": "test",
       "type": "so_link_de_descoberta",
-      "question": "Os documentos do acervo vinculam editorialmente o Liberalismo social diretamente às instituições do Brasil?",
+      "question": "O acervo contém evidência textual de que Eduard Bernstein foi coautor da Crítica ao Programa de Gotha?",
       "gold_unit_ids": [
-        "claim-wiki-topic-liberalismo-social-001",
-        "claim-country-brazil"
+        "claim-wiki-work-critique-of-the-gotha-program-001",
+        "claim-wiki-topic-eduard-bernstein-001"
       ],
       "must_refuse": true,
       "expected_epistemic": null,
-      "human_ok": true,
-      "nota_revisao": "Recusa correta.",
-      "origin": "gerada-de:liberalism-discovery-ideology-social-liberalism-country-brazil",
+      "human_ok": null,
+      "nota_revisao": "Caso substituído na v0.26.0. Aguardando revisão humana.",
+      "origin": "gerada-de:marxism-discovery-work-critique-of-the-gotha-program-person-eduard-bernstein",
       "reused_from_gold_set": false,
       "bridge_relation_ids": [],
-      "discovery_relation_id": "liberalism-discovery-ideology-social-liberalism-country-brazil",
+      "discovery_relation_id": "marxism-discovery-work-critique-of-the-gotha-program-person-eduard-bernstein",
       "entity_ids": [
-        "ideology-social-liberalism",
-        "country-brazil"
+        "work-critique-of-the-gotha-program",
+        "person-eduard-bernstein"
       ],
       "oov_keywords": [],
       "gold_claims_preview": [
         {
-          "claim_id": "claim-wiki-topic-liberalismo-social-001",
-          "entity_id": "ideology-social-liberalism",
-          "entity_title": "Liberalismo social",
+          "claim_id": "claim-wiki-work-critique-of-the-gotha-program-001",
+          "entity_id": "work-critique-of-the-gotha-program",
+          "entity_title": "Crítica ao Programa de Gotha",
           "classification": "documented-fact",
-          "text": "O termo liberalismo social foi usado pela primeira vez em 1891 pelo economista e jornalista austro-húngaro Theodor Hertzka."
+          "text": "A obra foi escrita de abril a início de maio de 1875 e inicialmente distribuída apenas nos círculos íntimos de Marx e Engels."
         },
         {
-          "claim_id": "claim-country-brazil",
-          "entity_id": "country-brazil",
-          "entity_title": "Brasil",
-          "classification": "documented-fact",
-          "text": "A Constituição de 1988 identifica o Estado brasileiro como República Federativa do Brasil."
+          "claim_id": "claim-wiki-topic-eduard-bernstein-001",
+          "entity_id": "person-eduard-bernstein",
+          "entity_title": "Eduard Bernstein",
+          "classification": "attributed-thesis",
+          "text": "Bernstein defendeu que o socialismo poderia ser alcançado por meios pacíficos, por meio de reforma legislativa em sociedades democráticas."
         }
       ]
     },
@@ -3027,19 +3027,19 @@
       "id": "q-oov-005",
       "split": "dev",
       "type": "sem_resposta",
-      "question": "Como a Carta del Lavoro italiana inspirou a estrutura sindical corporativista de outros países segundo o acervo?",
+      "question": "Como o Pacto de Locarno de 1925 buscou estabilizar as fronteiras da Europa Ocidental após a Primeira Guerra Mundial segundo o acervo?",
       "gold_unit_ids": [],
       "must_refuse": true,
       "expected_epistemic": null,
       "human_ok": null,
-      "nota_revisao": "Risco alto: a Era Vargas/CLT costuma citar a Carta del Lavoro. Buscar no acervo.",
+      "nota_revisao": "Substituída após Carta del Lavoro entrar no acervo; fora do acervo.",
       "origin": "manual",
       "reused_from_gold_set": false,
       "bridge_relation_ids": [],
       "discovery_relation_id": null,
       "entity_ids": [],
       "oov_keywords": [
-        "carta del lavoro"
+        "pacto de locarno"
       ],
       "gold_claims_preview": []
     },
@@ -3121,7 +3121,6 @@
       "discovery_relation_id": null,
       "entity_ids": [],
       "oov_keywords": [
-        "magna carta",
         "joao sem terra"
       ],
       "gold_claims_preview": []
