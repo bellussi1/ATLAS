@@ -770,14 +770,41 @@ function weightedDijkstra(
   const dist = new Map<string, number>([[from, 0]]);
   const previous = new Map<string, { node: string; edge: string }>();
   const visited = new Set<string>();
-  const queue: { id: string; cost: number }[] = [{ id: from, cost: 0 }];
-
-  while (queue.length > 0) {
-    let bestIdx = 0;
-    for (let i = 1; i < queue.length; i++) {
-      if (queue[i].cost < queue[bestIdx].cost) bestIdx = i;
+  interface Item {
+    id: string;
+    cost: number;
+    order: number;
+  }
+  const queue: Item[] = [{ id: from, cost: 0, order: 0 }];
+  let order = 0;
+  // Equal-cost entries leave the heap in insertion order, as in the original path search.
+  const less = (a: Item, b: Item) => a.cost < b.cost || (a.cost === b.cost && a.order < b.order);
+  const push = (id: string, cost: number) => {
+    const next = { id, cost, order: ++order };
+    let i = queue.length;
+    queue.push(next);
+    while (i > 0) {
+      const parent = (i - 1) >> 1;
+      if (!less(next, queue[parent])) break;
+      queue[i] = queue[parent];
+      i = parent;
     }
-    const current = queue.splice(bestIdx, 1)[0];
+    queue[i] = next;
+  };
+  while (queue.length > 0) {
+    const current = queue[0];
+    const last = queue.pop()!;
+    if (queue.length) {
+      let i = 0;
+      while (i * 2 + 1 < queue.length) {
+        let child = i * 2 + 1;
+        if (child + 1 < queue.length && less(queue[child + 1], queue[child])) child++;
+        if (!less(queue[child], last)) break;
+        queue[i] = queue[child];
+        i = child;
+      }
+      queue[i] = last;
+    }
     if (visited.has(current.id)) continue;
     visited.add(current.id);
     if (current.id === to) break;
@@ -797,7 +824,7 @@ function weightedDijkstra(
       if (nextCost < (dist.get(link.other) ?? Infinity)) {
         dist.set(link.other, nextCost);
         previous.set(link.other, { node: current.id, edge: link.edge.id });
-        queue.push({ id: link.other, cost: nextCost });
+        push(link.other, nextCost);
       }
     }
   }
