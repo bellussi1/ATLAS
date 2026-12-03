@@ -1,29 +1,16 @@
 import { createHash } from 'node:crypto';
-import { readdir, readFile, writeFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 
 import { normalizeBundleAssetUrls } from './bundle-assets.mjs';
+import { collectHtmlFiles } from './html-files.mjs';
 
 // CSP exceptions kept on purpose: style-src keeps 'unsafe-inline' because the build inlines the
 // critical CSS, and script-src lists the sha256 hashes of the inline scripts the prerender emits
 // (plus the onload of the async stylesheet). Removing either needs a build change, not a header change.
 const root = resolve('dist/atlas/browser');
-async function collect(directory) {
-  const entries = await readdir(directory, { withFileTypes: true });
-  return (
-    await Promise.all(
-      entries.map((entry) =>
-        entry.isDirectory()
-          ? collect(join(directory, entry.name))
-          : entry.name.endsWith('.html')
-            ? [join(directory, entry.name)]
-            : [],
-      ),
-    )
-  ).flat();
-}
 const hashes = new Set();
-const files = await collect(root);
+const files = await collectHtmlFiles(root);
 const BATCH_SIZE = 32;
 for (let i = 0; i < files.length; i += BATCH_SIZE) {
   await Promise.all(

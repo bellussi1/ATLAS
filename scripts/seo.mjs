@@ -5,6 +5,7 @@ import { pathToFileURL } from 'node:url';
 
 import { normalizeBundleAssetUrls } from './bundle-assets.mjs';
 import { readSourceGraph } from './content/source-graph.mjs';
+import { collectHtmlFiles } from './html-files.mjs';
 
 export { normalizeBundleAssetUrls };
 
@@ -23,21 +24,6 @@ const DEFAULT_SITE_URL = 'https://atlas.bellussi.dev';
 const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 
 const CATALOGUE_BY_PATH = new Map(explorerCatalogues.map((cat) => [cat.path, cat]));
-
-async function collect(directory) {
-  const entries = await readdir(directory, { withFileTypes: true });
-  return (
-    await Promise.all(
-      entries.map((entry) =>
-        entry.isDirectory()
-          ? collect(join(directory, entry.name))
-          : entry.name.endsWith('.html')
-            ? [join(directory, entry.name)]
-            : [],
-      ),
-    )
-  ).flat();
-}
 
 function escapeAttr(value) {
   return String(value).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
@@ -585,7 +571,7 @@ export async function applySeo({
   );
 
   const pages = [];
-  for (const file of await collect(root)) {
+  for (const file of await collectHtmlFiles(root)) {
     const route = routeOf(file);
     const cleanRoute = route.replace(/\/$/, '') || '/';
     const rawHtml = await readFile(file, 'utf8');
