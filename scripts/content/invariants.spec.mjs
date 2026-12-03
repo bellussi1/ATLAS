@@ -306,8 +306,8 @@ test('I9 the schema refuses any dangling reference planted in the real graph', (
   }
 });
 
-test('I10 no entity of the collection is an orphan', () => {
-  assert.deepEqual(orphanEntities(graph), []);
+test('I10 only editorially quarantined entries may lack documented connections', () => {
+  ratchet(orphanEntities(graph), known.auditIsolatedEntities ?? [], 'verbetes sem ligações');
 });
 
 test('I11 developed_into is acyclic, and the cycle detector finds every planted cycle', () => {

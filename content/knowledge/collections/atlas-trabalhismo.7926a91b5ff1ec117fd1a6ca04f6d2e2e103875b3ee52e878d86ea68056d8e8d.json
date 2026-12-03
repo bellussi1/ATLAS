@@ -7032,58 +7032,6 @@
       }
     },
     {
-      "id": "rel-ai-exp-wiki-ideologia-trabalhis-wiki-topic-tenentismo-151",
-      "fromEntityId": "wiki-ideologia-trabalhismo-brasileiro",
-      "toEntityId": "wiki-topic-tenentismo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] As origens do trabalhismo são situadas pelo artigo nas transformações políticas e sociais das primeiras décadas do século XX, com influência do castilhismo, do positivismo, do tenentismo e do movimento operário.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-ideologia-trabalhismo-brasileiro-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-ideologia-trabalhis-wiki-topic-classe-trabal-152",
-      "fromEntityId": "wiki-ideologia-trabalhismo-brasileiro",
-      "toEntityId": "wiki-topic-classe-trabalhadora",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O trabalhismo é caracterizado pela defesa da integração da classe trabalhadora ao Estado nacional por meio da ampliação da legislação social.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-ideologia-trabalhismo-brasileiro-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-ideologia-trabalhis-wiki-topic-estado-153",
-      "fromEntityId": "wiki-ideologia-trabalhismo-brasileiro",
-      "toEntityId": "wiki-topic-estado",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O trabalhismo é caracterizado pela defesa da integração da classe trabalhadora ao Estado nacional por meio da ampliação da legislação social.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-ideologia-trabalhismo-brasileiro-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-ideologia-trabalhis-wiki-topic-era-vargas-154",
-      "fromEntityId": "wiki-ideologia-trabalhismo-brasileiro",
-      "toEntityId": "wiki-topic-era-vargas",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O trabalhismo consolidou-se durante a Era Vargas, período em que a legislação trabalhista passou a ocupar posição central nas relações entre Estado, capital e trabalho.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-ideologia-trabalhismo-brasileiro-003"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-ideologia-trabalhis-wiki-topic-comercio-155",
       "fromEntityId": "wiki-ideologia-trabalhismo-brasileiro",
       "toEntityId": "wiki-topic-comercio",
@@ -7107,32 +7055,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-ideologia-trabalhismo-brasileiro-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-ideologia-trabalhis-wiki-topic-golpe-de-esta-157",
-      "fromEntityId": "wiki-ideologia-trabalhismo-brasileiro",
-      "toEntityId": "wiki-topic-golpe-de-estado",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Golpe de Estado que interrompeu o processo de reformas do governo João Goulart. (1964).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-ideologia-trabalhismo-brasileiro-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-ideologia-trabalhis-wiki-topic-cidadania-158",
-      "fromEntityId": "wiki-ideologia-trabalhismo-brasileiro",
-      "toEntityId": "wiki-topic-cidadania",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Parte dos autores enfatiza a contribuição do modelo trabalhista para a cidadania social, enquanto outros destacam seu caráter corporativo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-ideologia-trabalhismo-brasileiro-013"],
       "editorialStatus": "pending"
     },
     {
@@ -7227,45 +7149,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-classe-trabal-wiki-topic-comercio-168",
-      "fromEntityId": "wiki-topic-classe-trabalhadora",
-      "toEntityId": "wiki-topic-comercio",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Pequenos proprietários de terras ou de comércio continuam vendendo sua força de trabalho, segundo o artigo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-classe-trabalhadora-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-classe-trabal-ideology-liberalism-169",
-      "fromEntityId": "wiki-topic-classe-trabalhadora",
-      "toEntityId": "ideology-liberalism",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Marxismo e liberalismo definem classe social por critérios diferentes.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-classe-trabalhadora-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-classe-trabal-wiki-topic-classe-social-170",
-      "fromEntityId": "wiki-topic-classe-trabalhadora",
-      "toEntityId": "wiki-topic-classe-social",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Marxismo e liberalismo definem classe social por critérios diferentes.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-classe-trabalhadora-006"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-cultura-polit-wiki-topic-politico-171",
       "fromEntityId": "wiki-topic-cultura-politica",
       "toEntityId": "wiki-topic-politico",
@@ -7276,19 +7159,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-cultura-politica-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-cultura-polit-wiki-topic-cultura-172",
-      "fromEntityId": "wiki-topic-cultura-politica",
-      "toEntityId": "wiki-topic-cultura",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Os limites de uma cultura política são baseados na identidade subjetiva, e a identidade nacional é a forma mais comum, de modo que os estados-nação estabelecem os limites típicos dessas culturas.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-cultura-politica-002"],
       "editorialStatus": "pending"
     },
     {
@@ -7526,35 +7396,9 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-golpe-de-esta-wiki-topic-governo-192",
-      "fromEntityId": "wiki-topic-golpe-de-estado",
-      "toEntityId": "wiki-topic-governo",
-      "type": "causal-claim",
-      "label": "contribuiu para",
-      "reverseLabel": "decorreu de",
-      "context": "[conferência de IA] Golpe de Estado é o derrube ilegal de um governo constitucionalmente legítimo por uma facção política, militares ou um ditador.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-golpe-de-estado-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-golpe-de-esta-wiki-topic-ditador-193",
       "fromEntityId": "wiki-topic-golpe-de-estado",
       "toEntityId": "wiki-topic-ditador",
-      "type": "causal-claim",
-      "label": "contribuiu para",
-      "reverseLabel": "decorreu de",
-      "context": "[conferência de IA] Golpe de Estado é o derrube ilegal de um governo constitucionalmente legítimo por uma facção política, militares ou um ditador.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-golpe-de-estado-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-golpe-de-esta-wiki-topic-estado-194",
-      "fromEntityId": "wiki-topic-golpe-de-estado",
-      "toEntityId": "wiki-topic-estado",
       "type": "causal-claim",
       "label": "contribuiu para",
       "reverseLabel": "decorreu de",
@@ -7575,32 +7419,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-golpe-de-estado-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-golpe-de-esta-wiki-conceito-revolucao-197",
-      "fromEntityId": "wiki-topic-golpe-de-estado",
-      "toEntityId": "wiki-conceito-revolucao",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] Golpe de Estado se distingue de revolução porque esta é popular e emprega transformação social profunda.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-golpe-de-estado-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-greve-geral-d-wiki-topic-classe-trabal-201",
-      "fromEntityId": "wiki-topic-greve-geral-de-1917",
-      "toEntityId": "wiki-topic-classe-trabalhadora",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Joel Wolfe escreveu sobre a greve geral de 1917 e a formação da classe trabalhadora paulista, em artigo listado na bibliografia do artigo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-greve-geral-de-1917-005"],
       "editorialStatus": "pending"
     },
     {
@@ -7682,45 +7500,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-neomercantili-wiki-topic-comercio-208",
-      "fromEntityId": "wiki-topic-neomercantilismo",
-      "toEntityId": "wiki-topic-comercio",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Defensores do livre comércio argumentam que o fechamento da economia desperdiçaria recursos com produtos que poderiam ser obtidos mais eficientemente no exterior.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-neomercantilismo-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-neomercantili-wiki-topic-desenvolvimen-209",
-      "fromEntityId": "wiki-topic-neomercantilismo",
-      "toEntityId": "wiki-topic-desenvolvimento-economico",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O nome neo refere-se à mudança de ênfase do mercantilismo clássico, do desenvolvimento militar para o desenvolvimento econômico.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-neomercantilismo-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-neomercantili-wiki-topic-militar-210",
-      "fromEntityId": "wiki-topic-neomercantilismo",
-      "toEntityId": "wiki-topic-militar",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O nome neo refere-se à mudança de ênfase do mercantilismo clássico, do desenvolvimento militar para o desenvolvimento econômico.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-neomercantilismo-005"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-partido-traba-wiki-topic-desenvolvimen-211",
       "fromEntityId": "wiki-topic-partido-trabalhista-brasileiro-1945",
       "toEntityId": "wiki-topic-desenvolvimentismo",
@@ -7744,19 +7523,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-partido-trabalhista-brasileiro-1945-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-partido-traba-wiki-topic-tribunal-supe-213",
-      "fromEntityId": "wiki-topic-partido-trabalhista-brasileiro-1945",
-      "toEntityId": "wiki-topic-tribunal-superior-eleitoral",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O Tribunal Superior Eleitoral deu ganho de causa ao grupo de Ivete Vargas, que fundou o novo PTB. (1980).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-partido-trabalhista-brasileiro-1945-006"],
       "editorialStatus": "pending"
     },
     {
@@ -7799,45 +7565,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-periodo-popul-wiki-topic-populismo-218",
-      "fromEntityId": "wiki-topic-periodo-populista",
-      "toEntityId": "wiki-topic-populismo",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O termo populismo foi usado de forma pejorativa, associado à demagogia e à manipulação, mas também teve conotação positiva e foi reivindicado por diversos políticos.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-periodo-populista-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-periodo-popul-wiki-topic-golpe-militar-219",
-      "fromEntityId": "wiki-topic-periodo-populista",
-      "toEntityId": "wiki-topic-golpe-militar",
-      "type": "event_influenced_ideology",
-      "label": "influenciou a ideologia",
-      "reverseLabel": "foi influenciada por",
-      "context": "[conferência de IA] Fim do período com o Golpe Militar de 1964, que depôs João Goulart. (1964-03-31).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-periodo-populista-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-periodo-popul-wiki-topic-joao-goulart-220",
-      "fromEntityId": "wiki-topic-periodo-populista",
-      "toEntityId": "wiki-topic-joao-goulart",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Fim do período com o Golpe Militar de 1964, que depôs João Goulart. (1964-03-31).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-periodo-populista-006"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-periodo-popul-wiki-topic-militar-221",
       "fromEntityId": "wiki-topic-periodo-populista",
       "toEntityId": "wiki-topic-militar",
@@ -7851,19 +7578,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-politica-do-b-wiki-topic-politico-222",
-      "fromEntityId": "wiki-topic-politica-do-brasil",
-      "toEntityId": "wiki-topic-politico",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Em 1988, o cientista político Sérgio Abranches cunhou a expressão 'presidencialismo de coalizão' para definir o mecanismo de funcionamento do regime político-institucional brasileiro.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-politica-do-brasil-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-politica-do-b-wiki-topic-presidenciali-223",
       "fromEntityId": "wiki-topic-politica-do-brasil",
       "toEntityId": "wiki-topic-presidencialismo",
@@ -7874,32 +7588,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-politica-do-brasil-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-primeira-repu-wiki-topic-revolucao-de--224",
-      "fromEntityId": "wiki-topic-primeira-republica-brasileira",
-      "toEntityId": "wiki-topic-revolucao-de-1930",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O período começou com a Proclamação da República, em 15 de novembro de 1889, e terminou com a Revolução de 1930.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-primeira-republica-brasileira-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-primeira-repu-wiki-conceito-revolucao-225",
-      "fromEntityId": "wiki-topic-primeira-republica-brasileira",
-      "toEntityId": "wiki-conceito-revolucao",
-      "type": "event_influenced_ideology",
-      "label": "influenciou a ideologia",
-      "reverseLabel": "foi influenciada por",
-      "context": "[conferência de IA] O período começou com a Proclamação da República, em 15 de novembro de 1889, e terminou com a Revolução de 1930.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-primeira-republica-brasileira-001"],
       "editorialStatus": "pending"
     },
     {
@@ -7926,19 +7614,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-primeira-republica-brasileira-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-san-tiago-dan-wiki-topic-leonel-brizol-228",
-      "fromEntityId": "wiki-topic-san-tiago-dantas",
-      "toEntityId": "wiki-topic-leonel-brizola",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Na maturidade, defendeu uma posição de esquerda moderada, menos radical que a de Leonel Brizola, com a implementação das reformas de base dentro dos marcos constitucionais.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-001"],
       "editorialStatus": "pending"
     },
     {
@@ -8004,19 +7679,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-015"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-san-tiago-dan-wiki-topic-cancer-234",
-      "fromEntityId": "wiki-topic-san-tiago-dantas",
-      "toEntityId": "wiki-topic-cancer",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Morreu de câncer no pulmão em setembro de 1964.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-018"],
       "editorialStatus": "pending"
     },
     {
@@ -8111,32 +7773,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-estado-wiki-topic-soberania-babfb6",
-      "fromEntityId": "wiki-topic-estado",
-      "toEntityId": "wiki-topic-soberania",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Declaração sobre a Concessão da Independência aos Países e Povos Coloniais, que instituiu o contexto jurídico para a soberania popular segundo Adom Getachew. (1960).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-estado-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-greve-ger-wiki-topic-greve-b4f711",
-      "fromEntityId": "wiki-topic-greve-geral-de-1917",
-      "toEntityId": "wiki-topic-greve",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A greve começou em São Paulo após a morte do anarquista espanhol José Martinez, atingido durante uma carga de cavalaria contra operários que protestavam em frente à fábrica Mariângela.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-greve-geral-de-1917-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-greve-ger-wiki-topic-sao-paulo-4fbd36",
       "fromEntityId": "wiki-topic-greve-geral-de-1917",
       "toEntityId": "wiki-topic-sao-paulo",
@@ -8215,19 +7851,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-ideologia-traba-wiki-topic-trabalhis-0cbd69",
-      "fromEntityId": "wiki-ideologia-trabalhismo-brasileiro",
-      "toEntityId": "wiki-topic-trabalhismo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] As origens do trabalhismo são situadas pelo artigo nas transformações políticas e sociais das primeiras décadas do século XX, com influência do castilhismo, do positivismo, do tenentismo e do movimento operário.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-ideologia-trabalhismo-brasileiro-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-ideologia-traba-wiki-topic-1945-9da7c4",
       "fromEntityId": "wiki-ideologia-trabalhismo-brasileiro",
       "toEntityId": "wiki-topic-1945",
@@ -8280,32 +7903,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-era-varga-wiki-topic-1945-beebe8",
-      "fromEntityId": "wiki-topic-era-vargas",
-      "toEntityId": "wiki-topic-1945",
-      "type": "event_influenced_ideology",
-      "label": "influenciou a ideologia",
-      "reverseLabel": "foi influenciada por",
-      "context": "[conferência de IA] Getúlio Vargas renunciou. (1945-10-29).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-era-vargas-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-exercito--country-brazil-7bc939",
-      "fromEntityId": "wiki-topic-exercito-brasileiro",
-      "toEntityId": "country-brazil",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O Exército Brasileiro origina-se das forças de defesa do Império Português no Brasil Colônia.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-exercito-brasileiro-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-exercito--wiki-topic-imperio-d-bbe8ff",
       "fromEntityId": "wiki-topic-exercito-brasileiro",
       "toEntityId": "wiki-topic-imperio-do-brasil",
@@ -8316,32 +7913,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-exercito-brasileiro-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-julio-de--country-brazil-b73c63",
-      "fromEntityId": "wiki-topic-julio-de-castilhos",
-      "toEntityId": "country-brazil",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Castilhos disseminou o ideário positivista no Brasil.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-julio-de-castilhos-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-justica-d-country-brazil-6779ee",
-      "fromEntityId": "wiki-topic-justica-do-trabalho",
-      "toEntityId": "country-brazil",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] No Brasil, a prestação jurisdicional é feita por 24 Tribunais Regionais do Trabalho, distribuídos pelo território nacional, e o Tribunal Superior do Trabalho é a instância máxima.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-justica-do-trabalho-002"],
       "editorialStatus": "pending"
     },
     {
@@ -8397,45 +7968,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-partido-t-wiki-topic-centro-di-f008b1",
-      "fromEntityId": "wiki-topic-partido-trabalhista-brasileiro-1945",
-      "toEntityId": "wiki-topic-centro-direita",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O atual PTB, de Ivete Vargas, é considerado de centro-direita e sem afinidade ideológica com o antigo PTB.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-partido-trabalhista-brasileiro-1945-011"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-periodo-p-country-brazil-c326d6",
-      "fromEntityId": "wiki-topic-periodo-populista",
-      "toEntityId": "country-brazil",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O período também recebe as denominações República Populista, Quarta República Brasileira e República de 46, referindo-se à história política do Brasil a partir de 1946.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-periodo-populista-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-periodo-p-wiki-topic-1945-862732",
-      "fromEntityId": "wiki-topic-periodo-populista",
-      "toEntityId": "wiki-topic-1945",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] A bibliografia do artigo lista uma obra sobre educação no Período Populista Brasileiro, de 1945 a 1964.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-periodo-populista-005"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-politica--country-brazil-e5f6c4",
       "fromEntityId": "wiki-topic-politica-do-brasil",
       "toEntityId": "country-brazil",
@@ -8475,19 +8007,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-alberto-p-wiki-topic-porto-ale-18a3ac",
-      "fromEntityId": "wiki-topic-alberto-pasqualini",
-      "toEntityId": "wiki-topic-porto-alegre",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Graduou-se em Direito na Faculdade de Direito de Porto Alegre. (1929).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-alberto-pasqualini-003"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-estado-wiki-topic-forma-de--f4f7de",
       "fromEntityId": "wiki-topic-estado",
       "toEntityId": "wiki-topic-forma-de-governo",
@@ -8511,19 +8030,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-golpe-de-estado-011"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-partido-t-wiki-topic-ivete-var-a2a527",
-      "fromEntityId": "wiki-topic-partido-trabalhista-brasileiro-1945",
-      "toEntityId": "wiki-topic-ivete-vargas",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O Tribunal Superior Eleitoral deu ganho de causa ao grupo de Ivete Vargas, que fundou o novo PTB. (1980).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-partido-trabalhista-brasileiro-1945-006"],
       "editorialStatus": "pending"
     },
     {
@@ -8631,19 +8137,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-ideologia-traba-wiki-topic-joao-goul-281b9d",
-      "fromEntityId": "wiki-ideologia-trabalhismo-brasileiro",
-      "toEntityId": "wiki-topic-joao-goulart",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Golpe de Estado que interrompeu o processo de reformas do governo João Goulart. (1964).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-ideologia-trabalhismo-brasileiro-009"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-ideologia-traba-wiki-topic-constitui-f0d1a3",
       "fromEntityId": "wiki-ideologia-trabalhismo-brasileiro",
       "toEntityId": "wiki-topic-constituicao",
@@ -8670,19 +8163,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-ideologia-traba-wiki-topic-governo-705986",
-      "fromEntityId": "wiki-ideologia-trabalhismo-brasileiro",
-      "toEntityId": "wiki-topic-governo",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] Golpe de Estado que interrompeu o processo de reformas do governo João Goulart. (1964).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-ideologia-trabalhismo-brasileiro-009"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-alberto-p-wiki-ideologia-traba-c9ef99",
       "fromEntityId": "wiki-topic-alberto-pasqualini",
       "toEntityId": "wiki-ideologia-trabalhismo-brasileiro",
@@ -8706,19 +8186,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-alberto-pasqualini-011"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-classe-tr-ideology-marxism-621561",
-      "fromEntityId": "wiki-topic-classe-trabalhadora",
-      "toEntityId": "ideology-marxism",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Marxismo e liberalismo definem classe social por critérios diferentes.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-classe-trabalhadora-006"],
       "editorialStatus": "pending"
     },
     {
@@ -8774,22 +8241,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-justica-d-wiki-topic-poder-jud-bbd7bd",
-      "fromEntityId": "wiki-topic-justica-do-trabalho",
-      "toEntityId": "wiki-topic-poder-judiciario",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] [Justiça do Trabalho] Segundo o artigo, a Justiça do Trabalho originou-se da intervenção estatal nos conflitos trabalhistas, com mediação, envio de conciliadores e de árbitros. | [Justiça do Trabalho] No Brasil, a prestação jurisdicional é feita por 24 Tribunais Regionais do Trabalho, distribuídos pelo território nacional, e o Tribunal Superior do Trabalho é a instância máxima. | [Poder judiciário] Na República Romana, a substituição do sacerdote pelo pretor como chefe do sistema judiciário foi a mudança mais importante do período pré-clássico. | [Poder judiciário] Tribunais com poder de controle judicial podem anular leis e regras do Estado quando as consideram incompatíveis com uma norma superior.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": [
-        "ev-wiki-topic-justica-do-trabalho-001",
-        "ev-wiki-topic-justica-do-trabalho-002"
-      ],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-br-washington-luis-vargas",
       "fromEntityId": "wiki-topic-washington-luis",
       "toEntityId": "wiki-topic-getulio-vargas",
@@ -8808,48 +8259,12 @@
       }
     },
     {
-      "id": "rel-exp-wiki-topic-era-vargas-wiki-topic-revolucao-de-1930",
-      "fromEntityId": "wiki-topic-era-vargas",
-      "toEntityId": "wiki-topic-revolucao-de-1930",
-      "type": "reacted_against",
-      "label": "marcou o fim de",
-      "reverseLabel": "foi antecedida por",
-      "context": "[conferência de IA] A Revolução de 1930 foi um movimento armado que depôs o presidente Washington Luís e impediu a posse de Júlio Prestes, marcando o fim da República Velha.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-era-vargas-001"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Era_Vargas",
-        "retrievedAt": "2026-11-09"
-      }
-    },
-    {
       "id": "rel-exp-wiki-topic-era-vargas-wiki-topic-washington-luis",
       "fromEntityId": "wiki-topic-era-vargas",
       "toEntityId": "wiki-topic-washington-luis",
       "type": "reacted_against",
       "label": "depôs",
       "reverseLabel": "foi depôs por",
-      "context": "[conferência de IA] A Revolução de 1930 foi um movimento armado que depôs o presidente Washington Luís e impediu a posse de Júlio Prestes, marcando o fim da República Velha.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-era-vargas-001"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Era_Vargas",
-        "retrievedAt": "2026-11-09"
-      }
-    },
-    {
-      "id": "rel-exp-wiki-topic-era-vargas-wiki-topic-julio-prestes",
-      "fromEntityId": "wiki-topic-era-vargas",
-      "toEntityId": "wiki-topic-julio-prestes",
-      "type": "reacted_against",
-      "label": "impediu",
-      "reverseLabel": "foi impedido por",
       "context": "[conferência de IA] A Revolução de 1930 foi um movimento armado que depôs o presidente Washington Luís e impediu a posse de Júlio Prestes, marcando o fim da República Velha.",
       "temporalExtent": null,
       "uncertainty": "moderate",
@@ -8892,24 +8307,6 @@
         "endYear": 1943,
         "precision": "year",
         "label": "1943"
-      },
-      "uncertainty": "low",
-      "evidenceIds": ["ev-lote2-09"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-lote2-32",
-      "fromEntityId": "work-consolidacao-das-leis-do-trabalho",
-      "toEntityId": "wiki-topic-justica-do-trabalho",
-      "type": "related_to",
-      "label": "regulamentou a organização e o processo da",
-      "reverseLabel": "aplica e julga litígios sob a",
-      "context": "[conferência de IA] O Título VIII da CLT organiza a Justiça do Trabalho e seus dissídios.",
-      "temporalExtent": {
-        "startYear": 1943,
-        "endYear": null,
-        "precision": "year",
-        "label": "1943–"
       },
       "uncertainty": "low",
       "evidenceIds": ["ev-lote2-09"],
@@ -8965,24 +8362,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-regime2-05",
-      "fromEntityId": "work-constituicao-brasileira-de-1946",
-      "toEntityId": "wiki-topic-periodo-populista",
-      "type": "associated_with",
-      "label": "regeu a ordem constitucional democrática do",
-      "reverseLabel": "teve como base constitucional a",
-      "context": "[conferência de IA] A Constituição de 18 de setembro de 1946 regeu o período democrático brasileiro de 1946 a 1964, restabelecendo eleições diretas e pluripartidarismo.",
-      "temporalExtent": {
-        "startYear": 1946,
-        "endYear": 1964,
-        "precision": "range",
-        "label": "1946–1964"
-      },
-      "uncertainty": "low",
-      "evidenceIds": ["ev-regime2-03"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-onda16a-exercito-br-guerra-paraguai",
       "fromEntityId": "wiki-topic-exercito-brasileiro",
       "toEntityId": "wiki-topic-guerra-do-paraguai",
@@ -9009,19 +8388,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-onda19-greve-1917-primeira-rep",
-      "fromEntityId": "wiki-topic-greve-geral-de-1917",
-      "toEntityId": "wiki-topic-primeira-republica-brasileira",
-      "type": "associated_with",
-      "label": "expôs a chamada questão social sob o regime oligárquico da",
-      "reverseLabel": "tratou conflitos operários como caso de polícia antes e durante a",
-      "context": "[conferência de IA] Realizada em julho de 1917 em São Paulo e irradiada a outros centros urbanos, a greve evidenciou a ausência de legislação social nacional na Primeira República.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-onda19-greve-1917-primeira-rep"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-onda19-justica-trabalho-era-vargas",
       "fromEntityId": "wiki-topic-justica-do-trabalho",
       "toEntityId": "wiki-topic-era-vargas",
@@ -9045,420 +8411,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-onda19-justica-trabalho-classe-trabalhadora"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-6ef4435fc427",
-      "fromEntityId": "wiki-topic-cultura-politica",
-      "toEntityId": "wiki-topic-solidarismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Cultura política e Solidarismo no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-neomercantilismo-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-3faf93e2acda",
-      "fromEntityId": "wiki-topic-neomercantilismo",
-      "toEntityId": "wiki-topic-politica-do-brasil",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Neomercantilismo e Política do Brasil no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-partido-trabalhista-brasileiro-1945-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-996fdc52de7e",
-      "fromEntityId": "wiki-topic-solidarismo",
-      "toEntityId": "wiki-topic-greve-geral-de-1917",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Solidarismo e Greve geral de 1917 no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-partido-trabalhista-brasileiro-1945-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-f1970858ba78",
-      "fromEntityId": "wiki-topic-solidarismo",
-      "toEntityId": "wiki-topic-neomercantilismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Solidarismo e Neomercantilismo no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-partido-trabalhista-brasileiro-1945-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-40b8b13aa2c2",
-      "fromEntityId": "wiki-topic-cultura-politica",
-      "toEntityId": "wiki-topic-politica-do-brasil",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Cultura política e Política do Brasil no acervo Trabalhismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-09f6f246b16f",
-      "fromEntityId": "wiki-topic-politica-do-brasil",
-      "toEntityId": "work-consolidacao-das-leis-do-trabalho",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Política do Brasil e Consolidação das Leis do Trabalho no acervo Trabalhismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-70138d028e22",
-      "fromEntityId": "work-consolidacao-das-leis-do-trabalho",
-      "toEntityId": "wiki-topic-castilhismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Consolidação das Leis do Trabalho e Castilhismo no acervo Trabalhismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-c0e8a675b672",
-      "fromEntityId": "wiki-topic-castilhismo",
-      "toEntityId": "wiki-topic-greve-geral-de-1917",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Castilhismo e Greve geral de 1917 no acervo Trabalhismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-f4408f5b418a",
-      "fromEntityId": "wiki-topic-greve-geral-de-1917",
-      "toEntityId": "wiki-topic-neomercantilismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Greve geral de 1917 e Neomercantilismo no acervo Trabalhismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-9139134dcdb0",
-      "fromEntityId": "wiki-topic-neomercantilismo",
-      "toEntityId": "wiki-topic-julio-de-castilhos",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Neomercantilismo e Júlio de Castilhos no acervo Trabalhismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-d62ddee6e840",
-      "fromEntityId": "wiki-topic-solidarismo",
-      "toEntityId": "wiki-topic-julio-de-castilhos",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Solidarismo e Júlio de Castilhos no acervo Trabalhismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-36026b31da3b",
-      "fromEntityId": "wiki-topic-julio-de-castilhos",
-      "toEntityId": "wiki-topic-justica-do-trabalho",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Júlio de Castilhos e Justiça do Trabalho no acervo Trabalhismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-010"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-1f3054432577",
-      "fromEntityId": "wiki-topic-justica-do-trabalho",
-      "toEntityId": "wiki-topic-tenentismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Justiça do Trabalho e Tenentismo no acervo Trabalhismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-011"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-cafc97963bba",
-      "fromEntityId": "wiki-topic-tenentismo",
-      "toEntityId": "wiki-topic-periodo-populista",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Tenentismo e Período Populista no acervo Trabalhismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-012"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-eeed9e4cfae9",
-      "fromEntityId": "wiki-topic-periodo-populista",
-      "toEntityId": "wiki-topic-san-tiago-dantas",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Período Populista e San Tiago Dantas no acervo Trabalhismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-013"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-92e31e57821d",
-      "fromEntityId": "wiki-topic-san-tiago-dantas",
-      "toEntityId": "wiki-topic-alberto-pasqualini",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre San Tiago Dantas e Alberto Pasqualini no acervo Trabalhismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-014"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-ff980c960ae2",
-      "fromEntityId": "wiki-topic-alberto-pasqualini",
-      "toEntityId": "wiki-topic-classe-trabalhadora",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Alberto Pasqualini e Classe trabalhadora no acervo Trabalhismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-015"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-55cdcfd76127",
-      "fromEntityId": "wiki-topic-classe-trabalhadora",
-      "toEntityId": "wiki-topic-exercito-brasileiro",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Classe trabalhadora e Exército Brasileiro no acervo Trabalhismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-016"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-47d46449e71b",
-      "fromEntityId": "wiki-topic-exercito-brasileiro",
-      "toEntityId": "wiki-topic-era-vargas",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Exército Brasileiro e Era Vargas no acervo Trabalhismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-017"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-d018df7a4be2",
-      "fromEntityId": "wiki-topic-primeira-republica-brasileira",
-      "toEntityId": "wiki-topic-era-vargas",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Primeira República Brasileira e Era Vargas no acervo Trabalhismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-san-tiago-dantas-018"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-9b733cf7c8dc",
-      "fromEntityId": "wiki-topic-era-vargas",
-      "toEntityId": "wiki-topic-partido-trabalhista-brasileiro-1945",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Era Vargas e Partido Trabalhista Brasileiro (1945) no acervo Trabalhismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-solidarismo-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-e23d0384d52a",
-      "fromEntityId": "wiki-topic-golpe-de-estado",
-      "toEntityId": "wiki-topic-partido-trabalhista-brasileiro-1945",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Golpe de Estado e Partido Trabalhista Brasileiro (1945) no acervo Trabalhismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-solidarismo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-0af60e1f360a",
-      "fromEntityId": "wiki-topic-partido-trabalhista-brasileiro-1945",
-      "toEntityId": "wiki-topic-estado",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Partido Trabalhista Brasileiro (1945) e Estado no acervo Trabalhismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-solidarismo-003"],
       "editorialStatus": "pending"
     }
   ],

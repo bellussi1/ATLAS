@@ -37,6 +37,7 @@ describe('WorldMapPageComponent', () => {
 
     expect(root.querySelector('h1')?.textContent).toContain('Mapa-múndi');
     expect(root.querySelector('canvas.globe-canvas')).not.toBeNull();
+    expect(root.querySelector('#map-explore-hint')?.textContent).toContain('linha do tempo');
     expect(component.model.hotpoints.length).toBeGreaterThanOrEqual(2);
     expect(root.querySelectorAll('#map-legend .legend--families .legend-item').length).toBe(7);
     expect(root.querySelectorAll('.timeline-hotpoint').length).toBe(
@@ -44,6 +45,23 @@ describe('WorldMapPageComponent', () => {
     );
     expect(root.querySelector('footer.map-attribution')?.textContent).toContain('Natural Earth');
     expect(root.querySelector('footer.map-attribution')?.textContent).toContain('Wikidata');
+  });
+
+  it('batches trackpad zoom into one camera update per animation frame', async () => {
+    const harness = await RouterTestingHarness.create();
+    const component = await harness.navigateByUrl('/mapa', WorldMapPageComponent);
+    const frame = vi.spyOn(globalThis, 'requestAnimationFrame').mockReturnValue(1);
+    const cancel = vi.spyOn(globalThis, 'cancelAnimationFrame').mockReturnValue(undefined);
+    try {
+      for (let i = 0; i < 10; i++) component.onStageWheel(new WheelEvent('wheel', { deltaY: -5 }));
+      expect(component.zoomFactor()).toBe(1);
+      expect(frame).toHaveBeenCalledTimes(1);
+      frame.mock.calls[0][0](0);
+      expect(component.zoomFactor()).toBe(1.11);
+    } finally {
+      frame.mockRestore();
+      cancel.mockRestore();
+    }
   });
 
   it('opens /mapa?pais=brasil on Study Desk with Brazil profile and regimes', async () => {
