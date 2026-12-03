@@ -26,18 +26,24 @@ type UiCatalogue = Readonly<
   Record<UiTranslationKey, readonly [portuguese: string, english?: string]>
 >;
 
-function flattenMessages(branch: CatalogueBranch, prefix = ''): [string, UiMessage][] {
-  return Object.entries(branch).flatMap(([segment, value]) => {
+function collectMessages(
+  branch: CatalogueBranch,
+  target: Record<string, UiMessage>,
+  prefix = '',
+): void {
+  for (const [segment, value] of Object.entries(branch)) {
     const key = prefix + segment;
-    if (!Array.isArray(value)) return flattenMessages(value, key + '.');
-    if (value.length !== 2) throw new Error('Expected Portuguese and English messages for ' + key);
-    return [[key, value as UiMessage]];
-  });
+    if (Array.isArray(value)) {
+      if (value.length !== 2)
+        throw new Error('Expected Portuguese and English messages for ' + key);
+      target[key] = value as UiMessage;
+    } else collectMessages(value, target, key + '.');
+  }
 }
 
-export const uiCatalogue = Object.fromEntries(flattenMessages(messages)) as Readonly<
-  Record<UiTranslationKey, UiMessage>
->;
+const catalogueEntries: Record<string, UiMessage> = {};
+collectMessages(messages, catalogueEntries);
+export const uiCatalogue = catalogueEntries as Readonly<Record<UiTranslationKey, UiMessage>>;
 
 export function translateUi(
   locale: UiLocale,
