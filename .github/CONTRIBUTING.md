@@ -23,7 +23,7 @@ Veja as [issues abertas](https://github.com/bellussi1/ATLAS/issues). Comente na 
 
 ## Ambiente
 
-Node.js 24 e npm 11.
+Node.js 24.15.0 ou superior na linha 24.x e npm 11.
 
 ```bash
 npm install

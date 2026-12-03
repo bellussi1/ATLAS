@@ -1,29 +1,11 @@
 Status: atual
-Última verificação: 08/11/2026
+Última verificação: 03/12/2026
 
 # Fluxo de população e extração
 
-Como uma tradição sai do Wikidata e chega ao grafo. Orquestrador: `npm run tradicao -- <slug> --status`. Portas em `scripts/tradicao/stages.mjs`; regras no skill `atlas-pipeline-tradicao`. Estágio é "grátis" salvo indicação; só 4 e 5 gastam API.
+A [skill do pipeline](../../.agents/skills/atlas-pipeline-tradicao/SKILL.md) reúne a sequência, os comandos e as portas dos estágios. A [implementação das portas](../../scripts/tradicao/stages.mjs) define as condições executáveis. Use `npm run tradicao -- <slug> --status` para conferir o estágio do seu checkout.
 
-## Estágios
-
-| N   | Estágio              | Entrada                     | Saída                                                     | Comando                                                                  | Porta de saída                                             | Situação                                                           |
-| --- | -------------------- | --------------------------- | --------------------------------------------------------- | ------------------------------------------------------------------------ | ---------------------------------------------------------- | ------------------------------------------------------------------ |
-| 0   | Régua                | `content/`                  | `coverage.json`                                           | `npm run tradicao:coverage -- <slug>`                                    | piso definido, referências cumprem, lente resolve os QIDs  | funciona                                                           |
-| 1   | Registro             | pessoa                      | `content/traditions/<slug>.json`                          | `--stage 1` valida                                                       | registro válido, paleta existe                             | funciona; arquivo escrito à mão                                    |
-| 2   | Descoberta           | QID raiz                    | `candidates/<slug>.json`, `wikidata-labels.json`, captura | `npm run tradicao:discover -- <slug>`                                    | ≥ 8 aceitos, teto por anel, lista curta ≤ 30, sem genérico | funciona; lento (minutos por anel); faixa do meio é decisão humana |
-| 3   | Captura              | aceitos                     | `generated/wiki-extract/<slug>/articles/`, manifesto      | `node scripts/wiki-extract.mjs fetch <slug> --candidates [--refresh]`    | todo aceito com artigo; SHA-256                            | funciona; Wikipedia devolve 429 com várias sessões                 |
-| 4   | Avaliação (paga)     | ~20 artigos                 | `generated/eval/<id>/`, `model-choice.json`               | `npm run tradicao:eval -- run --from a,b --sample 20`, `report`, `score` | modelo de extração fixado                                  | executada; ver resultado abaixo                                    |
-| 5   | Extração rica (paga) | artigos                     | `extracts/<id>.json`, respostas cruas, `STATE.json`       | `npm run tradicao:extract -- <slug> --dry-run`, depois `--max-usd N`     | conteúdo rico, citações literais, relações confirmadas     | validada na amostra; `extract` lê o modelo de `model-choice.json`  |
-| 6   | Consolidação         | rascunhos, rótulos, imagens | coleção no manifesto, com arestas                         | `node scripts/content/wiki-drafts-to-collections.mjs`                    | grafo válido, ≥ 1 relação, lente lista e resolve os aceitos | funciona; aresta depende do estágio 5                              |
-| 7   | Glossário            | rascunhos ricos             | `glossary.json`                                           | `--stage 7`                                                              | hover em ≥ 90% da lente, ambíguo não liga                  | funciona; UI de hover ainda não lê este arquivo                    |
-| 8   | Leitura montada      | grafo                       | `content/ideologies/<slug>/page.json`                     | `npm run tradicao:reading -- <slug                                       | --all> [--dry-run]`                                        | raiz no grafo inteiro, 12 capítulos, `pending` com motivo           | automático; sem pergunta nem ponte, sem prosa nova |
-| 9   | Edição               | dossiê                      | dossiê revisado                                           | agente                                                                   | sem texto de reserva                                       | manual                                                             |
-| 10  | Identidade           | registro                    | paleta, assinatura                                        | `--stage 10` verifica                                                    | paleta igual à do registro                                 | funciona                                                           |
-| 11  | Imagens              | QIDs                        | `images.json`, `assetLicenses`                            | `npm run tradicao:images -- <slug>`                                      | autor, licença, atribuição, uma vez cada; piso             | funciona; ícone por tipo sem licença                               |
-| 12  | Montagem             | leitura                     | seis pontos da aplicação                                  | manual                                                                   | registrada se publicada                                    | a porta só verifica                                                |
-| 13  | Verificação          | tudo                        | build                                                     | `--stage 13 [--full]`                                                    | dossiê válido, piso de cobertura                           | funciona; hoje barra social-democracia por relações                |
-| 14  | Publicação           | revisão humana              | R2                                                        | só pessoa: `npm run content:publish`                                     | revisão com pessoa e data                                  | nunca automática                                                   |
+A consolidação alimenta os verbetes do acervo no próximo `content:build`. O dossiê montado do grafo exige edição e registro nos [pontos de montagem](../../.agents/skills/atlas-pipeline-tradicao/references/detalhes-pipeline.md#pontos-de-montagem-do-estágio-12-registrationpoints) antes de integrar o catálogo. A publicação no R2 depende de aprovação humana.
 
 ## O que o extrator entrega
 
@@ -64,7 +46,7 @@ O modo parcial:
 - só grava as coleções alteradas e mantém os arquivos antigos;
 - relata quantos registros foram adicionados, quantos já existiam e quais relações ficaram pendentes.
 
-O modo completo continua sendo o certo para uma tradição inteira. O modo parcial é o certo para um verbete da Onda 2 ou para um lote pequeno. Nenhum dos dois publica: `content:publish` continua humano.
+O modo completo continua sendo o certo para uma tradição inteira. O modo parcial é o certo para um verbete isolado ou para um lote pequeno. Nenhum dos dois publica: `content:publish` continua humano.
 
 ## Controle de custo
 
@@ -83,29 +65,11 @@ O modo completo continua sendo o certo para uma tradição inteira. O modo parci
 - texto acima nos dois: revisar prompt e travas (`revisar-prompt`), sem fixar modelo;
 - menos de 40 itens conferidos por braço: `insuficiente`.
 
-## Resultado da avaliação (05/11/2026)
-
-Gasto até aqui: US$ 0,12. Decisão da regra: `so-relacoes-sobe`, gravada em `scripts/tradicao/model-choice.json`: extração em Haiku 5.5 `medium` e segunda passada das relações em Sonnet 5.5, sem medição própria ainda.
-
-- Erro restante do modelo, em `medium`: texto 2,6% (1 de 38) e relações 7,1% (3 de 42). Erros de fonte à parte: 3.
-- A conferência foi feita em dois tempos: 14 marcas herdadas de uma conferência com fontes externas e 66 por IA, a pedido do usuário. Só a IA julgou a versão final, e não houve segunda leitura humana.
-- A conferência do texto tirou 66 de 257 itens. Dos que tinham marca, removeu 5 dos 6 errados e 7 de 34 certos, então perde conteúdo verdadeiro. 9 saíram por falta de veredito.
-
-## Depois da coleção: o que aparece onde
-
-| Saída                                        | Como nasce                                                            | Quem decide                        |
-| -------------------------------------------- | --------------------------------------------------------------------- | ---------------------------------- |
-| `/verbete/:slug` e `/acervo`                 | Automático: toda entidade da coleção entra no grafo (`content:build`) | ninguém; vale o que está no grafo  |
-| Página de ideologia (dossiê de 12 capítulos) | Estágio 8 automático (todas as ideologias); estágio 9 manual          | pessoa decide publicar e registrar |
-| Publicação no R2                             | `npm run content:publish`                                             | só pessoa; nunca automática        |
-
-Ordem: descoberta, captura, extração, conversão para coleção, `content:build` e testes, commit local, **revisão humana**, publicação.
-
-## Ideologias principais
-
-Coleção curada (`content/traditions/ideologias-principais.json` e `candidates/ideologias-principais.json`) para dar ficha, relações e lugar no mapa a cerca de 60 ideologias com artigo próprio, de várias famílias. Não leva descoberta por anéis: os candidatos vêm de lista curada (decisor `curadoria`), cada nome é conferido contra a Wikipédia, e o que não tem artigo próprio fica de fora. O estágio 8 gera uma leitura por ideologia (53 hoje, em `content/ideologies/<slug>/page.json`, não publicadas e sem rota); o estágio 9 vale só para as famílias. O cheque de tipos do estágio 2 não se aplica a essa coleção.
+A [escolha versionada](../../scripts/tradicao/model-choice.json) usa Haiku 5.5 `medium` para extração e Sonnet 5.5 `low` para verificar relações. A [avaliação inicial](../archive/2026-11/editorial/EXTRACAO-TRADICOES-AVALIACAO-INICIAL.md) registra a rodada anterior.
 
 ## Leitura montada do grafo (estágio 8)
+
+`npm run tradicao:reading -- <slug> --dry-run` inspeciona uma leitura. Para a coleção de ideologias principais, use `npm run tradicao:reading -- --all --dry-run`. A coleção usa uma [lista de candidatos curada](../../scripts/ingestion/wiki-extract/candidates/ideologias-principais.json).
 
 `scripts/tradicao/reading.mjs` monta o dossiê de 12 capítulos sem redigir nada: cada capítulo reúne afirmações, seções e relações que já estão no grafo, com a fonte e a passagem citada.
 
@@ -125,17 +89,10 @@ Coleção curada (`content/traditions/ideologias-principais.json` e `candidates/
 - Leituras geradas levam a assinatura "Leitura montada do grafo" em `identity.signature` e podem ser regeradas; páginas escritas à mão nunca são sobrescritas.
 - Relatório por leitura (completos, parciais, pendentes): `generated/readings/<atlas>.md` e `.json`.
 - Fica de fora de propósito: pergunta, ponte e prosa de ligação (passada paga e separada, estágio 9). Rota e registro em `published-ideologies` continuam decisão humana.
-- Limite atual: poucas relações no grafo (pessoas e obras ainda não são entidades), então Pensadores, Correntes, Experiências e Conexões ficam pendentes na maioria.
 
 ## Quebrado ou manual
 
-- **Artigos antigos de marxismo e liberalismo não têm `links` nem `targets`.** Sem eles nenhuma relação resolve QID. Rode `fetch <slug> --candidates --refresh` (grátis) antes de extrair; por isso a amostra usa social-democracia e anarquismo.
-- **Relação cujo alvo não é link no artigo fica sem QID** e não vira aresta. Não há resolução por título depois da extração.
-- **Rascunhos enxutos já feitos no chat seguem sem aresta:** a natureza é texto livre e a direção é desconhecida, então continuam como afirmações. Viram arestas só reprocessados.
-- **Snapshots Wikimedia publicados mantêm P737 como `influenced_by`,** com rótulo explícito de Wikidata, em `transform.mjs`. Trocar para associação muda o resultado e exige nova captura; o conversor novo já usa associação.
-- **`npm run ingest:verify` para em `Corpo ausente` num checkout novo:** as capturas `wiki-extract` guardam corpos só na máquina que coletou. As capturas Wikimedia reproduzem (8 de 8); as `wiki-extract` dependem de `ingest:fetch-raw` e de os corpos terem sido publicados com `ingest:publish-raw` (decisão humana).
-- **A configuração `social-democracy` de `ingest-wikimedia-atlas` usa o mesmo id `atlas-social-democracia`** dos rascunhos e sobrescreveria a coleção.
-- **Estágio 12 é manual.** Nenhum componente lê `glossary.json`: a ligação de palavras-chave e o hover ainda precisam de UI. A linha de definição já aparece no verbete, por `discoveryMetadata.description`.
-- **Saída estruturada não garante lista fechada:** o auxiliar do SDK transforma `enum` em descrição. A lista é aplicada por código, e o esquema real só será testado pela API na primeira rodada.
-- **Descoberta validada ao vivo só no anel 1** (social-democracia, cerca de 8 minutos, 92 respostas): 30 aceitos, 23 na lista curta. Entraram Partido dos Trabalhadores e PDT, e "Política" e "Estado" foram para a lista curta. Ainda há ruído no nicho regional (Clarín, Huber Matos), aceito sem passar por pessoa, e tipo errado vindo do Wikidata ("Capitalismo" como movimento). Anéis 2 e 3 só têm teste com dublê.
-- **Recusas do Haiku** em temas como fascismo ficam como falha no `STATE.json`, sem substituto automático.
+- **Capturas antigas sem `links` e `targets`.** Atualize com `node scripts/wiki-extract.mjs fetch <slug> --candidates --refresh` para resolver QIDs dos links. Consulte a [ingestão reproduzível](INGESTAO-REPRODUZIVEL.md) para restaurar e verificar corpos em um novo checkout.
+- **Colisão de coleção.** A configuração `social-democracy` da ingestão Wikimedia usa o mesmo ID `atlas-social-democracia` da coleção de rascunhos. Confira o destino antes de executar.
+- **Glossário gerado.** `glossary.json` permanece saída do pipeline. A interface resolve termos e hovers pelo vocabulário do grafo e usa `discoveryMetadata.description` no verbete.
+- **Recusas do extrator.** O estado registra a falha da chamada, sem substituição automática de modelo.

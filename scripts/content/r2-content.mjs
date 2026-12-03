@@ -9,6 +9,7 @@ import { gzipSync } from 'node:zlib';
 export const projectRoot = fileURLToPath(new URL('../../', import.meta.url));
 export const pointerPath = join(projectRoot, 'content/content-pointer.json');
 export const cacheDirectory = join(projectRoot, 'generated/content-cache');
+export const compiledDirectory = join(projectRoot, 'generated/content');
 export const publicBucket = 'atlas-public';
 export const draftsBucket = 'atlas-drafts';
 const forbiddenBuckets = new Set(['atlas-drafts']);
@@ -323,6 +324,38 @@ export function collectLocaleResources(locales) {
   return resources;
 }
 
+export function collectManifestResources(manifest) {
+  return [
+    ...(manifest.collections ?? []),
+    ...(manifest.ideologies ?? []),
+    ...(manifest.itineraries ?? []),
+    manifest.search,
+    manifest.adjacency,
+    manifest.layouts,
+    manifest.network,
+    manifest.bundle,
+    manifest.networkBundle,
+    manifest.readingBundle,
+    ...Object.values(manifest.readingPackages ?? {}),
+    ...collectLocaleResources(manifest.locales),
+  ].filter(Boolean);
+}
+
+export async function loadCompiledRelease(directory = compiledDirectory) {
+  const { contentManifestSchema } =
+    await import('../../src/app/core/content/models/content-artifacts.ts');
+  const manifestBody = await readFile(join(directory, 'manifest.json'));
+  const manifest = contentManifestSchema.parse(JSON.parse(manifestBody.toString('utf8')));
+  const manifestEntry = { sha256: sha256Hex(manifestBody), bytes: manifestBody.byteLength };
+  const artifacts = [];
+  for (const resource of collectManifestResources(manifest)) {
+    const body = await readFile(join(directory, resource.file));
+    verifyBytes(body, resource, resource.file);
+    artifacts.push({ file: resource.file, sha256: resource.sha256, bytes: resource.bytes, body });
+  }
+  return { manifest, manifestBody, manifestEntry, artifacts };
+}
+
 export function serializeLocalePointers(locales) {
   if (!locales) return undefined;
   const pick = (resource) => ({ sha256: resource.sha256, bytes: resource.bytes });
@@ -378,6 +411,25 @@ export function buildPointer({
     readingBundle,
     ...(readingPackages && Object.keys(readingPackages).length ? { readingPackages } : {}),
     ...(serializedLocales ? { locales: serializedLocales } : {}),
+    artifacts,
+    media,
+  });
+}
+
+export function buildCompiledPointer(
+  { manifest, manifestEntry, artifacts },
+  { baseUrl, media, mirror },
+) {
+  return buildPointer({
+    baseUrl,
+    release: manifest.release,
+    manifest: manifestEntry,
+    bundle: manifest.bundle,
+    networkBundle: manifest.networkBundle,
+    mirror,
+    readingBundle: manifest.readingBundle,
+    readingPackages: manifest.readingPackages,
+    locales: manifest.locales,
     artifacts,
     media,
   });

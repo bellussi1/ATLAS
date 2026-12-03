@@ -1,4 +1,35 @@
-import type { EntityKind, KnowledgeGraph, Relation } from '@core/content/models/content-schema';
+import type {
+  Atlas,
+  Entity,
+  EntityKind,
+  KnowledgeGraph,
+  Relation,
+} from '@core/content/models/content-schema';
+
+interface KnowledgeEntityIndex {
+  bySlug: ReadonlyMap<string, Entity>;
+  atlasByEntityId: ReadonlyMap<string, Atlas>;
+}
+
+const entityIndexes = new WeakMap<KnowledgeGraph, KnowledgeEntityIndex>();
+
+/** Reuse lookups for an immutable release graph across repository instances. */
+export function knowledgeEntityIndex(graph: KnowledgeGraph): KnowledgeEntityIndex {
+  const cached = entityIndexes.get(graph);
+  if (cached) return cached;
+
+  const bySlug = new Map<string, Entity>();
+  const atlasByEntityId = new Map<string, Atlas>();
+  for (const atlas of graph.atlases) {
+    for (const entity of atlas.entities) {
+      if (!bySlug.has(entity.slug)) bySlug.set(entity.slug, entity);
+      if (!atlasByEntityId.has(entity.id)) atlasByEntityId.set(entity.id, atlas);
+    }
+  }
+  const index = { bySlug, atlasByEntityId };
+  entityIndexes.set(graph, index);
+  return index;
+}
 
 export interface KnowledgeEntityQuery {
   entityId?: string;
@@ -83,6 +114,44 @@ export function queryKnowledgeEntities(
   );
 }
 
+function describeRelation(
+  atlasId: string,
+  relation: Relation,
+  outgoing: boolean,
+): KnowledgeRelationResult {
+  return {
+    atlasId,
+    relationId: relation.id,
+    relationType: relation.type,
+    direction: outgoing ? 'outgoing' : 'incoming',
+    relatedEntityId: outgoing ? relation.toEntityId : relation.fromEntityId,
+    label: outgoing ? relation.label : relation.reverseLabel,
+    context: relation.context,
+    uncertainty: relation.uncertainty,
+    temporalExtent: relation.temporalExtent,
+    evidenceIds: relation.evidenceIds,
+  };
+}
+
+/** Build the complete directed index in atlas/relation order, including isolated entities. */
+export function buildKnowledgeAdjacency(
+  graph: KnowledgeGraph,
+): Record<string, KnowledgeRelationResult[]> {
+  const entries = new Map<string, KnowledgeRelationResult[]>();
+  for (const atlas of graph.atlases) {
+    for (const { id } of atlas.entities) entries.set(id, []);
+  }
+  for (const atlas of graph.atlases) {
+    for (const relation of atlas.relations) {
+      entries.get(relation.fromEntityId)?.push(describeRelation(atlas.id, relation, true));
+      if (relation.toEntityId !== relation.fromEntityId) {
+        entries.get(relation.toEntityId)?.push(describeRelation(atlas.id, relation, false));
+      }
+    }
+  }
+  return Object.fromEntries(entries);
+}
+
 export function queryKnowledgeRelations(
   graph: KnowledgeGraph,
   entityId: string,
@@ -97,20 +166,7 @@ export function queryKnowledgeRelations(
           const outgoing = relation.fromEntityId === entityId && direction !== 'incoming';
           const incoming = relation.toEntityId === entityId && direction !== 'outgoing';
           if (!outgoing && !incoming) return [];
-          return [
-            {
-              atlasId: atlas.id,
-              relationId: relation.id,
-              relationType: relation.type,
-              direction: outgoing ? ('outgoing' as const) : ('incoming' as const),
-              relatedEntityId: outgoing ? relation.toEntityId : relation.fromEntityId,
-              label: outgoing ? relation.label : relation.reverseLabel,
-              context: relation.context,
-              uncertainty: relation.uncertainty,
-              temporalExtent: relation.temporalExtent,
-              evidenceIds: relation.evidenceIds,
-            },
-          ];
+          return [describeRelation(atlas.id, relation, outgoing)];
         })
       : [],
   );

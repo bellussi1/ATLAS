@@ -1,5 +1,7 @@
-import { readdir, readFile, writeFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
+
+import { collectHtmlFiles } from './html-files.mjs';
 
 const root = resolve('dist/atlas/browser');
 const config = {
@@ -10,21 +12,6 @@ const runtimeConfig = {
     process.env.ATLAS_AMAZON_TAG?.trim() || process.env.AMAZON_ASSOCIATE_TAG?.trim() || null,
 };
 
-async function collect(directory) {
-  const entries = await readdir(directory, { withFileTypes: true });
-  return (
-    await Promise.all(
-      entries.map((entry) =>
-        entry.isDirectory()
-          ? collect(join(directory, entry.name))
-          : entry.name.endsWith('.html')
-            ? [join(directory, entry.name)]
-            : [],
-      ),
-    )
-  ).flat();
-}
-
 await writeFile(
   join(root, 'analytics-config.js'),
   `window.__ATLAS_ANALYTICS__ = ${JSON.stringify(config)};\nwindow.__ATLAS_CONFIG__ = ${JSON.stringify(runtimeConfig)};\n`,
@@ -32,7 +19,7 @@ await writeFile(
 
 const tag = '<script src="/analytics-config.js"></script>';
 let pages = 0;
-const files = await collect(root);
+const files = await collectHtmlFiles(root);
 const BATCH_SIZE = 32;
 for (let i = 0; i < files.length; i += BATCH_SIZE) {
   await Promise.all(

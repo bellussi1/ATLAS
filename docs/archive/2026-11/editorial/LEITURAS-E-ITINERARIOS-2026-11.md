@@ -1,7 +1,7 @@
-Status: plano
+Status: histórico
 Última verificação: 19/11/2026
 
-# Leituras contínuas e itinerários: próxima fila
+# Expansão de leituras e itinerários em novembro de 2026
 
 Plano de expansão editorial para os temas com mais procura e melhor base no grafo. O critério combina três coisas, nesta ordem:
 

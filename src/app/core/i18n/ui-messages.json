@@ -1,0 +1,1660 @@
+{
+  "header": {
+    "brand.aria": ["ATLAS, página inicial", "ATLAS, home page"],
+    "menu.toggle": ["Menu", "Menu"],
+    "nav": {
+      "aria": ["Navegação principal", "Main navigation"],
+      "readings": ["Leituras", "Readings"],
+      "readings.title": ["Leituras contínuas por tema", "Continuous readings by topic"],
+      "itineraries": ["Itinerários", "Itineraries"],
+      "itineraries.title": ["Percursos guiados por perguntas", "Guided paths by question"],
+      "archive": ["Acervo", "Archive"],
+      "graph": ["Grafo", "Graph"],
+      "map": ["Mapa", "Map"],
+      "howto": ["Como usar", "How to use"]
+    },
+    "search": {
+      "aria": ["Busca no acervo", "Search the archive"],
+      "label": ["Buscar no acervo", "Search the archive"],
+      "placeholder": ["Buscar no acervo…", "Search the archive…"],
+      "submit": ["Buscar", "Search"]
+    },
+    "changelog": {
+      "aria": ["Novidades e histórico de versões", "Changelog and version history"],
+      "title": ["Novidades", "Changelog"]
+    },
+    "locale": {
+      "label": ["Idioma da interface", "Interface language"],
+      "pt": [
+        "Idioma: Português (Brasil). Alternar para inglês",
+        "Language: Portuguese (Brazil). Switch to English"
+      ],
+      "en": [
+        "Language: English. Switch to Portuguese (Brazil)",
+        "Language: English. Switch to Portuguese (Brazil)"
+      ]
+    },
+    "theme": {
+      "toDark": ["Ativar modo escuro", "Enable dark mode"],
+      "toLight": ["Ativar modo claro", "Enable light mode"],
+      "dark": ["Escuro", "Dark"],
+      "light": ["Claro", "Light"]
+    }
+  },
+  "reading": {
+    "marxismo": {
+      "title": ["Marxismo", "Marxism"],
+      "note": ["Trabalho, valor e divergências", "Labor, value and divergences"]
+    },
+    "liberalismo": {
+      "title": ["Liberalismo", "Liberalism"],
+      "note": ["Liberdade, propriedade e mercado", "Liberty, property and market"]
+    },
+    "social-democracia": {
+      "title": ["Social-democracia", "Social democracy"],
+      "note": ["Reforma, Estado e bem-estar", "Reform, state and welfare"]
+    },
+    "anarquismo": {
+      "title": ["Anarquismo", "Anarchism"],
+      "note": ["Autoridade, autonomia e apoio mútuo", "Authority, autonomy and mutual aid"]
+    }
+  },
+  "footer": {
+    "invitation": {
+      "headingPrefix": ["Consulte o", "Browse the"],
+      "headingEmphasis": ["acervo completo.", "full archive."],
+      "cta": ["Explorar o acervo", "Explore the archive"]
+    },
+    "directory.aria": ["Mapa do acervo", "Archive directory"],
+    "section": {
+      "read": ["Ler", "Read"],
+      "explore": ["Explorar", "Explore"],
+      "project": ["Projeto", "Project"]
+    },
+    "itinerary": {
+      "title": ["Itinerários temáticos", "Thematic itineraries"],
+      "note": [
+        "Roteiros passo a passo por perguntas: leituras, verbetes e grafo.",
+        "Step-by-step paths by question: readings, entries and graph."
+      ]
+    },
+    "link": {
+      "allReadings": ["Todas as leituras", "All readings"],
+      "graph": ["Grafo do acervo", "Archive graph"],
+      "map": ["Mapa-múndi histórico", "Historical world map"],
+      "search": ["Buscar no acervo", "Search the archive"],
+      "github": ["Código no GitHub", "Source on GitHub"],
+      "issues": ["Sugerir correção ou fonte", "Suggest a correction or source"],
+      "privacy": ["Privacidade", "Privacy"],
+      "cookies": ["Cookies", "Cookies"],
+      "changelog": ["Novidades", "Changelog"]
+    },
+    "fine": {
+      "sources": [
+        "Imagens do Wikimedia Commons, com autoria e licença junto a cada uma. Textos de consulta da Wikipédia (CC BY-SA 4.0) e dados do Wikidata (CC0), com fonte em cada registro.",
+        "Images from Wikimedia Commons, with authorship and license alongside each one. Reference texts from Wikipedia (CC BY-SA 4.0) and data from Wikidata (CC0), with sources on every record."
+      ],
+      "editorial": [
+        "Conteúdo em formação: textos com fontes e revisão humana pendente, sinalizada em cada página. Tipografia Zilla Slab e Archivo (SIL OFL). Construído com Angular.",
+        "Work in progress: sourced texts with human review pending, flagged on every page. Typeset in Zilla Slab and Archivo (SIL OFL). Built with Angular."
+      ]
+    },
+    "signature.aria": ["ATLAS, voltar à página inicial", "ATLAS, back to home page"]
+  },
+  "catalogue": {
+    "entidades.title": ["Entidades", "Entities"],
+    "ideologias.title": ["Ideologias", "Ideologies"],
+    "pessoas": {
+      "title": ["Pessoas", "People"],
+      "description": [
+        "Trajetórias e ideias nas relações registradas pelo acervo.",
+        "Trajectories and ideas across the relations recorded in the archive."
+      ]
+    },
+    "obras": {
+      "title": ["Obras", "Works"],
+      "description": [
+        "Documentos e obras para investigar argumentos e contextos.",
+        "Documents and works to investigate arguments and contexts."
+      ]
+    },
+    "paises": {
+      "title": ["Países", "Countries"],
+      "description": [
+        "Estados soberanos, atuais e históricos, com bandeira e recorte territorial.",
+        "Current and historical sovereign states, with flags and territorial scope."
+      ]
+    },
+    "estados.title": ["Estados", "States"],
+    "cidades.title": ["Cidades", "Cities"],
+    "locais.title": ["Locais", "Sites"],
+    "regimes.title": ["Regimes", "Regimes"],
+    "partidos.title": ["Partidos", "Parties"],
+    "instituicoes.title": ["Instituições", "Institutions"],
+    "acontecimentos": {
+      "title": ["Acontecimentos", "Events"],
+      "description": [
+        "Acontecimentos datados e suas fontes, sem causalidade automática.",
+        "Dated events and their sources, without automatic causality."
+      ]
+    },
+    "conceitos": {
+      "title": ["Conceitos", "Concepts"],
+      "description": [
+        "Formulações e questões conceituais registradas no acervo.",
+        "Formulations and conceptual questions recorded in the archive."
+      ]
+    },
+    "lugares.title": ["Lugares", "Places"],
+    "fontes": {
+      "title": ["Fontes", "Sources"],
+      "description": [
+        "Referências cadastradas e os registros que as citam.",
+        "Registered references and the records that cite them."
+      ]
+    }
+  },
+  "shell": {
+    "skipToContent": ["Pular para o conteúdo", "Skip to content"],
+    "main.failureAria": ["Falha de navegação", "Navigation failure"],
+    "loading": {
+      "default": ["Carregando…", "Loading…"],
+      "graph": ["Preparando a rede de ligações…", "Preparing the connection network…"],
+      "map": ["Preparando o mapa-múndi histórico…", "Preparing the historical world map…"],
+      "reading": ["Abrindo a leitura contínua…", "Opening continuous reading…"],
+      "entry": ["Carregando a ficha do verbete…", "Loading entry sheet…"],
+      "archive": ["Carregando o acervo…", "Loading archive…"],
+      "hint": [
+        "Na primeira visita, o acervo é baixado uma única vez para navegação rápida depois.",
+        "On your first visit, the archive is downloaded once for fast navigation afterward."
+      ]
+    },
+    "previous.home": ["Início", "Home"],
+    "meta": {
+      "defaultTitle": [
+        "ATLAS — Enciclopédia de história, política, economia e sociedade",
+        "ATLAS — Encyclopedia of history, politics, economics and society"
+      ],
+      "defaultDescription": [
+        "Enciclopédia gratuita de história, política, economia e sociedade: leituras, verbetes, grafo de conexões e mapa-múndi histórico com fontes verificáveis.",
+        "Free encyclopedia of history, politics, economics and society: readings, entries, connection graph and historical world map with verifiable sources."
+      ]
+    }
+  },
+  "failure": {
+    "title": {
+      "reading": ["A leitura não abriu", "The reading could not open"],
+      "entry": ["O verbete não abriu", "The entry could not open"],
+      "graph": ["O grafo não abriu", "The graph could not open"],
+      "archive": ["O acervo não abriu", "The archive could not open"],
+      "page": ["A página não abriu", "The page could not open"]
+    },
+    "lead": {
+      "chunk": [
+        "Um recurso necessário não carregou. Verifique a conexão e tente novamente.",
+        "A required resource failed to load. Check your connection and try again."
+      ],
+      "route": [
+        "A navegação para este endereço não foi concluída. O conteúdo anterior continua disponível.",
+        "Navigation to this address did not complete. The previous content remains available."
+      ]
+    },
+    "recovery": {
+      "readings": ["Ver outras leituras", "Browse other readings"],
+      "archive": ["Buscar no acervo", "Search the archive"]
+    },
+    "contextPrefix": ["Você continua em", "You are still on"],
+    "address": ["Endereço", "Address"],
+    "retry": ["Tentar novamente", "Try again"],
+    "retrying": ["Tentando novamente…", "Trying again…"],
+    "dismiss": ["Continuar na página anterior", "Stay on previous page"],
+    "note": [
+      "Se o problema continuar, recarregue a página ou escolha outro caminho no acervo.",
+      "If the issue persists, reload the page or choose another path in the archive."
+    ]
+  },
+  "breadcrumbs": {
+    "aria": ["Breadcrumb", "Breadcrumb"],
+    "home": ["Início", "Home"]
+  },
+  "cookie": {
+    "aria": ["Preferências de cookies", "Cookie preferences"],
+    "text": [
+      "O ATLAS usa cookies opcionais para lembrar quais rotas você já conheceu no tour guiado e para medição agregada de visitas.",
+      "ATLAS uses optional cookies to remember which routes you have visited in the guided tour and for aggregated visit measurement."
+    ],
+    "configure": ["Configurar em Cookies", "Configure in Cookies"],
+    "acceptAll": ["Aceitar todos", "Accept all"],
+    "acceptEssential": ["Apenas essenciais", "Essential only"]
+  },
+  "pagination": {
+    "label": ["Paginação", "Pagination"],
+    "previous": ["Anterior", "Previous"],
+    "next": ["Próxima", "Next"],
+    "pageOf": ["Página {{page}} de {{pageCount}}", "Page {{page}} of {{pageCount}}"],
+    "top": ["início da lista", "top of list"],
+    "bottom": ["fim da lista", "end of list"]
+  },
+  "sectionSwitcher": {
+    "toggle": ["Seções", "Sections"],
+    "aria": ["Seções do acervo", "Archive sections"],
+    "home": ["Início", "Home"]
+  },
+  "notFound": {
+    "heading": ["Página não encontrada", "Page not found"],
+    "message": [
+      "Este endereço não existe no acervo. Escolha um dos caminhos abaixo.",
+      "This address does not exist in the archive. Choose one of the paths below."
+    ],
+    "nav.aria": ["Caminhos sugeridos", "Suggested paths"],
+    "door": {
+      "marxism.hint": ["Leitura da tradição", "Tradition reading"],
+      "liberalism.hint": ["Leitura exploratória", "Exploratory reading"],
+      "archive.hint": ["Todos os registros", "All records"],
+      "home": {
+        "label": ["Início", "Home"],
+        "hint": ["Voltar à abertura", "Back to start"]
+      }
+    },
+    "recompose": ["Recompor o mosaico", "Recompose mosaic"]
+  },
+  "claim": {
+    "status": {
+      "draft": ["Versão preliminar", "Preliminary draft"],
+      "pending": ["Revisão editorial pendente", "Editorial review pending"],
+      "verified": ["Verificada após revisão registrada", "Verified after recorded review"],
+      "contested": ["Contestada", "Contested"],
+      "needs-update": ["Precisa de atualização", "Needs update"]
+    },
+    "classification": {
+      "documented-fact": ["Fato documentado", "Documented fact"],
+      "attributed-thesis": ["Tese atribuída", "Attributed thesis"],
+      "interpretation": ["Interpretação", "Interpretation"],
+      "hypothesis": ["Hipótese", "Hypothesis"],
+      "inference": ["Inferência", "Inference"],
+      "contested-claim": ["Alegação contestada", "Contested claim"],
+      "unverified": ["Não verificado", "Unverified"]
+    },
+    "relation": {
+      "supports": ["Sustenta", "Supports"],
+      "contests": ["Contesta", "Contests"],
+      "contextualizes": ["Contextualiza", "Contextualizes"]
+    },
+    "openInIndex": ["Abrir esta fonte no índice", "Open this source in the index"],
+    "consultOriginal": ["Consultar fonte original", "Consult original source"],
+    "excerptAndEdition": ["Trecho e edição", "Excerpt and edition"],
+    "edition": ["Edição:", "Edition:"],
+    "publication": ["Publicação:", "Published:"],
+    "accessed": ["Consulta:", "Accessed:"],
+    "reviewedBy": ["Revisado por {{reviewer}} em {{date}}", "Reviewed by {{reviewer}} on {{date}}"],
+    "noHumanReview": ["Sem revisão humana registrada.", "No recorded human review."]
+  },
+  "recordCard": {
+    "kind": {
+      "person": ["Pessoa", "Person"],
+      "work": ["Obra", "Work"],
+      "concept": ["Conceito", "Concept"],
+      "event": ["Acontecimento", "Event"],
+      "ideology": ["Corrente", "Current"],
+      "institution": ["Instituição", "Institution"],
+      "party": ["Partido", "Party"],
+      "place": ["Lugar", "Place"],
+      "country": ["País", "Country"],
+      "regime": ["Regime", "Regime"],
+      "government": ["Governo", "Government"],
+      "historical-polity": ["Formação política", "Historical polity"],
+      "record": ["Registro", "Record"]
+    },
+    "relation": {
+      "singular": ["{{count}} relação", "{{count}} relation"],
+      "plural": ["{{count}} relações", "{{count}} relations"]
+    }
+  },
+  "cookies": {
+    "kicker": ["Armazenamento e preferências", "Storage and preferences"],
+    "title": ["Cookies e armazenamento.", "Cookies and storage."],
+    "deck": [
+      "O ATLAS usa apenas cookies técnicos de preferência e histórico de rotas do tour guiado. Você escolhe se aceita os opcionais ou mantém somente o funcionamento essencial.",
+      "ATLAS uses only technical preference cookies and guided tour route history. You choose whether to accept optional cookies or keep only essential functionality."
+    ],
+    "decision": {
+      "all": [
+        "Todos os cookies aceitos (inclui histórico de rotas e medição).",
+        "All cookies accepted (includes route history and measurement)."
+      ],
+      "essential": [
+        "Apenas essenciais (rotas vistas ficam só na sessão atual, sem medição).",
+        "Essential only (visited routes stay in the current session only, without measurement)."
+      ],
+      "unset": ["Ainda não escolhido nesta visita.", "Not yet chosen in this visit."]
+    },
+    "seal": {
+      "all": ["Consentimento · todos os cookies", "Consent · all cookies"],
+      "essential": ["Consentimento · apenas essenciais", "Consent · essential only"],
+      "unset": ["Consentimento · escolha pendente", "Consent · choice pending"]
+    },
+    "current.title": ["Preferência atual", "Current preference"],
+    "tours": {
+      "title": ["Rever os tours", "Replay tours"],
+      "intro": [
+        "Cada rota oferece o tour guiado na primeira visita.",
+        "Each route offers a guided tour on your first visit."
+      ],
+      "seenPrefix": ["Rotas já vistas:", "Routes already seen:"],
+      "none": [
+        "Nenhuma rota marcada como vista no momento.",
+        "No routes marked as seen at the moment."
+      ],
+      "reset": ["Mostrar os tours de novo", "Show tours again"],
+      "cleared": [
+        "Pronto. Cada página volta a abrir o tour na próxima visita.",
+        "Done. Each page will open the tour again on your next visit."
+      ]
+    },
+    "details.title": ["O que fica guardado", "What is stored"],
+    "table": {
+      "aria": ["Itens guardados no navegador", "Items stored in the browser"],
+      "col": {
+        "item": ["Item", "Item"],
+        "where": ["Onde", "Where"],
+        "purpose": ["Para quê", "Purpose"],
+        "until": ["Até quando", "Retention"]
+      },
+      "consent": {
+        "where": ["Cookie essencial", "Essential cookie"],
+        "purpose": [
+          "Guardar a sua escolha entre aceitar todos os cookies ou apenas os essenciais.",
+          "Store your choice between accepting all cookies or essential ones only."
+        ],
+        "until": ["1 ano", "1 year"]
+      },
+      "seen": {
+        "where": ["Cookie opcional", "Optional cookie"],
+        "purpose": [
+          "Lembrar quais rotas você já conheceu no tour guiado, para não abri-lo de novo na próxima visita.",
+          "Remember which routes you have visited in the guided tour so it does not reopen on your next visit."
+        ],
+        "until": [
+          "1 ano (apagado se escolher essenciais)",
+          "1 year (deleted if essential only is chosen)"
+        ]
+      },
+      "reload": {
+        "where": ["Armazenamento da aba", "Tab storage"],
+        "purpose": [
+          "Evitar que a página recarregue sem parar quando uma versão nova do site é publicada enquanto você a lê.",
+          "Prevent the page from reloading repeatedly when a new version of the site is published while you read."
+        ],
+        "until": ["Até fechar a aba", "Until tab closes"]
+      }
+    },
+    "storage": {
+      "notePrefix": [
+        "As preferências ficam no seu aparelho; sem o seu consentimento em",
+        "Preferences stay on your device; without your consent in"
+      ],
+      "noteSuffix": [
+        ", o histórico de rotas não é salvo entre visitas e a medição de visitas não é carregada.",
+        ", route history is not saved across visits and visit measurement is not loaded."
+      ]
+    },
+    "measurement": {
+      "title": ["Medição de visitas", "Visit measurement"],
+      "bodyPrefix": [
+        "Quando autorizada, a medição é agregada e sem perfil individual. Veja como funciona e quem processa em",
+        "When authorized, measurement is aggregated and without individual profiles. See how it works and who processes it in"
+      ]
+    },
+    "clear": {
+      "title": ["Como apagar tudo", "How to clear everything"],
+      "body": [
+        "Nas configurações do navegador, limpe os cookies e dados do site. Nada de importante se perde: você só volta a escolher as preferências e a ver os tours.",
+        "In your browser settings, clear cookies and site data. Nothing important is lost: you will simply choose your preferences and see the tours again."
+      ]
+    },
+    "note": {
+      "updated": [
+        "Última atualização: 21/11/2026. Dúvidas ou pedido de remoção: abra uma issue no",
+        "Last updated: 2026-11-21. Questions or removal requests: open an issue in the"
+      ],
+      "repo": ["repositório", "repository"]
+    }
+  },
+  "privacy": {
+    "kicker": ["Transparência", "Transparency"],
+    "title": ["O que o ATLAS mede.", "What ATLAS measures."],
+    "deck": [
+      "O site não tem login, anúncio nem perfil de leitor. A medição existe para entender quais leituras e itinerários são úteis e para corrigir o que quebra.",
+      "The site has no login, ads or reader profiles. Measurement exists to understand which readings and itineraries are useful and to fix what breaks."
+    ],
+    "seal": ["Sem login · sem perfil individual", "No login · no individual profile"],
+    "summary": {
+      "title": ["Em resumo", "In brief"],
+      "fact1": [
+        "Nenhuma conta, cadastro ou identificação pessoal.",
+        "No accounts, sign-ups or personal identification."
+      ],
+      "fact2": [
+        "Medição agregada carregada apenas após o seu consentimento.",
+        "Aggregated measurement loaded only after your consent."
+      ],
+      "fact3": [
+        "Sem venda de dados, anúncios ou rastreamento entre sites.",
+        "No data selling, ads or cross-site tracking."
+      ],
+      "cta": ["Gerenciar cookies", "Manage cookies"]
+    },
+    "measured": {
+      "title": ["O que é medido", "What is measured"],
+      "body": [
+        "Page views por rota e métricas agregadas de desempenho. Nada de texto de página, nome, e-mail ou identificador de pessoa. Os números são agregados.",
+        "Page views per route and aggregated performance metrics. No page text, name, email or personal identifier. Numbers are aggregated."
+      ]
+    },
+    "processor": {
+      "title": ["Quem processa", "Who processes it"],
+      "body": [
+        "Cloudflare Web Analytics. O serviço é cookieless e não faz perfil entre sites. O endereço IP é processado pelo fornecedor para contar a visita; o ATLAS não guarda o IP.",
+        "Cloudflare Web Analytics. The service is cookieless and builds no cross-site profile. The IP address is processed by the provider to count the visit; ATLAS does not store IPs."
+      ]
+    },
+    "retention": {
+      "title": ["Por quanto tempo", "How long"],
+      "body": [
+        "Relatórios agregados ficam por até 12 meses. O histórico é usado para comparar períodos e decidir a ordem de leituras e itinerários.",
+        "Aggregated reports are kept for up to 12 months. History is used to compare periods and decide the order of readings and itineraries."
+      ]
+    },
+    "optout": {
+      "title": ["Como desligar", "How to turn off"],
+      "bodyPrefix": ["Na página de", "On the"],
+      "link": ["Cookies e armazenamento", "Cookies and storage"],
+      "bodySuffix": [
+        ", escolha \"Apenas essenciais\" para impedir o carregamento da medição. Bloqueadores de script também impedem a medição sem afetar o conteúdo.",
+        " page, choose \"Essential only\" to prevent measurement from loading. Script blockers also block measurement without affecting content."
+      ]
+    },
+    "cookies": {
+      "title": ["Cookies", "Cookies"],
+      "bodyPrefix": [
+        "A medição e o histórico de rotas do tour só são ativados após o seu consentimento. O que o site guarda no navegador, e como alterar a sua escolha, está em",
+        "Measurement and tour route history are only enabled after your consent. What the site stores in the browser, and how to change your choice, is listed in"
+      ]
+    }
+  },
+  "changelog": {
+    "kicker": ["Histórico de versões", "Version history"],
+    "title": ["Novidades.", "Changelog."],
+    "deck": [
+      "O que mudou em cada versão publicada do ATLAS — novas leituras, recursos de exploração, melhorias de acesso e correções.",
+      "What changed in each published version of ATLAS — new readings, exploration features, access improvements and fixes."
+    ],
+    "sealPrefix": ["Versão atual ·", "Current version ·"],
+    "githubReleases": ["Releases no GitHub", "Releases on GitHub"],
+    "viewOnGithub": ["Ver no GitHub", "View on GitHub"],
+    "openRoute": ["Abrir", "Open"],
+    "pagination.aria": ["Páginas de novidades", "Changelog pages"]
+  },
+  "home": {
+    "hero": {
+      "topWord": ["TUDO", "ALL"],
+      "stampItalic": ["se", "things"],
+      "stampWord": ["LIGA.", "LINK."],
+      "stampAria": ["LIGA. Clique para recompor o mosaico", "LINK. Click to recompose the mosaic"],
+      "lead": [
+        "Ideias, pessoas, obras e acontecimentos formam uma rede. Escolha um ponto, abra o contexto e siga a próxima conexão, sempre com a fonte por perto.",
+        "Ideas, people, works and events form a network. Pick a point, open the context and follow the next connection, always with the source nearby."
+      ],
+      "doorsAria": ["Acesso rápido", "Quick access"],
+      "door": {
+        "readings": {
+          "title": ["Explorar leituras", "Explore readings"],
+          "sub": [
+            "{{readings}} leituras contínuas em {{chapters}} capítulos",
+            "{{readings}} continuous readings in {{chapters}} chapters"
+          ]
+        },
+        "graph": {
+          "title": ["Abrir o grafo", "Open the graph"],
+          "sub": ["{{links}} ligações em rede", "{{links}} network links"]
+        },
+        "map": {
+          "title": ["Ver o mapa-múndi", "View the world map"],
+          "sub": ["Países e impérios no tempo", "Countries and empires across time"]
+        },
+        "itineraries": {
+          "title": ["Seguir itinerários", "Follow itineraries"],
+          "sub": ["Roteiros passo a passo por perguntas", "Step-by-step paths by question"]
+        }
+      },
+      "mode": {
+        "acervo": ["Leituras contínuas", "Continuous readings"],
+        "grafo": ["Rede de ligações", "Connection network"],
+        "mapa": ["Fronteiras no tempo", "Borders across time"],
+        "itinerarios": ["Roteiros por perguntas", "Paths by question"]
+      },
+      "plateStats": [
+        "{{entities}} registros · {{relations}} relações · {{sources}} fontes",
+        "{{entities}} records · {{relations}} relations · {{sources}} sources"
+      ],
+      "surprisePrompt": ["Não sabe por onde começar?", "Not sure where to start?"],
+      "surpriseBtn": ["Surpreenda-me", "Surprise me"]
+    },
+    "about": {
+      "titlePrefix": ["Um acervo público de", "A public archive of"],
+      "titleEmphasis": ["relações históricas.", "historical relations."],
+      "thesis": [
+        "História, política, economia e sociedade em acesso aberto, com conexões verificáveis e fontes ao lado do texto.",
+        "History, politics, economics and society in open access, with verifiable connections and sources alongside the text."
+      ],
+      "pillar1": {
+        "title": ["Leitura com contexto", "Reading with context"],
+        "body": [
+          "Cada termo citado abre a ficha da pessoa, obra, conceito ou acontecimento sem sair do capítulo.",
+          "Every cited term opens the record for the person, work, concept or event without leaving the chapter."
+        ]
+      },
+      "pillar2": {
+        "title": ["Relações no espaço e no tempo", "Relations in space and time"],
+        "body": [
+          "O grafo e o mapa-múndi ligam influências, rupturas, tratados e fronteiras no mundo e no Brasil.",
+          "The graph and world map connect influences, ruptures, treaties and borders in Brazil and the world."
+        ]
+      },
+      "pillar3": {
+        "title": ["Evidência visível", "Visible evidence"],
+        "body": [
+          "Fato documentado, interpretação e controvérsia aparecem separados, com fonte e licença pública.",
+          "Documented fact, interpretation and controversy appear separated, with source and public license."
+        ]
+      }
+    },
+    "posterLoom.recompose": ["Outra composição", "Another composition"],
+    "readings": {
+      "titlePrefix": ["Leituras", "Continuous"],
+      "titleEmphasis": ["contínuas.", "readings."],
+      "lead": [
+        "Um assunto lido de ponta a ponta, do começo ao debate atual, com a fonte junto ao texto.",
+        "A subject read from end to end, from its origins to current debate, with the source next to the text."
+      ],
+      "anatomyAria": ["Como uma leitura se organiza", "How a reading is structured"],
+      "step1": {
+        "title": ["Capítulos em ordem", "Chapters in order"],
+        "body": [
+          "Perguntas, conceitos, pessoas, obras, cronologia e divergências.",
+          "Questions, concepts, people, works, chronology and divergences."
+        ]
+      },
+      "step2": {
+        "title": ["O caso brasileiro", "The Brazilian case"],
+        "body": [
+          "Partidos, governos e intelectuais que levaram a ideia ao país.",
+          "Parties, governments and intellectuals who brought the idea to Brazil."
+        ]
+      },
+      "step3": {
+        "title": ["Fonte por perto", "Source nearby"],
+        "body": [
+          "Fato, interpretação e controvérsia marcados, com a referência ao lado.",
+          "Fact, interpretation and controversy marked, with the reference alongside."
+        ]
+      },
+      "step4": {
+        "title": ["Uma leva à outra", "One leads to another"],
+        "body": [
+          "Termos abrem fichas; o fim de cada leitura aponta a próxima.",
+          "Terms open records; the end of each reading points to the next."
+        ]
+      },
+      "listAria": ["Leituras em destaque", "Featured readings"],
+      "allTitle": ["Todas as leituras", "All readings"],
+      "publishedCount": ["{{count}} publicadas", "{{count}} published"]
+    },
+    "map": {
+      "titlePrefix": ["O mundo", "The world"],
+      "titleEmphasis": ["no tempo.", "in time."],
+      "lead": [
+        "Países, impérios e cidades num globo, ligados por influências, rupturas e alianças. Arraste a linha do tempo e veja o que acontecia em cada lugar.",
+        "Countries, empires and cities on a globe, linked by influences, ruptures and alliances. Scrub the timeline to see what happened in each place."
+      ],
+      "openAria": ["Abrir o mapa-múndi", "Open the world map"],
+      "openLabel": ["Abrir o mapa-múndi", "Open the world map"],
+      "erasKicker": ["Abrir o mapa num período:", "Open the map in a period:"]
+    },
+    "itineraries": {
+      "titlePrefix": ["Seguir", "Follow"],
+      "titleEmphasis": ["um itinerário.", "an itinerary."],
+      "lead": [
+        "Não sabe por onde começar? Cada itinerário organiza leituras, verbetes e o grafo em paradas conectadas ao redor de uma pergunta.",
+        "Not sure where to start? Each itinerary organizes readings, entries and the graph into connected stops around a question."
+      ],
+      "openPath": ["Abrir mapa do percurso", "Open path map"],
+      "exploreAll": ["Explorar todos os itinerários", "Explore all itineraries"]
+    },
+    "itinerary": {
+      "trabalhismo": {
+        "kind": ["Histórico", "Historical"],
+        "title": [
+          "Trabalhismo, Estado social e reformas no século XX",
+          "Laborism, welfare state and 20th-century reforms"
+        ],
+        "question": [
+          "Como projetos trabalhistas e social-democratas combinaram direitos do trabalho, industrialização e democracia?",
+          "How did laborist and social-democratic projects combine labor rights, industrialization and democracy?"
+        ],
+        "stops": ["6 paradas · 2 ramos", "6 stops · 2 branches"]
+      },
+      "liberdade": {
+        "kind": ["Comparativo", "Comparative"],
+        "title": [
+          "Liberalismo e socialismo: liberdade, propriedade e Estado",
+          "Liberalism and socialism: liberty, property and the state"
+        ],
+        "question": [
+          "Como tradições políticas distintas respondem ao conflito entre liberdade individual, propriedade e ação estatal?",
+          "How do distinct political traditions answer the conflict between individual liberty, property and state action?"
+        ],
+        "stops": ["6 paradas · 2 ramos", "6 stops · 2 branches"]
+      },
+      "autoritarismos": {
+        "kind": ["Conceitual", "Conceptual"],
+        "title": [
+          "Totalitarismo, partido único e crítica pluralista",
+          "Totalitarianism, single party and pluralist critique"
+        ],
+        "question": [
+          "Como conceitos de totalitarismo, liberalismo e socialismo antiautoritário analisam regimes de partido único?",
+          "How do concepts of totalitarianism, liberalism and anti-authoritarian socialism analyze single-party regimes?"
+        ],
+        "stops": ["5 paradas · 2 ramos", "5 stops · 2 branches"]
+      }
+    },
+    "catalogues": {
+      "titlePrefix": ["Explorar", "Explore"],
+      "titleEmphasis": ["por tipo.", "by type."],
+      "lead": [
+        "Pessoas, obras, países, acontecimentos, conceitos e fontes: escolha um tipo de ficha e comece por ele.",
+        "People, works, countries, events, concepts and sources: pick a record type and start there."
+      ],
+      "fullArchiveTitle": ["Acervo completo", "Full archive"],
+      "fullArchiveNote": [
+        "Busque em todas as fichas de uma vez, com filtros por tipo.",
+        "Search across all records at once, with type filters."
+      ],
+      "networkTitle": ["Rede de ligações", "Connection network"],
+      "networkNote": [
+        "O acervo como mapa: siga quem se liga a quem.",
+        "The archive as a map: follow who connects to whom."
+      ]
+    }
+  },
+  "howto": {
+    "titlePrefix": ["Como usar", "How to use"],
+    "titleEmphasis": ["o ATLAS?", "ATLAS?"],
+    "lead": [
+      "Leituras, itinerários, acervo, grafo e mapa levam ao mesmo conjunto de registros e fontes. O guia mostra o que cada porta faz e como passar de uma para outra.",
+      "Readings, itineraries, archive, graph and map lead to the same set of records and sources. The guide shows what each way in does and how to move between them."
+    ],
+    "jumpAria": ["Seções do guia", "Guide sections"],
+    "jump": {
+      "start": ["Por onde começar", "Where to start"],
+      "itineraries": ["Itinerários e progresso", "Itineraries and progress"],
+      "archive": ["Busca e ordenação no acervo", "Search and ordering in the archive"],
+      "review": ["Selos de revisão", "Review seals"]
+    },
+    "cta": ["Abrir o guia completo", "Open the full guide"]
+  },
+  "explorer": {
+    "graphEntry": [
+      "Ver o acervo como rede, em tela cheia",
+      "View the archive as a full-screen network"
+    ],
+    "mapEntry": [
+      "Explorar territórios e regimes no mapa-múndi",
+      "Explore territories and regimes on the world map"
+    ],
+    "ideologies": {
+      "aria": ["Leituras de ideologias", "Ideology readings"],
+      "label": ["Leituras contínuas", "Continuous readings"]
+    },
+    "filters": {
+      "aria": ["Navegação e filtros do acervo", "Archive navigation and filters"],
+      "heading": ["Navegar", "Browse"],
+      "closeAria": ["Fechar filtros", "Close filters"],
+      "clear": ["Limpar filtros", "Clear filters"],
+      "toggle": ["Filtros", "Filters"]
+    },
+    "nav": {
+      "aria": ["Catálogos do acervo", "Archive catalogues"],
+      "all": ["Tudo", "All"],
+      "records": ["Registros", "Records"],
+      "collapseRecords": ["Recolher registros", "Collapse records"],
+      "expandRecords": ["Expandir registros", "Expand records"],
+      "readings": ["Leituras", "Readings"],
+      "sources": ["Fontes", "Sources"]
+    },
+    "scope": {
+      "heading": ["Escopo", "Scope"],
+      "all": ["Todos", "All"],
+      "nucleo": ["Núcleo", "Core"],
+      "contexto": ["Contexto", "Context"],
+      "fora": ["Fora", "Outside"]
+    },
+    "states": {
+      "heading": ["Estado", "Status"],
+      "all": ["Todas as situações", "All statuses"]
+    },
+    "search": {
+      "aria": ["Busca no acervo", "Search the archive"],
+      "label": ["Procurar no acervo", "Search the archive"],
+      "placeholder": ["Nome ou conceito", "Name or concept"],
+      "clearAria": ["Limpar busca", "Clear search"],
+      "submit": ["Pesquisar", "Search"],
+      "hint": [
+        "Um registro cadastrado não equivale a conteúdo verificado.",
+        "A catalogued record does not mean verified content."
+      ],
+      "clearAll": ["Limpar busca e filtros", "Clear search and filters"],
+      "surprise": ["Surpreenda-me", "Surprise me"]
+    },
+    "activeFilters": {
+      "aria": ["Filtros ativos", "Active filters"],
+      "removeAria": ["Remover {{label}}", "Remove {{label}}"],
+      "clearAll": ["Limpar tudo", "Clear all"],
+      "query": ["Busca: {{value}}", "Search: {{value}}"],
+      "kind": ["Tipo: {{value}}", "Type: {{value}}"],
+      "state": ["Estado: {{value}}", "Status: {{value}}"],
+      "scope": ["Escopo: {{value}}", "Scope: {{value}}"]
+    },
+    "notice": {
+      "unknownLayer": [
+        "Camada indisponível neste acervo. Escolha “Tudo”, “Registros” ou “Leituras”.",
+        "Layer unavailable in this archive. Choose “All”, “Records”, or “Readings”."
+      ],
+      "unknownKind": [
+        "Categoria indisponível neste catálogo. Escolha outra categoria ou volte a todos os registros.",
+        "Category unavailable in this catalogue. Choose another category or return to all records."
+      ],
+      "unknownState": [
+        "Situação de revisão indisponível. Escolha outra situação.",
+        "Review status unavailable. Choose another status."
+      ],
+      "textMatch": [
+        "Nenhum nome corresponde a “{{query}}”. Os resultados abaixo apenas citam o termo no texto.",
+        "No name matches “{{query}}”. The results below only mention the term in the text."
+      ]
+    },
+    "sort": {
+      "label": ["Ordenar", "Sort"],
+      "relevance": ["Relevância", "Relevance"],
+      "title": ["A–Z", "A–Z"],
+      "titleDesc": ["Z–A", "Z–A"],
+      "cited": ["Mais citados", "Most cited"],
+      "kind": ["Por tipo", "By type"]
+    },
+    "count": {
+      "empty": ["Nenhum resultado", "No results"],
+      "singular": ["{{range}} de {{total}} resultado", "{{range}} of {{total}} result"],
+      "plural": ["{{range}} de {{total}} resultados", "{{range}} of {{total}} results"]
+    },
+    "results.aria": ["Resultados da busca", "Search results"],
+    "source": {
+      "original": ["Fonte original", "Original source"],
+      "citationSingular": ["{{count}} citação no acervo", "{{count}} citation in the archive"],
+      "citationPlural": ["{{count}} citações no acervo", "{{count}} citations in the archive"],
+      "noCitations": ["Sem citações no acervo", "No citations in the archive"],
+      "emptyBacklinks": [
+        "Sem citação em afirmação registrada neste recorte.",
+        "No citations in any recorded claim in this slice."
+      ]
+    },
+    "citation": {
+      "singular": ["{{count}} citação", "{{count}} citation"],
+      "plural": ["{{count}} citações", "{{count}} citations"]
+    },
+    "empty": {
+      "resultsTitle": ["Nenhum resultado encontrado", "No results found"],
+      "recordsTitle": ["Nenhum registro encontrado", "No records found"],
+      "queryMessage": [
+        "Nada corresponde a “{{query}}” com os filtros atuais.",
+        "Nothing matches “{{query}}” with the current filters."
+      ],
+      "filterMessage": [
+        "Não há registros com os filtros atuais.",
+        "No records match the current filters."
+      ],
+      "onlyRecords": ["Ver só registros", "Records only"],
+      "searchSources": ["Procurar nas fontes", "Search sources"]
+    },
+    "pagination.aria": ["Páginas de resultados", "Results pages"]
+  },
+  "record": {
+    "nav": {
+      "aria": ["Caminhos do registro", "Record paths"],
+      "back": ["Voltar aos resultados", "Back to results"],
+      "search": ["Buscar no acervo", "Search the archive"],
+      "allIn": ["Todos em {{title}}", "All in {{title}}"]
+    },
+    "language": {
+      "fallback": [
+        "Tradução revisada indisponível para o idioma solicitado. Exibindo o texto original ({{language}}).",
+        "Reviewed translation unavailable for the requested language. Showing original text ({{language}})."
+      ],
+      "reviewMethod": {
+        "assistant": ["assistida por IA", "AI-assisted"],
+        "human": ["humana", "human"]
+      },
+      "reviewPrefix": ["Revisão da tradução ({{method}}):", "Translation review ({{method}}):"]
+    },
+    "aliases": ["Também chamado de {{aliases}}", "Also known as {{aliases}}"],
+    "actions": {
+      "copyLink": ["Copiar link", "Copy link"],
+      "copied": ["Link copiado.", "Link copied."],
+      "copyFallback": [
+        "Copie o endereço da barra do navegador.",
+        "Copy the address from your browser bar."
+      ],
+      "openReading": [
+        "Abrir leitura contínua de {{title}}",
+        "Open continuous reading of {{title}}"
+      ],
+      "viewGraph": ["Ver no grafo", "View in graph"],
+      "viewMap": ["Ver no mapa", "View on map"],
+      "buyAmazon": ["Comprar na Amazon", "Buy on Amazon"]
+    },
+    "amazon.affiliate": [
+      "Participamos do Programa de Associados da Amazon. Compras qualificadas por este link podem gerar comissão para o ATLAS, sem custo extra para você. A escolha das obras é editorial e não depende de comissão.",
+      "We participate in the Amazon Associates Program. Qualifying purchases through this link may earn a commission for ATLAS at no extra cost to you. Works are selected editorially, independent of commission."
+    ],
+    "media.alt": ["Imagem associada a {{title}}", "Image associated with {{title}}"],
+    "facts": {
+      "aria": ["Resumo do registro", "Record summary"],
+      "period": ["Período", "Period"],
+      "coordinates": ["Coordenadas", "Coordinates"],
+      "reading": ["Leitura", "Reading"],
+      "readingMinutes": ["~{{minutes}} min", "~{{minutes}} min"],
+      "sections": ["Seções", "Sections"],
+      "claims": ["Afirmações", "Claims"],
+      "connections": ["Conexões", "Connections"],
+      "sources": ["Fontes", "Sources"]
+    },
+    "precision": {
+      "year": ["ano", "year"],
+      "approximate": ["data aproximada", "approximate date"],
+      "range": ["intervalo", "range"],
+      "unknown": ["data desconhecida", "unknown date"]
+    },
+    "toc": {
+      "aria": ["Neste verbete", "In this entry"],
+      "heading": ["Neste verbete", "In this entry"]
+    },
+    "recipe": {
+      "person": {
+        "timeline": {
+          "heading": ["Vida e marcos na escala do tempo", "Life and dated milestones"],
+          "empty": [
+            "Não há marcos datados neste recorte.",
+            "No dated milestones recorded in this slice."
+          ],
+          "category": {
+            "life": ["Período de vida", "Lifespan"],
+            "work": ["Obra", "Work"],
+            "event": ["Acontecimento", "Event"]
+          }
+        },
+        "works": {
+          "heading": ["Obras vinculadas", "Linked works"],
+          "empty": [
+            "Não há obras vinculadas neste recorte.",
+            "No linked works recorded in this slice."
+          ]
+        },
+        "influences": {
+          "heading": ["Influências e críticas", "Influences and critiques"],
+          "empty": [
+            "Não há influências ou críticas registradas neste recorte.",
+            "No influences or critiques recorded in this slice."
+          ]
+        }
+      },
+      "work": {
+        "authorship": {
+          "heading": ["Autoria e data", "Authorship and date"],
+          "empty": [
+            "Não há autoria ou data registradas neste recorte.",
+            "No authorship or date recorded in this slice."
+          ],
+          "dateLabel": ["Data registrada", "Recorded date"],
+          "authorsLabel": ["Autoria e origem", "Authorship and origin"],
+          "authorsEmpty": [
+            "Não há autoria registrada neste recorte.",
+            "No authorship recorded in this slice."
+          ],
+          "dateEmpty": ["Não há data registrada neste recorte.", "No date recorded in this slice."]
+        },
+        "themes": {
+          "heading": ["Conceitos e temas relacionados", "Related concepts and themes"],
+          "empty": [
+            "Não há conceitos ou temas relacionados neste recorte.",
+            "No related concepts or themes recorded in this slice."
+          ]
+        },
+        "reception": {
+          "heading": ["Recepção e críticas", "Reception and critiques"],
+          "empty": [
+            "Não há recepção ou críticas registradas neste recorte.",
+            "No reception or critiques recorded in this slice."
+          ]
+        }
+      },
+      "event": {
+        "sequence": {
+          "heading": ["Antes e depois", "Before and aftermath"],
+          "empty": [
+            "Não há antecedentes ou desdobramentos registrados neste recorte.",
+            "No antecedents or aftermath recorded in this slice."
+          ],
+          "periodLabel": ["Período registrado", "Recorded period"],
+          "beforeHeading": ["Antecedentes", "Antecedents"],
+          "afterHeading": ["Desdobramentos", "Aftermath"],
+          "beforeEmpty": [
+            "Não há antecedentes registrados neste recorte.",
+            "No antecedents recorded in this slice."
+          ],
+          "afterEmpty": [
+            "Não há desdobramentos registrados neste recorte.",
+            "No aftermath recorded in this slice."
+          ]
+        },
+        "places": {
+          "heading": ["Lugares associados", "Associated places"],
+          "empty": [
+            "Não há lugares associados neste recorte.",
+            "No associated places recorded in this slice."
+          ]
+        },
+        "participants": {
+          "heading": ["Participantes", "Participants"],
+          "empty": [
+            "Não há participantes registrados neste recorte.",
+            "No participants recorded in this slice."
+          ]
+        }
+      }
+    },
+    "claims": {
+      "heading": ["Afirmações e evidências", "Claims and evidence"],
+      "empty": [
+        "Não há afirmação com fonte específica registrada neste recorte. O registro não equivale a revisão humana.",
+        "No claim with a specific recorded source in this slice. Listing does not imply human review."
+      ],
+      "openLibrary": ["Abrir biblioteca de fontes", "Open source library"]
+    },
+    "connections": {
+      "heading": ["Como se liga às demais", "How it connects to others"],
+      "empty": [
+        "Não há conexões registradas neste recorte.",
+        "No connections recorded in this slice."
+      ]
+    },
+    "related.heading": ["Outros em {{kind}}", "Others in {{kind}}"],
+    "backToTop": ["Voltar ao topo", "Back to top"],
+    "sources": {
+      "aria": ["Fontes e licença", "Sources and license"],
+      "heading": ["Fontes e licença", "Sources and license"],
+      "consulted": ["Consulta em {{date}}.", "Accessed on {{date}}."],
+      "categories": ["Categorias de origem", "Source categories"],
+      "externalIds": ["Identificadores externos", "External identifiers"]
+    },
+    "data": {
+      "summary": ["Dados do registro", "Record data"],
+      "id": ["Identificador", "Identifier"],
+      "revision": ["Revisão do registro", "Record revision"]
+    },
+    "notFound": {
+      "heading": ["Registro não encontrado", "Record not found"],
+      "message": [
+        "Este endereço não corresponde a um registro do acervo.",
+        "This address does not correspond to a record in the archive."
+      ]
+    }
+  },
+  "itineraries": {
+    "title": ["Itinerários", "Itineraries"],
+    "lead": [
+      "Caminhos de estudo estruturados em paradas sequenciais: cada etapa liga uma leitura contínua, um verbete do acervo ou um nó do grafo, com desvios opcionais que retornam ao eixo principal.",
+      "Study paths structured in sequential stops: each step links a continuous reading, an archive entry, or a graph node, with optional detours that return to the main axis."
+    ],
+    "loading": ["Carregando itinerários…", "Loading itineraries…"],
+    "filters": {
+      "aria": ["Filtrar itinerários por tipo", "Filter itineraries by type"],
+      "all": ["Todos ({{count}})", "All ({{count}})"],
+      "surprise": ["Surpreenda-me", "Surprise me"]
+    },
+    "count": {
+      "singular": ["itinerário", "itinerary"],
+      "plural": ["itinerários", "itineraries"],
+      "pageOf": [", página {{page}} de {{pageCount}}", ", page {{page}} of {{pageCount}}"]
+    },
+    "status": {
+      "verified": ["Verificado", "Verified"],
+      "aiReviewed": ["Conferido por IA", "AI-checked"]
+    },
+    "meta": {
+      "stops": ["{{count}} paradas", "{{count}} stops"],
+      "branches": ["{{count}} ramos", "{{count}} branches"]
+    },
+    "trail.aria": ["Prévia do percurso", "Path preview"],
+    "card": {
+      "cta": ["Abrir percurso", "Open path"],
+      "start": ["Começa em", "Starts at"],
+      "next": ["Próxima parada", "Next stop"],
+      "done": ["Percurso concluído", "Path complete"]
+    },
+    "pagination.aria": ["Páginas de itinerários", "Itinerary pages"],
+    "empty": {
+      "title": [
+        "Não há itinerários publicados neste recorte.",
+        "No published itineraries in this slice."
+      ],
+      "body": [
+        "Os itinerários publicados ligam leituras, verbetes e o grafo sem substituir a consulta livre. Enquanto os percursos editoriais são verificados, explore o acervo diretamente:",
+        "Published itineraries link readings, entries, and the graph without replacing free exploration. While editorial paths are verified, explore the archive directly:"
+      ],
+      "exploreArchive": ["Explorar o acervo", "Explore the archive"]
+    }
+  },
+  "itinerary": {
+    "loading": ["Carregando itinerário…", "Loading itinerary…"],
+    "crumb": {
+      "aria": ["Caminho", "Breadcrumb"],
+      "all": ["Todos os itinerários", "All itineraries"]
+    },
+    "meta": {
+      "branchSingular": ["desvio", "branch"],
+      "branchPlural": ["desvios", "branches"]
+    },
+    "readings.label": ["Passa pelas leituras", "Crosses readings"],
+    "aiNotice": [
+      "Conferência assistida por IA (sem revisão humana).",
+      "AI-assisted check (no human review)."
+    ],
+    "start": ["Começar pela parada 1", "Start at stop 1"],
+    "index": {
+      "title": ["Percurso", "Path"],
+      "progress": ["parada {{current}} de {{total}}", "stop {{current}} of {{total}}"],
+      "branchesAria": ["Desvios desta parada", "Branches from this stop"],
+      "endTitle": ["Depois do percurso", "After the path"],
+      "endSub": ["Leituras e itinerários", "Readings and itineraries"]
+    },
+    "stops.aria": ["Paradas do itinerário", "Itinerary stops"],
+    "stop": {
+      "kicker": ["Parada {{index}} de {{total}}", "Stop {{index}} of {{total}}"],
+      "whyHere": ["Por que vem aqui.", "Why it is here."],
+      "open": ["Abrir {{kind}}", "Open {{kind}}"],
+      "preview": ["Prévia da ficha", "Entry preview"],
+      "markRead": ["Marcar como lida", "Mark as read"],
+      "markedRead": ["Lida", "Read"],
+      "readState": ["lida", "read"],
+      "relatedLabel": ["Para ir além desta parada", "To go beyond this stop"],
+      "readingChip": ["Leitura", "Reading"],
+      "contextSummary": [
+        "Na ficha do acervo · {{count}} {{word}}",
+        "In the archive record · {{count}} {{word}}"
+      ],
+      "relationSingular": ["ligação", "link"],
+      "relationPlural": ["ligações", "links"],
+      "claimsAria": ["Registros documentados da ficha", "Documented claims from the record"],
+      "sourcesAria": ["Fontes desta parada", "Sources for this stop"],
+      "gapLabel": ["Lacuna registrada:", "Recorded gap:"]
+    },
+    "progress": {
+      "aria": ["Seu progresso neste percurso", "Your progress on this itinerary"],
+      "count": ["{{read}} de {{total}} paradas lidas", "{{read}} of {{total}} stops read"],
+      "note": ["Guardado só nesta sessão do navegador.", "Kept only for this browser session."],
+      "reset": ["Recomeçar", "Start over"],
+      "continue": ["Continuar de onde parou", "Continue where you left off"]
+    },
+    "branches.aria": ["Desvios a partir da parada {{index}}", "Branches from stop {{index}}"],
+    "branch": {
+      "kicker": ["Desvio opcional", "Optional branch"],
+      "questionLabel": ["Pergunta do desvio:", "Branch question:"],
+      "returnsTo": ["Retorna ao eixo na parada:", "Returns to main axis at stop:"],
+      "exitsTo": ["Termina fora do percurso: {{exit}}", "Exits the path: {{exit}}"]
+    },
+    "nextStop": {
+      "label": ["Próxima · parada {{index}}", "Next · stop {{index}}"],
+      "endLabel": ["Fim do percurso", "End of path"],
+      "endTitle": ["Para onde seguir", "Where to go next"]
+    },
+    "after": {
+      "title": ["Depois do percurso", "After the path"],
+      "continueArchive": ["Continuar no acervo", "Continue in the archive"],
+      "otherItineraries": ["Outros itinerários", "Other itineraries"],
+      "sharedSingular": ["destino em comum", "shared destination"],
+      "sharedPlural": ["destinos em comum", "shared destinations"]
+    },
+    "sources.title": ["Fontes do percurso", "Path sources"],
+    "notFound": {
+      "title": ["Itinerário não encontrado", "Itinerary not found"],
+      "metaTitle": ["Itinerário não encontrado — ATLAS", "Itinerary not found — ATLAS"],
+      "message": [
+        "Este percurso ainda não foi publicado ou o endereço não corresponde a um itinerário ativo.",
+        "This path has not been published yet or the address does not match an active itinerary."
+      ],
+      "metaDescription": [
+        "Este endereço não corresponde a um itinerário do acervo.",
+        "This address does not correspond to an itinerary in the archive."
+      ],
+      "backLabel": ["Ver itinerários", "View itineraries"]
+    },
+    "kind": {
+      "historico": ["Itinerário histórico", "Historical itinerary"],
+      "comparativo": ["Itinerário comparativo", "Comparative itinerary"],
+      "conceitual": ["Itinerário conceitual", "Conceptual itinerary"],
+      "institucional": ["Itinerário institucional", "Institutional itinerary"]
+    },
+    "aiTranslationNotice": [
+      "Tradução para o inglês assistida por IA (sem revisão humana registrada).",
+      "AI-assisted English translation (no human review recorded)."
+    ]
+  },
+  "map": {
+    "homeAria": ["ATLAS, voltar ao início", "ATLAS, back to home"],
+    "title": ["Mapa-múndi", "World map"],
+    "search": {
+      "label": [
+        "Buscar país, entidade histórica, evento ou pessoa",
+        "Search country, historical entity, event or person"
+      ],
+      "placeholder": ["Buscar país, império, evento…", "Search country, empire, event…"],
+      "resultsAria": ["Resultados no mapa", "Map results"]
+    },
+    "actions": {
+      "tour": ["Tour guiado", "Guided tour"],
+      "legend": ["Legenda e camadas", "Legend and layers"],
+      "surprise": ["Surpreenda-me", "Surprise me"],
+      "surpriseAria": [
+        "Surpreenda-me: abrir um território e recorte histórico ao acaso",
+        "Surprise me: open a random territory and historical slice"
+      ],
+      "list": ["Ver como lista", "View as list"],
+      "listTitle": [
+        "Os territórios e conexões do recorte atual, em lista",
+        "Territories and connections in the current slice, as a list"
+      ],
+      "shortcutsAria": ["Atalhos de teclado e mouse", "Keyboard and mouse shortcuts"],
+      "graph": ["Grafo", "Graph"]
+    },
+    "legend": {
+      "aria": ["Legenda cartográfica e camadas", "Map legend and layers"],
+      "connections": ["Conexões", "Connections"],
+      "showAll": ["Mostrar todas", "Show all"],
+      "how": [
+        "A ponta da seta aponta para quem recebeu a ação. O traço (cheio, tracejado, pontilhado) e a cor identificam a família. Passe o mouse ou toque em um arco para ler a relação.",
+        "The arrowhead points to who received the action. Line style (solid, dashed, dotted) and color identify the family. Hover or tap an arc to read the relation."
+      ],
+      "layers": ["Camadas", "Layers"],
+      "highlights": ["Destaques no recorte", "Highlights in slice"],
+      "highlightsEmpty": [
+        "Nenhum território ativo com o filtro atual.",
+        "No active territory with the current filter."
+      ]
+    },
+    "layer": {
+      "country": ["País atual", "Current country"],
+      "polity": ["Entidade histórica", "Historical entity"],
+      "locality": ["Cidade ou local", "City or site"]
+    },
+    "layers": {
+      "country": ["Países atuais", "Current countries"],
+      "polity": ["Entidades históricas", "Historical entities"],
+      "locality": ["Cidades e lugares", "Cities and places"]
+    },
+    "stage.aria": [
+      "Globo 3D histórico interativo. Arraste para girar, use as setas para navegar e mais, menos ou zero para ampliar.",
+      "Interactive historical 3D globe. Drag to rotate, use arrow keys to navigate, and plus, minus, or zero to zoom."
+    ],
+    "svg.aria": ["Marcadores e rótulos do mapa", "Map markers and labels"],
+    "shortcuts": {
+      "title": ["Atalhos", "Shortcuts"],
+      "closeAria": ["Fechar atalhos", "Close shortcuts"],
+      "search": ["Buscar país, império ou evento", "Search country, empire or event"],
+      "rotate": [
+        "Girar o globo 3D quando o mapa está em foco",
+        "Rotate the 3D globe when the map is focused"
+      ],
+      "play": ["Reproduzir ou pausar o avanço cronológico", "Play or pause timeline playback"],
+      "escape": ["Fechar painel ou limpar seleção", "Close panel or clear selection"],
+      "clickKey": ["Clique em país ou arco", "Click country or arc"],
+      "jump": ["Pular para evento e região do marco", "Jump to milestone event and region"],
+      "drag": ["Arrastar janela entre séculos", "Drag window across centuries"]
+    },
+    "zoom": {
+      "aria": ["Controle de ampliação do globo", "Globe zoom controls"],
+      "inAria": ["Aproximar globo", "Zoom in globe"],
+      "outAria": ["Afastar globo", "Zoom out globe"],
+      "resetAria": ["Reenquadrar globo completo", "Reset full globe view"]
+    },
+    "timeline": {
+      "aria": ["Linha do tempo histórica com hotpoints", "Historical timeline with milestones"],
+      "pause": ["Pausar avanço cronológico", "Pause timeline playback"],
+      "play": ["Reproduzir avanço cronológico", "Play timeline playback"],
+      "presetsAria": ["Recortes históricos", "Historical slices"],
+      "barsAria": ["Densidade documental por década", "Document density per decade"],
+      "binAria": [
+        "{{start}} a {{end}}: {{count}} marcos",
+        "{{start}} to {{end}}: {{count}} milestones"
+      ],
+      "hotpointsAria": ["Marcos históricos da linha do tempo", "Timeline historical milestones"],
+      "prevHotpoint": ["Marco anterior", "Previous milestone"],
+      "nextHotpoint": ["Próximo marco", "Next milestone"],
+      "hotpointsHint": [
+        "{{count}} marcos na régua. Escolha um ou percorra com as setas.",
+        "{{count}} milestones on the ruler. Pick one or step with the arrow keys."
+      ],
+      "bordersNote": [
+        "Divisas seguem contornos contemporâneos de referência (Natural Earth); entidades históricas respondem às coordenadas e vigência documental.",
+        "Borders follow contemporary reference outlines (Natural Earth); historical entities follow coordinates and documented validity."
+      ],
+      "includeUndated": [
+        "Incluir registros sem datação estrita",
+        "Include records without strict dating"
+      ],
+      "undatedExcluded": [
+        "{{count}} conexões sem datação estrita estão ocultas.",
+        "{{count}} connections without strict dating are hidden."
+      ]
+    },
+    "attribution": {
+      "prefix": ["Base cartográfica:", "Basemap:"],
+      "suffix": [
+        ", e dados geográficos do Wikidata (CC0).",
+        ", and geographic data from Wikidata (CC0)."
+      ]
+    },
+    "panel": {
+      "deskAria": ["Mesa de estudo cartográfica", "Cartographic study desk"],
+      "startAria": ["Como ler o mapa", "How to read the map"]
+    },
+    "table": {
+      "heading": [
+        "Territórios e conexões ({{territories}} territórios, {{connections}} conexões)",
+        "Territories and connections ({{territories}} territories, {{connections}} connections)"
+      ],
+      "closeAria": ["Fechar lista", "Close list"],
+      "note": [
+        "Mesmo recorte do globo: período, conexões e camadas filtram a lista.",
+        "Same slice as the globe: period, connections and layers filter the list."
+      ],
+      "tabsAria": ["Tipo de lista", "List type"],
+      "tabTerritories": ["Territórios", "Territories"],
+      "tabConnections": ["Conexões", "Connections"],
+      "filterPlaceholder": ["Filtrar por nome", "Filter by name"],
+      "territoriesCaption": [
+        "Territórios e localidades no recorte atual",
+        "Territories and localities in the current slice"
+      ],
+      "col": {
+        "territory": ["Território", "Territory"],
+        "regimes": ["Regimes", "Regimes"],
+        "records": ["Registros", "Records"],
+        "connections": ["Conexões", "Connections"],
+        "action": ["Ação", "Action"],
+        "relation": ["Relação", "Relation"],
+        "period": ["Período", "Period"]
+      },
+      "viewGlobe": ["Ver no globo", "View on globe"],
+      "emptyTerritories": [
+        "Nenhum território com esse nome no recorte.",
+        "No territory with that name in this slice."
+      ],
+      "connectionsCaption": [
+        "Conexões entre territórios no recorte atual",
+        "Connections between territories in the current slice"
+      ],
+      "emptyConnections": [
+        "Nenhuma conexão com esse nome no recorte.",
+        "No connection with that name in this slice."
+      ]
+    }
+  },
+  "mapStart": {
+    "title": ["Como ler o mapa", "How to read the map"],
+    "closeAria": ["Fechar o guia", "Close guide"],
+    "guide": {
+      "points": {
+        "term": ["Pontos e rótulos", "Points and labels"],
+        "desc": [
+          "Territórios com registros no acervo. Toque em um para abrir a ficha.",
+          "Territories with records in the archive. Tap one to open its sheet."
+        ]
+      },
+      "arcs": {
+        "term": ["Arcos", "Arcs"],
+        "desc": [
+          "Relações documentadas entre territórios; cor e traço dizem a família, na Legenda.",
+          "Documented relations between territories; color and stroke show the family in the Legend."
+        ]
+      },
+      "timeline": {
+        "term": ["Linha do tempo", "Timeline"],
+        "desc": [
+          "Um recorte ou um marco deixa no globo só o que vigorava naquele período.",
+          "A slice or milestone keeps on the globe only what was active in that period."
+        ]
+      },
+      "list": {
+        "term": ["Ver como lista", "View as list"],
+        "desc": [
+          "Os mesmos territórios e conexões em tabela, para ler e ordenar.",
+          "The same territories and connections in a table to read and sort."
+        ]
+      }
+    },
+    "territoriesHeading": ["Comece por um território", "Start with a territory"],
+    "periodsHeading": ["Ou por um período", "Or with a period"]
+  },
+  "mapDesk": {
+    "to": ["para", "to"],
+    "collapseAria": ["Recolher detalhes", "Collapse details"],
+    "backTerritoryAria": ["Voltar à ficha do território", "Back to territory sheet"],
+    "clearSelectionAria": ["Limpar seleção do mapa", "Clear map selection"],
+    "supportingRecord": ["Registro que sustenta:", "Supporting record:"],
+    "historicalMediation": ["Mediação histórica", "Historical mediation"],
+    "openEntity": ["Abrir {{title}}", "Open {{title}}"],
+    "viewPathInGraph": ["Ver o caminho no grafo", "View path in graph"],
+    "focusTerritory": ["Focar {{title}}", "Focus {{title}}"],
+    "hotpointLabel": ["Marco na linha do tempo", "Timeline milestone"],
+    "connectionSingular": ["conexão", "connection"],
+    "connectionPlural": ["conexões", "connections"],
+    "readsTitle": ["Leituras e itinerários", "Readings and itineraries"],
+    "anchoredRecords": ["Registros ancorados ({{count}})", "Anchored records ({{count}})"],
+    "showLess": ["Mostrar menos", "Show less"],
+    "showAllRecords": ["Ver todos os {{count}} registros", "View all {{count}} records"],
+    "geoRef": ["Referência geográfica", "Geographic reference"],
+    "territorialScope": ["Escopo territorial:", "Territorial scope:"],
+    "identityNote": ["Nota de identidade:", "Identity note:"],
+    "coordSource": ["Fonte das coordenadas:", "Coordinate source:"],
+    "coordRetrievedAt": ["consultado em {{date}}", "retrieved {{date}}"],
+    "opensNewTab": ["abre em nova aba", "opens in a new tab"],
+    "group": {
+      "events": ["Acontecimentos", "Events"],
+      "people": ["Pessoas", "People"],
+      "works": ["Obras", "Works"],
+      "organizations": ["Instituições e ideias", "Institutions and ideas"],
+      "concepts": ["Conceitos e registros", "Concepts and records"]
+    },
+    "connectionFallback": ["Conexão", "Connection"],
+    "undated": ["Sem datação estrita", "Without strict dating"],
+    "untilYear": ["Até {{year}}", "Until {{year}}"]
+  },
+  "readingsIndex": {
+    "title": ["Leituras contínuas", "Continuous readings"],
+    "deck": [
+      "Cada leitura organiza um tema em 12 capítulos de conceitos, pessoas, obras, cronologia, divergências e fontes, com conexões diretas para o acervo e o grafo.",
+      "Each reading organizes a topic into 12 chapters of concepts, people, works, chronology, divergences and sources, with direct links to the archive and graph."
+    ],
+    "exploreItineraries": ["Explorar itinerários temáticos", "Explore thematic itineraries"],
+    "filterAria": ["Filtrar leituras", "Filter readings"],
+    "filterLabel": ["Filtrar leituras", "Filter readings"],
+    "filterPlaceholder": [
+      "Buscar por tema, conceito ou resumo…",
+      "Search by topic, concept or summary…"
+    ],
+    "statusAria": ["Estado editorial", "Editorial status"],
+    "filter": {
+      "all": ["Todas ({{count}})", "All ({{count}})"],
+      "reviewed": ["Com fontes ({{count}})", "With sources ({{count}})"],
+      "draft": ["Versão preliminar ({{count}})", "Preliminary draft ({{count}})"],
+      "surprise": ["Surpreenda-me", "Surprise me"]
+    },
+    "count": {
+      "singular": ["leitura encontrada", "reading found"],
+      "plural": ["leituras encontradas", "readings found"],
+      "pageOf": [", página {{page}} de {{pageCount}}", ", page {{page}} of {{pageCount}}"]
+    },
+    "card": {
+      "open": ["Abrir leitura", "Open reading"],
+      "chapters": ["cap.", "ch."],
+      "status": {
+        "draft": ["Rascunho com fontes · revisão pendente", "Sourced draft · review pending"],
+        "sourced": ["Com fontes · revisão pendente", "Sourced · review pending"],
+        "reviewed": ["Revisão registrada", "Review recorded"],
+        "pending": ["Revisão pendente", "Review pending"]
+      }
+    },
+    "pagination.aria": ["Páginas de leituras", "Reading pages"],
+    "empty": ["Não há leituras neste recorte.", "No readings in this slice."],
+    "clearFilters": ["Limpar filtros", "Clear filters"]
+  },
+  "ideologyPage": {
+    "chapterProgress": [
+      "Capítulo {{current}} de {{total}} · depois dele, ~{{minutes}} min",
+      "Chapter {{current}} of {{total}} · after this, ~{{minutes}} min"
+    ],
+    "coverage": {
+      "pending": ["Cobertura pendente.", "Coverage pending."],
+      "partial": ["Cobertura parcial.", "Partial coverage."],
+      "limit": ["Limite deste recorte.", "Limit of this slice."]
+    },
+    "asideSummary": ["Aprofundar: argumentos e respostas", "Go deeper: arguments and responses"],
+    "chronology": {
+      "noDates": ["Sem datas estruturadas.", "No structured dates."],
+      "noDatesBody": [
+        "Esta leitura ainda não tem datas para uma cronologia.",
+        "This reading does not yet have dates for a chronology."
+      ],
+      "note": [
+        "A periodização acima segue a narrativa do capítulo.",
+        "The periodization above follows the chapter narrative."
+      ]
+    },
+    "chapterSources": [
+      "Conferir fontes deste capítulo ({{count}})",
+      "Check sources for this chapter ({{count}})"
+    ],
+    "chapterSourcesEmpty": [
+      "Nenhuma referência registrada para este capítulo.",
+      "No references recorded for this chapter."
+    ],
+    "loading": {
+      "title": ["Carregando a leitura…", "Loading reading…"],
+      "body": ["Buscando o conteúdo e suas referências.", "Fetching content and references."]
+    },
+    "error": {
+      "title": ["Não foi possível carregar esta leitura", "Could not load this reading"],
+      "body": [
+        "O arquivo pode estar indisponível ou conter referências inválidas.",
+        "The file may be unavailable or contain invalid references."
+      ],
+      "retry": ["Tentar novamente", "Try again"]
+    },
+    "unavailable": {
+      "title": ["Esta leitura ainda não está disponível", "This reading is not available yet"],
+      "body": ["Consulte as páginas publicadas no índice.", "Browse published pages in the index."]
+    },
+    "backToIndex": ["Voltar ao índice", "Back to index"],
+    "review": {
+      "fallbackSeal": ["Recorte e classificação", "Scope and classification"],
+      "summaryPattern": [
+        "{{status}} · {{reviewer}} · recorte e classificação",
+        "{{status}} · {{reviewer}} · scope and classification"
+      ],
+      "updatedAt": [
+        "Atualizado em {{date}}. {{signature}}.",
+        "Updated on {{date}}. {{signature}}."
+      ],
+      "aiTranslationNotice": [
+        "Tradução para o inglês assistida por IA (sem revisão humana registrada).",
+        "AI-assisted English translation (no human review recorded)."
+      ]
+    },
+    "meta": {
+      "titleReady": [
+        "{{title}}: ideias e divergências — ATLAS",
+        "{{title}}: ideas and divergences — ATLAS"
+      ],
+      "titleMissing": ["Página não encontrada — ATLAS", "Page not found — ATLAS"],
+      "titleLoading": ["Leitura de ideologia — ATLAS", "Ideology reading — ATLAS"]
+    },
+    "status": {
+      "reviewed": ["Revisão registrada", "Recorded review"],
+      "draft": ["Versão preliminar", "Preliminary draft"],
+      "sourced": ["Conteúdo com fontes", "Sourced content"],
+      "ai": ["Conferência assistida por IA", "AI-assisted check"]
+    },
+    "reviewer": {
+      "named": ["revisão de {{reviewer}}", "reviewed by {{reviewer}}"],
+      "pending": ["revisão humana pendente", "human review pending"]
+    }
+  },
+  "readingIndex": {
+    "chaptersCount": ["{{count}} capítulos", "{{count}} chapters"],
+    "aria": ["Orientação da leitura", "Reading navigation"],
+    "heading": ["Nesta leitura", "In this reading"],
+    "progress": ["Lido: {{percent}}%", "Read: {{percent}}%"],
+    "chaptersAria": ["Capítulos", "Chapters"],
+    "returnPrevious": ["Voltar de onde veio", "Return to previous"],
+    "restoreMotion": ["Restaurar movimento", "Restore motion"],
+    "reduceMotion": ["Reduzir movimento", "Reduce motion"],
+    "prevChapterAria": ["Capítulo anterior", "Previous chapter"],
+    "nextChapterAria": ["Próximo capítulo", "Next chapter"],
+    "mobileMeta": [
+      "Capítulo {{current}} de {{total}} · {{percent}}% lido",
+      "Chapter {{current}} of {{total}} · {{percent}}% read"
+    ],
+    "sheetTitle": ["Capítulos", "Chapters"],
+    "sheetClose": ["Fechar", "Close"]
+  },
+  "ideologyBlock": {
+    "noun": {
+      "thinkers": ["pensadores", "thinkers"],
+      "records": ["registros", "records"]
+    },
+    "phase": {
+      "defence": ["Defesa", "Defence"],
+      "criticism": ["Crítica", "Criticism"],
+      "response": ["Resposta", "Response"],
+      "limits": ["Limites", "Limits"]
+    },
+    "entitiesEmpty": ["Não há registros neste capítulo.", "No records in this chapter."],
+    "showLess": ["Mostrar menos", "Show less"],
+    "showAllEntities": [
+      "Ver todos os {{count}} {{noun}} deste capítulo",
+      "View all {{count}} {{noun}} in this chapter"
+    ],
+    "relationNatureAria": ["Natureza da relação", "Relation nature"],
+    "relationAll": ["Todas", "All"],
+    "relationLegendAria": ["O que cada natureza significa", "What each nature means"],
+    "relationNotHistorical": [
+      "Não é uma relação histórica documentada.",
+      "Not a documented historical relation."
+    ],
+    "relationListAria": ["{{count}} relações", "{{count}} relations"],
+    "relationsEmpty": [
+      "Não há relações documentadas neste recorte.",
+      "No documented relations in this slice."
+    ],
+    "debateTopicsAria": ["Temas de argumentação", "Argument topics"],
+    "debateBoardAria": [
+      "Defesa, crítica, resposta e limites",
+      "Defence, criticism, response and limits"
+    ],
+    "bibliographyNote": [
+      "Bibliografia integral da leitura. As fontes de cada afirmação e de cada relação aparecem junto do trecho correspondente.",
+      "Full reading bibliography. Sources for each claim and relation appear alongside the corresponding passage."
+    ],
+    "sourceSearch": ["Filtrar referências", "Filter references"],
+    "sourcesEmpty": [
+      "Não há referências para este filtro. Apague o filtro para ver toda a bibliografia.",
+      "No references match this filter. Clear the filter to see the full bibliography."
+    ]
+  },
+  "ideologyAtlas": {
+    "dek": [
+      "Pessoas, correntes, conceitos e acontecimentos em rede. As ligações vêm de verbetes de consulta e de catálogos colaborativos; não equivalem, por si, a relações historiográficas validadas.",
+      "People, currents, concepts and events in a network. Links come from reference entries and collaborative catalogues; by themselves they do not constitute validated historiographical relations."
+    ],
+    "sourcesStampAria": ["Fontes dos dados", "Data sources"],
+    "statsLine": [
+      "{{entities}} entidades · {{links}} pistas de leitura · {{relations}} classificações de catálogo",
+      "{{entities}} entities · {{links}} reading trails · {{relations}} catalogue classifications"
+    ],
+    "sectionAria": ["Rede e registros", "Network and records"],
+    "continuousTitle": ["Relações entre registros", "Relations between records"],
+    "continuousLegendPrefix": [
+      "Busque um nome na barra do grafo, arraste para mover, use Ctrl + roda ou os botões para aproximar e selecione um nó para abrir a ficha de contexto. Para percorrer os verbetes em lista,",
+      "Search a name in the graph bar, drag to pan, use Ctrl + wheel or buttons to zoom, and select a node to open its context sheet. To browse entries as a list,"
+    ],
+    "continuousLegendLink": ["abra o acervo completo", "open the full archive"],
+    "trailsTitle": ["Pistas de leitura", "Reading trails"],
+    "trailsLegend": [
+      "Tracejado: pista de leitura entre verbetes. Linha contínua: classificação de catálogo colaborativo; confira o rótulo, a fonte e o estado na ficha.",
+      "Dashed: reading trail between entries. Solid line: collaborative catalogue classification; check label, source and status on the sheet."
+    ],
+    "trailsHint": [
+      "Linhas indicam ligações entre verbetes ou classificações de catálogo. Arraste, use os controles de zoom e selecione um nome para abrir a ficha.",
+      "Lines indicate links between entries or catalogue classifications. Drag, use zoom controls and select a name to open the sheet."
+    ],
+    "textNetworkSummary": [
+      "Lista textual das conexões visíveis nesta seleção ({{count}})",
+      "Text list of visible connections in this selection ({{count}})"
+    ],
+    "uncertainty": ["Incerteza", "Uncertainty"],
+    "emptyRelationSource": [
+      "Fonte específica não registrada para esta conexão.",
+      "No specific source recorded for this connection."
+    ],
+    "emptySelection": [
+      "Nenhuma conexão deste tipo aparece para a ficha selecionada.",
+      "No connection of this type appears for the selected record."
+    ],
+    "unconnectedNote": [
+      "{{count}} fichas deste recorte ainda não têm conexões registradas. Elas permanecem acessíveis pela busca do grafo e pelo acervo em lista; não presumimos vínculos sem evidência.",
+      "{{count}} records in this slice do not yet have recorded connections. They remain accessible via graph search and list archive; we do not assume links without evidence."
+    ],
+    "editorialDisclaimer": [
+      "Ligações entre verbetes e classificações de catálogo não são, por si, evidência de influência ou causalidade. Estes registros e relações permanecem com revisão humana pendente.",
+      "Links between entries and catalogue classifications are not, by themselves, evidence of influence or causality. These records and relations remain pending human review."
+    ]
+  },
+  "valueDebate": {
+    "returnLink": ["Marxismo e economia política", "Marxism and political economy"],
+    "title": ["Valor e trabalho.", "Value and labor."],
+    "lead": [
+      "Duas maneiras de perguntar pelo valor: Smith e Marx, entre leitura, comparação e crítica.",
+      "Two ways of asking about value: Smith and Marx, across reading, comparison and critique."
+    ],
+    "disclaimer": [
+      "Este recorte não representa todas as tradições marxistas. As afirmações e interpretações aguardam revisão humana; fontes primárias e leitura crítica são identificadas abaixo.",
+      "This slice does not represent all Marxist traditions. Claims and interpretations await human review; primary sources and critical reading are identified below."
+    ],
+    "mapTitle": ["Um mapa de argumentos", "A map of arguments"],
+    "mapLead": [
+      "O que uma mercadoria pode comprar? Quanto trabalho é necessário para produzi-la? Selecione uma formulação para ler o argumento e sua fonte.",
+      "What can a commodity buy? How much labor is needed to produce it? Select a formulation to read the argument and its source."
+    ],
+    "thesesAria": ["Selecionar tese", "Select thesis"],
+    "thesisSelected": ["Tese selecionada", "Selected thesis"],
+    "thesisInspect": ["Examinar esta tese", "Examine this thesis"],
+    "linksAria": ["Vínculos entre as teses", "Links between theses"],
+    "eyebrow": ["Tese atribuída", "Attributed thesis"],
+    "smithHeading": ["Smith: medida na troca", "Smith: measure in exchange"],
+    "marxHeading": ["Marx: tempo socialmente necessário", "Marx: socially necessary time"],
+    "unavailableTitle": ["Tese indisponível", "Thesis unavailable"],
+    "unavailableBody": [
+      "O registro não foi encontrado. Consulte a busca ou a biblioteca de fontes.",
+      "The record was not found. Consult search or the source library."
+    ],
+    "searchArchive": ["Pesquisar o acervo", "Search the archive"],
+    "methodTitle": ["Período, método e limites", "Period, method and limits"],
+    "atlasUnavailable": ["O atlas está indisponível.", "The atlas is unavailable."],
+    "searchOtherRecords": ["Pesquise outros registros", "Search other records"]
+  },
+  "editorialSources": {
+    "empty": ["Nenhuma referência registrada.", "No references recorded."],
+    "showLess": ["Mostrar menos", "Show less"],
+    "showAll": ["Ver todas ({{count}})", "View all ({{count}})"]
+  }
+}

@@ -19,7 +19,6 @@ import { TranslatePipe } from '@core/i18n/translate.pipe';
 import type { UiTranslationKey } from '@core/i18n/ui-catalogue';
 import { readingPath } from '@core/routing/reading-routes';
 import popularity from '@metrics/popularity.json';
-import { AtlasHeadingDirective } from '@shared/directives/heading/heading.directive';
 import { AtlasChevronComponent } from '@shared/ui/chevron/chevron.component';
 import { AtlasGeometricMosaicComponent } from '@shared/ui/geometric-mosaic/geometric-mosaic.component';
 import type { MosaicPalette } from '@shared/ui/geometric-mosaic/mosaic-tiles';
@@ -31,23 +30,9 @@ import { AtlasSealComponent } from '@shared/ui/seal/seal.component';
 import { AtlasStampComponent } from '@shared/ui/stamp/stamp.component';
 import { AtlasTextFieldComponent } from '@shared/ui/text-field/text-field.component';
 
-import homeStats from '../../../../../../generated/home-stats.json';
+import readingCards from '../../../../../../generated/reading-cards.json';
 
-interface ReadingCard {
-  slug: string;
-  title: string;
-  kind?: string;
-  tagline: string;
-  summary: string;
-  statusLabel: string;
-  minutes?: number;
-  chapters?: number;
-  completeChapters?: number;
-  palette: MosaicPalette;
-  seed: number;
-  excerpt: { heading: string; paragraph: string };
-}
-
+type ReadingCard = (typeof readingCards)[number] & { palette: MosaicPalette };
 type StatusFilter = 'all' | 'reviewed' | 'draft';
 
 /** Catalogue key for each compiled (pt-BR) status label of a reading card. */
@@ -61,13 +46,12 @@ const STATUS_LABEL_KEYS: Readonly<Record<string, UiTranslationKey>> = {
 /** Two rows of two cards. */
 const READINGS_PAGE_SIZE = 4;
 
-const compiledStats = homeStats as { readings: ReadingCard[] };
+const compiledCards = readingCards as readonly ReadingCard[];
 
 @Component({
   selector: 'app-readings-index',
   imports: [
     RouterLink,
-    AtlasHeadingDirective,
     AtlasGeometricMosaicComponent,
     AtlasTextFieldComponent,
     AtlasChevronComponent,
@@ -87,7 +71,7 @@ export class ReadingsIndexComponent {
   private readonly repository = inject(ContentRepository);
   private readonly i18n = inject(I18nService);
   readonly readings = rankByPopularity(
-    compiledStats.readings,
+    compiledCards,
     (item) => `/leitura/${item.slug}`,
     popularity,
     { eligible: (item) => !this.isDraft(item) },

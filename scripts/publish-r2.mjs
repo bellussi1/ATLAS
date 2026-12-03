@@ -13,9 +13,10 @@ import { DEFAULT_MAX_GB, DEFAULT_WARN_GB, evaluateBudget } from './infra/r2-budg
 import {
   artifactKey,
   atomicFile,
-  buildPointer,
-  collectLocaleResources,
+  buildCompiledPointer,
+  compiledDirectory,
   listR2Objects,
+  loadCompiledRelease,
   loadR2Config,
   mediaContentType,
   mediaKey,
@@ -24,13 +25,9 @@ import {
   projectRoot,
   putImmutable as putObject,
   r2,
-  serializeLocalePointers,
   sha256Hex,
-  verifyBytes,
 } from './content/r2-content.mjs';
 
-const { contentManifestSchema } =
-  await import('../src/app/core/content/models/content-artifacts.ts');
 const { DEFAULT_CONTENT_BASE_URL } =
   await import('../src/app/core/content/models/content-pointer.ts');
 const args = process.argv.slice(2);
@@ -42,36 +39,8 @@ const maxGb =
     ? Number(args[maxGbIndex + 1])
     : Number(process.env.ATLAS_R2_MAX_GB ?? DEFAULT_MAX_GB);
 if (!Number.isFinite(maxGb) || maxGb <= 0) throw new Error('--max-gb deve ser um número positivo.');
-const compiled = join(projectRoot, 'generated/content');
 const mediaSource = join(projectRoot, 'generated/media-source');
 const putImmutable = (config, object) => putObject(config, object, { dryRun });
-
-async function loadArtifacts() {
-  const manifestBody = await readFile(join(compiled, 'manifest.json'));
-  const manifest = contentManifestSchema.parse(JSON.parse(manifestBody.toString('utf8')));
-  const resources = [
-    ...manifest.collections,
-    ...manifest.ideologies,
-    ...(manifest.itineraries ?? []),
-    manifest.search,
-    manifest.adjacency,
-    manifest.layouts,
-    ...(manifest.network ? [manifest.network] : []),
-    ...(manifest.bundle ? [manifest.bundle] : []),
-    ...(manifest.networkBundle ? [manifest.networkBundle] : []),
-    ...(manifest.readingBundle ? [manifest.readingBundle] : []),
-    ...Object.values(manifest.readingPackages ?? {}),
-    ...collectLocaleResources(manifest.locales),
-  ];
-  const artifacts = [];
-  for (const resource of resources) {
-    const body = await readFile(join(compiled, resource.file));
-    verifyBytes(body, resource, resource.file);
-    artifacts.push({ file: resource.file, sha256: resource.sha256, bytes: resource.bytes, body });
-  }
-  const manifestEntry = { sha256: sha256Hex(manifestBody), bytes: manifestBody.byteLength };
-  return { manifest, manifestBody, manifestEntry, artifacts };
-}
 
 function licenseRecord(license) {
   return {
@@ -92,7 +61,7 @@ function licenseRecord(license) {
 async function loadMedia(manifest, pinned) {
   const licenses = new Map();
   for (const collection of manifest.collections) {
-    const atlas = JSON.parse(await readFile(join(compiled, collection.file), 'utf8'));
+    const atlas = JSON.parse(await readFile(join(compiledDirectory, collection.file), 'utf8'));
     for (const license of atlas.assetLicenses)
       if (license.assetPath.startsWith('/') && !licenses.has(license.assetPath))
         licenses.set(license.assetPath, license);
@@ -204,7 +173,8 @@ async function main() {
   const baseUrl = DEFAULT_CONTENT_BASE_URL;
   if (!baseUrl) throw new Error('URL pública ausente: defina DEFAULT_CONTENT_BASE_URL.');
 
-  const { manifest, manifestBody, manifestEntry, artifacts } = await loadArtifacts();
+  const release = await loadCompiledRelease();
+  const { manifest, manifestBody, manifestEntry, artifacts } = release;
   const { media, skipped } = await loadMedia(manifest, existing ?? { media: [] });
   const mirror = await loadMirror(config, existingMediaMap);
   if (mirror) {
@@ -245,32 +215,7 @@ async function main() {
     }
   }
 
-  const pointer = buildPointer({
-    baseUrl,
-    release: manifest.release,
-    manifest: manifestEntry,
-    bundle: manifest.bundle
-      ? { sha256: manifest.bundle.sha256, bytes: manifest.bundle.bytes }
-      : null,
-    networkBundle: manifest.networkBundle
-      ? { sha256: manifest.networkBundle.sha256, bytes: manifest.networkBundle.bytes }
-      : null,
-    mirror: mirror ? { sha256: mirror.sha256, bytes: mirror.bytes } : null,
-    readingBundle: manifest.readingBundle
-      ? { sha256: manifest.readingBundle.sha256, bytes: manifest.readingBundle.bytes }
-      : null,
-    readingPackages: manifest.readingPackages
-      ? Object.fromEntries(
-          Object.entries(manifest.readingPackages).map(([slug, resource]) => [
-            slug,
-            { sha256: resource.sha256, bytes: resource.bytes },
-          ]),
-        )
-      : undefined,
-    locales: serializeLocalePointers(manifest.locales),
-    artifacts: artifacts.map(({ file, sha256, bytes }) => ({ file, sha256, bytes })),
-    media: media.map(({ body, ...item }) => item),
-  });
+  const pointer = buildCompiledPointer(release, { baseUrl, media, mirror });
   const pointerText = await formatJson(pointer);
   if (dryRun) {
     console.log(`[dry-run] pointer release ${pointer.release}; ${media.length} mídias`);

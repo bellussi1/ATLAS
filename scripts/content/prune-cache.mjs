@@ -14,11 +14,17 @@
 import { readdir, readFile, stat, unlink } from 'node:fs/promises';
 import { join } from 'node:path';
 
-import { collectLocaleResources, parsePointer, pointerPath, projectRoot } from './r2-content.mjs';
+import {
+  collectLocaleResources,
+  collectManifestResources,
+  compiledDirectory,
+  parsePointer,
+  pointerPath,
+  projectRoot,
+} from './r2-content.mjs';
 
 const dryRun = process.argv.includes('--dry-run');
 const cache = join(projectRoot, 'generated/content-cache');
-const compiled = join(projectRoot, 'generated/content');
 const localPointerPath = join(cache, 'pointer.json');
 
 async function exists(path) {
@@ -49,25 +55,13 @@ function collectPointerKeys(pointer) {
 }
 
 async function collectManifestFiles() {
-  const path = join(compiled, 'manifest.json');
+  const path = join(compiledDirectory, 'manifest.json');
   if (!(await exists(path))) return new Set();
   const manifest = JSON.parse(await readFile(path, 'utf8'));
   const files = new Set(['manifest.json']);
-  const add = (resource) => {
-    if (resource?.file) files.add(resource.file);
-  };
-  for (const collection of manifest.collections ?? []) add(collection);
-  for (const ideology of manifest.ideologies ?? []) add(ideology);
-  for (const itinerary of manifest.itineraries ?? []) add(itinerary);
-  add(manifest.search);
-  add(manifest.adjacency);
-  add(manifest.layouts);
-  add(manifest.network);
-  add(manifest.bundle);
-  add(manifest.networkBundle);
-  add(manifest.readingBundle);
-  for (const pkg of Object.values(manifest.readingPackages ?? {})) add(pkg);
-  for (const resource of collectLocaleResources(manifest.locales)) add(resource);
+  for (const resource of collectManifestResources(manifest)) {
+    if (resource.file) files.add(resource.file);
+  }
   return files;
 }
 
@@ -103,11 +97,11 @@ async function main() {
       if (!dryRun) await unlink(target).catch(() => undefined);
     }
   }
-  const compiledFiles = await readdir(compiled).catch(() => []);
+  const compiledFiles = await readdir(compiledDirectory).catch(() => []);
   for (const file of compiledFiles) {
     if (!/^[a-z0-9-]+\.[a-f0-9]{64}\.json$/.test(file)) continue;
     if (keepManifest.has(file)) continue;
-    const target = join(compiled, file);
+    const target = join(compiledDirectory, file);
     freed += await size(target);
     removed += 1;
     if (!dryRun) await unlink(target).catch(() => undefined);

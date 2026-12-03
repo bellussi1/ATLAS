@@ -473,11 +473,16 @@ describe('knowledge network', () => {
     expect(firstSentence('a'.repeat(400), 50).length).toBeLessThanOrEqual(50);
   });
 
-  it('lays nodes out deterministically and never lets two shapes touch', () => {
+  it('lays out a deterministic, collision-free graph with distinct text-based regions', () => {
     const a = layoutNetwork(network.nodes, network.edges);
     const b = layoutNetwork(network.nodes, network.edges);
     expect([...a.positions.entries()]).toEqual([...b.positions.entries()]);
     expect(a.positions.size).toBe(network.nodes.length);
+    const collections = new Set(network.nodes.flatMap((node) => node.collections));
+    const regions = a.regions.map(({ id }) => id);
+    expect(regions.length).toBeGreaterThan(0);
+    expect(regions.every((id) => id.startsWith('ctx-') && !collections.has(id))).toBe(true);
+    expect(new Set(regions).size).toBe(regions.length);
     for (const { x, y } of a.positions.values()) {
       expect(x).toBeGreaterThanOrEqual(0);
       expect(x).toBeLessThanOrEqual(a.width);
@@ -496,20 +501,6 @@ describe('knowledge network', () => {
     expect(touches).toEqual([]);
     expect(layoutNetwork([], []).positions.size).toBe(0);
   }, 120_000);
-
-  it('groups nodes by text context instead of collection', () => {
-    const layout = layoutNetwork(network.nodes, network.edges);
-    const collections = new Set(network.nodes.flatMap((node) => node.collections));
-    expect(layout.regions.length).toBeGreaterThan(0);
-    expect(layout.regions.every((region) => region.id.startsWith('ctx-'))).toBe(true);
-    expect(layout.regions.some((region) => collections.has(region.id))).toBe(false);
-  }, 30000);
-
-  it('returns one semantic region per context group', () => {
-    const { regions } = layoutNetwork(network.nodes, network.edges);
-    expect(regions.length).toBeGreaterThan(0);
-    expect(new Set(regions.map((region) => region.id)).size).toBe(regions.length);
-  }, 30000);
 
   it('keeps the on-screen node scale within the reserved range', () => {
     expect(nodeScaleFor(0.01)).toBe(MAX_NODE_SCALE);

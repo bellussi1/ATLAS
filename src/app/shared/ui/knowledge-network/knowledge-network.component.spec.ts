@@ -1,6 +1,7 @@
 import { TestBed } from '@angular/core/testing';
 import { provideRouter, Router } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
+import { readerPredicate } from '@core/content/editorial/reader-voice';
 import { entityMedia } from '@core/content/media/asset-license';
 import { labelRelevance } from '@core/content/queries/knowledge-network';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
@@ -123,6 +124,64 @@ describe('KnowledgeNetworkComponent', () => {
     expect(component.selectedId()).toBe(other.id);
     expect(component.pathFrom()).toBeNull();
     expect(component.pathTo()).toBeNull();
+  });
+
+  it('shows the exact relation and its source for parallel links traversed in reverse', async () => {
+    const atlas = methodologyKnowledgeGraph.atlases.find(
+      (collection) => collection.id === 'atlas-liberalism',
+    )!;
+    const base = {
+      ...atlas.relations[0],
+      id: 'first-path-relation',
+      fromEntityId: atlas.entities[0].id,
+      toEntityId: atlas.entities[1].id,
+      type: 'influenced' as const,
+      label: 'influenciou',
+      reverseLabel: 'foi influenciado por',
+    };
+    const provenance = {
+      source: 'wikipedia' as const,
+      url: 'https://pt.wikipedia.org/wiki/Liberalismo',
+      retrievedAt: '2026-11-28',
+    };
+    const relations = [
+      { ...base, provenance },
+      {
+        ...base,
+        id: 'parallel-path-relation',
+        reverseLabel: 'recebeu influência de',
+        provenance: { ...provenance, url: 'https://pt.wikipedia.org/wiki/Iluminismo' },
+      },
+    ];
+    TestBed.overrideProvider(ContentRepository, {
+      useValue: {
+        knowledgeGraph: { ...methodologyKnowledgeGraph, atlases: [{ ...atlas, relations }] },
+        layouts: {},
+      },
+    });
+    const fixture = await render();
+    const component = fixture.componentInstance;
+    const [edge] = component.visible().edges;
+    component.setPathEndpoint('from', edge.target);
+    component.setPathEndpoint('to', edge.source);
+    fixture.detectChanges();
+
+    const disclosure = root(fixture).querySelector<HTMLDetailsElement>('.path-relations')!;
+    expect(disclosure.open).toBe(false);
+    disclosure.open = true;
+    const titles = component.pathNodes().map((node) => node.title);
+    expect(disclosure.querySelector('.relation-sentence')?.textContent?.trim()).toBe(
+      `${titles[0]} ${readerPredicate(edge.phraseReverse)} ${titles[1]}`,
+    );
+    expect(disclosure.querySelector('a')?.href).toBe(provenance.url);
+
+    component.nextPathVariant();
+    fixture.detectChanges();
+    expect(disclosure.open).toBe(true);
+    expect(disclosure.querySelector('.relation-sentence')?.textContent?.trim()).toBe(
+      `${titles[0]} recebeu influência de ${titles[1]}`,
+    );
+    expect(disclosure.querySelector('a')?.href).toBe(relations[1].provenance.url);
   });
 
   it('restores a shared path from de/para and keeps it in the address', async () => {

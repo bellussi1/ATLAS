@@ -1,6 +1,6 @@
 # INP de laboratório nas leituras
 
-Status: medição inicial
+Status: histórico
 Data: 09/11/2026
 
 ## Método

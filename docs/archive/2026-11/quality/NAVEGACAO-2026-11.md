@@ -1,6 +1,6 @@
 # Navegação e carregamento do conteúdo
 
-Status: medição antes e depois
+Status: histórico
 Data: 09/11/2026
 
 ## Método

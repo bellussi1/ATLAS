@@ -18,12 +18,13 @@ import { artifactKey, buildPointer, serializeLocalePointers } from './r2-content
 import { buildReadingPackage } from './reading-package.mjs';
 import { auditReviewSeals } from './review-seals.mjs';
 
+const { featureWithEditorialSlot } = await import('../../src/app/core/analytics/popularity.ts');
 const { buildDiscoveryIndex } =
   await import('../../src/app/core/content/queries/discovery-index.ts');
 const { buildKnowledgeNetwork, rankClaims } =
   await import('../../src/app/core/content/queries/knowledge-network.ts');
 const { layoutNetwork } = await import('../../src/app/core/content/queries/network-layout.ts');
-const { queryKnowledgeRelations } =
+const { buildKnowledgeAdjacency } =
   await import('../../src/app/core/content/queries/knowledge-graph.ts');
 const { graphGeometry, temporalAxis } =
   await import('../../src/app/features/ideologies/utils/visualization-geometry.ts');
@@ -49,7 +50,7 @@ const {
 const { localeEntitiesPackSchema, localeItinerariesPackSchema, localeReadingPackSchema } =
   await import('../../src/app/core/content/models/content-translation.ts');
 const projectRoot = fileURLToPath(new URL('../../', import.meta.url));
-const homeStatsPath = join(projectRoot, 'generated/home-stats.json');
+const generatedDirectory = join(projectRoot, 'generated');
 const defaultStaleQueuePath = join(projectRoot, 'generated/translation-stale-queue.json');
 
 /** Short copy for the home reading selector; new readings fall back to the public summary. */
@@ -69,33 +70,10 @@ const readingStatusLabels = {
   revisado: 'Revisão registrada',
 };
 
-/** A short passage already published in the reading, taken from its first content chapter. */
-function readingExcerpt(page) {
-  for (const chapter of page.chapters) {
-    if (['introducao', 'fontes', 'conexoes'].includes(chapter.id)) continue;
-    for (const block of chapter.blocks) {
-      if (block.type === 'explorations' && block.items?.length) {
-        const item = block.items[0];
-        if (item.summary) return { heading: chapter.title, paragraph: item.summary };
-      }
-      if (block.type === 'entities') {
-        const note = Object.values(block.notes ?? {})[0];
-        if (note) return { heading: chapter.title, paragraph: note };
-      }
-    }
-    const paragraph = (chapter.narrative ?? []).find(
-      (value) => typeof value === 'string' && value.length >= 40,
-    );
-    if (paragraph) return { heading: chapter.title, paragraph };
-  }
-  return { heading: page.chapters[0]?.title ?? 'Leitura', paragraph: page.summary };
-}
-
 /** Counts and reading cards compiled into the home page; no content request at runtime. */
-function homeStats(graph, network, readings) {
+function buildReadingSnapshots(graph, network, readings, popularity) {
   const entities = graph.atlases.flatMap((atlas) => atlas.entities);
   const relations = graph.atlases.flatMap((atlas) => atlas.relations);
-  const discovery = new Set(['encyclopedic-link', 'editorial-link', 'related_to']);
   const sources = new Set(graph.atlases.flatMap((atlas) => atlas.sources.map((s) => s.id)));
   // Unlisted readings are compiled and reachable by direct URL, but do not change the curated
   // four-reading home, search index or counts.
@@ -123,25 +101,30 @@ function homeStats(graph, network, readings) {
       palette: registry?.palette ?? 'atlas',
       seed:
         readingSeeds[slug] ?? [...slug].reduce((sum, char) => sum + char.charCodeAt(0), 0) % 9973,
-      excerpt: readingExcerpt(page),
     };
   });
-  return {
-    updatedAt: graph.updatedAt,
-    counts: {
-      verbetes:
-        graph.atlases.find((atlas) => atlas.id === 'atlas-verbetes-citados')?.entities.length ?? 0,
-      entities: entities.length,
-      relations: relations.length,
-      documentedRelations: relations.filter((relation) => !discovery.has(relation.type)).length,
-      dated: entities.filter((entity) => entity.temporalExtent).length,
-      sources: sources.size,
-      nodes: network.nodes.length,
-      links: network.edges.length,
-      readings: listed.length,
-      chapters: listed.reduce((sum, { page }) => sum + page.chapters.length, 0),
+  const featured = featureWithEditorialSlot(
+    cards,
+    (card) => `/leitura/${card.slug}`,
+    popularity,
+    4,
+    {
+      eligible: (card) => !card.statusLabel.toLowerCase().includes('rascunho'),
     },
-    readings: cards,
+  ).map(({ slug, title, tagline }) => ({ slug, title, tagline }));
+  return {
+    home: {
+      counts: {
+        entities: entities.length,
+        relations: relations.length,
+        sources: sources.size,
+        links: network.edges.length,
+        readings: cards.length,
+        chapters: cards.reduce((sum, card) => sum + card.chapters, 0),
+      },
+      readings: featured,
+    },
+    cards,
   };
 }
 
@@ -179,11 +162,7 @@ export async function buildContent({
       : null);
   const entities = graph.atlases.flatMap((atlas) => atlas.entities);
   const readingTexts = {};
-  const adjacency = adjacencySchema.parse(
-    Object.fromEntries(
-      entities.map((entity) => [entity.id, queryKnowledgeRelations(graph, entity.id)]),
-    ),
-  );
+  const adjacency = adjacencySchema.parse(buildKnowledgeAdjacency(graph));
   const goldenAngle = Math.PI * (3 - Math.sqrt(5));
   const network = buildKnowledgeNetwork(graph);
   const networkGraph = networkGraphSchema.parse({
@@ -319,11 +298,18 @@ export async function buildContent({
   if (sealIssues.length) throw new Error(`Selos de revisão: ${sealIssues.join('; ')}`);
   // The home carries a compiled snapshot of the release: no content request on the first screen.
   if (resolve(outputDirectory) === resolve(join(projectRoot, 'generated/content'))) {
-    await mkdir(join(projectRoot, 'generated'), { recursive: true });
-    await writeFile(
-      homeStatsPath,
-      `${JSON.stringify(homeStats(graph, network, readings), null, 2)}\n`,
+    await mkdir(generatedDirectory, { recursive: true });
+    const popularity = JSON.parse(
+      await readFile(join(projectRoot, 'content/metrics/popularity.json'), 'utf8'),
     );
+    const { home, cards } = buildReadingSnapshots(graph, network, readings, popularity);
+    await Promise.all([
+      atomicFile(join(generatedDirectory, 'home-stats.json'), `${JSON.stringify(home, null, 2)}\n`),
+      atomicFile(
+        join(generatedDirectory, 'reading-cards.json'),
+        `${JSON.stringify(cards, null, 2)}\n`,
+      ),
+    ]);
   }
   // Readings and records keep 0 bytes of non-default translations; English packs travel separately on demand.
   const search = searchIndexSchema.parse(buildDiscoveryIndex(graph, readingTexts, []));

@@ -286,3 +286,41 @@ test('buildReadingPackage preserves regimeProfile classification evidences and r
     }
   }
 });
+
+test('home snapshot ships only the featured links and keeps the full catalogue separate', async () => {
+  const [home, cards, popularity] = await Promise.all(
+    [
+      'generated/home-stats.json',
+      'generated/reading-cards.json',
+      'content/metrics/popularity.json',
+    ].map(async (path) =>
+      JSON.parse(await readFile(new URL(`../../${path}`, import.meta.url), 'utf8')),
+    ),
+  );
+  const { featureWithEditorialSlot } = await import('../../src/app/core/analytics/popularity.ts');
+  const featured = featureWithEditorialSlot(
+    cards,
+    (card) => `/leitura/${card.slug}`,
+    popularity,
+    4,
+    {
+      eligible: (card) => !card.statusLabel.toLowerCase().includes('rascunho'),
+    },
+  ).map(({ slug, title, tagline }) => ({ slug, title, tagline }));
+  assert.equal(cards.length, home.counts.readings);
+  assert.ok(cards.length > 4);
+  assert.deepEqual(home.readings, featured);
+  assert.ok(cards.every((card) => !('excerpt' in card)));
+});
+
+test('compiled adjacency matches directional queries for every entity', async () => {
+  const { buildKnowledgeAdjacency, queryKnowledgeRelations } =
+    await import('../../src/app/core/content/queries/knowledge-graph.ts');
+  const graph = await readSourceGraph();
+  const expected = Object.fromEntries(
+    graph.atlases.flatMap(({ entities }) =>
+      entities.map(({ id }) => [id, queryKnowledgeRelations(graph, id)]),
+    ),
+  );
+  assert.deepEqual(buildKnowledgeAdjacency(graph), expected);
+});

@@ -17,7 +17,7 @@ import {
 } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
-import { readerProse } from '@core/content/editorial/reader-voice';
+import { readerPredicate, readerProse } from '@core/content/editorial/reader-voice';
 import { entityMedia } from '@core/content/media/asset-license';
 import { ContentMediaPipe } from '@core/content/media/content-media.pipe';
 import type { KnowledgeGraph, Scope } from '@core/content/models/content-schema';
@@ -25,8 +25,10 @@ import { itinerariesForEntity, readingsForEntity } from '@core/content/queries/c
 import {
   buildKnowledgeNetwork,
   filterNetwork,
+  findNetworkPaths,
   type KnowledgeNetwork,
   labelRelevance,
+  linksOf,
   type NetworkEdge,
   type NetworkKindDefinition,
   networkKindDefinition,
@@ -48,6 +50,7 @@ import {
   relationWeightDefinition,
   relationWeights,
   searchNodes,
+  selectNetworkPath,
 } from '@core/content/queries/knowledge-network';
 import {
   LABEL_HEIGHT,
@@ -71,6 +74,7 @@ import { AtlasGeometricIllustrationComponent } from '@shared/ui/geometric-illust
 import { illustrationPalette } from '@shared/ui/geometric-illustration/illustration';
 import { AtlasIconComponent } from '@shared/ui/icon/icon.component';
 import { AtlasKindIconComponent } from '@shared/ui/kind-icon/kind-icon.component';
+import { RelationEntryComponent } from '@shared/ui/relation-entry/relation-entry.component';
 import { AtlasSectionSwitcherComponent } from '@shared/ui/section-switcher/section-switcher.component';
 import { TourService } from '@shared/ui/tour/tour.service';
 
@@ -209,6 +213,7 @@ const classificationLabels: Record<string, string> = {
     AtlasNetworkNextComponent,
     AtlasNetworkStartComponent,
     AtlasIconComponent,
+    RelationEntryComponent,
     ContentMediaPipe,
     TranslatePipe,
   ],
@@ -297,7 +302,7 @@ export class KnowledgeNetworkComponent {
   readonly pathEndpoints = computed(() => {
     const from = this.pathFrom();
     const to = this.pathTo();
-    return from && to ? { from, to, variant: this.pathVariant() } : null;
+    return from && to ? { from, to } : null;
   });
   /** Explicit choice of the reader; until then the panel follows the screen size. */
   readonly controlsOpen = signal<boolean | null>(null);
@@ -366,21 +371,27 @@ export class KnowledgeNetworkComponent {
 
   readonly total = this.network.nodes.length;
   readonly loading = computed(() => this.positions() === null && this.total > 0);
-  readonly visible = computed(() =>
+  private readonly visibleCut = computed(() =>
     filterNetwork(this.network, {
       kinds: this.kindsOn(),
       scopes: ALL_SCOPES,
       families: this.familiesOn(),
       collections: this.activeCollections(),
       onlyConnected: this.onlyConnected(),
-      neighborhood: null,
-      period: null,
-      path: this.pathEndpoints(),
     }),
   );
-  readonly visibleIds = computed(() => new Set(this.visible().nodes.map((node) => node.id)));
+  private readonly pathVariants = computed(() => {
+    const endpoints = this.pathEndpoints();
+    return endpoints ? findNetworkPaths(this.visibleCut(), endpoints.from, endpoints.to) : null;
+  });
+  readonly visible = computed(() => {
+    const cut = this.visibleCut();
+    const variants = this.pathVariants();
+    return variants ? { ...cut, path: selectNetworkPath(variants, this.pathVariant()) } : cut;
+  });
+  readonly visibleIds = computed(() => new Set(this.visibleCut().nodes.map((node) => node.id)));
   private readonly visibleEdgeIds = computed(
-    () => new Set(this.visible().edges.map((edge) => edge.id)),
+    () => new Set(this.visibleCut().edges.map((edge) => edge.id)),
   );
   readonly filtersActive = computed(
     () =>
@@ -390,7 +401,7 @@ export class KnowledgeNetworkComponent {
       this.onlyConnected() ||
       !!this.pathEndpoints(),
   );
-  readonly matches = computed(() => searchNodes(this.visible().nodes, this.query()));
+  readonly matches = computed(() => searchNodes(this.visibleCut().nodes, this.query()));
   readonly matchIds = computed(() => new Set(this.matches().map((node) => node.id)));
   readonly selected = computed(() => {
     const id = this.selectedId();
@@ -474,7 +485,7 @@ export class KnowledgeNetworkComponent {
     });
     if (entries.length >= 4) return entries;
     // A narrower cut falls back to its best-connected records.
-    return [...this.visible().nodes]
+    return [...this.visibleCut().nodes]
       .sort((a, b) => b.degree - a.degree)
       .slice(0, 6)
       .map((node) => this.startEntry(node));
@@ -531,6 +542,29 @@ export class KnowledgeNetworkComponent {
     return path.nodes
       .map((id) => this.nodeIndex.get(id))
       .filter((node): node is NetworkNode => !!node);
+  });
+  readonly pathRelations = computed(() => {
+    const path = this.visible().path;
+    if (!path?.found) return [];
+    return path.edges.flatMap((id, index) => {
+      const edge = this.edgeIndex.get(id);
+      const from = this.nodeIndex.get(path.nodes[index]);
+      const to = this.nodeIndex.get(path.nodes[index + 1]);
+      if (!edge || !from || !to) return [];
+      const verb = readerPredicate(this.linkVerb({ edge, outgoing: edge.source === from.id }));
+      return [
+        {
+          id,
+          sentence: `${from.title} ${verb} ${to.title}`,
+          nature: this.natureOf(edge).label,
+          family: relationFamilyDefinition(edge.family).label,
+          evidence:
+            edge.sourceName && edge.sourceUrl
+              ? [{ id, title: edge.sourceName, url: edge.sourceUrl, quote: null, locator: null }]
+              : [],
+        },
+      ];
+    });
   });
   /**
    * The node whose surroundings are lit. Hovering takes precedence; without a hover, the
@@ -648,7 +682,7 @@ export class KnowledgeNetworkComponent {
     const bounds = this.contentBounds();
     // Keyboard focus may arrive during a glide, before the final culling bounds are known.
     const kept = new Set([this.focusId()].filter((id): id is string => !!id));
-    return this.visible().nodes.flatMap((node) => {
+    return this.visibleCut().nodes.flatMap((node) => {
       const point = positions.get(node.id);
       const meta = this.preparedNodes.get(node.id);
       if (!point || !meta) return [];
@@ -724,7 +758,7 @@ export class KnowledgeNetworkComponent {
   /** True when the selected record is one of the shapes drawn in this cut of the map. */
   readonly selectedVisible = computed(() => {
     const id = this.selectedId();
-    return !!id && this.visible().nodes.some((node) => node.id === id);
+    return !!id && this.visibleIds().has(id);
   });
   /** Precomputed geometry and fade per visible edge; independent of pan and zoom. */
   private readonly baseEdges = computed(() => {
@@ -732,7 +766,7 @@ export class KnowledgeNetworkComponent {
     if (!positions) return [];
     const { width, height } = this.world();
     const spacing = Math.sqrt((width * height) / Math.max(1, this.total));
-    return this.visible().edges.flatMap((edge: NetworkEdge) => {
+    return this.visibleCut().edges.flatMap((edge: NetworkEdge) => {
       const from = positions.get(edge.source);
       const to = positions.get(edge.target);
       const targetMeta = this.preparedNodes.get(edge.target);
@@ -964,10 +998,10 @@ export class KnowledgeNetworkComponent {
     const byId = new Map(nodes.map((item) => [item.node.id, item]));
     const budget = lit ? Infinity : labelBudget(tier);
     const selected = Number.isFinite(budget)
-      ? spreadCandidates(optional, budget, { width, height })
+      ? spreadCandidates(optional, budget, { width, height }, budget * 4)
       : optional;
     const neighbours = this.neighbours();
-    const placed = placeLabels([...candidates, ...selected], obstacles, Infinity, bounds).flatMap(
+    const placed = placeLabels([...candidates, ...selected], obstacles, budget, bounds).flatMap(
       (label, order) => {
         const item = byId.get(label.id);
         return item
@@ -2317,22 +2351,7 @@ export class KnowledgeNetworkComponent {
 
   private fastLinksOf(id: string): NodeLink[] {
     const incident = this.incidentEdges.get(id);
-    if (!incident?.length) return [];
-    const allowed = this.visibleEdgeIds();
-    const links: NodeLink[] = [];
-    for (const edge of incident) {
-      if (!allowed.has(edge.id)) continue;
-      const other = this.nodeIndex.get(edge.source === id ? edge.target : edge.source);
-      if (other) links.push({ edge, other, outgoing: edge.source === id });
-    }
-    return links.sort(
-      (a, b) =>
-        relationWeightDefinition(a.edge.weight).rank -
-          relationWeightDefinition(b.edge.weight).rank ||
-        relationNatureDefinition(a.edge.nature).rank -
-          relationNatureDefinition(b.edge.nature).rank ||
-        b.other.degree - a.other.degree,
-    );
+    return incident ? linksOf(id, incident, this.nodeIndex, this.visibleEdgeIds()) : [];
   }
 
   private nodeAt(point: { x: number; y: number }): NetworkNode | null {

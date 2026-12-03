@@ -157,6 +157,18 @@ describe('semantic zoom labels', () => {
     expect(shortenLabel('Palavra', 4)).toBe('Pal…');
   });
 
+  it('tries reserve labels when the first candidates do not fit', () => {
+    const candidates = [
+      candidate('blocked', 30, 25, 0),
+      { ...candidate('available', 150, 25, 2), text: 'Lei' },
+      candidate('extra', 225, 25, 1),
+    ];
+    const obstacles = [{ id: 'crowd', x: 30, y: 25, radius: 80 }];
+    const bounds = { left: 0, top: 0, right: 300, bottom: 70 };
+    const selected = spreadCandidates(candidates, 1, { width: 300, height: 70 }, 2);
+    expect(placeLabels(selected, obstacles, 1, bounds).map(({ id }) => id)).toEqual(['available']);
+  });
+
   it('spreads labels across areas before filling the best community', () => {
     const many = Array.from({ length: 20 }, (_, index) => ({
       ...candidate(`dense-${index}`, 60, 60, index),

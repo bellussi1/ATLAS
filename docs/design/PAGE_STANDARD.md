@@ -48,7 +48,7 @@ Uma leitura contínua não é exclusiva de ideologias. Pessoas, acontecimentos, 
 - O selo editorial deriva o estado do dossiê: uma leitura em `rascunho` aparece como "Versão preliminar"; `com-fontes` mantém "Conteúdo com fontes"; `revisado` exige revisor identificado.
 - A bibliografia final reúne todas as fontes citadas no dossiê, inclusive as dos blocos e das revisões. Uma lista seletiva não pode ser rotulada de integral.
 - Lacunas de capítulo usam uma nota compacta. Quando falta uma cronologia, o aviso de cobertura e o estado vazio do capítulo são uma única mensagem, não duas caixas empilhadas.
-- O mapa dos próximos assuntos, incluindo Governo Vargas, Trabalhismo, Golpe de 1964 e Ditadura militar, está em `docs/research/readings-map.md`.
+- Os recortes e fontes propostos para Era Vargas, Trabalhismo, Golpe de 1964 e Ditadura militar estão no [mapa editorial de novembro de 2026](../archive/2026-11/editorial/MAPA-DE-LEITURAS.md).
 
 ## 2. Contrato de cobertura editorial
 

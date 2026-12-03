@@ -284,7 +284,9 @@ export function layoutNetwork(
   const members = new Map<string, NetworkNode[]>();
   for (const node of nodes) {
     const group = groupOf.get(node.id)!;
-    members.set(group, [...(members.get(group) ?? []), node]);
+    const list = members.get(group);
+    if (list) list.push(node);
+    else members.set(group, [node]);
   }
   const context = contextLinks(nodes, vectors, groupOf);
   const attached = new Set([
@@ -296,15 +298,18 @@ export function layoutNetwork(
   interface Hub extends SimulationNodeDatum {
     id: string;
     radius: number;
+    step: number;
   }
   const hubs: Hub[] = [...members.entries()]
     .sort((a, b) => b[1].length - a[1].length)
     .map(([id, list], index, all) => {
       const angle = (index / all.length) * Math.PI * 2;
       const spread = Math.sqrt(count) * 40;
+      const step = spiralStep(list);
       return {
         id,
-        radius: Math.max(70, spiralStep(list) * Math.sqrt(list.length) + 30),
+        radius: Math.max(70, step * Math.sqrt(list.length) + 30),
+        step,
         x: Math.cos(angle) * spread,
         y: Math.sin(angle) * spread,
       };
@@ -346,25 +351,20 @@ export function layoutNetwork(
   // Step 2: nodes sit on an even spiral inside their group, attached ones in the middle;
   // records with no relation but with a context match move toward that vocabulary.
   const slot = new Map<string, number>();
-  const order = new Map<string, number>();
-  for (const [group, list] of members) {
+  for (const list of members.values()) {
     const sorted = [...list].sort(
       (a, b) =>
         Number(attached.has(b.id)) - Number(attached.has(a.id)) ||
         (attached.has(a.id) ? b.degree - a.degree : a.kind.localeCompare(b.kind)) ||
         (a.title ?? a.id).localeCompare(b.title ?? b.id),
     );
-    sorted.forEach((node, index) => {
-      slot.set(node.id, index);
-      order.set(group, spiralStep(list));
-    });
+    sorted.forEach((node, index) => slot.set(node.id, index));
   }
   const simNodes: SimNode[] = nodes.map((node) => {
     const group = groupOf.get(node.id)!;
     const hub = hubById.get(group)!;
     const index = slot.get(node.id)!;
-    const step = order.get(group)!;
-    const reach = step * Math.sqrt(index + 0.5);
+    const reach = hub.step * Math.sqrt(index + 0.5);
     const angle = index * GOLDEN_ANGLE;
     const x = (hub.x ?? 0) + Math.cos(angle) * reach;
     const y = (hub.y ?? 0) + Math.sin(angle) * reach;

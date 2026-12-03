@@ -1,6 +1,10 @@
 import { type Atlas, knowledgeGraphSchema } from '@core/content/models/content-schema';
 
-import { queryKnowledgeEntities, queryKnowledgeRelations } from './knowledge-graph';
+import {
+  knowledgeEntityIndex,
+  queryKnowledgeEntities,
+  queryKnowledgeRelations,
+} from './knowledge-graph';
 
 const sharedEntity = {
   title: 'Registro documentado',
@@ -107,6 +111,22 @@ const graph = knowledgeGraphSchema.parse({
 });
 
 describe('knowledge graph queries', () => {
+  it('indexes the first matching slug and keeps release snapshots separate', () => {
+    const first = graph.atlases[0];
+    const duplicate = { ...graph.atlases[1].entities[0], slug: first.entities[0].slug };
+    const second = { ...graph.atlases[1], entities: [duplicate] };
+    const release = { ...graph, atlases: [first, second] };
+    const index = knowledgeEntityIndex(release);
+
+    expect(index.bySlug.get(duplicate.slug)).toBe(first.entities[0]);
+    expect(index.atlasByEntityId.get(duplicate.id)).toBe(second);
+    expect(index.bySlug.get('missing')).toBeUndefined();
+    expect(knowledgeEntityIndex(release)).toBe(index);
+    expect(knowledgeEntityIndex({ ...release, atlases: [second] }).bySlug.get(duplicate.slug)).toBe(
+      duplicate,
+    );
+  });
+
   it('filters entities by atlas, entity type, and overlapping period', () => {
     expect(
       queryKnowledgeEntities(graph, {

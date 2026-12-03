@@ -705,13 +705,16 @@ export interface VisibleNetwork {
   nodes: NetworkNode[];
   edges: NetworkEdge[];
   /** Set only when the path filter is active; `found: false` means no route in this cut. */
-  path?: {
-    nodes: string[];
-    edges: string[];
+  path?: NetworkPath & {
     found: boolean;
     variant?: number;
     totalVariants?: number;
   };
+}
+
+interface NetworkPath {
+  nodes: string[];
+  edges: string[];
 }
 
 /** Whether a node's known interval crosses the inclusive filter. */
@@ -757,7 +760,7 @@ function weightedDijkstra(
   to: string,
   edgePenalties: ReadonlyMap<string, number>,
   nodePenalties: ReadonlyMap<string, number>,
-): { nodes: string[]; edges: string[] } | null {
+): NetworkPath | null {
   const dist = new Map<string, number>([[from, 0]]);
   const previous = new Map<string, { node: string; edge: string }>();
   const visited = new Set<string>();
@@ -808,16 +811,14 @@ function weightedDijkstra(
 }
 
 /** Weighted shortest undirected routes in the filtered cut, favouring people, works and documented historical/action links. */
-function shortestPath(
-  nodes: readonly NetworkNode[],
-  edges: readonly NetworkEdge[],
+export function findNetworkPaths(
+  { nodes, edges }: Pick<VisibleNetwork, 'nodes' | 'edges'>,
   from: string,
   to: string,
-  variant = 0,
-): NonNullable<VisibleNetwork['path']> {
+): NetworkPath[] {
   const nodeMap = new Map(nodes.map((node) => [node.id, node]));
-  if (!nodeMap.has(from) || !nodeMap.has(to)) return { nodes: [], edges: [], found: false };
-  if (from === to) return { nodes: [from], edges: [], found: true, variant: 0, totalVariants: 1 };
+  if (!nodeMap.has(from) || !nodeMap.has(to)) return [];
+  if (from === to) return [{ nodes: [from], edges: [] }];
 
   const adjacency = new Map<string, { edge: NetworkEdge; other: string }[]>();
   const push = (source: string, target: string, edge: NetworkEdge) => {
@@ -831,7 +832,7 @@ function shortestPath(
   }
 
   const maxVariants = 5;
-  const variants: { nodes: string[]; edges: string[] }[] = [];
+  const variants: NetworkPath[] = [];
   const seenSignatures = new Set<string>();
   const edgePenalties = new Map<string, number>();
   const nodePenalties = new Map<string, number>();
@@ -853,11 +854,17 @@ function shortestPath(
     }
   }
 
-  if (variants.length === 0) return { nodes: [], edges: [], found: false };
+  return variants;
+}
+
+export function selectNetworkPath(
+  variants: readonly NetworkPath[],
+  variant = 0,
+): NonNullable<VisibleNetwork['path']> {
+  if (!variants.length) return { nodes: [], edges: [], found: false };
   const index = ((variant % variants.length) + variants.length) % variants.length;
   return {
-    nodes: variants[index].nodes,
-    edges: variants[index].edges,
+    ...variants[index],
     found: true,
     variant: index,
     totalVariants: variants.length,
@@ -876,13 +883,12 @@ export function filterNetwork(network: KnowledgeNetwork, filter: NetworkFilter):
   // A relation in this cut of the map brings its endpoints along, even when one of them was
   // catalogued in another collection. Otherwise a root or a bridge disappears and its links
   // are dropped with it.
-  const joining = network.edges.filter(
-    (edge) =>
-      filter.families.has(edge.family) &&
-      filter.collections.has(edge.collection) &&
-      (ids.has(edge.source) || ids.has(edge.target)),
-  );
-  const pulled = new Set(joining.flatMap((edge) => [edge.source, edge.target]));
+  const pulled = new Set<string>();
+  for (const edge of network.edges) {
+    if (!filter.families.has(edge.family) || !filter.collections.has(edge.collection)) continue;
+    if (ids.has(edge.source) && !ids.has(edge.target)) pulled.add(edge.target);
+    if (ids.has(edge.target) && !ids.has(edge.source)) pulled.add(edge.source);
+  }
   const nodes = network.nodes.filter(
     (node) =>
       ids.has(node.id) ||
@@ -901,29 +907,34 @@ export function filterNetwork(network: KnowledgeNetwork, filter: NetworkFilter):
   );
   const period = filter.period;
   const periodNodes = period ? nodes.filter((node) => inPeriod(node, period)) : nodes;
-  const periodIds = new Set(periodNodes.map((node) => node.id));
-  const periodEdges = period
+  const periodIds = period ? new Set(periodNodes.map((node) => node.id)) : null;
+  const periodEdges = periodIds
     ? edges.filter((edge) => periodIds.has(edge.source) && periodIds.has(edge.target))
     : edges;
-  const connected = filter.onlyConnected
-    ? new Set(periodEdges.flatMap((edge) => [edge.source, edge.target]))
-    : null;
-  const cutNodes = connected ? periodNodes.filter((node) => connected.has(node.id)) : periodNodes;
-  const cutEdges = connected
-    ? periodEdges.filter((edge) => connected.has(edge.source) && connected.has(edge.target))
-    : periodEdges;
+  let cutNodes = periodNodes;
+  if (filter.onlyConnected) {
+    const connected = new Set<string>();
+    for (const { source, target } of periodEdges) {
+      connected.add(source);
+      connected.add(target);
+    }
+    cutNodes = periodNodes.filter((node) => connected.has(node.id));
+  }
+  const cut = { nodes: cutNodes, edges: periodEdges };
   if (filter.path)
     return {
-      nodes: cutNodes,
-      edges: cutEdges,
-      path: shortestPath(cutNodes, cutEdges, filter.path.from, filter.path.to, filter.path.variant),
+      ...cut,
+      path: selectNetworkPath(
+        findNetworkPaths(cut, filter.path.from, filter.path.to),
+        filter.path.variant,
+      ),
     };
-  if (!filter.neighborhood) return { nodes: cutNodes, edges: cutEdges };
+  if (!filter.neighborhood) return cut;
   const { root, depth } = filter.neighborhood;
   // A root hidden by the type, collection or period filters has no neighbourhood to show.
   if (!cutNodes.some((node) => node.id === root)) return { nodes: [], edges: [] };
   const adjacency = new Map<string, Set<string>>();
-  for (const edge of cutEdges) {
+  for (const edge of periodEdges) {
     let from = adjacency.get(edge.source);
     if (!from) {
       from = new Set();
@@ -951,7 +962,7 @@ export function filterNetwork(network: KnowledgeNetwork, filter: NetworkFilter):
   }
   return {
     nodes: cutNodes.filter((node) => near.has(node.id)),
-    edges: cutEdges.filter((edge) => near.has(edge.source) && near.has(edge.target)),
+    edges: periodEdges.filter((edge) => near.has(edge.source) && near.has(edge.target)),
   };
 }
 
@@ -992,10 +1003,12 @@ export function linksOf(
   id: string,
   edges: readonly NetworkEdge[],
   nodes: ReadonlyMap<string, NetworkNode>,
+  allowed?: ReadonlySet<string>,
 ): NodeLink[] {
   const links: NodeLink[] = [];
   for (const edge of edges) {
     if (edge.source !== id && edge.target !== id) continue;
+    if (allowed && !allowed.has(edge.id)) continue;
     const other = nodes.get(edge.source === id ? edge.target : edge.source);
     if (other) links.push({ edge, other, outgoing: edge.source === id });
   }
