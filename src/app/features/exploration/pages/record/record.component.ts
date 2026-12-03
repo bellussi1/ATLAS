@@ -94,6 +94,18 @@ export class RecordComponent {
   private readonly location = inject(Location);
   private readonly i18n = inject(I18nService);
   readonly repository = inject(ContentRepository);
+  protected readonly sequenceColumns = [
+    {
+      side: 'before',
+      heading: 'record.recipe.event.sequence.beforeHeading',
+      empty: 'record.recipe.event.sequence.beforeEmpty',
+    },
+    {
+      side: 'after',
+      heading: 'record.recipe.event.sequence.afterHeading',
+      empty: 'record.recipe.event.sequence.afterEmpty',
+    },
+  ] as const;
   readonly copyStatus = signal('');
   readonly precisionLabel = computed<Record<string, string>>(() => ({
     year: this.i18n.t('record.precision.year'),
