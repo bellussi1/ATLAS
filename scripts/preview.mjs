@@ -9,6 +9,7 @@ import { chooseEncoding, headersFor, parseRules, resolveRequest } from './infra/
 const root = resolve('dist/atlas/browser');
 const contentRoot = resolve('generated/content-cache');
 const port = Number(process.env.ATLAS_PREVIEW_PORT ?? 4305);
+const host = process.env.ATLAS_PREVIEW_HOST ?? '127.0.0.1';
 const rules = parseRules(await readFile(resolve(root, '_headers'), 'utf8'));
 
 const types = {
@@ -66,6 +67,6 @@ const server = createServer(async (request, response) => {
     response.end('Not found');
   }
 });
-server.listen(port, '127.0.0.1', () => {
-  console.log(`Preview local: http://127.0.0.1:${server.address().port}`);
+server.listen(port, host, () => {
+  console.log(`Preview local: http://${host}:${server.address().port}`);
 });
