@@ -91,7 +91,7 @@ test('the graph loads the network bundle without the search and adjacency indexe
       resources.push(new URL(request.url()).pathname.replace(/^\/content(?=\/)/, ''));
   });
   await page.goto('/grafos');
-  await expect(page.locator('svg.canvas')).toBeVisible();
+  await expect(page.getByRole('group', { name: /^Grafo de verbetes e ligações/ })).toBeVisible();
   const pointer = await loadPointer();
   const manifest = await loadManifest();
   const compiled = resources.filter((path) => /^\/c\/[a-f0-9]{64}\.json$/.test(path));
