@@ -5,7 +5,6 @@ import { type HeroStatsSummary, HomeHeroComponent } from './home-hero.component'
 
 describe('HomeHeroComponent', () => {
   const stats: HeroStatsSummary = {
-    verbetes: 1318,
     entities: 1318,
     relations: 3003,
     sources: 120,

@@ -10,7 +10,7 @@ import {
   signal,
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { featureWithEditorialSlot, rankByPopularity } from '@core/analytics/popularity';
+import { rankByPopularity } from '@core/analytics/popularity';
 import { catalogueUrl, explorerCatalogues } from '@core/content/queries/explorer-catalogues';
 import { WORLD_MAP_ERA_PRESETS } from '@core/content/queries/world-map-eras';
 import { TranslatePipe } from '@core/i18n/translate.pipe';
@@ -28,34 +28,6 @@ import homeStats from '../../../../generated/home-stats.json';
 import { HomeHeroComponent } from './hero/home-hero.component';
 import { HomeHowtoComponent } from './howto/howto.component';
 import type { PosterLoomMode } from './poster-loom/poster-loom.component';
-
-interface HomeReading {
-  slug: string;
-  title: string;
-  tagline: string;
-  summary: string;
-  statusLabel: string;
-  palette: MosaicPalette;
-  seed: number;
-  excerpt: { heading: string; paragraph: string };
-}
-
-interface HomeData {
-  updatedAt: string;
-  counts: {
-    verbetes: number;
-    entities: number;
-    relations: number;
-    documentedRelations: number;
-    dated: number;
-    sources: number;
-    nodes: number;
-    links: number;
-    readings: number;
-    chapters: number;
-  };
-  readings: HomeReading[];
-}
 
 interface HomeItinerary {
   slug: string;
@@ -96,8 +68,6 @@ const FEATURED_ITINERARIES: readonly HomeItinerary[] = [
     seed: 31,
   },
 ];
-
-const compiledHome = homeStats as HomeData;
 
 /** Same families as the record cards: people rose, works and sources ochre, polities jenipapo. */
 const catalogueStamps: Record<string, StampTone> = {
@@ -155,16 +125,9 @@ export class HomePage {
       titleKey: `catalogue.${catalogue.path}.title` as UiTranslationKey,
       descriptionKey: `catalogue.${catalogue.path}.description` as UiTranslationKey,
     }));
-  readonly stats = compiledHome.counts;
+  readonly stats = homeStats.counts;
   readonly catalogueUrl = catalogueUrl;
-  /** Published readings compiled into the home, ranked by 30-day audiences with one editorial slot. */
-  readonly readings = featureWithEditorialSlot(
-    compiledHome.readings,
-    (item) => `/leitura/${item.slug}`,
-    popularity,
-    4,
-    { eligible: (item) => !item.statusLabel.toLowerCase().includes('rascunho') },
-  );
+  readonly readings = homeStats.readings;
   readonly featuredItineraries = rankByPopularity(
     FEATURED_ITINERARIES,
     (item) => `/itinerario/${item.slug}`,

@@ -7,6 +7,7 @@ const manifestPath = 'generated/content/manifest.json';
 const outputs = [
   manifestPath,
   'generated/home-stats.json',
+  'generated/reading-cards.json',
   'generated/translation-stale-queue.json',
   'generated/testing/content-fixture.json',
 ];

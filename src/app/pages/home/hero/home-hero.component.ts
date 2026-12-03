@@ -9,7 +9,6 @@ import { AtlasStampComponent } from '@shared/ui/stamp/stamp.component';
 import { PosterLoomComponent, type PosterLoomMode } from '../poster-loom/poster-loom.component';
 
 export interface HeroStatsSummary {
-  readonly verbetes: number;
   readonly entities: number;
   readonly relations: number;
   readonly sources: number;
