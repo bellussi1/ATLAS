@@ -15,7 +15,8 @@ import { CookieConsentService } from '@core/privacy/cookie-consent.service';
 import { TourStylesComponent } from './tour.styles.component';
 import type { TourId, TourStep } from './tour.types';
 import { TourLauncherComponent } from './tour-launcher.component';
-import { tourIdForUrl, TOURS } from './tours';
+import { tourIdForUrl } from './tour-routes';
+import { TOURS } from './tours';
 
 /** Longest the first visit waits for the page to have something to point at. */
 const INVITE_WAIT_MS = 8000;

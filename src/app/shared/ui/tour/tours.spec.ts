@@ -1,4 +1,5 @@
-import { tourIdForUrl, TOURS } from './tours';
+import { tourIdForUrl } from './tour-routes';
+import { TOURS } from './tours';
 
 describe('page tours', () => {
   it('maps each tour page to its tour and leaves other pages without one', () => {
