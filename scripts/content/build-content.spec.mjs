@@ -286,3 +286,15 @@ test('buildReadingPackage preserves regimeProfile classification evidences and r
     }
   }
 });
+
+test('compiled adjacency matches directional queries for every entity', async () => {
+  const { buildKnowledgeAdjacency, queryKnowledgeRelations } =
+    await import('../../src/app/core/content/queries/knowledge-graph.ts');
+  const graph = await readSourceGraph();
+  const expected = Object.fromEntries(
+    graph.atlases.flatMap(({ entities }) =>
+      entities.map(({ id }) => [id, queryKnowledgeRelations(graph, id)]),
+    ),
+  );
+  assert.deepEqual(buildKnowledgeAdjacency(graph), expected);
+});

@@ -23,7 +23,7 @@ const { buildDiscoveryIndex } =
 const { buildKnowledgeNetwork, rankClaims } =
   await import('../../src/app/core/content/queries/knowledge-network.ts');
 const { layoutNetwork } = await import('../../src/app/core/content/queries/network-layout.ts');
-const { queryKnowledgeRelations } =
+const { buildKnowledgeAdjacency } =
   await import('../../src/app/core/content/queries/knowledge-graph.ts');
 const { graphGeometry, temporalAxis } =
   await import('../../src/app/features/ideologies/utils/visualization-geometry.ts');
@@ -179,11 +179,7 @@ export async function buildContent({
       : null);
   const entities = graph.atlases.flatMap((atlas) => atlas.entities);
   const readingTexts = {};
-  const adjacency = adjacencySchema.parse(
-    Object.fromEntries(
-      entities.map((entity) => [entity.id, queryKnowledgeRelations(graph, entity.id)]),
-    ),
-  );
+  const adjacency = adjacencySchema.parse(buildKnowledgeAdjacency(graph));
   const goldenAngle = Math.PI * (3 - Math.sqrt(5));
   const network = buildKnowledgeNetwork(graph);
   const networkGraph = networkGraphSchema.parse({

@@ -83,6 +83,44 @@ export function queryKnowledgeEntities(
   );
 }
 
+function describeRelation(
+  atlasId: string,
+  relation: Relation,
+  outgoing: boolean,
+): KnowledgeRelationResult {
+  return {
+    atlasId,
+    relationId: relation.id,
+    relationType: relation.type,
+    direction: outgoing ? 'outgoing' : 'incoming',
+    relatedEntityId: outgoing ? relation.toEntityId : relation.fromEntityId,
+    label: outgoing ? relation.label : relation.reverseLabel,
+    context: relation.context,
+    uncertainty: relation.uncertainty,
+    temporalExtent: relation.temporalExtent,
+    evidenceIds: relation.evidenceIds,
+  };
+}
+
+/** Build the complete directed index in atlas/relation order, including isolated entities. */
+export function buildKnowledgeAdjacency(
+  graph: KnowledgeGraph,
+): Record<string, KnowledgeRelationResult[]> {
+  const entries = new Map<string, KnowledgeRelationResult[]>();
+  for (const atlas of graph.atlases) {
+    for (const { id } of atlas.entities) entries.set(id, []);
+  }
+  for (const atlas of graph.atlases) {
+    for (const relation of atlas.relations) {
+      entries.get(relation.fromEntityId)?.push(describeRelation(atlas.id, relation, true));
+      if (relation.toEntityId !== relation.fromEntityId) {
+        entries.get(relation.toEntityId)?.push(describeRelation(atlas.id, relation, false));
+      }
+    }
+  }
+  return Object.fromEntries(entries);
+}
+
 export function queryKnowledgeRelations(
   graph: KnowledgeGraph,
   entityId: string,
@@ -97,20 +135,7 @@ export function queryKnowledgeRelations(
           const outgoing = relation.fromEntityId === entityId && direction !== 'incoming';
           const incoming = relation.toEntityId === entityId && direction !== 'outgoing';
           if (!outgoing && !incoming) return [];
-          return [
-            {
-              atlasId: atlas.id,
-              relationId: relation.id,
-              relationType: relation.type,
-              direction: outgoing ? ('outgoing' as const) : ('incoming' as const),
-              relatedEntityId: outgoing ? relation.toEntityId : relation.fromEntityId,
-              label: outgoing ? relation.label : relation.reverseLabel,
-              context: relation.context,
-              uncertainty: relation.uncertainty,
-              temporalExtent: relation.temporalExtent,
-              evidenceIds: relation.evidenceIds,
-            },
-          ];
+          return [describeRelation(atlas.id, relation, outgoing)];
         })
       : [],
   );
