@@ -115,6 +115,62 @@ describe('ItineraryRepository', () => {
     expect(verifiedResource).not.toHaveBeenCalled();
   });
 
+  it('transfers only the ranked cards from a detail route', async () => {
+    const related = {
+      ...sampleItinerary,
+      id: 'itinerary-related-route',
+      slug: 'related-route',
+    };
+    TestBed.overrideProvider(CONTENT_INITIAL_PACKAGE, {
+      useValue: {
+        itineraries: { [sampleItinerary.slug]: sampleItinerary, [related.slug]: related },
+      },
+    });
+    TestBed.overrideProvider(PLATFORM_ID, { useValue: 'server' });
+
+    const result = await TestBed.inject(ItineraryRepository).relatedForSlug(sampleItinerary.slug);
+    expect(result).toEqual([
+      {
+        slug: related.slug,
+        title: related.title,
+        question: related.question,
+        kind: related.kind,
+        stopCount: related.stops.length,
+        shared: expect.any(Number),
+      },
+    ]);
+    const state = TestBed.inject(TransferState);
+    expect(
+      state.get(makeStateKey<typeof result>('itinerary-related:comparativo-liberdade'), []),
+    ).toEqual(result);
+    expect(state.hasKey(makeStateKey('itinerary-summaries'))).toBe(false);
+  });
+
+  it('hydrates related cards by slug and uses the catalogue on SPA navigation', async () => {
+    const verifiedResource = vi.fn(async () => sampleItinerary);
+    publishedRelease(verifiedResource);
+    const transfer = TestBed.inject(TransferState);
+    const cards = [
+      {
+        slug: 'related-route',
+        title: 'Title',
+        question: 'Question',
+        kind: 'historico',
+        stopCount: 2,
+        shared: 1,
+      },
+    ];
+    const key = makeStateKey<typeof cards>('itinerary-related:initial-route');
+    transfer.set(key, cards);
+    const repo = TestBed.inject(ItineraryRepository);
+
+    expect(await repo.relatedForSlug('initial-route')).toEqual(cards);
+    expect(transfer.hasKey(key)).toBe(false);
+    expect(verifiedResource).not.toHaveBeenCalled();
+    expect(await repo.relatedForSlug(sampleItinerary.slug)).toEqual([]);
+    expect(verifiedResource).toHaveBeenCalled();
+  });
+
   it('loads one itinerary by slug without the rest of the catalogue', async () => {
     const verifiedResource = vi.fn(async () => sampleItinerary);
     publishedRelease(verifiedResource);

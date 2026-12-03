@@ -34,11 +34,7 @@ import {
   type ItineraryKind,
   itineraryKindLabels,
 } from '@itineraries/models/itinerary.schema';
-import {
-  type ItinerarySummary,
-  summaryKeys,
-  toItinerarySummary,
-} from '@itineraries/models/itinerary-summary';
+import type { RelatedItinerarySummary } from '@itineraries/models/itinerary-summary';
 import { ItineraryProgressService } from '@itineraries/services/itinerary-progress.service';
 import { ItineraryRepository } from '@itineraries/services/itinerary-repository.service';
 import {
@@ -50,7 +46,6 @@ import {
   isAiTranslatedItinerary,
   ITINERARY_KIND_UI_KEYS,
   localizeItinerary,
-  localizeItinerarySummary,
 } from '@itineraries/utils/localized-itinerary';
 import { AtlasGeometricMosaicComponent } from '@shared/ui/geometric-mosaic/geometric-mosaic.component';
 import type { MosaicPalette } from '@shared/ui/geometric-mosaic/mosaic-tiles';
@@ -71,9 +66,6 @@ const KIND_PALETTES: Record<ItineraryKind, MosaicPalette> = {
   institucional: 'social-democracia',
 };
 
-/** How many other itineraries the closing section suggests. */
-const RELATED_ITINERARY_LIMIT = 3;
-
 interface StopNeighbor {
   slug: string;
   title: string;
@@ -91,15 +83,6 @@ interface StopEntityContext {
 
 interface LabelledDestination extends ResolvedDestination {
   title: string;
-}
-
-interface RelatedItinerary {
-  slug: string;
-  title: string;
-  question: string;
-  kindLabel: string;
-  stopCount: number;
-  shared: number;
 }
 
 @Component({
@@ -137,7 +120,7 @@ export class ItineraryPageComponent {
   readonly kindUiKeys = ITINERARY_KIND_UI_KEYS;
   readonly loading = signal(true);
   private readonly rawItinerary = signal<Itinerary | null>(null);
-  private readonly rawCatalogue = signal<readonly ItinerarySummary[]>([]);
+  private readonly rawRelated = signal<readonly RelatedItinerarySummary[]>([]);
   private readonly activeTranslation = computed(() => {
     const current = this.rawItinerary();
     if (!current || this.i18n.locale() !== 'en') return null;
@@ -149,13 +132,6 @@ export class ItineraryPageComponent {
     return this.i18n.locale() === 'en'
       ? localizeItinerary(current, this.activeTranslation())
       : current;
-  });
-  readonly catalogue = computed(() => {
-    const list = this.rawCatalogue();
-    if (this.i18n.locale() !== 'en') return list;
-    return list.map((item) =>
-      localizeItinerarySummary(item, this.content.itineraryTranslation?.(item.slug, 'en')),
-    );
   });
   readonly showingAiTranslation = computed(() =>
     Boolean(
@@ -320,28 +296,18 @@ export class ItineraryPageComponent {
     }));
   });
 
-  /** Other published itineraries ranked by shared destinations and context entities. */
-  readonly relatedItineraries = computed<readonly RelatedItinerary[]>(() => {
-    const current = this.itinerary();
-    if (!current) return [];
-    const own = summaryKeys(toItinerarySummary(current));
-    return this.catalogue()
-      .filter((item) => item.slug !== current.slug)
-      .map((item) => {
-        const shared = [...summaryKeys(item)].filter((key) => own.has(key)).length;
-        return { item, shared, sameKind: item.kind === current.kind ? 1 : 0 };
-      })
-      .filter((entry) => entry.shared > 0 || entry.sameKind)
-      .sort((a, b) => b.shared - a.shared || b.sameKind - a.sameKind)
-      .slice(0, RELATED_ITINERARY_LIMIT)
-      .map(({ item, shared }) => ({
-        slug: item.slug,
-        title: item.title,
-        question: item.question,
+  readonly relatedItineraries = computed(() => {
+    const english = this.i18n.locale() === 'en';
+    return this.rawRelated().map((item) => {
+      const translation = english ? this.content.itineraryTranslation?.(item.slug, 'en') : null;
+      const text = translation?.slug === item.slug ? translation.text : null;
+      return {
+        ...item,
+        title: text?.title ?? item.title,
+        question: text?.question ?? item.question,
         kindLabel: this.i18n.t(ITINERARY_KIND_UI_KEYS[item.kind]),
-        stopCount: item.stops.length,
-        shared,
-      }));
+      };
+    });
   });
 
   readonly activeStopIndex = computed(() => {
@@ -430,17 +396,22 @@ export class ItineraryPageComponent {
       )
       .subscribe((graph) => this.graphSignal.set(graph));
 
-    from(this.repository.summaries())
+    const slugChanges = this.route.paramMap.pipe(map((params) => params.get('slug') ?? ''));
+    slugChanges
       .pipe(
-        pendingUntilEvent(this.injector),
-        catchError(() => of([] as readonly ItinerarySummary[])),
+        switchMap((slug) => {
+          this.rawRelated.set([]);
+          return from(this.repository.relatedForSlug(slug)).pipe(
+            pendingUntilEvent(this.injector),
+            catchError(() => of([])),
+          );
+        }),
         takeUntilDestroyed(),
       )
-      .subscribe((items) => this.rawCatalogue.set(items));
+      .subscribe((items) => this.rawRelated.set(items));
 
-    this.route.paramMap
+    slugChanges
       .pipe(
-        map((params) => params.get('slug') ?? ''),
         switchMap((slug) => {
           this.loading.set(true);
           return from(this.repository.bySlug(slug)).pipe(pendingUntilEvent(this.injector));

@@ -3,7 +3,7 @@ import {
   type Itinerary,
   type ItineraryDestination,
   type ItineraryKind,
-} from '@itineraries/models/itinerary.schema';
+} from './itinerary.schema';
 
 /** A stop as the catalogue card shows it: no reasons, questions or justifications. */
 export interface ItinerarySummaryStop {
@@ -12,10 +12,7 @@ export interface ItinerarySummaryStop {
   readonly destination: ItineraryDestination;
 }
 
-/**
- * The part of an itinerary that lists and related-itinerary rankings need. Prerendered pages
- * transfer this instead of every full itinerary, which kept each page near 1 MB.
- */
+/** Fields transferred for the catalogue's filters, pagination and progress. */
 export interface ItinerarySummary {
   readonly id: string;
   readonly slug: string;
@@ -28,28 +25,54 @@ export interface ItinerarySummary {
   readonly coverageNote?: string;
   readonly branchCount: number;
   readonly stops: readonly ItinerarySummaryStop[];
-  /** Branch destinations and context entities; stop destinations are derived by `summaryKeys`. */
-  readonly extraKeys: readonly string[];
+}
+
+export interface RelatedItinerarySummary {
+  readonly slug: string;
+  readonly title: string;
+  readonly question: string;
+  readonly kind: ItineraryKind;
+  readonly stopCount: number;
+  readonly shared: number;
+}
+
+/** The three related paths shown at the end of an itinerary, ranked in catalogue order on ties. */
+export function relatedItinerarySummaries(
+  current: Itinerary,
+  catalogue: readonly Itinerary[],
+): readonly RelatedItinerarySummary[] {
+  const own = itineraryKeys(current);
+  return catalogue
+    .filter((item) => item.slug !== current.slug)
+    .map((item) => {
+      const shared = [...itineraryKeys(item)].filter((key) => own.has(key)).length;
+      return { item, shared, sameKind: Number(item.kind === current.kind) };
+    })
+    .filter((entry) => entry.shared > 0 || entry.sameKind)
+    .sort((a, b) => b.shared - a.shared || b.sameKind - a.sameKind)
+    .slice(0, 3)
+    .map(({ item, shared }) => ({
+      slug: item.slug,
+      title: item.title,
+      question: item.question,
+      kind: item.kind,
+      stopCount: item.stops.length,
+      shared,
+    }));
 }
 
 /** Every destination and context-entity key of an itinerary, for relatedness. */
-export function summaryKeys(summary: ItinerarySummary): ReadonlySet<string> {
+export function itineraryKeys(itinerary: Itinerary): ReadonlySet<string> {
   return new Set([
-    ...summary.stops.map((stop) => destinationKey(stop.destination)),
-    ...summary.extraKeys,
+    ...itinerary.stops.map((stop) => destinationKey(stop.destination)),
+    ...itinerary.branches.map((branch) => destinationKey(branch.destination)),
+    ...itinerary.stops.flatMap((stop) =>
+      stop.contextEntityId ? [`entity:${stop.contextEntityId}`] : [],
+    ),
   ]);
 }
 
 export function toItinerarySummary(itinerary: Itinerary): ItinerarySummary {
-  const stopKeys = new Set(itinerary.stops.map((stop) => destinationKey(stop.destination)));
-  const extraKeys = new Set(
-    [
-      ...itinerary.branches.map((branch) => destinationKey(branch.destination)),
-      ...itinerary.stops.flatMap((stop) =>
-        stop.contextEntityId ? [`entity:${stop.contextEntityId}`] : [],
-      ),
-    ].filter((key) => !stopKeys.has(key)),
-  );
   return {
     id: itinerary.id,
     slug: itinerary.slug,
@@ -66,6 +89,5 @@ export function toItinerarySummary(itinerary: Itinerary): ItinerarySummary {
       title: stop.title,
       destination: stop.destination,
     })),
-    extraKeys: [...extraKeys],
   };
 }

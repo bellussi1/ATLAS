@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 import { destinationKey, itinerarySchema } from './itinerary.schema';
-import { summaryKeys, toItinerarySummary } from './itinerary-summary';
+import { itineraryKeys, relatedItinerarySummaries, toItinerarySummary } from './itinerary-summary';
 
 const sample = itinerarySchema.parse(
   JSON.parse(
@@ -24,13 +24,18 @@ describe('toItinerarySummary', () => {
   });
 
   it('derives every destination and context key for relatedness', () => {
-    const summary = toItinerarySummary(sample);
     const expected = new Set([
       ...[...sample.stops, ...sample.branches].map((step) => destinationKey(step.destination)),
       ...sample.stops.flatMap((stop) =>
         stop.contextEntityId ? [`entity:${stop.contextEntityId}`] : [],
       ),
     ]);
-    expect([...summaryKeys(summary)].sort()).toEqual([...expected].sort());
+    expect([...itineraryKeys(sample)].sort()).toEqual([...expected].sort());
+  });
+
+  it('keeps the first three related itineraries in catalogue order on ties', () => {
+    const others = ['zeta', 'beta', 'alpha', 'omega'].map((slug) => ({ ...sample, slug }));
+    const related = relatedItinerarySummaries(sample, [sample, ...others]);
+    expect(related.map((item) => item.slug)).toEqual(['zeta', 'beta', 'alpha']);
   });
 });

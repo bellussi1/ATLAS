@@ -3,15 +3,20 @@ import { inject, Injectable, makeStateKey, PLATFORM_ID, TransferState } from '@a
 import { CONTENT_INITIAL_PACKAGE } from '@core/content/repositories/content-assets';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
 import { type Itinerary, itinerarySchema } from '@itineraries/models/itinerary.schema';
-import { type ItinerarySummary, toItinerarySummary } from '@itineraries/models/itinerary-summary';
+import {
+  type ItinerarySummary,
+  relatedItinerarySummaries,
+  type RelatedItinerarySummary,
+  toItinerarySummary,
+} from '@itineraries/models/itinerary-summary';
 import { firstValueFrom } from 'rxjs';
 
 const SUMMARIES_KEY = makeStateKey<readonly ItinerarySummary[]>('itinerary-summaries');
 
 /**
  * Loads verified itineraries from the pinned release (`ContentRepository`), sharing its
- * manifest/bundle cache and SHA-256 verification. Prerendered pages carry only the summaries
- * and, on an itinerary page, that one itinerary; full itineraries stay out of the HTML.
+ * manifest/bundle cache and SHA-256 verification. The catalogue transfers summaries. A detail
+ * page transfers its own itinerary when small enough and the related cards it displays.
  */
 @Injectable({ providedIn: 'root' })
 export class ItineraryRepository {
@@ -20,6 +25,7 @@ export class ItineraryRepository {
   private readonly transfer = inject(TransferState);
   private readonly browser = isPlatformBrowser(inject(PLATFORM_ID));
   private readonly cache = new Map<string, Promise<Itinerary | null>>();
+  private readonly relatedCache = new Map<string, Promise<readonly RelatedItinerarySummary[]>>();
   private listCache?: Promise<readonly Itinerary[]>;
   private summaryCache?: Promise<readonly ItinerarySummary[]>;
 
@@ -53,7 +59,7 @@ export class ItineraryRepository {
     return this.listCache;
   }
 
-  /** Catalogue cards and related itineraries; hydrates from the prerendered page when present. */
+  /** Catalogue cards; hydrates from the prerendered page when present. */
   summaries(): Promise<readonly ItinerarySummary[]> {
     this.summaryCache ??= (async () => {
       if (this.browser && this.transfer.hasKey(SUMMARIES_KEY)) {
@@ -69,6 +75,29 @@ export class ItineraryRepository {
       throw error;
     });
     return this.summaryCache;
+  }
+
+  /** Related cards for this itinerary; the prerender passes just these cards to the browser. */
+  relatedForSlug(slug: string): Promise<readonly RelatedItinerarySummary[]> {
+    let pending = this.relatedCache.get(slug);
+    if (!pending) {
+      const key = makeStateKey<readonly RelatedItinerarySummary[]>(`itinerary-related:${slug}`);
+      pending = (async () => {
+        if (this.browser && this.transfer.hasKey(key)) {
+          const cards = this.transfer.get(key, []);
+          this.transfer.remove(key);
+          return cards;
+        }
+        const current = await this.bySlug(slug);
+        if (!current) return [];
+        const related = relatedItinerarySummaries(current, await this.list());
+        if (!this.browser) this.transfer.set(key, related);
+        return related;
+      })();
+      this.relatedCache.set(slug, pending);
+      pending.catch(() => this.relatedCache.delete(slug));
+    }
+    return pending;
   }
 
   /** Loads one verified itinerary by slug; null when absent or not verified in the release. */
