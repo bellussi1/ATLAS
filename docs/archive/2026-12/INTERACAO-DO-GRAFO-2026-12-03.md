@@ -14,3 +14,9 @@ Uma captura no desktop registrou um recálculo de estilo de 147 ms envolvendo 3.
 | Arrasto após zoom |           50,0 ms |                  50,0 ms |         33,3 ms |                50,0 ms |
 
 São sondagens curtas, realizadas no mesmo computador com outras tarefas locais em execução. Elas mostram resultados mistos. A camada HTML mantém a superfície de interação parada, transforma o desenho SVG em uma camada própria e deixa os rótulos em coordenadas de tela. No gesto de roda durante um arrasto, a câmera passa a usar a transformação mais recente como origem para que o movimento seguinte preserve a escala. O protótipo em Canvas para o arrasto foi descartado após aumentar os quadros lentos no perfil móvel.
+
+## Rótulos durante o gesto
+
+O teste antes da correção viu o desenho variar 65 px na horizontal e 35 px na vertical, com o rótulo selecionado parado. No build corrigido, o rótulo acompanha as duas coordenadas enquanto o botão está pressionado. A regressão também aplica a roda sem soltar e verifica o arrasto seguinte.
+
+A janela do desenho passa a ser recalculada quando o movimento expõe uma área que o recorte anterior ainda não cobre. Em nova amostra curta, o P95 de zoom no desktop foi de 100,0 para 83,3 ms e o arrasto após zoom ficou em 50,0 ms. O arrasto inicial de desktop oscilou perto de 183 ms. Ainda há quadros lentos, especialmente no começo do gesto.

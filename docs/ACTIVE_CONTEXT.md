@@ -8,7 +8,7 @@ Estado corrente. [Histórico](archive/2026-11/active-context-history.md) · [Dec
 ## Estado
 
 - **Git:** desenvolvimento local em `codex/network-loading-renderers` sobre o release auditado `fa8ce1e0…`.
-- **Conteúdo local:** 234 leituras, 1.510 entidades e 3.674 relações após a [auditoria local](archive/2026-12/AUDITORIA-RELACOES-2026-12-03.md).
+- **Conteúdo:** 1.510 entidades e 5.676 relações no candidato v0.26.0. [Revisão](archive/2026-12/REVISAO-RELACOES-V0.26.0.md).
 - **Grafo:** afirmações sob demanda e fila de prioridade nos caminhos. [Ensaio SVG, Canvas e Sigma](archive/2026-12/RENDERIZADORES-GRAFO-2026-12-03.md).
 - **Comparação com a base:** JS referenciado no HTML inicial da home, 140,4 → 94,3 → 81,7 KiB em Brotli. HTML total de 146 itinerários, 63,3 → 28,2 MB brutos, com a mesma ordem de recomendações. Mediana da compilação da adjacência, 255 → 3 ms, com o mesmo conteúdo gerado (`60fb9661…`).
 - **Bundle comum:** 631,01 → 509,65 → 498,42 → 498,39 kB brutos. O catálogo agrupado conserva os 787 pares PT/EN. O grafo usa um índice por snapshot e reutiliza o espaçamento de cada grupo. [Medições de bundle e grafo](archive/2026-12/DESEMPENHO-ATLAS-2026-12-03.md).
@@ -23,8 +23,8 @@ Estado corrente. [Histórico](archive/2026-11/active-context-history.md) · [Dec
 
 ## Pendências
 
-- **Release / CI:** validar as mudanças locais antes do PR `develop` → `master`. Publicação de conteúdo e release dependem de aprovação humana.
+- **Release:** PR #173 prepara v0.26.0.
 - **Revisão humana:** dossiês e filas editoriais, leitura com leitor de tela (#13) e Ondas 50–52.
-- **Gesto no grafo:** isolar o custo de recalcular nós visíveis e de redesenhar arestas ao soltar. Medir em celular físico.
+- **Gesto no grafo:** [diagnóstico e medições](archive/2026-12/INTERACAO-DO-GRAFO-2026-12-03.md).
 - **Leitura móvel:** investigar a intermitência do teste da barra de capítulos quando roda junto com a suíte.
 - **Desempenho global:** as metas de 100× no portal e 50% menos código continuam abertas.
