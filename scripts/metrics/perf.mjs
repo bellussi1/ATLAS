@@ -5,8 +5,10 @@
 //   npm run perf -- --static           sizes only
 //   npm run perf -- --out report.json  also writes the JSON report
 import { spawn } from 'node:child_process';
+import { once } from 'node:events';
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import { createInterface } from 'node:readline';
 import { fileURLToPath } from 'node:url';
 import { brotliCompressSync, gzipSync } from 'node:zlib';
 
@@ -16,10 +18,14 @@ const args = process.argv.slice(2);
 const staticOnly = args.includes('--static');
 const outIndex = args.indexOf('--out');
 const routes = ['/', '/leitura/marxismo', '/mapa', '/grafos'];
-const runs = 3;
+const runs = 7;
 
 const kib = (bytes) => Math.round((bytes / 1024) * 10) / 10;
 const median = (values) => [...values].sort((a, b) => a - b)[Math.floor(values.length / 2)];
+const medianTiming = (values) => {
+  const valid = values.filter(Number.isFinite);
+  return valid.length ? Math.round(median(valid)) : null;
+};
 
 async function sizes(path) {
   const body = await readFile(path);
@@ -80,68 +86,94 @@ async function staticReport() {
 
 async function runtimeReport() {
   const { chromium } = await import('@playwright/test');
-  const port = 4399;
   const server = spawn(process.execPath, ['scripts/preview.mjs'], {
     cwd: root,
-    env: { ...process.env, ATLAS_PREVIEW_PORT: String(port) },
-    stdio: 'ignore',
+    env: { ...process.env, ATLAS_PREVIEW_PORT: '0' },
+    stdio: ['ignore', 'pipe', 'inherit'],
   });
-  const base = `http://127.0.0.1:${port}`;
-  for (let attempt = 0; attempt < 60; attempt++) {
-    if (
-      await fetch(base).then(
-        (r) => r.ok,
-        () => false,
-      )
-    )
-      break;
-    await new Promise((resolve) => setTimeout(resolve, 500));
-  }
-  const browser = await chromium.launch();
-  const report = {};
+  const output = createInterface({ input: server.stdout });
+  let browser;
   try {
-    for (const route of routes) {
-      const lcp = [];
-      const cls = [];
-      const transfer = [];
-      for (let run = 0; run < runs; run++) {
-        const context = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+    const [line] = await Promise.race([
+      once(output, 'line', { signal: AbortSignal.timeout(30_000) }),
+      once(server, 'exit').then(([code, signal]) => {
+        throw new Error(`Performance preview exited during startup (${code ?? signal})`);
+      }),
+    ]);
+    const base = line.match(/http:\/\/127\.0\.0\.1:\d+/)?.[0];
+    if (!base) throw new Error('Performance preview did not report its address');
+    const pinned = JSON.parse(await readFile(join(root, 'content/content-pointer.json'), 'utf8'));
+    const local = await fetch(`${base}/content/pointer.json`);
+    if (!local.ok || (await local.json()).release !== pinned.release)
+      throw new Error('Performance preview needs the pinned content release. Run npm run build.');
+    browser = await chromium.launch();
+    async function measure(route) {
+      const context = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+      try {
         const page = await context.newPage();
         await page.addInitScript(() => {
-          window.__vitals = { lcp: 0, cls: 0 };
+          // Use the release downloaded by prebuild, independent of the preview port.
+          window.__ATLAS_CONTENT_BASE__ = '/content';
+          window.__vitals = { lcp: null, cls: 0, lcpElement: null };
           new PerformanceObserver((list) => {
-            for (const entry of list.getEntries()) window.__vitals.lcp = entry.startTime;
+            for (const { startTime, element } of list.getEntries()) {
+              window.__vitals.lcp = startTime;
+              window.__vitals.lcpElement = element && {
+                tag: element.localName,
+                className: element.getAttribute('class'),
+              };
+            }
           }).observe({ type: 'largest-contentful-paint', buffered: true });
           new PerformanceObserver((list) => {
             for (const entry of list.getEntries())
               if (!entry.hadRecentInput) window.__vitals.cls += entry.value;
           }).observe({ type: 'layout-shift', buffered: true });
         });
-        await page.goto(`${base}${route}`, { waitUntil: 'load' });
-        await page.waitForLoadState('networkidle').catch(() => undefined);
+        const response = await page.goto(`${base}${route}`, { waitUntil: 'load' });
+        if (!response?.ok())
+          throw new Error(`Could not measure ${route} (HTTP ${response?.status()})`);
         await page.waitForTimeout(1500);
-        const vitals = await page.evaluate(() => ({
+        return await page.evaluate(() => ({
           ...window.__vitals,
+          ttfb: performance.getEntriesByType('navigation')[0].responseStart,
+          fcp: performance.getEntriesByName('first-contentful-paint')[0]?.startTime ?? null,
           bytes: performance
             .getEntriesByType('resource')
             .reduce((sum, entry) => sum + (entry.transferSize || 0), 0),
         }));
-        lcp.push(vitals.lcp);
-        cls.push(vitals.cls);
-        transfer.push(vitals.bytes);
+      } finally {
         await context.close();
       }
-      report[route] = {
-        lcpMs: Math.round(median(lcp)),
-        cls: Math.round(median(cls) * 1000) / 1000,
-        transferKiB: kib(median(transfer)),
-      };
     }
+
+    // Warm the server for each route while keeping every measured browser cache cold.
+    for (const route of routes) await measure(route);
+    const samples = Object.fromEntries(routes.map((route) => [route, []]));
+    for (let run = 0; run < runs; run++)
+      for (const route of run % 2 ? [...routes].reverse() : routes)
+        samples[route].push(await measure(route));
+
+    return Object.fromEntries(
+      Object.entries(samples).map(([route, values]) => {
+        const timings = (key) => medianTiming(values.map((value) => value[key]));
+        return [
+          route,
+          {
+            lcpMs: timings('lcp'),
+            fcpMs: timings('fcp'),
+            ttfbMs: timings('ttfb'),
+            cls: Math.round(median(values.map((value) => value.cls)) * 1000) / 1000,
+            transferKiB: kib(median(values.map((value) => value.bytes))),
+            samples: values,
+          },
+        ];
+      }),
+    );
   } finally {
-    await browser.close();
+    output.close();
+    await browser?.close();
     server.kill();
   }
-  return report;
 }
 
 if (process.argv[1] && import.meta.url.endsWith(process.argv[1].split(/[\\/]/).pop())) {

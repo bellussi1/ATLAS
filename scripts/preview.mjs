@@ -1,7 +1,8 @@
 import { createServer } from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
 import { extname, resolve } from 'node:path';
-import { brotliCompressSync, gzipSync } from 'node:zlib';
+import { promisify } from 'node:util';
+import { brotliCompress, gzip } from 'node:zlib';
 
 import { chooseEncoding, headersFor, parseRules, resolveRequest } from './infra/preview-server.mjs';
 
@@ -22,16 +23,23 @@ const types = {
   '.xml': 'application/xml',
   '.txt': 'text/plain',
 };
-// Pages serves brotli or gzip; compressing here keeps Lighthouse and link checks close to production.
+// Keep the negotiated size without blocking requests for other assets on the first cache miss.
+const compressors = { br: promisify(brotliCompress), gzip: promisify(gzip) };
 const compressed = new Map();
-const encode = (file, body) => {
-  const cached = compressed.get(file);
-  if (cached) return cached;
-  const result = { br: brotliCompressSync(body), gzip: gzipSync(body) };
-  compressed.set(file, result);
-  return result;
+const encode = (file, body, encoding) => {
+  const key = `${encoding}:${file}`;
+  if (!compressed.has(key)) {
+    compressed.set(
+      key,
+      compressors[encoding](body).catch((error) => {
+        compressed.delete(key);
+        throw error;
+      }),
+    );
+  }
+  return compressed.get(key);
 };
-createServer(async (request, response) => {
+const server = createServer(async (request, response) => {
   try {
     const pathname = decodeURIComponent(new URL(request.url, 'http://localhost').pathname);
     let { file, isContent } = resolveRequest(pathname, { root, contentRoot });
@@ -46,14 +54,18 @@ createServer(async (request, response) => {
       response.end(body);
       return;
     }
+    const encoded = await encode(file, body, encoding);
     response.writeHead(200, {
       ...common,
       'Content-Encoding': encoding,
       Vary: 'Accept-Encoding',
     });
-    response.end(encode(file, body)[encoding]);
+    response.end(encoded);
   } catch {
     response.writeHead(404);
     response.end('Not found');
   }
-}).listen(port, '127.0.0.1', () => console.log(`Preview local: http://127.0.0.1:${port}`));
+});
+server.listen(port, '127.0.0.1', () => {
+  console.log(`Preview local: http://127.0.0.1:${server.address().port}`);
+});
