@@ -1274,24 +1274,6 @@ export class WorldMapPageComponent {
     this.scheduleGesture();
   }
 
-  private scheduleGesture(): void {
-    if (!this.gestureFrame) this.gestureFrame = requestAnimationFrame(() => this.flushGesture());
-  }
-
-  private flushGesture(): void {
-    if (this.gestureFrame) cancelAnimationFrame(this.gestureFrame);
-    this.gestureFrame = 0;
-    if (this.dragCamera) {
-      this.centerLon.set(this.dragCamera.lon);
-      this.centerLat.set(this.dragCamera.lat);
-      this.dragCamera = null;
-    }
-    if (this.wheelZoom !== 1) {
-      this.zoomStep(this.wheelZoom);
-      this.wheelZoom = 1;
-    }
-  }
-
   onStageKeyDown(event: KeyboardEvent): void {
     if (event.key === '+' || event.key === '=') {
       event.preventDefault();
@@ -1785,6 +1767,24 @@ export class WorldMapPageComponent {
       this.inertiaFrame = requestAnimationFrame(tick);
     };
     this.inertiaFrame = requestAnimationFrame(tick);
+  }
+
+  private scheduleGesture(): void {
+    if (!this.gestureFrame) this.gestureFrame = requestAnimationFrame(() => this.flushGesture());
+  }
+
+  private flushGesture(): void {
+    if (this.gestureFrame) cancelAnimationFrame(this.gestureFrame);
+    this.gestureFrame = 0;
+    if (this.dragCamera) {
+      this.centerLon.set(this.dragCamera.lon);
+      this.centerLat.set(this.dragCamera.lat);
+      this.dragCamera = null;
+    }
+    if (this.wheelZoom !== 1) {
+      this.zoomStep(this.wheelZoom);
+      this.wheelZoom = 1;
+    }
   }
 
   private cancelMotion(): void {

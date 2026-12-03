@@ -1148,6 +1148,7 @@ export class KnowledgeNetworkComponent {
   private stageRect: DOMRect | null = null;
   private panFrame = 0;
   private pendingPan: View | null = null;
+  private livePanView: View | null = null;
   private pointerFrame = 0;
   private lastPointer: { x: number; y: number } | null = null;
   /** Hover is settled before labels are recalculated; sweeping across nodes must not rebuild them. */
@@ -1936,11 +1937,6 @@ export class KnowledgeNetworkComponent {
     this.view.update((view) => this.zoomedView(view, factor, point));
   }
 
-  private zoomedView({ x, y, k }: View, factor: number, point: { x: number; y: number }): View {
-    const next = Math.min(this.fitK() * 12, Math.max(this.minK(), k * factor));
-    const ratio = next / k;
-    return { k: next, x: point.x - (point.x - x) * ratio, y: point.y - (point.y - y) * ratio };
-  }
   panBy(dx: number, dy: number): void {
     this.finishWheel();
     this.stopGlide();
@@ -1977,31 +1973,6 @@ export class KnowledgeNetworkComponent {
     this.wheelFrame = requestAnimationFrame(() => this.renderWheel());
   }
 
-  private renderWheel(): void {
-    this.wheelFrame = 0;
-    const around = this.wheelAround;
-    if (!around) return;
-    const next = this.zoomedView(this.wheelView ?? this.view(), this.wheelFactor, around);
-    this.wheelFactor = 1;
-    this.wheelAround = null;
-    this.wheelView = next;
-    const world = this.worldEl()?.nativeElement;
-    // Zooming out exposes new nodes. Refresh the culling window when overscan runs out.
-    if (!world || next.k < this.lastCullingView.k * 0.75) this.view.set(next);
-    else world.style.transform = `translate3d(${next.x}px, ${next.y}px, 0) scale(${next.k})`;
-  }
-
-  private finishWheel(): void {
-    clearTimeout(this.wheelTimer);
-    if (this.wheelFrame) {
-      cancelAnimationFrame(this.wheelFrame);
-      this.renderWheel();
-    }
-    if (this.wheelView) this.view.set(this.wheelView);
-    this.wheelView = null;
-    this.stage()?.nativeElement.classList.remove('stage--wheeling');
-    this.wheeling.set(false);
-  }
   pointerDown(event: PointerEvent): void {
     if (event.pointerType === 'mouse' && event.button !== 0) return;
     this.finishWheel();
@@ -2186,7 +2157,36 @@ export class KnowledgeNetworkComponent {
       if (this.hoverTargetId === id && !this.busy()) this.hoverNode(id);
     }, 85);
   }
-  private livePanView: View | null = null;
+  private zoomedView({ x, y, k }: View, factor: number, point: { x: number; y: number }): View {
+    const next = Math.min(this.fitK() * 12, Math.max(this.minK(), k * factor));
+    const ratio = next / k;
+    return { k: next, x: point.x - (point.x - x) * ratio, y: point.y - (point.y - y) * ratio };
+  }
+  private renderWheel(): void {
+    this.wheelFrame = 0;
+    const around = this.wheelAround;
+    if (!around) return;
+    const next = this.zoomedView(this.wheelView ?? this.view(), this.wheelFactor, around);
+    this.wheelFactor = 1;
+    this.wheelAround = null;
+    this.wheelView = next;
+    const world = this.worldEl()?.nativeElement;
+    // Zooming out exposes new nodes. Refresh the culling window when overscan runs out.
+    if (!world || next.k < this.lastCullingView.k * 0.75) this.view.set(next);
+    else world.style.transform = `translate3d(${next.x}px, ${next.y}px, 0) scale(${next.k})`;
+  }
+
+  private finishWheel(): void {
+    clearTimeout(this.wheelTimer);
+    if (this.wheelFrame) {
+      cancelAnimationFrame(this.wheelFrame);
+      this.renderWheel();
+    }
+    if (this.wheelView) this.view.set(this.wheelView);
+    this.wheelView = null;
+    this.stage()?.nativeElement.classList.remove('stage--wheeling');
+    this.wheeling.set(false);
+  }
   private schedulePan(view: View): void {
     this.pendingPan = view;
     this.livePanView = view;

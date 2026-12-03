@@ -51,7 +51,7 @@ describe('WorldMapPageComponent', () => {
     const harness = await RouterTestingHarness.create();
     const component = await harness.navigateByUrl('/mapa', WorldMapPageComponent);
     const frame = vi.spyOn(globalThis, 'requestAnimationFrame').mockReturnValue(1);
-    const cancel = vi.spyOn(globalThis, 'cancelAnimationFrame').mockImplementation(() => {});
+    const cancel = vi.spyOn(globalThis, 'cancelAnimationFrame').mockReturnValue(undefined);
     try {
       for (let i = 0; i < 10; i++) component.onStageWheel(new WheelEvent('wheel', { deltaY: -5 }));
       expect(component.zoomFactor()).toBe(1);
