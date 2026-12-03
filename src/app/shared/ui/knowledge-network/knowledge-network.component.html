@@ -510,35 +510,40 @@
         </defs>
         <g class="world" #world [style.transform]="transform()">
           <g class="edges" [class.is-near]="near()">
-            @let edges = edgeBatches();
-            <g
-              class="edge-rest"
-              [class.is-dimmed]="
-                !!activeId() || !!hoveredFamilyId() || !!hoveredKindId() || !!visible().path?.found
-              "
-            >
-              @for (batch of edges.plain; track batch.key) {
-                <path
-                  class="edge-batch"
-                  [attr.d]="batch.d"
-                  [style.stroke-opacity]="batch.opacity"
-                />
-              }
-              @for (batch of edges.detailed; track batch.key) {
-                @if (batch.family; as family) {
+            @if (!wheeling()) {
+              @let edges = edgeBatches();
+              <g
+                class="edge-rest"
+                [class.is-dimmed]="
+                  !!activeId() ||
+                  !!hoveredFamilyId() ||
+                  !!hoveredKindId() ||
+                  !!visible().path?.found
+                "
+              >
+                @for (batch of edges.plain; track batch.key) {
                   <path
                     class="edge-batch"
                     [attr.d]="batch.d"
-                    [attr.stroke-dasharray]="family.directed ? family.dash || null : null"
-                    [attr.marker-end]="family.directed ? 'url(#arrow-' + family.id + ')' : null"
-                    [style.stroke]="'var(' + family.color + ')'"
-                    [style.stroke-opacity]="
-                      family.id === 'location' ? batch.opacity * 0.65 : batch.opacity
-                    "
+                    [style.stroke-opacity]="batch.opacity"
                   />
                 }
-              }
-            </g>
+                @for (batch of edges.detailed; track batch.key) {
+                  @if (batch.family; as family) {
+                    <path
+                      class="edge-batch"
+                      [attr.d]="batch.d"
+                      [attr.stroke-dasharray]="family.directed ? family.dash || null : null"
+                      [attr.marker-end]="family.directed ? 'url(#arrow-' + family.id + ')' : null"
+                      [style.stroke]="'var(' + family.color + ')'"
+                      [style.stroke-opacity]="
+                        family.id === 'location' ? batch.opacity * 0.65 : batch.opacity
+                      "
+                    />
+                  }
+                }
+              </g>
+            }
             @for (item of litEdges(); track item.edge.id) {
               <line
                 class="is-active"

@@ -45,13 +45,14 @@ const graph: NetworkGraph = {
 };
 
 describe('KnowledgeNetworkComponent path variants', () => {
-  it('reuses the filtered graph and path variants until a filter changes', () => {
-    TestBed.configureTestingModule({
+  it('reuses the filtered graph and path variants until a filter changes', async () => {
+    await TestBed.configureTestingModule({
+      imports: [KnowledgeNetworkComponent],
       providers: [
         provideRouter([]),
         { provide: ContentRepository, useValue: { knowledgeGraph: graph } },
       ],
-    });
+    }).compileComponents();
     const component = TestBed.createComponent(KnowledgeNetworkComponent).componentInstance;
     const cut = component.visible();
     component.pathFrom.set('alpha');

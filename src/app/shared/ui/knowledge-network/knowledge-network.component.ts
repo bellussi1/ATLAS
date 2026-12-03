@@ -334,7 +334,7 @@ export class KnowledgeNetworkComponent {
   readonly positions = signal<ReadonlyMap<string, NetworkPoint> | null>(null);
   readonly reducedMotion = signal(false);
   readonly dragging = signal(false);
-  private readonly wheeling = signal(false);
+  protected readonly wheeling = signal(false);
   private readonly sliding = signal(false);
   private wheelTimer: ReturnType<typeof setTimeout> | undefined;
   /** Wheel events are coalesced into one view update per frame; trackpads emit dozens per frame. */
@@ -690,37 +690,27 @@ export class KnowledgeNetworkComponent {
       bottom: (height - inset.bottom - y) / k + margin,
     };
   });
-  readonly drawnNodes = computed(() => {
+  private readonly positionedNodes = computed(() => {
     const positions = this.positions();
     if (!positions) return [];
-    const bounds = this.contentBounds();
-    // Keyboard focus may arrive during a glide, before the final culling bounds are known.
-    const kept = new Set([this.focusId()].filter((id): id is string => !!id));
     return this.visibleCut().nodes.flatMap((node) => {
       const point = positions.get(node.id);
       const meta = this.preparedNodes.get(node.id);
       if (!point || !meta) return [];
-      if (
-        bounds &&
-        !kept.has(node.id) &&
-        (point.x < bounds.left ||
-          point.x > bounds.right ||
-          point.y < bounds.top ||
-          point.y > bounds.bottom)
-      )
-        return [];
-      return [
-        {
-          node,
-          kind: meta.kind,
-          r: meta.r,
-          x: point.x,
-          y: point.y,
-          path: meta.path,
-          label: meta.label,
-        },
-      ];
+      return [{ node, ...meta, x: point.x, y: point.y }];
     });
+  });
+  readonly drawnNodes = computed(() => {
+    const nodes = this.positionedNodes();
+    const bounds = this.contentBounds();
+    if (!bounds) return nodes;
+    // Keep the keyboard target mounted even when it is outside the current viewport.
+    const focus = this.focusId();
+    return nodes.filter(
+      ({ node, x, y }) =>
+        node.id === focus ||
+        (x >= bounds.left && x <= bounds.right && y >= bounds.top && y <= bounds.bottom),
+    );
   });
   private readonly spatialIndex = computed(() => new SpatialNodeIndex(this.drawnNodes()));
   /**
@@ -1994,7 +1984,6 @@ export class KnowledgeNetworkComponent {
       this.clearHover();
       this.stopGlide();
       this.autoFit = false;
-      this.stage()?.nativeElement.classList.add('stage--wheeling');
       this.wheeling.set(true);
     }
     clearTimeout(this.wheelTimer);
@@ -2239,7 +2228,6 @@ export class KnowledgeNetworkComponent {
     }
     if (this.wheelView) this.view.set(this.wheelView);
     this.wheelView = null;
-    this.stage()?.nativeElement.classList.remove('stage--wheeling');
     this.wheeling.set(false);
   }
   private schedulePan(view: View): void {
