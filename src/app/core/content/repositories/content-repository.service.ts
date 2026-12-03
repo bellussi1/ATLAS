@@ -48,6 +48,7 @@ import {
 } from '@core/content/models/content-translation';
 import {
   filterKnowledgeRelations,
+  knowledgeEntityIndex,
   type KnowledgeEntityQuery,
   type KnowledgeRelationQuery,
   queryKnowledgeEntities,
@@ -219,9 +220,16 @@ export class ContentRepository {
     slug: string | null,
     graph: KnowledgeGraph = this.knowledgeGraph,
   ): Entity | undefined {
-    return graph.atlases.flatMap((atlas) => atlas.entities).find((entity) => entity.slug === slug);
+    if (slug === null) return undefined;
+    if (graph === this.state?.graph) return knowledgeEntityIndex(graph).bySlug.get(slug);
+    for (const atlas of graph.atlases) {
+      const entity = this.findBySlug(slug, atlas);
+      if (entity) return entity;
+    }
+    return undefined;
   }
   atlasForEntity(id: string, graph: KnowledgeGraph = this.knowledgeGraph): Atlas | undefined {
+    if (graph === this.state?.graph) return knowledgeEntityIndex(graph).atlasByEntityId.get(id);
     return graph.atlases.find((atlas) => atlas.entities.some((entity) => entity.id === id));
   }
   queryEntities(query: KnowledgeEntityQuery) {

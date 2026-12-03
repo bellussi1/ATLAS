@@ -1,4 +1,35 @@
-import type { EntityKind, KnowledgeGraph, Relation } from '@core/content/models/content-schema';
+import type {
+  Atlas,
+  Entity,
+  EntityKind,
+  KnowledgeGraph,
+  Relation,
+} from '@core/content/models/content-schema';
+
+interface KnowledgeEntityIndex {
+  bySlug: ReadonlyMap<string, Entity>;
+  atlasByEntityId: ReadonlyMap<string, Atlas>;
+}
+
+const entityIndexes = new WeakMap<KnowledgeGraph, KnowledgeEntityIndex>();
+
+/** Reuse lookups for an immutable release graph across repository instances. */
+export function knowledgeEntityIndex(graph: KnowledgeGraph): KnowledgeEntityIndex {
+  const cached = entityIndexes.get(graph);
+  if (cached) return cached;
+
+  const bySlug = new Map<string, Entity>();
+  const atlasByEntityId = new Map<string, Atlas>();
+  for (const atlas of graph.atlases) {
+    for (const entity of atlas.entities) {
+      if (!bySlug.has(entity.slug)) bySlug.set(entity.slug, entity);
+      if (!atlasByEntityId.has(entity.id)) atlasByEntityId.set(entity.id, atlas);
+    }
+  }
+  const index = { bySlug, atlasByEntityId };
+  entityIndexes.set(graph, index);
+  return index;
+}
 
 export interface KnowledgeEntityQuery {
   entityId?: string;
