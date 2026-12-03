@@ -18,6 +18,9 @@ import {
   ideologyBundleSchema,
   layoutsSchema,
   type NetworkBundle,
+  type NetworkClaim,
+  networkDetailsSchema,
+  networkDetailsShard,
   publishedContentBundleSchema,
   publishedNetworkBundleSchema,
   publishedNetworkGraphSchema,
@@ -149,6 +152,14 @@ export class ContentRepository {
     options: { readonly transfer?: boolean } = {},
   ): Promise<unknown> {
     return this.resource(resource, label, options.transfer ?? true);
+  }
+
+  async loadNetworkClaims(entityId: string): Promise<NetworkClaim[]> {
+    const shard = networkDetailsShard(entityId);
+    const entry = (await this.getManifest()).networkDetails?.[shard];
+    if (!entry) return [];
+    const details = networkDetailsSchema.parse(await this.resource(entry, entry.file, false));
+    return details[entityId] ?? [];
   }
 
   async loadCollection(id: string): Promise<Atlas | undefined> {

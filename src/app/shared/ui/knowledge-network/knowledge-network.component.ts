@@ -20,6 +20,7 @@ import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { readerPredicate, readerProse } from '@core/content/editorial/reader-voice';
 import { entityMedia } from '@core/content/media/asset-license';
 import { ContentMediaPipe } from '@core/content/media/content-media.pipe';
+import type { NetworkClaim } from '@core/content/models/content-artifacts';
 import type { KnowledgeGraph, Scope } from '@core/content/models/content-schema';
 import { itinerariesForEntity, readingsForEntity } from '@core/content/queries/cross-links';
 import {
@@ -444,10 +445,13 @@ export class KnowledgeNetworkComponent {
   });
   readonly openGroups = signal<ReadonlySet<RelationWeight>>(new Set(['historical', 'action']));
   readonly expandedGroups = signal<ReadonlySet<RelationWeight>>(new Set());
+  private readonly deferredClaims = signal<{ id: string; claims: NetworkClaim[] } | null>(null);
+  private readonly canLoadClaims = signal(false);
   readonly selectedClaims = computed(() => {
     const node = this.selected();
     if (!node) return [];
-    return positionClaims(node)
+    const deferred = this.deferredClaims();
+    return (deferred?.id === node.id ? deferred.claims : positionClaims(node))
       .slice(0, 3)
       .map((claim) => ({ ...claim, text: readerProse(claim.text) ?? claim.text }));
   });
@@ -1236,7 +1240,22 @@ export class KnowledgeNetworkComponent {
     effect(() => {
       if (this.embedded() && this.controlsOpen() === null) this.controlsOpen.set(false);
     });
+    effect((onCleanup) => {
+      const node = this.selected();
+      if (!this.canLoadClaims() || !node || node.claims.length) return;
+      let active = true;
+      onCleanup(() => {
+        active = false;
+      });
+      void this.repository.loadNetworkClaims(node.id).then(
+        (claims) => {
+          if (active) this.deferredClaims.set({ id: node.id, claims });
+        },
+        () => undefined,
+      );
+    });
     afterNextRender(() => {
+      this.canLoadClaims.set(true);
       const element = this.stage()?.nativeElement;
       if (!this.embedded() && window.matchMedia?.('(max-width: 40rem)').matches)
         this.onlyConnected.set(true);

@@ -1,4 +1,6 @@
-﻿import AxeBuilder from '@axe-core/playwright';
+﻿import { readFile } from 'node:fs/promises';
+
+import AxeBuilder from '@axe-core/playwright';
 
 import { expect, test } from './content-fixture';
 
@@ -607,4 +609,34 @@ test('filters relation families with quick reset and toggles isolated entries in
   expect(await page.locator('[data-node]').count()).toBeLessThanOrEqual(before);
   await connectedToggle.uncheck();
   await expect(page.locator('[data-node]')).toHaveCount(before);
+});
+
+test('loads the selected node’s assertions from its shard on demand', async ({ page }) => {
+  const cache = 'generated/content-cache';
+  const pointer = JSON.parse(await readFile(cache + '/pointer.json', 'utf8'));
+  const manifest = JSON.parse(
+    await readFile(cache + '/c/' + pointer.manifest.sha256 + '.json', 'utf8'),
+  );
+  const shards = Object.values<{ sha256: string }>(manifest.networkDetails ?? {});
+  test.skip(!shards.length, 'This content release has inline assertions.');
+  const urls = new Set(shards.map(({ sha256 }) => '/c/' + sha256 + '.json'));
+  const requests: string[] = [];
+  page.on('request', (request) => {
+    const path = new URL(request.url()).pathname.replace(/^\/content\//, '/');
+    if (urls.has(path)) requests.push(path);
+  });
+  await page.goto('/grafos');
+  await expect(page.locator('[data-node]').first()).toBeVisible();
+  await expect
+    .poll(() => page.locator('g.world').evaluate((world: SVGGElement) => world.style.transform))
+    .not.toMatch(/scale\(1\)$/);
+  expect(requests).toEqual([]);
+
+  const search = page.getByLabel('Buscar por nome');
+  await search.fill('Karl Marx');
+  await search.press('Enter');
+  const panel = page.getByRole('complementary', { name: 'Detalhes do verbete' });
+  await expect(panel.getByRole('heading', { level: 2 })).toContainText('Karl Marx');
+  await expect(panel.locator('.claims li').first()).toBeVisible();
+  expect(requests).toHaveLength(1);
 });
