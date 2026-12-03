@@ -1398,19 +1398,6 @@
       }
     },
     {
-      "id": "rel-ai-exp-wiki-topic-nacionali-wiki-topic-referendo-77203e",
-      "fromEntityId": "wiki-topic-nacionalismo",
-      "toEntityId": "wiki-topic-referendo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Ernest Renan apresenta a palestra 'O que é uma Nação?', na qual define a nação como um referendo diário. (1882).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-nacionalismo-005"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-conservad-wiki-topic-desiguald-e36abe",
       "fromEntityId": "wiki-topic-conservadorismo",
       "toEntityId": "wiki-topic-desigualdade-social",
@@ -1421,32 +1408,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-conservadorismo-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-populismo-wiki-topic-democraci-b90780",
-      "fromEntityId": "wiki-topic-populismo",
-      "toEntityId": "wiki-topic-democracia-liberal",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Segundo Mudde e Kaltwasser, líderes populistas poderiam revigorar a democracia liberal na oposição, mas costumam colocá-la em perigo ao chegar ao poder.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-populismo-010"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-populismo-wiki-topic-poder-9e49b2",
-      "fromEntityId": "wiki-topic-populismo",
-      "toEntityId": "wiki-topic-poder",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Segundo Mudde e Kaltwasser, líderes populistas poderiam revigorar a democracia liberal na oposição, mas costumam colocá-la em perigo ao chegar ao poder.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-populismo-010"],
       "editorialStatus": "pending"
     },
     {
@@ -1468,32 +1429,6 @@
       }
     },
     {
-      "id": "rel-ai-exp-wiki-topic-nacionali-wiki-topic-nacionali-0e8859",
-      "fromEntityId": "wiki-topic-nacionalismo",
-      "toEntityId": "wiki-topic-nacionalismo-etnico",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] [Nacionalismo] O texto afirma que o nacionalismo só se tornou uma ideologia proeminente no final do século XVIII, embora as pessoas já tivessem ligação com seu grupo de parentesco e sua pátria. | [Nacionalismo] Entre os princípios do nacionalismo estão a soberania da nação sobre a pátria para criar um Estado-nação e a defesa de que cada nação deve governar-se a si própria, livre de interferências externas. | [Nacionalismo étnico] Heródoto é apontado como o primeiro autor a estabelecer as principais características da etnicidade, ao definir a identidade grega. | [Nacionalismo étnico] O princípio central dos nacionalistas étnicos é uma herança comum que engloba idioma, religião, cultura e ancestralidade étnica.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-nacionalismo-001", "ev-wiki-topic-nacionalismo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-nacionali-wiki-topic-nacao-a57112",
-      "fromEntityId": "wiki-topic-nacionalismo",
-      "toEntityId": "wiki-topic-nacao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] [Nacionalismo] O texto afirma que o nacionalismo só se tornou uma ideologia proeminente no final do século XVIII, embora as pessoas já tivessem ligação com seu grupo de parentesco e sua pátria. | [Nacionalismo] Entre os princípios do nacionalismo estão a soberania da nação sobre a pátria para criar um Estado-nação e a defesa de que cada nação deve governar-se a si própria, livre de interferências externas. | [Nação] O verbete descreve a nação como construção social historicamente determinada, associada à modernidade, em que o nacionalismo como ideologia proeminente surge por volta do final do século XVIII. | [Nação] Ernest Renan, em palestra influente, argumenta que a nação é um plebiscito diário, baseada no que os povos esquecem e lembram em conjunto.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-nacionalismo-001", "ev-wiki-topic-nacionalismo-002"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-populismo-wiki-topic-populismo-e7c7fb",
       "fromEntityId": "wiki-topic-populismo",
       "toEntityId": "wiki-topic-populismo-de-direita",
@@ -1504,19 +1439,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-populismo-001", "ev-wiki-topic-populismo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-conservad-wiki-topic-conservad-ad8f6c",
-      "fromEntityId": "wiki-topic-conservadorismo",
-      "toEntityId": "wiki-topic-conservadorismo-nos-estados-unidos",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] [Conservadorismo] O primeiro uso político estabelecido do termo é atribuído a François-René de Chateaubriand, em 1818, durante a Restauração de Bourbon. | [Conservadorismo] Para o conservador, a tradição é a base da atuação política e social, e a mudança deve combinar conservação, transmissão e melhoria. | [Conservadorismo nos Estados Unidos] O conservadorismo americano tem origem no liberalismo clássico dos séculos XVIII e XIX, que defendia liberdades civis e política com democracia representativa e ênfase na liberdade econômica. | [Conservadorismo nos Estados Unidos] Os paleoconservadores defendem restrições à imigração, uma política externa não intervencionista e oposição ao multiculturalismo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-conservadorismo-001", "ev-wiki-topic-conservadorismo-002"],
       "editorialStatus": "pending"
     },
     {
@@ -1533,19 +1455,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-fascismo-wiki-topic-totalitar-496f2b",
-      "fromEntityId": "wiki-topic-fascismo",
-      "toEntityId": "wiki-topic-totalitarismo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] [Fascismo] Os primeiros movimentos fascistas surgiram na Itália durante a I Guerra Mundial e depois se expandiram para outros países europeus. | [Fascismo] Estudiosos debatem a natureza exata do fascismo e a dificuldade de situá-lo no espectro político esquerda-direita. | [Totalitarismo] O artigo afirma que a palavra totalitário foi usada pela primeira vez no início da década de 1920 para descrever o governo da Itália Fascista. | [Totalitarismo] Segundo Hannah Arendt, as bases do totalitarismo são o apoio das massas sociais, a ideologia do terror e a solidão organizada.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-fascismo-001", "ev-wiki-topic-fascismo-002"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-fascismo-wiki-topic-italia-fa-dcb1e9",
       "fromEntityId": "wiki-topic-fascismo",
       "toEntityId": "wiki-topic-italia-fascista",
@@ -1559,19 +1468,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-nacionali-wiki-topic-estado-na-95cd7d",
-      "fromEntityId": "wiki-topic-nacionalismo",
-      "toEntityId": "wiki-topic-estado-nacao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] [Nacionalismo] O texto afirma que o nacionalismo só se tornou uma ideologia proeminente no final do século XVIII, embora as pessoas já tivessem ligação com seu grupo de parentesco e sua pátria. | [Nacionalismo] Entre os princípios do nacionalismo estão a soberania da nação sobre a pátria para criar um Estado-nação e a defesa de que cada nação deve governar-se a si própria, livre de interferências externas. | [Estado-nação] O Estado-nação se afirma por meio de uma ideologia, de uma estrutura jurídica e da capacidade de impor soberania sobre um povo em um território. | [Estado-nação] O texto contrasta o Estado-nação com estado multinacional, cidades-estado, impérios e confederações, que podem se sobrepor a ele.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-nacionalismo-001", "ev-wiki-topic-nacionalismo-002"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-fascismo-wiki-topic-falangism-dbde95",
       "fromEntityId": "wiki-topic-fascismo",
       "toEntityId": "wiki-topic-falangismo",
@@ -1582,199 +1478,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-fascismo-001", "ev-wiki-topic-fascismo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-exp-wiki-topic-italia-wiki-topic-fascismo",
-      "fromEntityId": "wiki-topic-italia",
-      "toEntityId": "wiki-topic-fascismo",
-      "type": "documented-association",
-      "label": "hospedaram",
-      "reverseLabel": "surgiram",
-      "context": "[conferência de IA] Os primeiros movimentos fascistas surgiram na Itália durante a I Guerra Mundial e depois se expandiram para outros países europeus.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-fascismo-001"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Fascismo",
-        "retrievedAt": "2026-11-05"
-      }
-    },
-    {
-      "id": "rel-onda15a-fascismo-nazismo",
-      "fromEntityId": "wiki-topic-fascismo",
-      "toEntityId": "wiki-topic-nazismo",
-      "type": "associated_with",
-      "label": "compartilha matriz ultranacionalista e antidemocrática entre guerras com o",
-      "reverseLabel": "constituiu variante racialista extrema da família histórica do",
-      "context": "[conferência de IA] A historiografia comparada analisa o nazismo como variante radicalizada e racialista dentro do campo histórico dos fascismos.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-onda15a-fascismo-nazismo"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-d8a14a10fd5c",
-      "fromEntityId": "wiki-topic-ecologismo",
-      "toEntityId": "wiki-topic-populismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Ecologismo e Populismo no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-nacionalismo-010"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-2be23bb16828",
-      "fromEntityId": "wiki-topic-ecologismo",
-      "toEntityId": "wiki-topic-nacionalismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Ecologismo e Nacionalismo no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-populismo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-14f6cc328686",
-      "fromEntityId": "wiki-topic-ecologismo",
-      "toEntityId": "wiki-topic-conservadorismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Ecologismo e Conservadorismo no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-populismo-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-a68f23b1e185",
-      "fromEntityId": "wiki-topic-ecologismo",
-      "toEntityId": "wiki-topic-fascismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Ecologismo e Fascismo no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-populismo-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-e8a6f4eaf991",
-      "fromEntityId": "wiki-topic-populismo",
-      "toEntityId": "wiki-topic-nacionalismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Populismo e Nacionalismo no acervo Outras ideologias (rascunhos da Wikipédia).",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-populismo-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-7be0517c3e4f",
-      "fromEntityId": "wiki-topic-nacionalismo",
-      "toEntityId": "wiki-topic-conservadorismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Nacionalismo e Conservadorismo no acervo Outras ideologias (rascunhos da Wikipédia).",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-populismo-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-bff37e149f93",
-      "fromEntityId": "wiki-topic-conservadorismo",
-      "toEntityId": "wiki-topic-fascismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Conservadorismo e Fascismo no acervo Outras ideologias (rascunhos da Wikipédia).",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-populismo-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-1f8a7fb35b4a",
-      "fromEntityId": "wiki-topic-populismo",
-      "toEntityId": "wiki-topic-conservadorismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Populismo e Conservadorismo no acervo Outras ideologias (rascunhos da Wikipédia).",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-nacionalismo-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-4a54bac41dd8",
-      "fromEntityId": "wiki-topic-nacionalismo",
-      "toEntityId": "wiki-topic-fascismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Nacionalismo e Fascismo no acervo Outras ideologias (rascunhos da Wikipédia).",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-nacionalismo-002"],
       "editorialStatus": "pending"
     }
   ],

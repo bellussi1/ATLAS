@@ -154,25 +154,6 @@
       "reproduction": "blocked"
     }
   ],
-  "relations": [
-    {
-      "id": "rel-graph-enrich-8a4bf6478efe",
-      "fromEntityId": "concept-methodology",
-      "toEntityId": "article-constituicao-1988",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Metodologia do ATLAS e O caput do artigo 5º da Constituição de 1988 no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["evidence-editorial-rules"],
-      "editorialStatus": "pending"
-    }
-  ],
+  "relations": [],
   "learningPaths": []
 }
