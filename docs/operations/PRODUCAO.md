@@ -1,5 +1,5 @@
 Status: atual
-Última verificação: 23/11/2026
+Última verificação: 02/12/2026
 
 # Produção: roteiro de infraestrutura
 
@@ -38,12 +38,9 @@ Toda release `vX.Y.Z` deve ser publicada de forma **espelhada e idêntica** no p
 
 1. **Antes da tag (`develop`):** adicionar a entrada no topo de `CHANGELOG_RELEASES` em `src/app/pages/changelog/changelog-data.ts` com `curated: true`, `version: 'vX.Y.Z'`, `date` (`DD/MM/AAAA`), `isoDate` (`AAAA-MM-DD`), `title`, `summary`, `githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/vX.Y.Z'` e `sections[]` (`title` + `items[]` com `scope`, `text` e `route` opcional).
 2. **Portal (`https://atlas.bellussi.dev/changelog`):** entra no ar automaticamente após o merge `develop → master` e a conclusão do job `deploy-pages`.
-3. **GitHub Release (obrigatório após `git push origin vX.Y.Z`):** gerar o Markdown a partir da própria entrada curada e publicar em UTF-8:
+3. **GitHub Release:** ao receber a tag, o [workflow de release](../../.github/workflows/release.yml) exporta título e corpo da entrada e publica as notas. Se o exportador falhar ao obter o título, o workflow usa notas automáticas do GitHub. Confira o Markdown antes de enviar a tag:
    ```powershell
-   [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
-   node scripts/release/export-release-notes.mjs vX.Y.Z | Set-Content -Encoding UTF8 release-notes.tmp.md
-   gh release create vX.Y.Z --title "vX.Y.Z — <título da entrada curada>" --notes-file release-notes.tmp.md
-   Remove-Item release-notes.tmp.md
+   node scripts/release/export-release-notes.mjs --tag vX.Y.Z --field body
    ```
 4. **Checklist de paridade:** confirmar que `https://atlas.bellussi.dev/changelog` exibe a entrada nova com link funcional para o GitHub Release e que o GitHub Release exibe o mesmo resumo e seções em UTF-8 sem mojibake.
 
@@ -125,7 +122,14 @@ A restauração baixa o índice do conjunto, descomprime se necessário, confere
 
 ## Desempenho
 
-`npm run build` seguido de `npm run perf` mede o peso inicial (JS bruto/gzip/brotli), os maiores chunks, o tamanho do release e, com Playwright, LCP e CLS (mediana de 3) em `/`, `/leitura/marxismo`, `/mapa` e `/grafos`. `--static` pula o navegador; `--out arquivo.json` grava o relatório.
+Compare os commits com o mesmo ponteiro de conteúdo, a mesma versão de Node e a mesma configuração de build. Gere o build com `npm run build` e guarde o relatório de cada commit.
+
+```powershell
+npm run perf -- --static --out perf-bundle.json
+npm run perf -- --out perf-browser.json
+```
+
+O relatório estático mede JS e CSS do HTML inicial da home, chunks e artefatos do conteúdo. O relatório com Playwright acrescenta a mediana de três medições de LCP e CLS em `/`, `/leitura/marxismo`, `/mapa` e `/grafos`. Use o recorte por rota ao avaliar interações ou dados do grafo.
 
 ## CDN de conteúdo (Worker)
 

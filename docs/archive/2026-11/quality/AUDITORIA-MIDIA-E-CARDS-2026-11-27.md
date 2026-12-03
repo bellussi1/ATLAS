@@ -1,4 +1,4 @@
-Status: atual
+Status: histórico
 Última verificação: 27/11/2026
 
 # Mídia e Cards — Auditoria de 20 Imagens (`#94` / `#33`)

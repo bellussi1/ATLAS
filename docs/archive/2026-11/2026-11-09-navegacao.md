@@ -30,7 +30,7 @@ Medição e otimização do grafo direto → acervo, onde o `ContentRepository` 
 - Testes: 364/364; lint/typecheck exit 0; build 1.221 páginas; e2e do grafo 23/23, acervo 22/22,
   páginas 1/1; `test:content` 188/188.
 
-Relatório completo em [`docs/quality/NAVEGACAO-2026-11.md`](../../quality/NAVEGACAO-2026-11.md).
+Relatório completo na [medição de navegação](quality/NAVEGACAO-2026-11.md).
 
 ## Próximo
 

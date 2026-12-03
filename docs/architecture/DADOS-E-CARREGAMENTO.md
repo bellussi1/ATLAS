@@ -1,27 +1,27 @@
 Status: atual
-Última verificação: 20/11/2026
+Última verificação: 02/12/2026
 
 # Dados particionados e carregamento
 
-Fase 2 implementada em 01/11/2026. Angular 21 standalone, Router, TypeScript strict, Zod e static-first preservados. Rotas: `/`, `/marxismo` e `/liberalismo`; esta fase não publica catálogos nem verbetes.
+O compilador transforma as coleções canônicas em índices e pacotes de rota. O build usa o release fixado no repositório. O navegador carrega os artefatos imutáveis por hash.
 
 ## Fontes canônicas e derivados
 
 ```text
-src/content/knowledge/manifest.json
+content/knowledge/manifest.json
   → collections/<atlas-id>.<sha256>.json (uma coleção por arquivo)
   → leitura e validação global, preservando ordem e referências entre coleções
   → scripts/content/build-content.mjs (offline)
   → generated/content/manifest.json
-      + 13 snapshots de coleção, com hash
+      + snapshots de coleção, com hash
       + search.<hash>.json, adjacency.<hash>.json, layouts.<hash>.json
-      + bundle.<hash>.json e network-bundle.<hash>.json (pacotes de rota)
-  → assets Angular /content/* + leitor SSR
-  → ContentRepository + resolver das leituras
+      + pacotes por profundidade do grafo e por leitura
+  → objetos imutáveis no R2 + cache local do prerender
+  → ContentRepository + resolvers de rota
   → apresentação dos índices e layouts já prontos
 ```
 
-- O antigo `src/content/atlas.json` foi removido. O grafo é composto em memória a partir das coleções; não há segunda fonte global mantida à mão.
+- O grafo é composto em memória a partir das coleções.
 - Baselines globais antigos da ingestão ficam imutáveis em `scripts/ingestion/wikimedia/raw` como registro de reprodução, não como base ativa.
 - O manifesto canônico traz ID, versão, data do grafo e a lista ordenada de coleções com arquivo e hash. Snapshots seguem o mesmo contrato Zod. IDs, slugs, prosa, fontes, evidências, estados, datas, licenças e ordem editorial foram preservados e comparados com o baseline completo.
 - `scripts/content/source-graph.mjs` concentra leitura, serialização e escrita. `readSourceGraph()` valida hashes, o grafo global e a unicidade dos QIDs, reutilizando a reconciliação da ingestão. `writeSourceGraph()` valida antes de gravar, cria arquivos imutáveis por hash e troca o manifesto por rename. Versões anteriores não são apagadas automaticamente.
@@ -29,10 +29,10 @@ src/content/knowledge/manifest.json
 
 ## O que o build calcula
 
-- **Busca:** reaproveita `buildDiscoveryIndex` (texto normalizado, aliases, tipos, estados e backlinks de fontes e relações). A busca da Home segue limitada às duas leituras; o índice global não cria sozinho uma experiência pública.
+- **Busca:** reaproveita `buildDiscoveryIndex` (texto normalizado, aliases, tipos, estados e backlinks de fontes e relações).
 - **Adjacência:** para cada entidade, relações de entrada e saída com ID do atlas, ID da relação, destino, natureza, rótulo orientado, contexto, incerteza, período e referências de evidência. O runtime só filtra por tipo, direção, coleção e período.
 - **Atlas:** pontos da espiral, centro e ordem dos registros pré-calculados. O componente mapeia a raiz e a seleção para esses pontos, sem trigonometria nem simulação no navegador. Qualquer entidade pode ser raiz; não há duplicação quadrática de coordenadas.
-- **Rede enxuta:** `network.<hash>.json` projeta só o que `/grafos` lê: identidade, tipo, resumo, período, estado editorial, até três claims por entidade, licenças e relações. Seções, revisões, evidências, citações e fontes longas ficam fora. A projeção caiu de **12,6 MB** (coleções completas) para **3,1 MB** no release local.
+- **Rede enxuta:** `network.<hash>.json` projeta só o que `/grafos` lê: identidade, tipo, resumo, período, estado editorial, até três claims por entidade, licenças e relações. Seções, revisões, evidências, citações e fontes longas ficam fora.
 - **Dossiê editorial:** valida os snapshots publicados pelo registro `publishedIdeologies`; gera nós, curvas e altura dos grafos e posições e marcas dos eixos temporais de cada bloco. Filtros não recalculam geometria. Exemplos não publicados não entram no registro de layouts.
 
 Os algoritmos seguem nas funções puras existentes (`knowledge-graph.ts`, `discovery-index.ts`, `visualization-geometry.ts`), mas os consumidores públicos recebem resultados materializados. D3 não entra no chunk do grafo: `network-layout.ts` concentra a simulação e é importado dinamicamente só quando `layouts.network` falta. A posição visual é arranjo editorial, não medida de influência histórica nem de similaridade ideológica.
@@ -53,45 +53,53 @@ Os scripts `start`, `watch`, `test`, `typecheck`, `lint` e `build` têm hooks qu
 
 ## Modo local
 
-O build normal chama `content:fetch` e lê o release pinado no R2. Para trabalhar sem rede e ver o release local antes de publicar:
+O build normal chama `content:fetch` e lê o release pinado no R2. Com as dependências instaladas, `preview:local` compila a base local, gera o cache e serve o resultado sem consultar o R2.
 
 ```bash
-npm run content:build
-npm run content:local   # monta pointer e cache a partir de generated/content
-npm run build:local     # prerender com o cache local
-npm run preview:local   # serve dist + /content na porta 4305
+npm run preview:local
 ```
 
 `content:local` grava `generated/content-cache/pointer.json` com `baseUrl` local e os artefatos por hash. O `preview:local` define `window.__ATLAS_CONTENT_BASE__` apenas na porta 4305; a produção continua lendo o R2. `content:prune` remove releases antigos do cache e artefatos órfãos do build, preservando o ponteiro pinado e o release local. `npm run clean -- --deep --yes` remove o cache bruto da Wikipédia e outros diretórios regeneráveis.
 
 ## Carregamento, cache e hidratação
 
-- `knowledgeContentResolver` prepara o conteúdo antes de ativar cada leitura; o componente mantém acesso síncrono ao grafo validado. Home não solicita o acervo. `loadCollection(id)` busca uma coleção; `loadKnowledgeGraph()` lê o `bundle.<hash>.json` (grafo, busca, adjacência, layouts e leituras). `loadNetworkGraph()` lê o `network-bundle.<hash>.json`; releases sem os pacotes caem no manifesto e nas coleções.
-- **Política atual:** o ponteiro publicado traz pacotes por profundidade e por leitura, e cada rota baixa **um** pacote, além do `pointer.json`:
-  - `readingPackages[slug]` (`/leitura/:slug`, via `dossierContentResolver`): pacote autocontido da leitura (`page`, `supplement`, coleção focal completa, entidades/evidências/fontes referenciadas e entradas de hover sem seções completas), variando de `591 KB` (`adam-smith`) a `2,11 MB` (`social-democracia`) crus (`1,32 MB` em `marxismo`).
-  - `readingBundle` (`/verbete/*` e `/itinerario/*`): grafo completo, relações (adjacência), índice por id (título, caminho, tipo, traduções), leituras e itinerários. Sai de dentro dele o que só o explorador usa: `searchText` e `backlinks` do índice (cerca de 10 dos 12,6 MB) vêm vazios.
-  - `bundle` (explorador `/acervo/*`): o mesmo conteúdo com busca de texto e backlinks completos (`33,78 MB` crus).
-  - `networkBundle` (`/grafos` e `/mapa`): projeção enxuta do grafo e o layout da rede (`5,12 MB` crus).
-  Os três carregam só `layouts.network`, o único layout lido em runtime; `layouts.exploration`, `atlases` e `editorial` (2,3 MB) ficam no `layouts.<hash>.json` avulso. Releases sem `readingBundle` caem em `bundle`; sem pacotes, no manifesto e nas coleções. O repositório guarda a profundidade do estado (`network` < `reading` < `full`): quem pede menos reaproveita o que há, quem pede mais troca o estado no lugar, e uma carga `reading` não baixa nada se a `full` já está em curso. O pacote preserva consumidores síncronos e todas as conexões globais, inclusive fontes e relações de outros atlas. Fatiar mais (por atlas, sem as coleções de `atlas-verbetes-citados`, 12 MB) pede carregamento assíncrono de fichas e do vocabulário de hover; fica para uma mudança deliberada dos contratos.
-- **Mapa:** os contornos Natural Earth (`natural-earth-globe.json`, ~200 KB) são um chunk próprio, buscado em paralelo ao `networkBundle` por um resolver da rota `/mapa` (`globeBaseMapResolver`); a página lê `route.snapshot.data['globe']`, então SSR e hidratação seguem síncronos. O `warmReading` do mapa e o hover em "Leituras" aquecem o `readingBundle`, não mais o `bundle`.
-- **Navegador:** HttpClient busca o texto dos assets locais; o repositório valida tamanho, SHA-256, JSON, Zod e referências globais. Requisições simultâneas compartilham a mesma promessa; cada URL com hash fica em cache de memória durante a sessão e no cache HTTP imutável. A página nunca vê estado parcial. A sessão mantém sua versão coerente e não troca de manifesto entre seleções.
-- **Prerender:** `app.config.server.ts` fornece um leitor de arquivos para `generated/content`, que não entra no browser. Os textos passam por TransferState; na hidratação são consumidos e removidos, evitando nova requisição. As três páginas seguem prerenderizadas e os controles operáveis após a hidratação.
-- **Falhas:** HTTP com erro, hash divergente ou dado inválido impedem a ativação da leitura. Promessas com erro são descartadas, e a falha invalida o manifesto em cache para que o retry encontre uma versão corrigida. O shell mantém a página anterior, mostra aviso acessível e permite tentar de novo. Após recuperação, o foco vai ao conteúdo. Não substitui auditoria WCAG integral.
+A compilação separa os quatro links em destaque da home (`generated/home-stats.json`) dos cartões completos do catálogo de leituras (`generated/reading-cards.json`). A seleção usa as mesmas métricas de popularidade e mantém a vaga editorial. As rotas de conteúdo pedem ao repositório a menor projeção que atende à página.
 
-## Medição (20/11/2026, `build:local`, preview local sem compressão)
+| Consumo                         | Entrada no ponteiro     | Dados                                                                                               |
+| ------------------------------- | ----------------------- | --------------------------------------------------------------------------------------------------- |
+| `/leitura/:slug`                | `readingPackages[slug]` | Dossiê, suplemento, coleção focal, entidades, evidências, fontes e termos de contexto referenciados |
+| Verbetes e consultas de leitura | `readingBundle`         | Grafo, adjacência, índice por ID e metadados editoriais                                             |
+| `/acervo/*`                     | `bundle`                | Grafo, busca textual e backlinks                                                                    |
+| `/grafos` e `/mapa`             | `networkBundle`         | Projeção da rede e layout global                                                                    |
+
+Releases antigos podem cair no `bundle` ou na combinação de manifesto e coleções. O repositório reaproveita uma projeção que já cubra a profundidade solicitada (`network` < `reading` < `full`). Pacotes por leitura são identificados pelo slug. O mapa também resolve o contorno Natural Earth sob demanda.
+
+O navegador verifica o tamanho e o SHA-256 dos artefatos antes de interpretar o JSON. O cache por hash reaproveita requisições concorrentes e objetos imutáveis. Traduções seguem o mesmo princípio, com pacotes por leitura e shards de entidades em inglês quando disponíveis. O prerender lê os artefatos verificados em `generated/content-cache`. O repositório usa `TransferState` para textos de até 16 mil caracteres. Essa limitação evita repetir pacotes grandes no HTML.
+
+O detalhe de itinerário transfere até três recomendações na chave de hidratação do slug atual. A página de catálogo mantém o índice completo para busca, filtros e paginação.
+
+O compilador indexa as relações em uma passagem e guarda a direção, o rótulo e as evidências de cada vínculo na adjacência. A interface do grafo mantém os caminhos alternativos calculados enquanto o recorte e os nós de origem e destino forem os mesmos. Nos recortes densos, a colocação tenta nomes curtos de reserva quando os rótulos prioritários esbarram em outros elementos.
+
+A interface mantém as duas traduções de cada chave no mesmo catálogo, com escolha síncrona da língua. O tour e suas etapas carregam quando o visitante chega a uma rota que oferece a visita guiada. Cada etapa de um caminho no grafo usa o predicado na direção percorrida e pode exibir a procedência já presente na projeção.
+
+Falhas de rede, tamanho, hash ou formato descartam a requisição em andamento. O shell oferece nova tentativa quando a navegação falha.
+
+## Medição histórica de 20/11/2026
+
+Ambiente: `build:local` com preview sem compressão. Os valores a seguir registram a transição anterior aos pacotes por leitura.
 
 Antes: ponteiro de 5974a46a… (`bundle` 35 960 562 B, `networkBundle` 7 471 490 B). Depois: release 86f8e85f… . Bytes de conteúdo vêm do preview local (sem Brotli); em produção o Worker/Cloudflare comprime, então valem a proporção e a ordem de grandeza.
 
-| Rota | Conteúdo antes | Conteúdo depois | JS depois (bruto) |
-| --- | --- | --- | --- |
-| `/` | 0 | 0 | 156 KiB |
-| `/leitura/marxismo` | 35,96 MB (`bundle`) | 21,90 MB (`readingBundle`) | 342 KiB |
-| `/mapa` | 7,47 MB (`networkBundle`) + 35,96 MB aquecidos em ociosidade | 4,90 MB (`networkBundle`) + 21,90 MB aquecidos em ociosidade | 313 KiB |
-| `/grafos` | 7,47 MB | 4,90 MB | 253 KiB |
+| Rota                | Conteúdo antes                                               | Conteúdo depois                                              | JS depois (bruto) |
+| ------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ----------------- |
+| `/`                 | 0                                                            | 0                                                            | 156 KiB           |
+| `/leitura/marxismo` | 35,96 MB (`bundle`)                                          | 21,90 MB (`readingBundle`)                                   | 342 KiB           |
+| `/mapa`             | 7,47 MB (`networkBundle`) + 35,96 MB aquecidos em ociosidade | 4,90 MB (`networkBundle`) + 21,90 MB aquecidos em ociosidade | 313 KiB           |
+| `/grafos`           | 7,47 MB                                                      | 4,90 MB                                                      | 253 KiB           |
 
 "Antes" são os bytes dos artefatos do release anterior (o código antigo baixava exatamente esses objetos); "depois" foi medido com Chromium (CDP, `encodedDataLength`) sobre o preview local. JS inicial e hashes do build: **448,81 kB** bruto / 113 kB transferido antes e depois (sem mudança); maior chunk lazy: `world-map-page` **341,74 kB** → `ideology-page` **236,01 kB** (o mapa ficou em 141,87 kB, mais 200,08 kB de contornos em chunk próprio, carregado só em `/mapa`). Redução do pacote de leitura: −39% bruto; `networkBundle`: −34%. `ideology-page` (236 kB) não tem divisão natural sem hidratação incremental (`@defer (hydrate on …)`), que o projeto não usa: um `@defer` comum tiraria atlas e debate do HTML prerenderizado.
 
-Para rodar os E2E de carregamento sobre o release local, depois de `npm run build:local` execute `node scripts/security-headers.mjs` (sem os hashes de CSP o preview bloqueia o script inline que aponta para `/content`) e use a porta 4305 (o apontamento só vale nela).
+O roteiro para medir um build atual está em [Produção](../operations/PRODUCAO.md#desempenho).
 
 ## Integração com a ingestão
 
@@ -102,12 +110,12 @@ A publicação prepara as novas mídias, grava os novos shards e troca o manifes
 ## Limites e rollback
 
 - A arquitetura separa fontes de derivados e tira o grafo do JS, mas não promete redução de todo o tráfego inicial. Índices e TransferState também têm custo, registrado no relatório de qualidade.
-- O índice interno preserva destinos de registro (`/verbete/*`) e de fontes (`/acervo/fontes`). As três páginas não expõem links novos fora do Router real; catálogos e permalinks reconciliam os destinos antigos com os redirecionamentos.
-- Layouts compilados cobrem as visualizações das páginas públicas atuais. Componentes antigos não publicados continuam no repositório; não se declara eliminação de todo cálculo visual.
-- O cache descrito é de sessão e TransferState. Cache HTTP, CDN e publicação são responsabilidade da hospedagem; não houve deploy. Em `public/_headers`, só `main-*.js`, `chunk-*.js`, `polyfills-*.js` e `styles-*.css` (nomes com hash) recebem `immutable`: o Pages concatena os cabeçalhos de todas as regras que casam, e o antigo `/*.js` somava `immutable` ao `no-cache` de `/analytics-config.js`.
+- O índice interno preserva destinos de registro (`/verbete/*`) e de fontes (`/acervo/fontes`). Os redirecionamentos preservam destinos antigos.
+- Layouts compilados cobrem as visualizações das páginas públicas atuais.
+- O cache descrito é de sessão e TransferState. Cache HTTP, CDN e publicação são responsabilidade da hospedagem. Em `public/_headers`, só `main-*.js`, `chunk-*.js`, `polyfills-*.js` e `styles-*.css` (nomes com hash) recebem `immutable`: o Pages concatena os cabeçalhos de todas as regras que casam, e o antigo `/*.js` somava `immutable` ao `no-cache` de `/analytics-config.js`.
 - Artefatos com hash antigos podem permanecer em `generated` entre builds locais. Build em checkout limpo começa sem eles; o manifesto identifica os recursos da versão ativa.
-- **Rollback:** reverter o commit da fase restaura o modelo anterior. Para rollback de conteúdo após a migração, restaurar o manifesto canônico e os shards versionados correspondentes; não editar hashes nem apagar capturas brutas.
+- **Rollback:** siga o [roteiro de produção](../operations/PRODUCAO.md) para repontar para um release anterior. Alterações na fonte canônica restauram o manifesto e os shards correspondentes em conjunto.
 
-Validação e medidas: [Dados e carregamento(../archive/2026-11/quality/DADOS-E-CARREGAMENTO.md).
+Validação e medidas: [Dados e carregamento](../archive/2026-11/quality/DADOS-E-CARREGAMENTO.md).
 
 Referências técnicas: [resolvers Angular](https://angular.dev/guide/routing/data-resolvers), [TransferState](https://angular.dev/api/core/TransferState) e [hooks de módulos Node](https://nodejs.org/api/module.html#moduleregisterhooksoptions). Implementação executada com Node 24.13 e Angular 21 do projeto.

@@ -5,7 +5,7 @@ Status: atual
 
 Acervo educacional público de história, política, economia e sociedade. Identidade "editorial geométrico v2": mesa de pesquisa, jornal e atlas editorial, modernismo suíço, fundidos com a gráfica popular brasileira e referência afro-brasileira (selos perfurados, carimbos, retícula, grão de papel, geometria expressiva e cores de pigmento com procedência).
 
-Versão navegável (privada): https://claude.ai/artifact/RwpQfSC2ure8x1JisNe54t. Derivado do código real (`develop`, `9522c795`): `src/styles/tokens/_primitives.scss`, `_semantic.scss`, `src/styles/_materials.scss`, `src/styles.scss`, `src/app/shared/ui/*`. Alvo e regras: `.agents/skills/atlas-editorial-geometrico/` (SKILL.md, `references/sistema-visual.md`, `references/tokens.md`, `telas-aprovadas/`), `docs/design/PAGE_STANDARD.md`, `docs/design/GUIA-DE-VOZ.md`. Onde o código e a skill divergem, ver a seção **Divergências código vs. skill**.
+Referência de implementação conferida no commit `9522c795`. Consulte os [tokens e materiais](../../src/styles/), os [componentes compartilhados](../../src/app/shared/ui/) e as [regras editoriais](../../.agents/skills/atlas-editorial-geometrico/SKILL.md). O [padrão de páginas](PAGE_STANDARD.md) rege a leitura, e o [guia de voz](GUIA-DE-VOZ.md) rege a redação. As divergências do levantamento ficam no fim deste documento.
 
 ## Três registros
 
@@ -34,7 +34,7 @@ Duas camadas. Primitivos `pig-*` nomeiam pigmentos (cal, tinta, terra, pau-brasi
 
 - **Zilla Slab** (400, 400 itálico, 600, 700) — `--font-primary`: texto corrido, interface e títulos de leitura.
 - **Archivo** variável (wght 100–900, wdth 62–125) — `--font-numeric` / `--font-display-contrast`: display de cartaz (900, wdth 110–125, tracking −0,02em), números grandes reais e datados, rótulos em versalete condensado (wdth 75, caixa alta, tracking +0,12em).
-- Não há mono real: `--font-mono` aponta para Zilla; metadados usam Archivo condensada.
+- As famílias são locais, em WOFF2 com `font-display: swap`. `--font-mono` aponta para Zilla e os metadados usam Archivo condensada.
 - Escala: `--text-micro` 11 · caption 12 · meta 13 · small 14 · compact 15 · body 16 · subhead 17 · lead clamp(18–22) · section clamp(24–36) · page clamp(32–76) · display clamp(40–112) px.
 - Caixa normal na interface. Negrito no corpo não, para não se confundir com termo navegável.
 
@@ -55,7 +55,7 @@ Escala `space-1…16` (4, 8, 12, 16, 24, 32, 48, 64 px). Container `--grid-max` 
 
 ## Iconografia
 
-`app-icon` (Lucide via `@lucide/angular`, traço 2,25 px); marcadores em pseudo-elemento usam `--icon-mask-chevron-right|chevron-down|arrow-right`. Proibido caractere como ícone (`→ × › ▾ + −`). `kind-icon` geométrico com rótulo para tipos de registro. Ícone sozinho leva `label`.
+`app-icon` renderiza ícones Lucide em SVG com traço de 2,25 px. Marcadores em pseudo-elemento usam `--icon-mask-chevron-right|chevron-down|arrow-right`. Proibido caractere como ícone (`→ × › ▾ + −`). `kind-icon` geométrico com rótulo para tipos de registro. Ícone sozinho leva `label`. [Licença Lucide](../../public/licenses/lucide.txt).
 
 Marca: assinatura tipográfica ATLAS com ponto vermelho, em `public/brand/` (`atlas-logo.svg`, `-inverse`, `-mono`, `-white`, `atlas-symbol.svg`, favicon). Não recriar em CSS, deformar nem animar.
 

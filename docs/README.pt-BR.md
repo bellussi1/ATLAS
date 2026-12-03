@@ -67,7 +67,7 @@ O ATLAS não organiza o conhecimento em artigos isolados. Cada grande tema é um
 
 ## O conteúdo, em números
 
-Do release publicado `v0.24.0` ([changelog](https://atlas.bellussi.dev/changelog)):
+Medição do release `v0.24.0` em 01/12/2026 ([changelog](https://atlas.bellussi.dev/changelog)):
 
 |                                                |                                                                                        |
 | ---------------------------------------------- | -------------------------------------------------------------------------------------- |
@@ -98,7 +98,7 @@ As rotas publicadas são prerenderizadas no build. Leituras e verbetes não publ
 
 ## Começar
 
-Requer **Node.js 24** e **npm 11** (e opcionalmente `uv`, **Ollama** e GPU CUDA para o pipeline local de fontes públicas e RAG).
+Requer **Node.js 24.15.0 ou superior na linha 24.x** e **npm 11** (e opcionalmente `uv`, **Ollama** e GPU CUDA para o pipeline local de fontes públicas e RAG).
 
 **1 comando para preparar tudo (dependências, cache/build de conteúdo, ambiente Python/GPU e diagnóstico de modelos locais e credenciais):**
 
@@ -197,9 +197,10 @@ src/app/
   features/
     ideologies/       leituras de tradições: páginas, blocos, modelos, dados, serviço
     exploration/      catálogos, busca, rede, verbetes e visualizações históricas
-    study/            trilha de estudo e progresso
+    itineraries/      percursos e mesa de estudo
+    world-map/        mapa-múndi e navegação por período
   layouts/            app-shell, cabeçalho e rodapé
-  pages/home/         página inicial
+  pages/              home, guia, histórico de versões e páginas institucionais
 content/              grafo, ideologias, conhecimento, tradições e traduções (fonte versionada)
 public/               marca, fontes, mídia, cabeçalhos e redirecionamentos
 scripts/              build e publicação de conteúdo, ingestão Wikimedia, pipeline de tradições
@@ -220,7 +221,7 @@ docs/                 arquitetura, design, editorial, pesquisa e qualidade
 | `dist/`, `.angular/`, `node_modules/`                                               | Saída de build, cache do Angular e dependências                  | não; recriável                                                    |
 | `tmp/`, `output/`                                                                   | Rascunhos de sessão e mídia de lançamento                        | não; local                                                        |
 | `.claude/worktrees/`                                                                | Worktrees de sessões paralelas                                   | não; podem ser removidos após o merge                             |
-| `prompts/`, `templates/`, `animation-plans/`                                        | Antigos artefatos de trabalho                                    | agora em `docs/archive/2026-11/` e `docs/design/animation-plans/` |
+| `prompts/`, `templates/`, `animation-plans/`                                        | Antigos artefatos de trabalho                                    | agora em `docs/archive/2026-11/` |
 
 Limpeza segura de build e testes: `npm run clean` mostra o que sairia; `npm run clean -- --yes` remove. O comando não toca em `content/`, `docs/` nem em `output/`.
 

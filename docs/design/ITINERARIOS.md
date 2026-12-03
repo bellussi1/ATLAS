@@ -403,7 +403,7 @@ Se a decisão for permitir, o selo precisa ser visível na abertura e no índice
 - `docs/design/PAGE_STANDARD.md`: contrato das leituras contínuas.
 - `docs/design/GUIA-DE-VOZ.md`: voz, atribuição e estado editorial.
 - `docs/architecture/ARCHITECTURE.md`: camadas, rotas e repositórios.
-- `docs/research/readings-map.md`: mapa de Trabalhismo, Era Vargas e 1964.
+- [Mapa editorial de novembro de 2026](../archive/2026-11/editorial/MAPA-DE-LEITURAS.md), com os recortes de Trabalhismo, Era Vargas e 1964.
 - `src/app/core/content/models/content-artifacts.ts`: manifesto de conteúdo.
 - `src/app/core/content/models/content-pointer.ts`: ponteiro, hashes e artefatos.
 - `src/app/shared/directives/knowledge-context/`: diretiva de prévia contextual.

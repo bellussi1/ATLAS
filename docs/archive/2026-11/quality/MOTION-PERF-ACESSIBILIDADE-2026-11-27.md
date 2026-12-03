@@ -1,4 +1,4 @@
-Status: atual
+Status: histórico
 Última verificação: 27/11/2026
 
 # Motion, Performance e Acessibilidade — Medições de Laboratório

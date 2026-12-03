@@ -52,7 +52,7 @@ Known gaps are declared at chapter level instead of being filled with generic te
 
 ## The content, in numbers
 
-From the published `v0.24.0` release ([changelog](https://atlas.bellussi.dev/changelog)):
+Snapshot of the `v0.24.0` release measured on 1 December 2026 ([changelog](https://atlas.bellussi.dev/changelog)):
 
 |                                              |                                                                            |
 | -------------------------------------------- | -------------------------------------------------------------------------- |
@@ -65,7 +65,7 @@ From the published `v0.24.0` release ([changelog](https://atlas.bellussi.dev/cha
 ## Four views of the same graph
 
 <p align="center">
-  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-demo.webp?v=2" alt="Animated walkthrough of ATLAS v0.9.0: Home, World Map, Knowledge Graph, and Reading view" width="50%" /></a>
+  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-demo.webp?v=2" alt="Animated walkthrough of ATLAS: Home, World Map, Knowledge Graph, and Reading view" width="50%" /></a>
   <br />
   <sub>Walkthrough in production: Home → World Map → Knowledge Graph → Reading view.</sub>
 </p>
@@ -89,7 +89,7 @@ Mistakes, missing sources and suggestions are welcome (see [Contributing](#contr
 
 ## Run it locally
 
-Requires **Node.js 24** and **npm 11**. No credentials are needed to read or contribute code.
+Requires **Node.js 24.15.0 or later in the 24.x line** and **npm 11**. No credentials are needed to read or contribute code.
 
 ```bash
 npm install
