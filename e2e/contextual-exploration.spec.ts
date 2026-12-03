@@ -24,7 +24,7 @@ for (const width of [1440, 390, 320]) {
       const term =
         slug === 'marxismo'
           ? page.getByRole('button', { name: /^Karl Marx: abrir contexto de / }).first()
-          : page.getByRole('button', { name: /^John Locke: abrir contexto de / }).first();
+          : page.getByRole('button', { name: /^Adam Smith: abrir contexto de / }).first();
       await page.evaluate(() => document.fonts?.ready);
       await term.evaluate((element) =>
         element.scrollIntoView({ block: 'center', behavior: 'instant' }),
@@ -51,13 +51,15 @@ for (const width of [1440, 390, 320]) {
       const connection =
         slug === 'marxismo'
           ? dialog.locator('[data-connection="relation-marx-capital"]')
-          : dialog.getByRole('button', { name: 'Adam Smith', exact: false });
+          : dialog.locator(
+              '[data-connection="liberalism-discovery-ideology-economic-liberalism-person-adam-smith"]',
+            );
       const entry = connection.locator('xpath=ancestor::li[1]');
       if (slug === 'marxismo') {
         await expect(entry).toContainText('escreveu');
         await expect(entry.locator('figcaption a').first()).toBeVisible();
       } else {
-        await expect(entry).toContainText('remete a');
+        await expect(entry).toContainText('é referido por');
         await expect(connection.locator('xpath=ancestor::details[1]')).toContainText(
           'Pistas de leitura',
         );
@@ -72,7 +74,7 @@ for (const width of [1440, 390, 320]) {
         await page.keyboard.press('Enter');
       }
       await expect(dialog.locator('h2')).toHaveText(
-        slug === 'marxismo' ? 'O capital: volume I' : 'Adam Smith',
+        slug === 'marxismo' ? 'O capital: volume I' : /Liberalismo econ[oôó]mico/i,
       );
       await expect(dialog.locator('h2')).toBeFocused();
       // Selecting another entry can reflow by a line; the sheet must not jump more than that.
