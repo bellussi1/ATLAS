@@ -751,6 +751,9 @@ export class WorldMapPageComponent {
   });
 
   private hitConnections: readonly GlobeHitConnection[] = [];
+  private gestureFrame = 0;
+  private dragCamera: { lon: number; lat: number } | null = null;
+  private wheelZoom = 1;
   private dragState: {
     pointerId: number;
     startX: number;
@@ -847,6 +850,7 @@ export class WorldMapPageComponent {
     });
 
     this.destroyRef.onDestroy(() => {
+      if (this.gestureFrame) cancelAnimationFrame(this.gestureFrame);
       this.stopPlayback();
       this.cancelMotion();
       this.clearPendingHover();
@@ -1175,12 +1179,6 @@ export class WorldMapPageComponent {
   }
 
   onStagePointerMove(event: PointerEvent): void {
-    const stage = this.stageRef()?.nativeElement;
-    const rect = stage?.getBoundingClientRect();
-    const sx = rect ? event.clientX - rect.left : event.offsetX;
-    const sy = rect ? event.clientY - rect.top : event.offsetY;
-    this.pointerAt.set({ x: sx, y: sy });
-
     if (this.dragState && event.pointerId === this.dragState.pointerId) {
       const cam = this.camera();
       const degPerPx = 180 / (Math.PI * Math.max(40, cam.radius));
@@ -1202,17 +1200,25 @@ export class WorldMapPageComponent {
         this.dragState.lastY = event.clientY;
         this.dragState.lastTime = now;
 
-        this.centerLon.set(normalizeLongitude(this.dragState.startLon - dx * degPerPx));
-        this.centerLat.set(clampLatitude(this.dragState.startLat + dy * degPerPx));
+        this.dragCamera = {
+          lon: normalizeLongitude(this.dragState.startLon - dx * degPerPx),
+          lat: clampLatitude(this.dragState.startLat + dy * degPerPx),
+        };
+        this.scheduleGesture();
       }
       return;
     }
 
+    const rect = this.stageRef()?.nativeElement.getBoundingClientRect();
+    const sx = rect ? event.clientX - rect.left : event.offsetX;
+    const sy = rect ? event.clientY - rect.top : event.offsetY;
+    this.pointerAt.set({ x: sx, y: sy });
     this.updateHoverFromPoint(sx, sy);
   }
 
   onStagePointerUp(event: PointerEvent): void {
     if (!this.dragState || event.pointerId !== this.dragState.pointerId) return;
+    this.flushGesture();
     const wasMoved = this.dragState.moved;
     const vx = this.dragState.vxLon;
     const vy = this.dragState.vyLat;
@@ -1260,9 +1266,30 @@ export class WorldMapPageComponent {
 
   onStageWheel(event: WheelEvent): void {
     event.preventDefault();
+    if (!event.deltaY) return;
+    this.cancelMotion();
     this.clearPendingHover();
-    const factor = event.deltaY < 0 ? 1.18 : 1 / 1.18;
-    this.zoomStep(factor);
+    const pixels = event.deltaY * (event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? 240 : 1);
+    this.wheelZoom *= Math.exp(-Math.max(-240, Math.min(240, pixels)) * 0.002);
+    this.scheduleGesture();
+  }
+
+  private scheduleGesture(): void {
+    if (!this.gestureFrame) this.gestureFrame = requestAnimationFrame(() => this.flushGesture());
+  }
+
+  private flushGesture(): void {
+    if (this.gestureFrame) cancelAnimationFrame(this.gestureFrame);
+    this.gestureFrame = 0;
+    if (this.dragCamera) {
+      this.centerLon.set(this.dragCamera.lon);
+      this.centerLat.set(this.dragCamera.lat);
+      this.dragCamera = null;
+    }
+    if (this.wheelZoom !== 1) {
+      this.zoomStep(this.wheelZoom);
+      this.wheelZoom = 1;
+    }
   }
 
   onStageKeyDown(event: KeyboardEvent): void {

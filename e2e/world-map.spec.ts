@@ -30,6 +30,7 @@ test('renders fullscreen 3D globe without shell header/footer, zero external til
   await expect(page.locator('app-site-header')).toHaveCount(0);
   await expect(page.locator('app-site-footer')).toHaveCount(0);
   await expect(page.getByRole('heading', { name: /Mapa-múndi/i, level: 1 })).toBeVisible();
+  await expect(page.locator('#map-explore-hint')).toContainText('linha do tempo');
 
   const canvas = page.locator('canvas.globe-canvas');
   await expect(canvas).toBeVisible();
@@ -71,6 +72,12 @@ test('renders fullscreen 3D globe without shell header/footer, zero external til
   await page.waitForTimeout(80);
   const afterDataUrl = await canvas.evaluate((el: HTMLCanvasElement) => el.toDataURL());
   expect(afterDataUrl).not.toBe(beforeDataUrl);
+
+  await page.mouse.move(box.x + box.width * 0.55, box.y + box.height * 0.45);
+  await page.mouse.wheel(0, -240);
+  await expect
+    .poll(() => canvas.evaluate((el: HTMLCanvasElement) => el.toDataURL()))
+    .not.toBe(afterDataUrl);
 
   for (const width of [390, 320]) {
     await page.setViewportSize({ width, height: 740 });
