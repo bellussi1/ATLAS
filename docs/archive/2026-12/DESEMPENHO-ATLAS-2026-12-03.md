@@ -22,6 +22,8 @@ Os arquivos JS referenciados pela home passaram de 337,7 para 326,8 KiB brutos, 
 
 Medianas de três navegações em contextos novos por rota e por build, com viewport de 1280 × 800. Os valores de transferência vêm de Resource Timing e podem omitir recursos de outra origem. O LCP subiu nas quatro rotas desta amostra. A série é curta para determinar se a diferença se repete ou atribuí-la a alguma mudança. Para repetir a comparação em cada revisão, execute `npm run build` e depois `npm run perf -- --out relatorio.json`. [Script de medição](../../../scripts/metrics/perf.mjs)
 
+A investigação posterior adotou o release local e aqueceu o preview fora das amostras. Os números acima registram o protocolo original. [Investigação do LCP](INVESTIGACAO-LCP-2026-12-03.md)
+
 ## Consultas ao acervo
 
 | Operação                                  | Mediana antes | Mediana depois | Razão |
