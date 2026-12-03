@@ -4,7 +4,7 @@ import { TestBed } from '@angular/core/testing';
 import { provideRouter, Router } from '@angular/router';
 
 import { I18nService, LOCALE_STORAGE_KEY } from './i18n.service';
-import { enCatalogue, ptBrCatalogue, translateUi, type UiTranslationKey } from './ui-catalogue';
+import { translateUi, uiCatalogue } from './ui-catalogue';
 
 describe('I18nService & ui-catalogue', () => {
   beforeEach(() => {
@@ -47,22 +47,17 @@ describe('I18nService & ui-catalogue', () => {
   });
 
   it('falls back to pt-BR when a key is missing in en', () => {
-    const partialEn: Partial<Record<UiTranslationKey, string>> = {
-      'header.nav.readings': 'Readings',
-    };
     const resolved = translateUi('en', 'header.nav.archive', undefined, {
-      'pt-BR': ptBrCatalogue,
-      en: partialEn,
+      ...uiCatalogue,
+      'header.nav.archive': ['Acervo'],
     });
-    expect(resolved).toBe(ptBrCatalogue['header.nav.archive']);
+    expect(resolved).toBe('Acervo');
   });
 
-  it('keeps enCatalogue keys in exact parity with ptBrCatalogue', () => {
-    const ptKeys = (Object.keys(ptBrCatalogue) as UiTranslationKey[]).sort();
-    const enKeys = Object.keys(enCatalogue).sort();
-    expect(enKeys).toEqual(ptKeys);
-    for (const key of ptKeys) {
-      expect(enCatalogue[key]?.trim(), `Empty en translation for ${key}`).toBeTruthy();
+  it('provides non-empty translations in both languages for every key', () => {
+    for (const [key, [portuguese, english]] of Object.entries(uiCatalogue)) {
+      expect(portuguese.trim(), `Empty pt-BR translation for ${key}`).toBeTruthy();
+      expect(english.trim(), `Empty en translation for ${key}`).toBeTruthy();
     }
   });
 
