@@ -380,16 +380,20 @@ test('mouse: the wheel zooms, dragging pans and a double click on the background
   await expect(page.locator('[data-node]').first()).toBeVisible();
   const zoom = page.locator('.zoom__level');
   const start = await zoom.textContent();
+  const world = page.locator('g.world');
+  const edges = world.locator('.edge-rest');
+  const initialTransform = await world.getAttribute('style');
   await page.mouse.move(640, 420);
   await page.mouse.wheel(0, -400);
   await expect(zoom).not.toHaveText(start ?? '');
-  const world = page.locator('g.world');
-  const before = await world.getAttribute('transform');
+  await expect(world).not.toHaveAttribute('style', initialTransform ?? '');
+  await expect(edges).toBeVisible();
+  const before = await world.getAttribute('style');
   await page.mouse.move(640, 700);
   await page.mouse.down();
   await page.mouse.move(700, 660, { steps: 6 });
   await page.mouse.up();
-  await expect(world).not.toHaveAttribute('transform', before ?? '');
+  await expect(world).not.toHaveAttribute('style', before ?? '');
   const level = await zoom.textContent();
   const background = await page.locator('svg.canvas').evaluate((canvas) => {
     const rect = canvas.getBoundingClientRect();
