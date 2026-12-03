@@ -1136,6 +1136,45 @@
       "uncertainty": "moderate",
       "evidenceIds": ["ev-lote2-01"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-work-lei-7716-de-198-wiki-topic-comercio-1dbcf3",
+      "fromEntityId": "work-lei-7716-de-1989",
+      "toEntityId": "wiki-topic-comercio",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Na redação original, a Lei nº 7.716 previu penas para condutas discriminatórias que impedissem acesso a emprego, comércio e ensino.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-acervo-br-work-lei-7716-de-1989-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-concept-igualdade-pe-wiki-topic-constitui-b82083",
+      "fromEntityId": "concept-igualdade-perante-lei",
+      "toEntityId": "wiki-topic-constituicao",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] O caput do artigo 5º da Constituição Federal declara igualdade de todas as pessoas perante a lei.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["evidence-equality-art5"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-work-declaracao-univ-wiki-topic-declaraca-65f29d",
+      "fromEntityId": "work-declaracao-universal-dos-direitos-humanos",
+      "toEntityId": "wiki-topic-declaracao-universal-dos-direitos-humanos",
+      "type": "documented-association",
+      "label": "associação documentada com",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] O Artigo 1º da Declaração Universal dos Direitos Humanos enuncia: “Todos os seres humanos nascem livres e iguais em dignidade e em direitos. São dotados de razão e consciência e devem agir em relação uns aos outros com espírito de fraternidade.”",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-01"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

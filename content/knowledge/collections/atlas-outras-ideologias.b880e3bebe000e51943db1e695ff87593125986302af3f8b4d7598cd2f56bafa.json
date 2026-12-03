@@ -1362,42 +1362,6 @@
   ],
   "relations": [
     {
-      "id": "rel-wiki-wd-q6223-p737-q42976",
-      "fromEntityId": "wiki-topic-fascismo",
-      "toEntityId": "wiki-topic-revolucao-de-outubro",
-      "type": "associated_with",
-      "label": "é classificado em associação com",
-      "reverseLabel": "recebe classificação de associação de",
-      "context": "Classificação de catálogo colaborativo. Não é influência documentada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-wd-q6223-p737-q42976"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q6223#P737",
-        "retrievedAt": "2026-11-09"
-      }
-    },
-    {
-      "id": "rel-wiki-wd-q6223-p737-q6534",
-      "fromEntityId": "wiki-topic-fascismo",
-      "toEntityId": "event-french-revolution",
-      "type": "associated_with",
-      "label": "é classificado em associação com",
-      "reverseLabel": "recebe classificação de associação de",
-      "context": "Classificação de catálogo colaborativo. Não é influência documentada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-wd-q6223-p737-q6534"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q6223#P737",
-        "retrievedAt": "2026-11-09"
-      }
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-conservad-wiki-topic-desiguald-e36abe",
       "fromEntityId": "wiki-topic-conservadorismo",
       "toEntityId": "wiki-topic-desigualdade-social",
@@ -1478,6 +1442,84 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-fascismo-001", "ev-wiki-topic-fascismo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-nacionali-wiki-topic-referendo-77203e",
+      "fromEntityId": "wiki-topic-nacionalismo",
+      "toEntityId": "wiki-topic-referendo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Ernest Renan apresenta a palestra 'O que é uma Nação?', na qual define a nação como um referendo diário. (1882).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-nacionalismo-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-populismo-wiki-topic-democraci-b90780",
+      "fromEntityId": "wiki-topic-populismo",
+      "toEntityId": "wiki-topic-democracia-liberal",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Segundo Mudde e Kaltwasser, líderes populistas poderiam revigorar a democracia liberal na oposição, mas costumam colocá-la em perigo ao chegar ao poder.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-populismo-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-populismo-wiki-topic-poder-9e49b2",
+      "fromEntityId": "wiki-topic-populismo",
+      "toEntityId": "wiki-topic-poder",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Segundo Mudde e Kaltwasser, líderes populistas poderiam revigorar a democracia liberal na oposição, mas costumam colocá-la em perigo ao chegar ao poder.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-populismo-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-conservad-wiki-topic-conservad-ad8f6c",
+      "fromEntityId": "wiki-topic-conservadorismo",
+      "toEntityId": "wiki-topic-conservadorismo-nos-estados-unidos",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] [Conservadorismo] O primeiro uso político estabelecido do termo é atribuído a François-René de Chateaubriand, em 1818, durante a Restauração de Bourbon. | [Conservadorismo] Para o conservador, a tradição é a base da atuação política e social, e a mudança deve combinar conservação, transmissão e melhoria. | [Conservadorismo nos Estados Unidos] O conservadorismo americano tem origem no liberalismo clássico dos séculos XVIII e XIX, que defendia liberdades civis e política com democracia representativa e ênfase na liberdade econômica. | [Conservadorismo nos Estados Unidos] Os paleoconservadores defendem restrições à imigração, uma política externa não intervencionista e oposição ao multiculturalismo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-conservadorismo-001", "ev-wiki-topic-conservadorismo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-fascismo-wiki-topic-totalitar-496f2b",
+      "fromEntityId": "wiki-topic-fascismo",
+      "toEntityId": "wiki-topic-totalitarismo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] [Fascismo] Os primeiros movimentos fascistas surgiram na Itália durante a I Guerra Mundial e depois se expandiram para outros países europeus. | [Fascismo] Estudiosos debatem a natureza exata do fascismo e a dificuldade de situá-lo no espectro político esquerda-direita. | [Totalitarismo] O artigo afirma que a palavra totalitário foi usada pela primeira vez no início da década de 1920 para descrever o governo da Itália Fascista. | [Totalitarismo] Segundo Hannah Arendt, as bases do totalitarismo são o apoio das massas sociais, a ideologia do terror e a solidão organizada.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-fascismo-001", "ev-wiki-topic-fascismo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-nacionali-wiki-topic-nazismo-7f9816",
+      "fromEntityId": "wiki-topic-nacionalismo",
+      "toEntityId": "wiki-topic-nazismo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Segundo o artigo, o nazismo é uma forma de nacionalismo étnico.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-nacionalismo-009"],
       "editorialStatus": "pending"
     }
   ],

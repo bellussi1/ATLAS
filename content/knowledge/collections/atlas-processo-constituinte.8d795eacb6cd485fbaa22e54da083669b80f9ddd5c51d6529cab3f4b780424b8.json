@@ -1914,6 +1914,74 @@
       "uncertainty": "moderate",
       "evidenceIds": ["ev-lote2-07"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-work-carta-das-mulhe-wiki-topic-assemblei-5d8388",
+      "fromEntityId": "work-carta-das-mulheres-aos-constituintes",
+      "toEntityId": "wiki-topic-assembleia-constituinte",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] A Carta das Mulheres, vinculada à campanha do Conselho Nacional dos Direitos da Mulher, foi entregue à Assembleia Constituinte na sessão de 26 de março de 1987.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-acervo-br-work-carta-das-mulheres-aos-constituintes-1",
+        "ev-acervo-br-work-carta-das-mulheres-aos-constituintes-2"
+      ],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-work-constituicao-br-wiki-topic-doutrina-9456cf",
+      "fromEntityId": "work-constituicao-brasileira-de-1824",
+      "toEntityId": "wiki-topic-doutrina",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A Constituição de 1824 foi inspirada na doutrina liberal-constitucional francesa, especialmente nos escritos de Benjamin Constant.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-fc-5ff4e5a8"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-work-constituicao-br-wiki-topic-presidenc-e66cd1",
+      "fromEntityId": "work-constituicao-brasileira-de-1891",
+      "toEntityId": "wiki-topic-presidencialismo",
+      "type": "documented-association",
+      "label": "associação documentada com",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] A Constituição de 1891 adotou o presidencialismo como sistema de governo, com separação formal entre os Poderes Executivo, Legislativo e Judiciário.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-fc-1c6f6b2f"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-work-constituicao-br-wiki-topic-constitui-909809",
+      "fromEntityId": "work-constituicao-brasileira-de-1891",
+      "toEntityId": "wiki-topic-constituicao",
+      "type": "documented-association",
+      "label": "associação documentada com",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] A Constituição da República dos Estados Unidos do Brasil foi promulgada em 24 de fevereiro de 1891 pelo Congresso Nacional Constituinte.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-05"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-work-constituicao-br-wiki-topic-governo-568f27",
+      "fromEntityId": "work-constituicao-brasileira-de-1891",
+      "toEntityId": "wiki-topic-governo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A Constituição de 1891 adotou o presidencialismo como sistema de governo, com separação formal entre os Poderes Executivo, Legislativo e Judiciário.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-fc-1c6f6b2f"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []
