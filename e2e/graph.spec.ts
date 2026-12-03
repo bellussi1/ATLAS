@@ -509,6 +509,35 @@ test('mouse: the wheel zooms, dragging pans and a double click on the background
   await expect(zoom).not.toHaveText(level ?? '');
 });
 
+test('node names follow the camera during an active drag and zoom', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await page.goto('/grafos?no=person-karl-marx');
+  const label = page.locator('.labels text.label.is-selected').first();
+  await expect(label).toBeVisible();
+  const world = page.locator('.world');
+  const read = () =>
+    label.evaluate((element) => {
+      const rect = element.getBoundingClientRect();
+      return { x: rect.x, y: rect.y };
+    });
+  const before = await read();
+  await page.mouse.move(600, 620);
+  await page.mouse.down();
+  await page.mouse.move(665, 655, { steps: 7 });
+  await expect.poll(async () => (await read()).x - before.x).toBeCloseTo(65, 0);
+  await expect.poll(async () => (await read()).y - before.y).toBeCloseTo(35, 0);
+
+  const scale = () => world.evaluate((element) => new DOMMatrix(element.style.transform).a);
+  const beforeZoom = await scale();
+  await page.mouse.wheel(0, -100);
+  await expect.poll(scale).toBeGreaterThan(beforeZoom);
+  const zoomed = await read();
+  await page.mouse.move(695, 675, { steps: 5 });
+  await expect.poll(async () => (await read()).x - zoomed.x).toBeCloseTo(30, 0);
+  await expect.poll(async () => (await read()).y - zoomed.y).toBeCloseTo(20, 0);
+  await page.mouse.up();
+});
+
 test('the zoom slider batches the drag and settles when released', async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 800 });
   await page.goto('/grafos');

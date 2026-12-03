@@ -245,6 +245,9 @@ export class KnowledgeNetworkComponent {
   private readonly spaceDialog = viewChild<ElementRef<HTMLDialogElement>>('spaceDialog');
   readonly spatialOpen = signal(false);
   private readonly worldEl = viewChild<ElementRef<HTMLDivElement>>('world');
+  private readonly labelLayer = viewChild<ElementRef<SVGSVGElement>>('labelLayer');
+  private readonly labelOrigin = signal<View | null>(null);
+  protected readonly labelCamera = computed(() => this.labelOrigin() ?? this.view());
   private readonly runtime = runtimeForGraph(this.repository.knowledgeGraph);
   private readonly network = this.runtime.network;
   private readonly nodeIndex = this.runtime.nodeIndex;
@@ -2224,14 +2227,53 @@ export class KnowledgeNetworkComponent {
     const ratio = next / k;
     return { k: next, x: point.x - (point.x - x) * ratio, y: point.y - (point.y - y) * ratio };
   }
+  private renderGesture(next: View): void {
+    const world = this.worldEl()?.nativeElement;
+    const layer = this.labelLayer()?.nativeElement;
+    if (layer) {
+      const base = this.labelCamera();
+      this.labelOrigin.set(base);
+      const ratio = next.k / base.k;
+      layer.style.transform =
+        'translate3d(' +
+        (next.x - base.x * ratio) +
+        'px, ' +
+        (next.y - base.y * ratio) +
+        'px, 0) scale(' +
+        ratio +
+        ')';
+    }
+    if (world && this.coversGestureViewport(next)) {
+      world.style.transform =
+        'translate3d(' + next.x + 'px, ' + next.y + 'px, 0) scale(' + next.k + ')';
+    } else this.view.set(next);
+  }
+
+  /** The existing overscan can cover a zoom-in even when the translation changes a lot. */
+  private coversGestureViewport({ x, y, k }: View): boolean {
+    const nodes = this.drawnNodes();
+    if (nodes.length === this.positionedNodes().length) return true;
+    const bounds = this.contentBounds();
+    if (!bounds) return true;
+    const { width, height } = this.size();
+    const inset = this.contentInsets();
+    return (
+      (inset.left - x) / k >= bounds.left &&
+      (inset.top - y) / k >= bounds.top &&
+      (width - inset.right - x) / k <= bounds.right &&
+      (height - inset.bottom - y) / k <= bounds.bottom
+    );
+  }
+
+  private commitGesture(next: View): void {
+    this.view.set(next);
+    this.labelOrigin.set(null);
+    this.labelLayer()?.nativeElement.style.removeProperty('transform');
+  }
+
   private renderWheel(): void {
     this.wheelFrame = 0;
-    const next = this.wheelView;
-    if (!next) return;
-    const world = this.worldEl()?.nativeElement;
-    // Zooming out exposes new nodes. Refresh the culling window when overscan runs out.
-    if (!world || next.k < this.lastCullingView.k * 0.75) this.view.set(next);
-    else world.style.transform = `translate3d(${next.x}px, ${next.y}px, 0) scale(${next.k})`;
+    if (this.wheelView) this.renderGesture(this.wheelView);
   }
 
   private finishWheel(): void {
@@ -2240,7 +2282,7 @@ export class KnowledgeNetworkComponent {
       cancelAnimationFrame(this.wheelFrame);
       this.renderWheel();
     }
-    if (this.wheelView) this.view.set(this.wheelView);
+    if (this.wheelView) this.commitGesture(this.wheelView);
     this.wheelView = null;
     this.wheeling.set(false);
   }
@@ -2257,16 +2299,7 @@ export class KnowledgeNetworkComponent {
       const next = this.pendingPan;
       this.pendingPan = null;
       if (!next) return;
-      const el = this.worldEl()?.nativeElement;
-      const last = this.lastCullingView;
-      const dx = Math.abs(next.x - last.x);
-      const dy = Math.abs(next.y - last.y);
-      const dk = last.k > 0 ? Math.abs(next.k / last.k - 1) : 1;
-      if (el && dx < 120 && dy < 120 && dk < 0.25) {
-        el.style.transform = `translate3d(${next.x}px, ${next.y}px, 0) scale(${next.k})`;
-      } else {
-        this.view.set(next);
-      }
+      this.renderGesture(next);
     });
   }
   private flushPan(): void {
@@ -2277,7 +2310,7 @@ export class KnowledgeNetworkComponent {
     const next = this.pendingPan ?? this.livePanView;
     this.pendingPan = null;
     this.livePanView = null;
-    if (next) this.view.set(next);
+    if (next) this.commitGesture(next);
   }
   private stageBox(): { left: number; top: number } | null {
     if (this.stageRect) return this.stageRect;

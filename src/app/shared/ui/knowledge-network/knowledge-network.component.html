@@ -637,7 +637,7 @@
             </g>
           </svg>
         </div>
-        <svg aria-hidden="true">
+        <svg #labelLayer aria-hidden="true" style="transform-origin: 0 0">
           <g class="labels">
             @for (item of edgeLabels(); track item.id) {
               <rect
@@ -666,8 +666,8 @@
                 [class.is-selected]="label.id === selectedId()"
                 [style.--delay.ms]="label.delay"
                 [attr.x]="
-                  view().x +
-                  label.worldX * view().k +
+                  labelCamera().x +
+                  label.worldX * labelCamera().k +
                   label.dx -
                   (label.anchor === 'start'
                     ? 5
@@ -675,7 +675,7 @@
                       ? label.boxWidth - 5
                       : label.boxWidth / 2)
                 "
-                [attr.y]="view().y + label.worldY * view().k + label.dy - 9.5"
+                [attr.y]="labelCamera().y + label.worldY * labelCamera().k + label.dy - 9.5"
                 [attr.width]="label.boxWidth"
                 height="19"
                 rx="3"
@@ -685,8 +685,8 @@
                 [class.is-neighbour]="label.neighbour"
                 [class.is-selected]="label.id === selectedId()"
                 [style.--delay.ms]="label.delay"
-                [attr.x]="view().x + label.worldX * view().k + label.dx"
-                [attr.y]="view().y + label.worldY * view().k + label.dy"
+                [attr.x]="labelCamera().x + label.worldX * labelCamera().k + label.dx"
+                [attr.y]="labelCamera().y + label.worldY * labelCamera().k + label.dy"
                 [attr.text-anchor]="label.anchor"
                 dominant-baseline="central"
               >
