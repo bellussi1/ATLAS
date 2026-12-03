@@ -9733,96 +9733,6 @@
       }
     },
     {
-      "id": "liberalism-discovery-person-john-locke-person-adam-smith",
-      "fromEntityId": "person-john-locke",
-      "toEntityId": "person-adam-smith",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/John_Locke",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-person-john-stuart-mill-person-adam-smith",
-      "fromEntityId": "person-john-stuart-mill",
-      "toEntityId": "person-adam-smith",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/John_Stuart_Mill",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-person-john-stuart-mill-person-alexis-de-tocqueville",
-      "fromEntityId": "person-john-stuart-mill",
-      "toEntityId": "person-alexis-de-tocqueville",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/John_Stuart_Mill",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-person-alexis-de-tocqueville-person-adam-smith",
-      "fromEntityId": "person-alexis-de-tocqueville",
-      "toEntityId": "person-adam-smith",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Alexis_de_Tocqueville",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-person-isaiah-berlin-person-john-stuart-mill",
-      "fromEntityId": "person-isaiah-berlin",
-      "toEntityId": "person-john-stuart-mill",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Isaiah_Berlin",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
       "id": "liberalism-discovery-ideology-classical-liberalism-person-adam-smith",
       "fromEntityId": "ideology-classical-liberalism",
       "toEntityId": "person-adam-smith",
@@ -9855,114 +9765,6 @@
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Liberalismo_cl%C3%A1ssico",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-social-liberalism-person-adam-smith",
-      "fromEntityId": "ideology-social-liberalism",
-      "toEntityId": "person-adam-smith",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Liberalismo_social",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-social-liberalism-person-alexis-de-tocqueville",
-      "fromEntityId": "ideology-social-liberalism",
-      "toEntityId": "person-alexis-de-tocqueville",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Liberalismo_social",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-neoliberalism-person-adam-smith",
-      "fromEntityId": "ideology-neoliberalism",
-      "toEntityId": "person-adam-smith",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Neoliberalismo",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-neoliberalism-person-alexis-de-tocqueville",
-      "fromEntityId": "ideology-neoliberalism",
-      "toEntityId": "person-alexis-de-tocqueville",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Neoliberalismo",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-event-american-revolution-person-adam-smith",
-      "fromEntityId": "event-american-revolution",
-      "toEntityId": "person-adam-smith",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Americana",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-event-american-revolution-person-alexis-de-tocqueville",
-      "fromEntityId": "event-american-revolution",
-      "toEntityId": "person-alexis-de-tocqueville",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Americana",
         "retrievedAt": "2026-11-03"
       }
     },
@@ -10021,24 +9823,6 @@
       }
     },
     {
-      "id": "liberalism-discovery-event-glorious-revolution-event-paris-commune",
-      "fromEntityId": "event-glorious-revolution",
-      "toEntityId": "event-paris-commune",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Gloriosa",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
       "id": "liberalism-discovery-ideology-classical-liberalism-work-wealth-of-nations",
       "fromEntityId": "ideology-classical-liberalism",
       "toEntityId": "work-wealth-of-nations",
@@ -10089,132 +9873,6 @@
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Liberalismo",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-liberalism-country-brazil",
-      "fromEntityId": "ideology-liberalism",
-      "toEntityId": "country-brazil",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Liberalismo",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-liberalism-event-paris-commune",
-      "fromEntityId": "ideology-liberalism",
-      "toEntityId": "event-paris-commune",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Liberalismo",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-liberalism-ideology-communism",
-      "fromEntityId": "ideology-liberalism",
-      "toEntityId": "ideology-communism",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Liberalismo",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-neoliberalism-person-montesquieu",
-      "fromEntityId": "ideology-neoliberalism",
-      "toEntityId": "person-montesquieu",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Neoliberalismo",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-social-liberalism-person-montesquieu",
-      "fromEntityId": "ideology-social-liberalism",
-      "toEntityId": "person-montesquieu",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Liberalismo_social",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-social-liberalism-country-brazil",
-      "fromEntityId": "ideology-social-liberalism",
-      "toEntityId": "country-brazil",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Liberalismo_social",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-social-liberalism-ideology-communism",
-      "fromEntityId": "ideology-social-liberalism",
-      "toEntityId": "ideology-communism",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Liberalismo_social",
         "retrievedAt": "2026-11-03"
       }
     },
@@ -10273,24 +9931,6 @@
       }
     },
     {
-      "id": "liberalism-discovery-ideology-conservative-liberalism-person-adam-smith",
-      "fromEntityId": "ideology-conservative-liberalism",
-      "toEntityId": "person-adam-smith",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Liberalismo_conservador",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
       "id": "liberalism-discovery-ideology-conservative-liberalism-person-alexis-de-tocqueville",
       "fromEntityId": "ideology-conservative-liberalism",
       "toEntityId": "person-alexis-de-tocqueville",
@@ -10309,45 +9949,9 @@
       }
     },
     {
-      "id": "liberalism-discovery-ideology-conservative-liberalism-person-montesquieu",
-      "fromEntityId": "ideology-conservative-liberalism",
-      "toEntityId": "person-montesquieu",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Liberalismo_conservador",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
       "id": "liberalism-discovery-ideology-cultural-liberalism-ideology-liberalism",
       "fromEntityId": "ideology-cultural-liberalism",
       "toEntityId": "ideology-liberalism",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Liberalismo_cultural",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-cultural-liberalism-ideology-social-liberalism",
-      "fromEntityId": "ideology-cultural-liberalism",
-      "toEntityId": "ideology-social-liberalism",
       "type": "encyclopedic-link",
       "label": "link de descoberta na Wikipedia",
       "reverseLabel": "mencionado por link de descoberta na Wikipedia",
@@ -10417,45 +10021,9 @@
       }
     },
     {
-      "id": "liberalism-discovery-ideology-economic-liberalism-person-montesquieu",
-      "fromEntityId": "ideology-economic-liberalism",
-      "toEntityId": "person-montesquieu",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Liberalismo_econ%C3%B3mico",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
       "id": "liberalism-discovery-ideology-economic-liberalism-person-friedrich-hayek",
       "fromEntityId": "ideology-economic-liberalism",
       "toEntityId": "person-friedrich-hayek",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Liberalismo_econ%C3%B3mico",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-economic-liberalism-person-immanuel-kant",
-      "fromEntityId": "ideology-economic-liberalism",
-      "toEntityId": "person-immanuel-kant",
       "type": "encyclopedic-link",
       "label": "link de descoberta na Wikipedia",
       "reverseLabel": "mencionado por link de descoberta na Wikipedia",
@@ -10485,132 +10053,6 @@
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Liberalismo_econ%C3%B3mico",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-green-liberalism-person-adam-smith",
-      "fromEntityId": "ideology-green-liberalism",
-      "toEntityId": "person-adam-smith",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Liberalismo_verde",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-green-liberalism-person-alexis-de-tocqueville",
-      "fromEntityId": "ideology-green-liberalism",
-      "toEntityId": "person-alexis-de-tocqueville",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Liberalismo_verde",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-green-liberalism-person-montesquieu",
-      "fromEntityId": "ideology-green-liberalism",
-      "toEntityId": "person-montesquieu",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Liberalismo_verde",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-liberal-socialism-person-adam-smith",
-      "fromEntityId": "ideology-liberal-socialism",
-      "toEntityId": "person-adam-smith",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Socialismo_liberal",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-liberal-socialism-person-alexis-de-tocqueville",
-      "fromEntityId": "ideology-liberal-socialism",
-      "toEntityId": "person-alexis-de-tocqueville",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Socialismo_liberal",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-liberal-socialism-person-montesquieu",
-      "fromEntityId": "ideology-liberal-socialism",
-      "toEntityId": "person-montesquieu",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Socialismo_liberal",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-liberal-socialism-ideology-communism",
-      "fromEntityId": "ideology-liberal-socialism",
-      "toEntityId": "ideology-communism",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Socialismo_liberal",
         "retrievedAt": "2026-11-03"
       }
     },
@@ -10669,96 +10111,6 @@
       }
     },
     {
-      "id": "liberalism-discovery-ideology-national-liberalism-person-montesquieu",
-      "fromEntityId": "ideology-national-liberalism",
-      "toEntityId": "person-montesquieu",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Nacional-liberalismo",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-national-liberalism-ideology-communism",
-      "fromEntityId": "ideology-national-liberalism",
-      "toEntityId": "ideology-communism",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Nacional-liberalismo",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-ordoliberalism-person-adam-smith",
-      "fromEntityId": "ideology-ordoliberalism",
-      "toEntityId": "person-adam-smith",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Ordoliberalismo",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-ordoliberalism-person-alexis-de-tocqueville",
-      "fromEntityId": "ideology-ordoliberalism",
-      "toEntityId": "person-alexis-de-tocqueville",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Ordoliberalismo",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-ordoliberalism-person-montesquieu",
-      "fromEntityId": "ideology-ordoliberalism",
-      "toEntityId": "person-montesquieu",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Ordoliberalismo",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
       "id": "liberalism-discovery-ideology-ordoliberalism-person-friedrich-hayek",
       "fromEntityId": "ideology-ordoliberalism",
       "toEntityId": "person-friedrich-hayek",
@@ -10773,150 +10125,6 @@
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Ordoliberalismo",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-ideology-ordoliberalism-person-immanuel-kant",
-      "fromEntityId": "ideology-ordoliberalism",
-      "toEntityId": "person-immanuel-kant",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Ordoliberalismo",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-person-immanuel-kant-work-the-work-of-art-in-the-age-of-mechanical-reproduction",
-      "fromEntityId": "person-immanuel-kant",
-      "toEntityId": "work-the-work-of-art-in-the-age-of-mechanical-reproduction",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Immanuel_Kant",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-person-immanuel-kant-person-adam-smith",
-      "fromEntityId": "person-immanuel-kant",
-      "toEntityId": "person-adam-smith",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Immanuel_Kant",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-person-immanuel-kant-person-antonio-gramsci",
-      "fromEntityId": "person-immanuel-kant",
-      "toEntityId": "person-antonio-gramsci",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Immanuel_Kant",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-person-john-rawls-country-brazil",
-      "fromEntityId": "person-john-rawls",
-      "toEntityId": "country-brazil",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/John_Rawls",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-person-lorenz-von-stein-person-karl-marx",
-      "fromEntityId": "person-lorenz-von-stein",
-      "toEntityId": "person-karl-marx",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Lorenz_von_Stein",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-person-voltaire-person-adam-smith",
-      "fromEntityId": "person-voltaire",
-      "toEntityId": "person-adam-smith",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Voltaire",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-discovery-person-voltaire-person-alexis-de-tocqueville",
-      "fromEntityId": "person-voltaire",
-      "toEntityId": "person-alexis-de-tocqueville",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Voltaire",
         "retrievedAt": "2026-11-03"
       }
     },
@@ -10991,24 +10199,6 @@
       "provenance": {
         "source": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q1321721",
-        "retrievedAt": "2026-11-03"
-      }
-    },
-    {
-      "id": "liberalism-statement-ideology-liberal-socialism-p279-ideology-liberalism",
-      "fromEntityId": "ideology-liberal-socialism",
-      "toEntityId": "ideology-liberalism",
-      "type": "related_to",
-      "label": "é classificado no Wikidata como subtipo de",
-      "reverseLabel": "tem como subtipo registrado no Wikidata",
-      "context": "Mapeado da declaração P279 em Q1822939; a declaração estruturada precisa de revisão editorial e não é, por si, validação historiográfica.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["liberalism-evidence-ideology-liberal-socialism-p279-ideology-liberalism"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q1822939",
         "retrievedAt": "2026-11-03"
       }
     },
@@ -11631,19 +10821,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-reading-lib-edge-montesquieu-classical"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-reading-lib-edge-mill-social",
-      "fromEntityId": "person-john-stuart-mill",
-      "toEntityId": "ideology-social-liberalism",
-      "type": "developed_into",
-      "label": "deu origem a",
-      "reverseLabel": "surgiu de",
-      "context": "Mill defendeu a liberdade individual e, em escritos posteriores, reformas sociais; sua posição como precursor do liberalismo social é uma interpretação difundida, não consensual. Tema: Ponte para o liberalismo social.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-reading-lib-edge-mill-social"],
       "editorialStatus": "pending"
     },
     {
@@ -12380,19 +11557,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-person-john-locke-wiki-topic-politico-56",
-      "fromEntityId": "person-john-locke",
-      "toEntityId": "wiki-topic-politico",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Locke escapou para a República Holandesa no exílio político. (1683).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-john-locke-010"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-person-john-locke-wiki-topic-direito-natur-57",
       "fromEntityId": "person-john-locke",
       "toEntityId": "wiki-topic-direito-natural",
@@ -12586,24 +11750,6 @@
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-neoliberalismo-003"],
       "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-wiki-wd-q9353-p737-q37621",
-      "fromEntityId": "person-john-locke",
-      "toEntityId": "wiki-topic-thomas-hobbes",
-      "type": "associated_with",
-      "label": "é classificado em associação com",
-      "reverseLabel": "recebe classificação de associação de",
-      "context": "Classificação de catálogo colaborativo. Não é influência documentada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-wd-q9353-p737-q37621"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q9353#P737",
-        "retrievedAt": "2026-11-17"
-      }
     },
     {
       "id": "rel-wiki-topic-john-locke-004",
@@ -13247,6 +12393,376 @@
         "url": "https://pt.wikipedia.org/wiki/Alexis_de_Tocqueville",
         "retrievedAt": "2026-11-24"
       }
+    },
+    {
+      "id": "rel-ai-exp-ideology-classical-liber-wiki-topic-riqueza-246",
+      "fromEntityId": "ideology-classical-liberalism",
+      "toEntityId": "wiki-topic-riqueza",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Adam Smith publica A Riqueza das Nações. (1776).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-liberalismo-classico-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-ion-i-c-brati-wiki-topic-romenia-411215",
+      "fromEntityId": "person-ion-i-c-bratianu",
+      "toEntityId": "wiki-topic-romenia",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Após a Primeira Guerra Mundial, suas atividades políticas, incluindo parte do terceiro e do quarto mandatos, visavam a unificação do Reino da Romênia com Transilvânia, Bukovina e Bessarábia.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-person-ion-i-c-bratianu-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-green-liber-wiki-topic-politica--b00938",
+      "fromEntityId": "ideology-green-liberalism",
+      "toEntityId": "wiki-topic-politica-verde",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] [Liberalismo verde] O termo foi introduzido em estudos acadêmicos pelo filósofo político Marcel Wissenburg, em livro publicado em 1998. | [Liberalismo verde] A corrente valoriza a integridade do planeta como um todo, buscando deixá-lo preservado para as futuras gerações. | [Política verde] A ideologia começou a tomar forma no mundo ocidental na década de 1970. | [Política verde] A ideologia visa criar uma sociedade ecologicamente sustentável, enraizada no ambientalismo, na não violência, na justiça social e na democracia de base.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-wiki-ideology-green-liberalism-001",
+        "ev-wiki-ideology-green-liberalism-002"
+      ],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-event-american-revol-wiki-topic-estados-u-3fe7ea",
+      "fromEntityId": "event-american-revolution",
+      "toEntityId": "wiki-topic-estados-unidos",
+      "type": "developed_into",
+      "label": "desenvolveu-se em",
+      "reverseLabel": "originou-se de",
+      "context": "[conferência de IA] [Revolução Americana] A Declaração de Independência, adotada em 4 de julho de 1776, incorporou direitos universais expressos pelo liberalismo e pelo republicanismo. | [Revolução Americana] Festa do Chá de Boston, em que chá tributado foi lançado no Porto de Boston. (1773-12). | [Estados Unidos] O país é descrito como um país desenvolvido, com a maior economia nacional do mundo. | [Estados Unidos] O direito de civis possuírem armas é tema de debate político controverso no país.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-wiki-topic-revolucao-americana-001",
+        "ev-wiki-topic-revolucao-americana-002"
+      ],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-ion-i-c-brati-wiki-topic-academia-3527fe",
+      "fromEntityId": "person-ion-i-c-bratianu",
+      "toEntityId": "wiki-topic-academia",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Foi eleito membro honorário da Academia Romena. (1923).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-person-ion-i-c-bratianu-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-voltaire-wiki-topic-academia-d09c5d",
+      "fromEntityId": "person-voltaire",
+      "toEntityId": "wiki-topic-academia",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Foi eleito para a cadeira 33 da Academia Francesa. (1746-05-02).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-person-voltaire-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-rui-barbosa-wiki-topic-academia-b1bb10",
+      "fromEntityId": "person-rui-barbosa",
+      "toEntityId": "wiki-topic-academia",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Rui Barbosa foi membro fundador e presidente da Academia Brasileira de Letras.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-16"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-emmanuel-jose-wiki-topic-assemblei-a2894e",
+      "fromEntityId": "person-emmanuel-joseph-sieyes",
+      "toEntityId": "wiki-topic-assembleia-constituinte",
+      "type": "participated_in",
+      "label": "participou de",
+      "reverseLabel": "teve participação de",
+      "context": "[conferência de IA] Eleito presidente da Assembleia Constituinte. (1790-06).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-person-emmanuel-joseph-sieyes-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-lorenz-von-st-wiki-topic-economia--5d624c",
+      "fromEntityId": "person-lorenz-von-stein",
+      "toEntityId": "wiki-topic-economia-politica",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Início como professor de economia política na Universidade de Viena. (1855).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-person-lorenz-von-stein-012"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-isaiah-berlin-wiki-topic-oxford-734fa2",
+      "fromEntityId": "person-isaiah-berlin",
+      "toEntityId": "wiki-topic-oxford",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Berlin foi eleito para receber bolsa de estudos no All Souls College, Oxford (1932).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-isaiah-berlin-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-john-locke-wiki-topic-empirismo-3ec868",
+      "fromEntityId": "person-john-locke",
+      "toEntityId": "wiki-topic-empirismo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Locke sustentou que a mente nasce sem ideias inatas e que o conhecimento provém da experiência sensorial, conceito conhecido como empirismo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-john-locke-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-john-locke-wiki-topic-oxford-e69662",
+      "fromEntityId": "person-john-locke",
+      "toEntityId": "wiki-topic-oxford",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Obtenção do bacharelado em Oxford. (1656-02).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-john-locke-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-john-stuart-m-wiki-topic-economia--5d2d08",
+      "fromEntityId": "person-john-stuart-mill",
+      "toEntityId": "wiki-topic-economia-politica",
+      "type": "documented-association",
+      "label": "foi autor de",
+      "reverseLabel": "teve autoria de",
+      "context": "[conferência de IA] Publicação dos Princípios de Economia Política. (1848).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-john-stuart-mill-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-work-segundo-tratado-wiki-topic-liberdade-74b774",
+      "fromEntityId": "work-segundo-tratado-sobre-o-governo",
+      "toEntityId": "wiki-topic-liberdade",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] No Segundo Tratado sobre o Governo, John Locke sustenta que a sociedade política tem por fim principal a preservação da propriedade, entendida como vida, liberdade e bens.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-12"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-work-do-contrato-soc-wiki-topic-soberania-f60a3c",
+      "fromEntityId": "work-do-contrato-social",
+      "toEntityId": "wiki-topic-soberania",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Em Do Contrato Social, Rousseau sustenta que a soberania pertence ao povo e constitui expressão da vontade geral, sendo inalienável e indivisível.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-13"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-work-sobre-a-liberda-wiki-topic-liberdade-26f2a6",
+      "fromEntityId": "work-sobre-a-liberdade",
+      "toEntityId": "wiki-topic-liberdade",
+      "type": "documented-association",
+      "label": "foi autor de",
+      "reverseLabel": "teve autoria de",
+      "context": "[conferência de IA] John Stuart Mill publicou o ensaio Sobre a Liberdade (On Liberty) em 1859.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-15"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-conservativ-wiki-topic-burguesia-316cef",
+      "fromEntityId": "ideology-conservative-liberalism",
+      "toEntityId": "wiki-topic-burguesia",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] O liberalismo conservador teria surgido na França do final do século XVIII, quando a burguesia moderada apoiou a monarquia dentro do campo liberal.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-ideology-conservative-liberalism-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-emmanuel-jose-wiki-topic-napoleao--255c3d",
+      "fromEntityId": "person-emmanuel-joseph-sieyes",
+      "toEntityId": "wiki-topic-napoleao-bonaparte",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Apoiou Napoleão Bonaparte no Golpe do 18 de brumário. (1799).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-person-emmanuel-joseph-sieyes-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-john-stuart-m-wiki-topic-jeremy-be-be63ca",
+      "fromEntityId": "person-john-stuart-mill",
+      "toEntityId": "wiki-topic-jeremy-bentham",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Defendeu o utilitarismo, teoria ética proposta inicialmente por seu padrinho, Jeremy Bentham.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-john-stuart-mill-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-liberalism-wiki-topic-democraci-6ed795",
+      "fromEntityId": "ideology-liberalism",
+      "toEntityId": "wiki-topic-democracia-representativa",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Os liberais se opuseram ao conservadorismo tradicional e procuraram substituir o absolutismo pela democracia representativa e pelo Estado de direito.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-liberalismo-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-work-segundo-tratado-wiki-topic-governo-9e156e",
+      "fromEntityId": "work-segundo-tratado-sobre-o-governo",
+      "toEntityId": "wiki-topic-governo",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] No Segundo Tratado sobre o Governo, John Locke sustenta que a sociedade política tem por fim principal a preservação da propriedade, entendida como vida, liberdade e bens.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-12"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-work-segundo-tratado-wiki-topic-direito-919087",
+      "fromEntityId": "work-segundo-tratado-sobre-o-governo",
+      "toEntityId": "wiki-topic-direito",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Locke afirma que os cidadãos conservam o direito de retirar a confiança de um governo que aja contra os fins do pacto social.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-12"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-alexis-de-toc-wiki-topic-ditadura-a45971",
+      "fromEntityId": "person-alexis-de-tocqueville",
+      "toEntityId": "wiki-topic-ditadura",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Tocqueville identificou os riscos inerentes à democracia, incluindo a possibilidade de evolução para uma ditadura da maioria.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-fc-3620a541"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-rui-barbosa-wiki-topic-governo-5908c9",
+      "fromEntityId": "person-rui-barbosa",
+      "toEntityId": "wiki-topic-governo",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Rui Barbosa participou da elaboração do projeto constitucional convertido na Constituição da República de 1891 e exerceu o cargo de ministro da Fazenda no Governo Provisório.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-16"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-rui-barbosa-wiki-topic-constitui-726d4e",
+      "fromEntityId": "person-rui-barbosa",
+      "toEntityId": "wiki-topic-constituicao",
+      "type": "participated_in",
+      "label": "participou de",
+      "reverseLabel": "teve participação de",
+      "context": "[conferência de IA] Rui Barbosa participou da elaboração do projeto constitucional convertido na Constituição da República de 1891 e exerceu o cargo de ministro da Fazenda no Governo Provisório.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-16"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-event-american-revol-wiki-topic-republica-2b35ff",
+      "fromEntityId": "event-american-revolution",
+      "toEntityId": "wiki-topic-republicanismo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A Declaração de Independência, adotada em 4 de julho de 1776, incorporou direitos universais expressos pelo liberalismo e pelo republicanismo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-revolucao-americana-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-social-libe-person-john-rawls-0f0da9",
+      "fromEntityId": "ideology-social-liberalism",
+      "toEntityId": "person-john-rawls",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] John Rawls publicou Uma Teoria da Justiça. (1971).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-liberalismo-social-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-classical-l-wiki-topic-revolucao-c0d2cb",
+      "fromEntityId": "ideology-classical-liberalism",
+      "toEntityId": "wiki-topic-revolucao-industrial",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] O texto situa o surgimento do liberalismo clássico como filosofia no século XIX, na Europa e nos Estados Unidos, no contexto da Revolução Industrial e do incremento da urbanização.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-liberalismo-classico-001"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

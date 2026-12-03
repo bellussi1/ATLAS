@@ -23,11 +23,13 @@ test('explores relations, timeline and links to the graph desk', async ({ page }
   await expect(page.getByRole('dialog', { name: 'John Locke' })).toBeVisible();
   await expect(dialog.locator('#knowledge-context-title')).toHaveText('John Locke');
 
-  const group = dialog.locator('.relation-group').filter({ hasText: 'Adam Smith' }).first();
+  const sieyes = /Sieyès/;
+  const group = dialog.locator('.relation-group').filter({ hasText: sieyes }).first();
+  await expect(group).toBeVisible();
   if (!(await group.evaluate((details: HTMLDetailsElement) => details.open)))
     await group.locator('summary').click();
-  await group.locator('.relation-party').filter({ hasText: 'Adam Smith' }).click();
-  await expect(dialog.locator('#knowledge-context-title')).toHaveText('Adam Smith');
+  await group.locator('.relation-party').filter({ hasText: sieyes }).click();
+  await expect(dialog.locator('#knowledge-context-title')).toHaveText(sieyes);
   await dialog.getByRole('button', { name: 'Voltar' }).click();
   await expect(dialog.locator('#knowledge-context-title')).toHaveText('John Locke');
 

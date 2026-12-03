@@ -1143,6 +1143,19 @@
       "uncertainty": "low",
       "evidenceIds": ["ev-integracao-petroleo-rio-1"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-work-histoire-des-bo-wiki-topic-organizac-3e6b2b",
+      "fromEntityId": "work-histoire-des-bourses-du-travail",
+      "toEntityId": "wiki-topic-organizacao",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Obra póstuma de Fernand Pelloutier sobre a organização das bolsas sindicais.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-integracao-obra-pell"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

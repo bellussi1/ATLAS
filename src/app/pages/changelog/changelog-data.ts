@@ -23,6 +23,43 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.26.0',
+    date: '03/12/2026',
+    isoDate: '2026-12-03',
+    title: 'Exploração do grafo em 2D e 3D',
+    summary:
+      'O painel do verbete ganha uma vista 3D das ligações próximas. A navegação em 2D acompanha a roda, a pinça e o arrasto, e os detalhes do verbete são carregados ao abrir o painel.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.26.0',
+    sections: [
+      {
+        title: 'Grafo do acervo',
+        items: [
+          {
+            scope: 'Navegação',
+            text: 'O zoom segue o cursor. Os rótulos acompanham o movimento e o arrasto pode continuar ao aplicar zoom.',
+            route: '/grafos',
+          },
+          {
+            scope: 'Exploração em 3D',
+            text: 'Explore a vizinhança pelo painel do verbete. A volta ao 2D preserva a câmera, os filtros e a seleção.',
+            route: '/grafos',
+          },
+          {
+            scope: 'Carregamento',
+            text: 'A tela abre com o grafo e busca as afirmações quando um verbete é selecionado.',
+            route: '/grafos',
+          },
+          {
+            scope: 'Relações',
+            text: 'O grafo reúne 5.676 relações. A conferência local da evidência e as regras do grafo determinaram quais ligações novas entraram e quais foram retiradas.',
+            route: '/grafos',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.25.5',
     date: '01/12/2026',
     isoDate: '2026-12-01',

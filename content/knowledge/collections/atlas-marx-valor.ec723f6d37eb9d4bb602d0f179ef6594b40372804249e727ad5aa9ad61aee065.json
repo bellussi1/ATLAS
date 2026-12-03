@@ -11411,18 +11411,6 @@
       "evidenceIds": ["evidence-marx-critique"]
     },
     {
-      "id": "relation-marx-method",
-      "fromEntityId": "concept-trabalho-socialmente-necessario",
-      "toEntityId": "concept-methodology",
-      "type": "editorial-link",
-      "label": "pode ser investigado com",
-      "reverseLabel": "orienta a investigação de",
-      "context": "Ligação editorial ao método de conferência de afirmações; não indica influência histórica.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": []
-    },
-    {
       "id": "marxism-discovery-ideology-marxism-person-antonio-gramsci",
       "fromEntityId": "ideology-marxism",
       "toEntityId": "person-antonio-gramsci",
@@ -11441,60 +11429,6 @@
       }
     },
     {
-      "id": "marxism-discovery-person-karl-marx-person-antonio-gramsci",
-      "fromEntityId": "person-karl-marx",
-      "toEntityId": "person-antonio-gramsci",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Karl_Marx",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-person-rosa-luxemburg-person-antonio-gramsci",
-      "fromEntityId": "person-rosa-luxemburg",
-      "toEntityId": "person-antonio-gramsci",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Rosa_Luxemburgo",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-person-eduard-bernstein-person-friedrich-engels",
-      "fromEntityId": "person-eduard-bernstein",
-      "toEntityId": "person-friedrich-engels",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Eduard_Bernstein",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
       "id": "marxism-discovery-person-eduard-bernstein-person-karl-kautsky",
       "fromEntityId": "person-eduard-bernstein",
       "toEntityId": "person-karl-kautsky",
@@ -11509,78 +11443,6 @@
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Eduard_Bernstein",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-person-karl-kautsky-person-antonio-gramsci",
-      "fromEntityId": "person-karl-kautsky",
-      "toEntityId": "person-antonio-gramsci",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Karl_Kautsky",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-person-joseph-stalin-person-antonio-gramsci",
-      "fromEntityId": "person-joseph-stalin",
-      "toEntityId": "person-antonio-gramsci",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Josef_Stalin",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-person-luiz-carlos-prestes-person-antonio-gramsci",
-      "fromEntityId": "person-luiz-carlos-prestes",
-      "toEntityId": "person-antonio-gramsci",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Lu%C3%ADs_Carlos_Prestes",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-person-jose-carlos-mariategui-person-antonio-gramsci",
-      "fromEntityId": "person-jose-carlos-mariategui",
-      "toEntityId": "person-antonio-gramsci",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Jos%C3%A9_Carlos_Mari%C3%A1tegui",
         "retrievedAt": "2026-11-02"
       }
     },
@@ -11675,42 +11537,6 @@
       }
     },
     {
-      "id": "marxism-discovery-work-communist-manifesto-person-antonio-gramsci",
-      "fromEntityId": "work-communist-manifesto",
-      "toEntityId": "person-antonio-gramsci",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Manifesto_Comunista",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-work-communist-manifesto-event-paris-commune",
-      "fromEntityId": "work-communist-manifesto",
-      "toEntityId": "event-paris-commune",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Manifesto_Comunista",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
       "id": "marxism-discovery-work-communist-manifesto-ideology-communism",
       "fromEntityId": "work-communist-manifesto",
       "toEntityId": "ideology-communism",
@@ -11725,24 +11551,6 @@
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Manifesto_Comunista",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-event-russian-revolution-person-antonio-gramsci",
-      "fromEntityId": "event-russian-revolution",
-      "toEntityId": "person-antonio-gramsci",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Russa_de_1917",
         "retrievedAt": "2026-11-02"
       }
     },
@@ -11775,24 +11583,6 @@
       "temporalExtent": null,
       "uncertainty": "moderate",
       "evidenceIds": ["marxism-evidence-ideology-marxism-p279-ideology-socialism"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q7264",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-statement-ideology-marxism-p279-ideology-communism",
-      "fromEntityId": "ideology-marxism",
-      "toEntityId": "ideology-communism",
-      "type": "related_to",
-      "label": "é classificado no Wikidata como subtipo de",
-      "reverseLabel": "tem como subtipo registrado no Wikidata",
-      "context": "Mapeado da declaração P279 em Q7264; a declaração estruturada precisa de revisão editorial e não é, por si, validação historiográfica.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["marxism-evidence-ideology-marxism-p279-ideology-communism"],
       "editorialStatus": "pending",
       "provenance": {
         "source": "wikidata",
@@ -11909,24 +11699,6 @@
       }
     },
     {
-      "id": "marxism-statement-person-antonio-gramsci-p737-person-friedrich-engels",
-      "fromEntityId": "person-antonio-gramsci",
-      "toEntityId": "person-friedrich-engels",
-      "type": "influenced_by",
-      "label": "é listado no Wikidata como influenciado por",
-      "reverseLabel": "é listado no Wikidata como influência para",
-      "context": "Mapeado da declaração P737 em Q83003; a declaração estruturada precisa de revisão editorial e não é, por si, validação historiográfica.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["marxism-evidence-person-antonio-gramsci-p737-person-friedrich-engels"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q83003",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
       "id": "marxism-statement-person-antonio-gramsci-p737-person-vladimir-lenin",
       "fromEntityId": "person-antonio-gramsci",
       "toEntityId": "person-vladimir-lenin",
@@ -12017,60 +11789,6 @@
       }
     },
     {
-      "id": "marxism-discovery-person-karl-marx-person-adam-smith",
-      "fromEntityId": "person-karl-marx",
-      "toEntityId": "person-adam-smith",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Karl_Marx",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-person-mao-zedong-person-adam-smith",
-      "fromEntityId": "person-mao-zedong",
-      "toEntityId": "person-adam-smith",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Mao_Ts%C3%A9-Tung",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-statement-person-friedrich-engels-p737-person-adam-smith",
-      "fromEntityId": "person-friedrich-engels",
-      "toEntityId": "person-adam-smith",
-      "type": "influenced_by",
-      "label": "é listado no Wikidata como influenciado por",
-      "reverseLabel": "é listado no Wikidata como influência para",
-      "context": "Mapeado da declaração P737 em Q34787; a declaração estruturada precisa de revisão editorial e não é, por si, validação historiográfica.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["marxism-evidence-person-friedrich-engels-p737-person-adam-smith"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q34787",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
       "id": "marxism-discovery-person-caio-prado-junior-country-brazil",
       "fromEntityId": "person-caio-prado-junior",
       "toEntityId": "country-brazil",
@@ -12085,60 +11803,6 @@
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Caio_Prado_J%C3%BAnior",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-person-florestan-fernandes-country-brazil",
-      "fromEntityId": "person-florestan-fernandes",
-      "toEntityId": "country-brazil",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Florestan_Fernandes",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-person-luiz-carlos-prestes-country-brazil",
-      "fromEntityId": "person-luiz-carlos-prestes",
-      "toEntityId": "country-brazil",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Lu%C3%ADs_Carlos_Prestes",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-person-mao-zedong-work-wealth-of-nations",
-      "fromEntityId": "person-mao-zedong",
-      "toEntityId": "work-wealth-of-nations",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Mao_Ts%C3%A9-Tung",
         "retrievedAt": "2026-11-02"
       }
     },
@@ -12161,81 +11825,9 @@
       }
     },
     {
-      "id": "marxism-discovery-event-paris-commune-person-anton-pannekoek",
-      "fromEntityId": "event-paris-commune",
-      "toEntityId": "person-anton-pannekoek",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Comuna_de_Paris",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-ideology-analytical-marxism-person-antonio-gramsci",
-      "fromEntityId": "ideology-analytical-marxism",
-      "toEntityId": "person-antonio-gramsci",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Marxismo_anal%C3%ADtico",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-ideology-analytical-marxism-ideology-communism",
-      "fromEntityId": "ideology-analytical-marxism",
-      "toEntityId": "ideology-communism",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Marxismo_anal%C3%ADtico",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
       "id": "marxism-discovery-ideology-analytical-marxism-work-critique-of-the-gotha-program",
       "fromEntityId": "ideology-analytical-marxism",
       "toEntityId": "work-critique-of-the-gotha-program",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Marxismo_anal%C3%ADtico",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-ideology-analytical-marxism-person-eduard-bernstein",
-      "fromEntityId": "ideology-analytical-marxism",
-      "toEntityId": "person-eduard-bernstein",
       "type": "encyclopedic-link",
       "label": "link de descoberta na Wikipedia",
       "reverseLabel": "mencionado por link de descoberta na Wikipedia",
@@ -12341,42 +11933,6 @@
       }
     },
     {
-      "id": "marxism-discovery-ideology-marxism-leninism-person-antonio-gramsci",
-      "fromEntityId": "ideology-marxism-leninism",
-      "toEntityId": "person-antonio-gramsci",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Marxismo-leninismo",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-ideology-marxism-leninism-ideology-marxist-leninist-atheism",
-      "fromEntityId": "ideology-marxism-leninism",
-      "toEntityId": "ideology-marxist-leninist-atheism",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Marxismo-leninismo",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
       "id": "marxism-discovery-ideology-marxism-leninism-ideology-communism",
       "fromEntityId": "ideology-marxism-leninism",
       "toEntityId": "ideology-communism",
@@ -12395,45 +11951,9 @@
       }
     },
     {
-      "id": "marxism-discovery-ideology-marxist-leninist-atheism-work-anti-duhring",
-      "fromEntityId": "ideology-marxist-leninist-atheism",
-      "toEntityId": "work-anti-duhring",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Ate%C3%ADsmo_marxista-leninista",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
       "id": "marxism-discovery-ideology-neo-marxism-person-antonio-gramsci",
       "fromEntityId": "ideology-neo-marxism",
       "toEntityId": "person-antonio-gramsci",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Neomarxismo",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-ideology-neo-marxism-ideology-communism",
-      "fromEntityId": "ideology-neo-marxism",
-      "toEntityId": "ideology-communism",
       "type": "encyclopedic-link",
       "label": "link de descoberta na Wikipedia",
       "reverseLabel": "mencionado por link de descoberta na Wikipedia",
@@ -12467,81 +11987,9 @@
       }
     },
     {
-      "id": "marxism-discovery-ideology-neo-marxism-person-eduard-bernstein",
-      "fromEntityId": "ideology-neo-marxism",
-      "toEntityId": "person-eduard-bernstein",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Neomarxismo",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
       "id": "marxism-discovery-ideology-post-marxism-person-antonio-gramsci",
       "fromEntityId": "ideology-post-marxism",
       "toEntityId": "person-antonio-gramsci",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/P%C3%B3s-marxismo",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-ideology-post-marxism-ideology-communism",
-      "fromEntityId": "ideology-post-marxism",
-      "toEntityId": "ideology-communism",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/P%C3%B3s-marxismo",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-ideology-post-marxism-work-critique-of-the-gotha-program",
-      "fromEntityId": "ideology-post-marxism",
-      "toEntityId": "work-critique-of-the-gotha-program",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/P%C3%B3s-marxismo",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-ideology-post-marxism-person-eduard-bernstein",
-      "fromEntityId": "ideology-post-marxism",
-      "toEntityId": "person-eduard-bernstein",
       "type": "encyclopedic-link",
       "label": "link de descoberta na Wikipedia",
       "reverseLabel": "mencionado por link de descoberta na Wikipedia",
@@ -12589,24 +12037,6 @@
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Revisionismo_(marxismo)",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-ideology-trotskyism-person-antonio-gramsci",
-      "fromEntityId": "ideology-trotskyism",
-      "toEntityId": "person-antonio-gramsci",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Trotskismo",
         "retrievedAt": "2026-11-02"
       }
     },
@@ -12683,24 +12113,6 @@
       }
     },
     {
-      "id": "marxism-discovery-person-anton-pannekoek-person-antonio-gramsci",
-      "fromEntityId": "person-anton-pannekoek",
-      "toEntityId": "person-antonio-gramsci",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Anton_Pannekoek",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
       "id": "marxism-discovery-person-karl-kautsky-work-anti-duhring",
       "fromEntityId": "person-karl-kautsky",
       "toEntityId": "work-anti-duhring",
@@ -12737,42 +12149,6 @@
       }
     },
     {
-      "id": "marxism-discovery-person-karl-marx-ideology-marxist-leninist-atheism",
-      "fromEntityId": "person-karl-marx",
-      "toEntityId": "ideology-marxist-leninist-atheism",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Karl_Marx",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-work-anti-duhring-person-antonio-gramsci",
-      "fromEntityId": "work-anti-duhring",
-      "toEntityId": "person-antonio-gramsci",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Anti-D%C3%BChring",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
       "id": "marxism-discovery-work-anti-duhring-ideology-communism",
       "fromEntityId": "work-anti-duhring",
       "toEntityId": "ideology-communism",
@@ -12791,81 +12167,9 @@
       }
     },
     {
-      "id": "marxism-discovery-work-anti-duhring-work-critique-of-the-gotha-program",
-      "fromEntityId": "work-anti-duhring",
-      "toEntityId": "work-critique-of-the-gotha-program",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Anti-D%C3%BChring",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-work-anti-duhring-person-eduard-bernstein",
-      "fromEntityId": "work-anti-duhring",
-      "toEntityId": "person-eduard-bernstein",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Anti-D%C3%BChring",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-work-communist-manifesto-work-anti-duhring",
-      "fromEntityId": "work-communist-manifesto",
-      "toEntityId": "work-anti-duhring",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Manifesto_Comunista",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
       "id": "marxism-discovery-work-critique-of-the-gotha-program-work-anti-duhring",
       "fromEntityId": "work-critique-of-the-gotha-program",
       "toEntityId": "work-anti-duhring",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Cr%C3%ADtica_ao_Programa_de_Gotha",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-work-critique-of-the-gotha-program-person-antonio-gramsci",
-      "fromEntityId": "work-critique-of-the-gotha-program",
-      "toEntityId": "person-antonio-gramsci",
       "type": "encyclopedic-link",
       "label": "link de descoberta na Wikipedia",
       "reverseLabel": "mencionado por link de descoberta na Wikipedia",
@@ -12917,24 +12221,6 @@
       }
     },
     {
-      "id": "marxism-discovery-work-imperialism-the-highest-stage-of-capitalism-person-friedrich-engels",
-      "fromEntityId": "work-imperialism-the-highest-stage-of-capitalism",
-      "toEntityId": "person-friedrich-engels",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Imperialismo%3A_Fase_Superior_do_Capitalismo",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
       "id": "marxism-discovery-work-imperialism-the-highest-stage-of-capitalism-person-karl-marx",
       "fromEntityId": "work-imperialism-the-highest-stage-of-capitalism",
       "toEntityId": "person-karl-marx",
@@ -12967,78 +12253,6 @@
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Imperialismo%3A_Fase_Superior_do_Capitalismo",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-work-imperialism-the-highest-stage-of-capitalism-work-materialism-and-empirio-criticism",
-      "fromEntityId": "work-imperialism-the-highest-stage-of-capitalism",
-      "toEntityId": "work-materialism-and-empirio-criticism",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Imperialismo%3A_Fase_Superior_do_Capitalismo",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-work-imperialism-the-highest-stage-of-capitalism-work-capital-volume-i",
-      "fromEntityId": "work-imperialism-the-highest-stage-of-capitalism",
-      "toEntityId": "work-capital-volume-i",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Imperialismo%3A_Fase_Superior_do_Capitalismo",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-work-materialism-and-empirio-criticism-work-anti-duhring",
-      "fromEntityId": "work-materialism-and-empirio-criticism",
-      "toEntityId": "work-anti-duhring",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Materialismo_e_Empiriocriticismo",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-discovery-work-materialism-and-empirio-criticism-work-imperialism-the-highest-stage-of-capitalism",
-      "fromEntityId": "work-materialism-and-empirio-criticism",
-      "toEntityId": "work-imperialism-the-highest-stage-of-capitalism",
-      "type": "encyclopedic-link",
-      "label": "link de descoberta na Wikipedia",
-      "reverseLabel": "mencionado por link de descoberta na Wikipedia",
-      "context": "Conexão de navegação entre páginas da Wikipedia; não constitui relação historiográfica validada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": [],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Materialismo_e_Empiriocriticismo",
         "retrievedAt": "2026-11-02"
       }
     },
@@ -13107,24 +12321,6 @@
       "temporalExtent": null,
       "uncertainty": "moderate",
       "evidenceIds": ["marxism-evidence-ideology-marxism-leninism-p279-ideology-marxism"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q211930",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-statement-ideology-marxism-leninism-p279-ideology-leninism",
-      "fromEntityId": "ideology-marxism-leninism",
-      "toEntityId": "ideology-leninism",
-      "type": "related_to",
-      "label": "é classificado no Wikidata como subtipo de",
-      "reverseLabel": "tem como subtipo registrado no Wikidata",
-      "context": "Mapeado da declaração P279 em Q211930; a declaração estruturada precisa de revisão editorial e não é, por si, validação historiográfica.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["marxism-evidence-ideology-marxism-leninism-p279-ideology-leninism"],
       "editorialStatus": "pending",
       "provenance": {
         "source": "wikidata",
@@ -13492,42 +12688,6 @@
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Trotskismo",
-        "retrievedAt": "2026-11-05"
-      }
-    },
-    {
-      "id": "rel-wiki-wd-q34787-p737-q160270",
-      "fromEntityId": "person-friedrich-engels",
-      "toEntityId": "wiki-topic-david-ricardo",
-      "type": "associated_with",
-      "label": "é classificado em associação com",
-      "reverseLabel": "recebe classificação de associação de",
-      "context": "Classificação de catálogo colaborativo. Não é influência documentada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-wd-q34787-p737-q160270"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q34787#P737",
-        "retrievedAt": "2026-11-05"
-      }
-    },
-    {
-      "id": "rel-wiki-wd-q34787-p737-q9235",
-      "fromEntityId": "person-friedrich-engels",
-      "toEntityId": "wiki-topic-georg-wilhelm-friedrich-hegel",
-      "type": "associated_with",
-      "label": "é classificado em associação com",
-      "reverseLabel": "recebe classificação de associação de",
-      "context": "Classificação de catálogo colaborativo. Não é influência documentada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-wd-q34787-p737-q9235"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q34787#P737",
         "retrievedAt": "2026-11-05"
       }
     },
@@ -14136,24 +13296,6 @@
       }
     },
     {
-      "id": "rel-wiki-wd-q1394-p737-q9235",
-      "fromEntityId": "person-vladimir-lenin",
-      "toEntityId": "wiki-topic-georg-wilhelm-friedrich-hegel",
-      "type": "associated_with",
-      "label": "é classificado em associação com",
-      "reverseLabel": "recebe classificação de associação de",
-      "context": "Classificação de catálogo colaborativo. Não é influência documentada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-wd-q1394-p737-q9235"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q1394#P737",
-        "retrievedAt": "2026-11-09"
-      }
-    },
-    {
       "id": "rel-ai-cand-rel-009",
       "fromEntityId": "ideology-marxism-leninism",
       "toEntityId": "ideology-leninism",
@@ -14290,24 +13432,6 @@
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/A_Riqueza_das_Na%C3%A7%C3%B5es",
-        "retrievedAt": "2026-11-17"
-      }
-    },
-    {
-      "id": "rel-wiki-wd-q9381-p737-q13575",
-      "fromEntityId": "person-adam-smith",
-      "toEntityId": "wiki-topic-francois-quesnay",
-      "type": "associated_with",
-      "label": "é classificado em associação com",
-      "reverseLabel": "recebe classificação de associação de",
-      "context": "Classificação de catálogo colaborativo. Não é influência documentada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-wd-q9381-p737-q13575"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q9381#P737",
         "retrievedAt": "2026-11-17"
       }
     },
@@ -14704,6 +13828,734 @@
         "url": "https://pt.wikipedia.org/wiki/Leninismo",
         "retrievedAt": "2026-11-09"
       }
+    },
+    {
+      "id": "rel-ai-exp-event-russian-revolu-wiki-topic-czar-1e9af6",
+      "fromEntityId": "event-russian-revolution",
+      "toEntityId": "wiki-topic-czar",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Os bolcheviques assassinaram o czar e sua família. (1918-07-16).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-revolucao-russa-de-1917-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-marxism-wiki-topic-intelectu-07d241",
+      "fromEntityId": "ideology-marxism",
+      "toEntityId": "wiki-topic-intelectual",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] O modo de produção econômico é considerado a base da vida social, política e intelectual de uma sociedade.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-marxismo-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-caio-prado-ju-wiki-topic-intelectu-fd45bf",
+      "fromEntityId": "person-caio-prado-junior",
+      "toEntityId": "wiki-topic-intelectual",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Caio Prado Júnior foi um intelectual brasileiro que contribuiu para a tradição historiográfica marxista no país.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-fc-0913123b"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-friedrich-eng-wiki-topic-materiali-e6bded",
+      "fromEntityId": "person-friedrich-engels",
+      "toEntityId": "wiki-topic-materialismo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Engels desempenhou papel de destaque na elaboração da teoria comunista, a partir do materialismo histórico e dialético.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-friedrich-engels-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-karl-marx-wiki-topic-proletari-bac85a",
+      "fromEntityId": "person-karl-marx",
+      "toEntityId": "wiki-topic-proletariado",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Segundo as teorias de Marx, as sociedades humanas se desenvolvem através da luta de classes, entre a burguesia, que controla os meios de produção, e o proletariado.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-karl-marx-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-vladimir-leni-wiki-topic-proletari-de71ff",
+      "fromEntityId": "person-vladimir-lenin",
+      "toEntityId": "wiki-topic-proletariado",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Lenin acreditava que o proletariado russo poderia derrubar o regime czarista sem uma revolução burguesa intermediária.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-lenin-013"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-concept-historical-m-wiki-topic-materiali-78f063",
+      "fromEntityId": "concept-historical-materialism",
+      "toEntityId": "wiki-topic-materialismo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] O materialismo histórico é uma metodologia desenvolvida por Marx e Engels a partir de 1840 para analisar as causas do desenvolvimento e da mudança social.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-fc-5a0439b6"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-work-anti-duhring-wiki-topic-o-capital-4c3d13",
+      "fromEntityId": "work-anti-duhring",
+      "toEntityId": "wiki-topic-o-capital",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Engels assumiu a elaboração do escrito porque Marx estava ocupado naquele momento escrevendo O Capital.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-work-anti-duhring-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-work-imperialism-the-wiki-topic-o-capital-d49b2f",
+      "fromEntityId": "work-imperialism-the-highest-stage-of-capitalism",
+      "toEntityId": "wiki-topic-o-capital",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] O ensaio sintetiza modificações de Lênin e desenvolvimentos das teorias econômicas que Karl Marx formulou em O Capital (1867).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-work-imperialism-the-highest-stage-of-capitalism-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-event-russian-revolu-wiki-acontecimento-r-400935",
+      "fromEntityId": "event-russian-revolution",
+      "toEntityId": "wiki-acontecimento-revolucao-de-fevereiro",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Início da Revolução Russa, com a Revolução de Fevereiro. (1917).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-revolucao-russa-de-1917-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-friedrich-eng-wiki-topic-o-capital-2b994f",
+      "fromEntityId": "person-friedrich-engels",
+      "toEntityId": "wiki-topic-o-capital",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Após a morte de Marx, Engels ajudou a publicar os dois últimos volumes de O Capital.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-friedrich-engels-013"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-leninism-wiki-topic-vanguarda-a7124a",
+      "fromEntityId": "ideology-leninism",
+      "toEntityId": "wiki-topic-vanguarda",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] O partido de vanguarda leninista deveria fornecer consciência política e liderança revolucionária à classe trabalhadora para derrubar o capitalismo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-leninismo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-friedrich-eng-concept-historical-m-4f8c8e",
+      "fromEntityId": "person-friedrich-engels",
+      "toEntityId": "concept-historical-materialism",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Engels desempenhou papel de destaque na elaboração da teoria comunista, a partir do materialismo histórico e dialético.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-friedrich-engels-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-work-critique-of-the-wiki-topic-internaci-23f5f3",
+      "fromEntityId": "work-critique-of-the-gotha-program",
+      "toEntityId": "wiki-topic-internacionalismo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A obra discute a ditadura do proletariado, o período de transição do capitalismo para o comunismo, o internacionalismo proletário e o partido da classe trabalhadora.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-work-critique-of-the-gotha-program-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-revisionism-wiki-topic-partido-c-021cce",
+      "fromEntityId": "ideology-revisionism",
+      "toEntityId": "wiki-topic-partido-comunista-da-china",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Mao Zedong e o Partido Comunista da China reviveram o termo revisionismo para atacar a União Soviética. (1960).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-revisionismo-marxismo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-trotskyism-wiki-topic-bolcheviq-09bb4e",
+      "fromEntityId": "ideology-trotskyism",
+      "toEntityId": "wiki-topic-bolchevique",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Trótski descrevia-se como marxista ortodoxo, marxista revolucionário e bolchevique-leninista, seguidor de Marx, Engels, Lenin, Liebknecht e Luxemburgo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-trotskismo-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-trotskyism-wiki-topic-quarta-in-bf701e",
+      "fromEntityId": "ideology-trotskyism",
+      "toEntityId": "wiki-topic-quarta-internacional",
+      "type": "documented-association",
+      "label": "associação documentada com",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Fundação da Quarta Internacional, base organizacional do movimento trotskista. (1938).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-trotskismo-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-friedrich-eng-wiki-topic-classe-tr-7be6bc",
+      "fromEntityId": "person-friedrich-engels",
+      "toEntityId": "wiki-topic-classe-trabalhadora",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] A Situação da Classe Trabalhadora na Inglaterra descreve as condições da classe trabalhadora na Grã-Bretanha durante a estada de Engels em Manchester e Salford.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-friedrich-engels-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-karl-kautsky-wiki-topic-classe-tr-e32ef0",
+      "fromEntityId": "person-karl-kautsky",
+      "toEntityId": "wiki-topic-classe-trabalhadora",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Sua interpretação do marxismo enfatizava a evolução histórica e a inevitabilidade do socialismo, mas também a ação política consciente de uma classe trabalhadora organizada.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-karl-kautsky-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-leninism-wiki-topic-classe-tr-37ae6d",
+      "fromEntityId": "ideology-leninism",
+      "toEntityId": "wiki-topic-classe-trabalhadora",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] O partido de vanguarda leninista deveria fornecer consciência política e liderança revolucionária à classe trabalhadora para derrubar o capitalismo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-leninismo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-work-imperialism-the-wiki-topic-coloniali-5134fc",
+      "fromEntityId": "work-imperialism-the-highest-stage-of-capitalism",
+      "toEntityId": "wiki-topic-colonialismo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A obra descreve a função do capital financeiro em gerar lucros no colonialismo imperial, apresentado como fase final do capitalismo de desenvolvimento.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-work-imperialism-the-highest-stage-of-capitalism-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-work-imperialism-the-wiki-topic-capitalis-dd60b1",
+      "fromEntityId": "work-imperialism-the-highest-stage-of-capitalism",
+      "toEntityId": "wiki-topic-capitalismo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A obra descreve a função do capital financeiro em gerar lucros no colonialismo imperial, apresentado como fase final do capitalismo de desenvolvimento.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-work-imperialism-the-highest-stage-of-capitalism-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-karl-marx-wiki-topic-meios-de--e033c6",
+      "fromEntityId": "person-karl-marx",
+      "toEntityId": "wiki-topic-meios-de-producao",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Segundo as teorias de Marx, as sociedades humanas se desenvolvem através da luta de classes, entre a burguesia, que controla os meios de produção, e o proletariado.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-karl-marx-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-socialism-wiki-topic-meios-de--bc8909",
+      "fromEntityId": "ideology-socialism",
+      "toEntityId": "wiki-topic-meios-de-producao",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] A propriedade social dos meios de produção é o elemento comum entre os diferentes tipos de socialismo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-socialismo-012"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-work-capital-volume--wiki-topic-producao-93f060",
+      "fromEntityId": "work-capital-volume-i",
+      "toEntityId": "wiki-topic-producao",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Publicado originalmente em alemão em 1867 por Karl Marx e traduzido ao inglês em 1887 por Samuel Moore e Edward Aveling sob edição de Friedrich Engels, O Capital (Volume I) inicia a análise do modo de produção capitalista pelo exame da mercadoria.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-primary-capital-vol1-ch1-commodities"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-work-wealth-of-natio-wiki-topic-producao-a26428",
+      "fromEntityId": "work-wealth-of-nations",
+      "toEntityId": "wiki-topic-producao",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Smith sustenta que a divisão do trabalho causou um aumento maior na produção do que qualquer outro fator.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-obra-a-riqueza-das-nacoes-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-work-wealth-of-natio-wiki-acontecimento-h-7c09c1",
+      "fromEntityId": "work-wealth-of-nations",
+      "toEntityId": "wiki-acontecimento-historia",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A obra é considerada um momento de inflexão no desenvolvimento da história do pensamento econômico.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-obra-a-riqueza-das-nacoes-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-event-russian-revolu-wiki-topic-imperiali-82390a",
+      "fromEntityId": "event-russian-revolution",
+      "toEntityId": "wiki-topic-imperialismo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A Revolução Russa foi percebida como uma ruptura com o imperialismo por diversos movimentos de descolonização.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-revolucao-russa-de-1917-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-eduard-bernst-wiki-topic-primeira--c04e07",
+      "fromEntityId": "person-eduard-bernstein",
+      "toEntityId": "wiki-topic-primeira-guerra-mundial",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Em 1917 Bernstein foi um dos cofundadores do USPD, que se separou do SPD em protesto contra a política de paz civil durante a Primeira Guerra Mundial.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-eduard-bernstein-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-mao-zedong-ideology-marxism-9c1d35",
+      "fromEntityId": "person-mao-zedong",
+      "toEntityId": "ideology-marxism",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] As contribuições teóricas de Mao ao marxismo-leninismo, às estratégias militares e às suas políticas comunistas são chamadas coletivamente de maoísmo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-mao-tse-tung-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-mao-zedong-ideology-leninism-7e6211",
+      "fromEntityId": "person-mao-zedong",
+      "toEntityId": "ideology-leninism",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] As contribuições teóricas de Mao ao marxismo-leninismo, às estratégias militares e às suas políticas comunistas são chamadas coletivamente de maoísmo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-mao-tse-tung-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-mao-zedong-ideology-marxism-len-35e21a",
+      "fromEntityId": "person-mao-zedong",
+      "toEntityId": "ideology-marxism-leninism",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] As contribuições teóricas de Mao ao marxismo-leninismo, às estratégias militares e às suas políticas comunistas são chamadas coletivamente de maoísmo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-mao-tse-tung-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-communism-wiki-topic-revolucao-1ed2a7",
+      "fromEntityId": "ideology-communism",
+      "toEntityId": "wiki-topic-revolucao-de-outubro",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A Revolução de Outubro de 1917 levou ao poder os bolcheviques de Vladimir Lenin, a primeira vez que um partido declaradamente comunista alcançou essa posição.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-comunismo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-marxism-wiki-topic-revolucao-b64296",
+      "fromEntityId": "ideology-marxism",
+      "toEntityId": "wiki-topic-revolucao-de-outubro",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Com a Revolução de Outubro, os bolcheviques tomaram o poder do Governo Provisório Russo. (1917).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-marxismo-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-karl-kautsky-ideology-marxism-3c5d78",
+      "fromEntityId": "person-karl-kautsky",
+      "toEntityId": "ideology-marxism",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Sua interpretação do marxismo enfatizava a evolução histórica e a inevitabilidade do socialismo, mas também a ação política consciente de uma classe trabalhadora organizada.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-karl-kautsky-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-karl-kautsky-ideology-socialism-6bb7b9",
+      "fromEntityId": "person-karl-kautsky",
+      "toEntityId": "ideology-socialism",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Sua interpretação do marxismo enfatizava a evolução histórica e a inevitabilidade do socialismo, mas também a ação política consciente de uma classe trabalhadora organizada.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-karl-kautsky-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-leninism-wiki-topic-bolcheviq-9f8b27",
+      "fromEntityId": "ideology-leninism",
+      "toEntityId": "wiki-topic-bolchevique",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Lenin proibiu facções dentro do partido bolchevique. (1921).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-leninismo-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-leon-trotsky-wiki-conceito-revolu-9f9bfb",
+      "fromEntityId": "person-leon-trotsky",
+      "toEntityId": "wiki-conceito-revolucao",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Trótski formulou a Teoria da Revolução Permanente, segundo a qual a revolução numa Rússia atrasada avançaria para o socialismo sem parar na república democrática.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-leon-trotski-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-leon-trotsky-wiki-topic-estado-5fb7f0",
+      "fromEntityId": "person-leon-trotsky",
+      "toEntityId": "wiki-topic-estado",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Trótski considerava a URSS um Estado de trabalhadores degenerado controlado por uma burocracia.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-leon-trotski-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-marxism-wiki-topic-fidel-cas-e9f99b",
+      "fromEntityId": "ideology-marxism",
+      "toEntityId": "wiki-topic-fidel-castro",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A Revolução Cubana levou à vitória de Fidel Castro e seu Movimento 26 de Julho. (1959).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-marxismo-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-joseph-stalin-ideology-marxism-ae8c3a",
+      "fromEntityId": "person-joseph-stalin",
+      "toEntityId": "ideology-marxism",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Sua interpretação do leninismo foi formalizada como marxismo-leninismo, e suas políticas ficaram conhecidas como stalinismo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-josef-stalin-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-joseph-stalin-ideology-marxism-len-fa4eac",
+      "fromEntityId": "person-joseph-stalin",
+      "toEntityId": "ideology-marxism-leninism",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Sua interpretação do leninismo foi formalizada como marxismo-leninismo, e suas políticas ficaram conhecidas como stalinismo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-josef-stalin-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-karl-marx-wiki-topic-luta-de-c-13f1f3",
+      "fromEntityId": "person-karl-marx",
+      "toEntityId": "wiki-topic-luta-de-classes",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Segundo as teorias de Marx, as sociedades humanas se desenvolvem através da luta de classes, entre a burguesia, que controla os meios de produção, e o proletariado.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-karl-marx-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-marxism-wiki-topic-luta-de-c-18b3ed",
+      "fromEntityId": "ideology-marxism",
+      "toEntityId": "wiki-topic-luta-de-classes",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Para o marxismo, a luta de classes é a força motriz central da mudança histórica.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-marxismo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-leninism-wiki-topic-lideranca-63d358",
+      "fromEntityId": "ideology-leninism",
+      "toEntityId": "wiki-topic-lideranca",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] O partido de vanguarda leninista deveria fornecer consciência política e liderança revolucionária à classe trabalhadora para derrubar o capitalismo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-leninismo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-marxism-wiki-topic-producao-44338a",
+      "fromEntityId": "ideology-marxism",
+      "toEntityId": "wiki-topic-producao",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] O modo de produção econômico é considerado a base da vida social, política e intelectual de uma sociedade.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-marxismo-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-antonio-grams-wiki-topic-organizac-a6deee",
+      "fromEntityId": "person-antonio-gramsci",
+      "toEntityId": "wiki-topic-organizacao",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Organização do Partido Comunista Italiano. (1921-01-21).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-antonio-gramsci-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-vladimir-leni-wiki-conceito-revolu-741298",
+      "fromEntityId": "person-vladimir-lenin",
+      "toEntityId": "wiki-conceito-revolucao",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Lenin acreditava que o proletariado russo poderia derrubar o regime czarista sem uma revolução burguesa intermediária.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-lenin-013"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-vladimir-leni-wiki-topic-governo-78a9b8",
+      "fromEntityId": "person-vladimir-lenin",
+      "toEntityId": "wiki-topic-governo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A Rússia tornou-se um Estado unipartidário durante o governo de Lenin.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-lenin-017"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-vladimir-leni-wiki-topic-estado-21437f",
+      "fromEntityId": "person-vladimir-lenin",
+      "toEntityId": "wiki-topic-estado",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A Rússia tornou-se um Estado unipartidário durante o governo de Lenin.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-lenin-017"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-leninism-wiki-conceito-revolu-8b2b74",
+      "fromEntityId": "ideology-leninism",
+      "toEntityId": "wiki-conceito-revolucao",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Revolução de Outubro, após a qual o leninismo tornou-se a versão dominante do marxismo na Rússia. (1917).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-leninismo-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-marxism-wiki-topic-capitalis-a02169",
+      "fromEntityId": "ideology-marxism",
+      "toEntityId": "wiki-topic-capitalismo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Segundo o marxismo, o capitalismo explora sistematicamente a classe trabalhadora.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-marxismo-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-communism-wiki-conceito-revolu-100306",
+      "fromEntityId": "ideology-communism",
+      "toEntityId": "wiki-conceito-revolucao",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A Revolução de Outubro de 1917 levou ao poder os bolcheviques de Vladimir Lenin, a primeira vez que um partido declaradamente comunista alcançou essa posição.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-comunismo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-karl-marx-wiki-topic-direito-c10ae8",
+      "fromEntityId": "person-karl-marx",
+      "toEntityId": "wiki-topic-direito",
+      "type": "documented-association",
+      "label": "associação documentada com",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Marx nasceu em Tréveris, na Prússia, e estudou direito e filosofia nas universidades de Bona e Berlim, aproximando-se depois dos hegelianos de esquerda.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-karl-marx-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-marxism-wiki-topic-governo-af2322",
+      "fromEntityId": "ideology-marxism",
+      "toEntityId": "wiki-topic-governo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Com a Revolução de Outubro, os bolcheviques tomaram o poder do Governo Provisório Russo. (1917).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-marxismo-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-marxism-wiki-conceito-revolu-654d9d",
+      "fromEntityId": "ideology-marxism",
+      "toEntityId": "wiki-conceito-revolucao",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Com a Revolução de Outubro, os bolcheviques tomaram o poder do Governo Provisório Russo. (1917).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-marxismo-006"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

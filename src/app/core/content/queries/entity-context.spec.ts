@@ -77,7 +77,31 @@ describe('Entity context projection', () => {
   });
 
   it('exposes imported provenance without upgrading a Wikipedia link to evidence', () => {
-    expect(entityContext(repository, 'person-john-locke').connections[0]).toMatchObject({
+    const graph = structuredClone(methodologyKnowledgeGraph);
+    const atlas = graph.atlases.find((item) =>
+      item.entities.some((entity) => entity.id === 'person-john-locke'),
+    )!;
+    const id = 'fixture-locke-smith-wikipedia-link';
+    atlas.relations.push({
+      id,
+      fromEntityId: 'person-john-locke',
+      toEntityId: 'person-adam-smith',
+      type: 'encyclopedic-link',
+      label: 'é mencionado junto de',
+      reverseLabel: 'é mencionado junto de',
+      context: 'Link de descoberta da Wikipédia.',
+      evidenceIds: [],
+      temporalExtent: null,
+      uncertainty: 'low',
+      editorialStatus: 'pending',
+      provenance: {
+        source: 'wikipedia',
+        url: 'https://pt.wikipedia.org/wiki/John_Locke',
+        retrievedAt: '2026-12-03',
+      },
+    });
+    const record = entityContext({ knowledgeGraph: graph }, 'person-john-locke');
+    expect(record.connections.find((connection) => connection.id === id)).toMatchObject({
       entityId: 'person-adam-smith',
       relation: {
         type: 'encyclopedic-link',

@@ -41,6 +41,7 @@ const {
   contentBundleSchema,
   contentManifestSchema,
   networkBundleSchema,
+  networkDetailsShard,
   readingBundleSchema,
   networkGraphSchema,
   searchIndexSchema,
@@ -213,19 +214,7 @@ export async function buildContent({
             }
           : {}),
       })),
-      claims: [...new Set(atlas.claims.map((claim) => claim.entityId))].flatMap((entityId) =>
-        rankClaims(
-          atlas.claims
-            .filter((claim) => claim.entityId === entityId)
-            .map((claim) => ({
-              id: claim.id,
-              entityId: claim.entityId,
-              text: claim.text,
-              classification: claim.classification,
-              editorialStatus: claim.editorialStatus,
-            })),
-        ).slice(0, 3),
-      ),
+      claims: [],
       assetLicenses: atlas.assetLicenses,
       relations: atlas.relations,
     })),
@@ -498,6 +487,24 @@ export async function buildContent({
     locales.en = enLocale;
     localePackValues.en = enLocaleValues;
   }
+  const detailShards = new Map();
+  for (const node of network.nodes) {
+    if (!node.claims.length) continue;
+    const shard = networkDetailsShard(node.id);
+    if (!detailShards.has(shard)) detailShards.set(shard, {});
+    detailShards.get(shard)[node.id] = rankClaims(node.claims)
+      .slice(0, 3)
+      .map(({ id, entityId, text, classification, editorialStatus }) => ({
+        id,
+        entityId,
+        text,
+        classification,
+        editorialStatus,
+      }));
+  }
+  const networkDetails = {};
+  for (const [shard, details] of [...detailShards].sort(([a], [b]) => a.localeCompare(b)))
+    networkDetails[shard] = await asset('network-details-' + shard, details);
   const resources = {
     schemaVersion: 1,
     graph: graphDocument,
@@ -506,6 +513,7 @@ export async function buildContent({
     ...(itineraryResources.length ? { itineraries: itineraryResources } : {}),
     network: await asset('network', networkGraph),
     networkBundle: await asset('network-bundle', networkBundle),
+    networkDetails,
     bundle: await asset('bundle', bundle),
     readingBundle: await asset('reading-bundle', readingBundle),
     ...(Object.keys(readingPackages).length ? { readingPackages } : {}),

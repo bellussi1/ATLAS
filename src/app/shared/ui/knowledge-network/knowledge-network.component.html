@@ -97,9 +97,6 @@
         >
           ?
         </button>
-        @if (!embedded()) {
-          <a class="chip bar__list" routerLink="/acervo">Ver como lista</a>
-        }
       </div>
     </header>
 
@@ -470,227 +467,235 @@
       [class.stage--moving]="animating()"
       [class.stage--busy]="busy()"
       (pointerenter)="stageEnter()"
-      (pointermove)="stagePointer($event)"
       (pointerleave)="stageLeave()"
     >
-      <svg
+      <div
         class="canvas"
         tabindex="0"
         role="group"
         aria-label="Grafo de verbetes e ligações. Setas movem a vista, mais e menos aproximam, zero reenquadra, Escape limpa a seleção. A tecla ponto de interrogação lista os atalhos."
         aria-describedby="graph-status"
-        (wheel)="wheel($event)"
         (pointerdown)="pointerDown($event)"
-        (pointermove)="pointerMove($event)"
         (pointerup)="pointerUp($event)"
         (pointercancel)="pointerUp($event)"
         (click)="canvasClick($event)"
         (dblclick)="canvasDoubleClick($event)"
         (keydown)="canvasKey($event)"
       >
-        <defs>
-          @for (family of families; track family.id) {
-            @if (family.directed) {
-              <marker
-                [attr.id]="'arrow-' + family.id"
-                viewBox="0 0 12 10"
-                refX="10"
-                refY="5"
-                markerWidth="7"
-                markerHeight="7"
-                orient="auto"
-              >
-                <path
-                  d="M1 1.5L10.5 5L1 8.5L3.6 5Z"
-                  [style.fill]="'var(' + family.color + ')'"
-                  stroke="var(--color-canvas)"
-                  stroke-width="0.9"
-                  paint-order="stroke"
-                />
-              </marker>
-            }
-          }
-        </defs>
-        <g class="world" #world [style.transform]="transform()">
-          <g class="edges" [class.is-near]="near()">
-            @let edges = edgeBatches();
-            <g
-              class="edge-rest"
-              [class.is-dimmed]="
-                !!activeId() || !!hoveredFamilyId() || !!hoveredKindId() || !!visible().path?.found
-              "
-            >
-              @for (batch of edges.plain; track batch.key) {
-                <path
-                  class="edge-batch"
-                  [attr.d]="batch.d"
-                  [style.stroke-opacity]="batch.opacity"
-                />
-              }
-              @for (batch of edges.detailed; track batch.key) {
-                @if (batch.family; as family) {
-                  <path
-                    class="edge-batch"
-                    [attr.d]="batch.d"
-                    [attr.stroke-dasharray]="family.directed ? family.dash || null : null"
-                    [attr.marker-end]="family.directed ? 'url(#arrow-' + family.id + ')' : null"
-                    [style.stroke]="'var(' + family.color + ')'"
-                    [style.stroke-opacity]="
-                      family.id === 'location' ? batch.opacity * 0.65 : batch.opacity
-                    "
-                  />
+        <div class="world" #world [style.transform]="transform()">
+          <svg>
+            <defs>
+              @for (family of families; track family.id) {
+                @if (family.directed) {
+                  <marker
+                    [attr.id]="'arrow-' + family.id"
+                    viewBox="0 0 12 10"
+                    refX="10"
+                    refY="5"
+                    markerWidth="7"
+                    markerHeight="7"
+                    orient="auto"
+                  >
+                    <path
+                      d="M1 1.5L10.5 5L1 8.5L3.6 5Z"
+                      [style.fill]="'var(' + family.color + ')'"
+                      stroke="var(--color-canvas)"
+                      stroke-width="0.9"
+                      paint-order="stroke"
+                    />
+                  </marker>
                 }
               }
+            </defs>
+            <g class="edges" [class.is-near]="near()">
+              @if (!wheeling()) {
+                @let edges = edgeBatches();
+                <g
+                  class="edge-rest"
+                  [class.is-dimmed]="
+                    !!activeId() ||
+                    !!hoveredFamilyId() ||
+                    !!hoveredKindId() ||
+                    !!visible().path?.found
+                  "
+                >
+                  @for (batch of edges.plain; track batch.key) {
+                    <path
+                      class="edge-batch"
+                      [attr.d]="batch.d"
+                      [style.stroke-opacity]="batch.opacity"
+                    />
+                  }
+                  @for (batch of edges.detailed; track batch.key) {
+                    @if (batch.family; as family) {
+                      <path
+                        class="edge-batch"
+                        [attr.d]="batch.d"
+                        [attr.stroke-dasharray]="family.directed ? family.dash || null : null"
+                        [attr.marker-end]="family.directed ? 'url(#arrow-' + family.id + ')' : null"
+                        [style.stroke]="'var(' + family.color + ')'"
+                        [style.stroke-opacity]="
+                          family.id === 'location' ? batch.opacity * 0.65 : batch.opacity
+                        "
+                      />
+                    }
+                  }
+                </g>
+              }
+              @for (item of litEdges(); track item.edge.id) {
+                <line
+                  class="is-active"
+                  [class.is-family-lit]="hoveredFamilyId() === item.edge.family"
+                  [attr.x1]="item.x1"
+                  [attr.y1]="item.y1"
+                  [attr.x2]="item.x2"
+                  [attr.y2]="item.y2"
+                  [attr.stroke-dasharray]="
+                    edgeDetailed(item.edge) ? item.family.dash || null : null
+                  "
+                  [attr.marker-end]="
+                    edgeDetailed(item.edge) && item.family.directed
+                      ? 'url(#arrow-' + item.family.id + ')'
+                      : null
+                  "
+                  [style.stroke]="
+                    edgeDetailed(item.edge)
+                      ? 'var(' + item.family.color + ')'
+                      : 'var(--color-border-strong)'
+                  "
+                  [style.--delay.ms]="item.delay"
+                  [style.--fade]="item.fade"
+                />
+              }
             </g>
-            @for (item of litEdges(); track item.edge.id) {
-              <line
-                class="is-active"
-                [class.is-family-lit]="hoveredFamilyId() === item.edge.family"
-                [attr.x1]="item.x1"
-                [attr.y1]="item.y1"
-                [attr.x2]="item.x2"
-                [attr.y2]="item.y2"
-                [attr.stroke-dasharray]="edgeDetailed(item.edge) ? item.family.dash || null : null"
-                [attr.marker-end]="
-                  edgeDetailed(item.edge) && item.family.directed
-                    ? 'url(#arrow-' + item.family.id + ')'
-                    : null
-                "
-                [style.stroke]="
-                  edgeDetailed(item.edge)
-                    ? 'var(' + item.family.color + ')'
-                    : 'var(--color-border-strong)'
-                "
+            <g class="node-halos" aria-hidden="true">
+              @for (item of haloNodes(); track item.node.id) {
+                <circle
+                  class="node__halo"
+                  [class.is-lit]="activeId() === item.node.id"
+                  [attr.cx]="item.x"
+                  [attr.cy]="item.y"
+                  [attr.r]="item.r * 1.9"
+                  [style.fill]="'var(' + item.kind.color + ')'"
+                />
+              }
+            </g>
+            <g class="node-selections" aria-hidden="true">
+              @for (item of selectionNodes(); track item.node.id) {
+                <circle
+                  class="node__selection"
+                  [attr.cx]="item.x"
+                  [attr.cy]="item.y"
+                  [attr.r]="selectionRadius(item.r)"
+                />
+              }
+            </g>
+            <g class="node-pulses" aria-hidden="true">
+              @for (item of pulseNodes(); track item.node.id) {
+                <circle
+                  class="node__pulse"
+                  [attr.cx]="item.x"
+                  [attr.cy]="item.y"
+                  [attr.r]="pulseRadius(item.r)"
+                />
+              }
+            </g>
+            <g class="nodes" [class.is-dimmed]="dimmed()" [style.--node-scale]="nodeScale()">
+              @for (item of drawnNodes(); track item.node.id) {
+                <path
+                  class="node node__shape"
+                  role="button"
+                  [attr.data-node]="item.node.id"
+                  [attr.tabindex]="item.node.id === rovingId() ? 0 : -1"
+                  [attr.aria-label]="item.label"
+                  [attr.aria-pressed]="selectedId() === item.node.id"
+                  [style.--node-x]="item.x"
+                  [style.--node-y]="item.y"
+                  [attr.d]="item.path"
+                  fill-rule="evenodd"
+                  [style.fill]="'var(' + item.kind.color + ')'"
+                  [class.is-selected]="selectedId() === item.node.id"
+                  (keydown)="nodeKey($event, item.node.id)"
+                  (focus)="focusId.set(item.node.id)"
+                />
+              }
+            </g>
+            <g class="nodes nodes--lit" aria-hidden="true" [style.--node-scale]="nodeScale()">
+              @for (item of highlightedNodes(); track item.node.id) {
+                <path
+                  class="node node__shape"
+                  [class.is-hovered]="item.hovered"
+                  [class.is-related]="item.related"
+                  [class.is-focus]="selectedId() === item.node.id"
+                  [style.--node-x]="item.x"
+                  [style.--node-y]="item.y"
+                  [attr.d]="item.path"
+                  fill-rule="evenodd"
+                  [style.fill]="'var(' + item.kind.color + ')'"
+                />
+              }
+            </g>
+          </svg>
+        </div>
+        <svg #labelLayer aria-hidden="true" style="transform-origin: 0 0">
+          <g class="labels">
+            @for (item of edgeLabels(); track item.id) {
+              <rect
+                class="label-bg label-bg--edge"
                 [style.--delay.ms]="item.delay"
-                [style.--fade]="item.fade"
+                [attr.x]="item.x - item.boxWidth / 2"
+                [attr.y]="item.y - 8"
+                [attr.width]="item.boxWidth"
+                height="16"
+                rx="3"
               />
+              <text
+                class="label label--edge"
+                [style.--delay.ms]="item.delay"
+                [attr.x]="item.x"
+                [attr.y]="item.y"
+                text-anchor="middle"
+                dominant-baseline="central"
+              >
+                {{ item.text }}
+              </text>
+            }
+            @for (label of shownLabels(); track label.id) {
+              <rect
+                class="label-bg"
+                [class.is-selected]="label.id === selectedId()"
+                [style.--delay.ms]="label.delay"
+                [attr.x]="
+                  labelCamera().x +
+                  label.worldX * labelCamera().k +
+                  label.dx -
+                  (label.anchor === 'start'
+                    ? 5
+                    : label.anchor === 'end'
+                      ? label.boxWidth - 5
+                      : label.boxWidth / 2)
+                "
+                [attr.y]="labelCamera().y + label.worldY * labelCamera().k + label.dy - 9.5"
+                [attr.width]="label.boxWidth"
+                height="19"
+                rx="3"
+              />
+              <text
+                class="label"
+                [class.is-neighbour]="label.neighbour"
+                [class.is-selected]="label.id === selectedId()"
+                [style.--delay.ms]="label.delay"
+                [attr.x]="labelCamera().x + label.worldX * labelCamera().k + label.dx"
+                [attr.y]="labelCamera().y + label.worldY * labelCamera().k + label.dy"
+                [attr.text-anchor]="label.anchor"
+                dominant-baseline="central"
+              >
+                {{ label.text }}
+              </text>
             }
           </g>
-          <g class="node-halos" aria-hidden="true">
-            @for (item of haloNodes(); track item.node.id) {
-              <circle
-                class="node__halo"
-                [class.is-lit]="activeId() === item.node.id"
-                [attr.cx]="item.x"
-                [attr.cy]="item.y"
-                [attr.r]="item.r * 1.9"
-                [style.fill]="'var(' + item.kind.color + ')'"
-              />
-            }
-          </g>
-          <g class="node-selections" aria-hidden="true">
-            @for (item of selectionNodes(); track item.node.id) {
-              <circle
-                class="node__selection"
-                [attr.cx]="item.x"
-                [attr.cy]="item.y"
-                [attr.r]="selectionRadius(item.r)"
-              />
-            }
-          </g>
-          <g class="node-pulses" aria-hidden="true">
-            @for (item of pulseNodes(); track item.node.id) {
-              <circle
-                class="node__pulse"
-                [attr.cx]="item.x"
-                [attr.cy]="item.y"
-                [attr.r]="pulseRadius(item.r)"
-              />
-            }
-          </g>
-          <g class="nodes" [class.is-dimmed]="dimmed()" [style.--node-scale]="nodeScale()">
-            @for (item of drawnNodes(); track item.node.id) {
-              <path
-                class="node node__shape"
-                role="button"
-                [attr.data-node]="item.node.id"
-                [attr.tabindex]="item.node.id === rovingId() ? 0 : -1"
-                [attr.aria-label]="item.label"
-                [attr.aria-pressed]="selectedId() === item.node.id"
-                [style.--node-x]="item.x"
-                [style.--node-y]="item.y"
-                [attr.d]="item.path"
-                fill-rule="evenodd"
-                [style.fill]="'var(' + item.kind.color + ')'"
-                [class.is-selected]="selectedId() === item.node.id"
-                (keydown)="nodeKey($event, item.node.id)"
-                (focus)="focusId.set(item.node.id)"
-              />
-            }
-          </g>
-          <g class="nodes nodes--lit" aria-hidden="true" [style.--node-scale]="nodeScale()">
-            @for (item of highlightedNodes(); track item.node.id) {
-              <path
-                class="node node__shape"
-                [class.is-hovered]="item.hovered"
-                [class.is-related]="item.related"
-                [class.is-focus]="selectedId() === item.node.id"
-                [style.--node-x]="item.x"
-                [style.--node-y]="item.y"
-                [attr.d]="item.path"
-                fill-rule="evenodd"
-                [style.fill]="'var(' + item.kind.color + ')'"
-              />
-            }
-          </g>
-        </g>
-        <g class="labels" aria-hidden="true">
-          @for (item of edgeLabels(); track item.id) {
-            <rect
-              class="label-bg label-bg--edge"
-              [style.--delay.ms]="item.delay"
-              [attr.x]="item.x - item.boxWidth / 2"
-              [attr.y]="item.y - 8"
-              [attr.width]="item.boxWidth"
-              height="16"
-              rx="3"
-            />
-            <text
-              class="label label--edge"
-              [style.--delay.ms]="item.delay"
-              [attr.x]="item.x"
-              [attr.y]="item.y"
-              text-anchor="middle"
-              dominant-baseline="central"
-            >
-              {{ item.text }}
-            </text>
-          }
-          @for (label of shownLabels(); track label.id) {
-            <rect
-              class="label-bg"
-              [class.is-selected]="label.id === selectedId()"
-              [style.--delay.ms]="label.delay"
-              [attr.x]="
-                view().x +
-                label.worldX * view().k +
-                label.dx -
-                (label.anchor === 'start'
-                  ? 5
-                  : label.anchor === 'end'
-                    ? label.boxWidth - 5
-                    : label.boxWidth / 2)
-              "
-              [attr.y]="view().y + label.worldY * view().k + label.dy - 9.5"
-              [attr.width]="label.boxWidth"
-              height="19"
-              rx="3"
-            />
-            <text
-              class="label"
-              [class.is-neighbour]="label.neighbour"
-              [class.is-selected]="label.id === selectedId()"
-              [style.--delay.ms]="label.delay"
-              [attr.x]="view().x + label.worldX * view().k + label.dx"
-              [attr.y]="view().y + label.worldY * view().k + label.dy"
-              [attr.text-anchor]="label.anchor"
-              dominant-baseline="central"
-            >
-              {{ label.text }}
-            </text>
-          }
-        </g>
-      </svg>
+        </svg>
+      </div>
 
       @if (loading()) {
         <div class="overlay overlay--loading" role="status">
@@ -1006,6 +1011,7 @@
                     : 'Traçar caminho daqui'
                 }}
               </button>
+              <button type="button" class="chip" (click)="openSpace()">Explorar em 3D</button>
               @if (selectedMapParams(); as mp) {
                 <a class="chip" [routerLink]="['/mapa']" [queryParams]="mp">Ver no mapa</a>
               }
@@ -1149,3 +1155,26 @@
     }
   </div>
 </div>
+
+<dialog #spaceDialog class="space-dialog" aria-label="Explorar em 3D" (close)="onSpaceClosed()">
+  <header class="space-dialog__head">
+    <div>
+      @if (selected(); as node) {
+        <h2>{{ node.title }}</h2>
+      }
+      <p>Vizinhança em 3D · {{ selectedLinks().length }} ligações no recorte</p>
+    </div>
+    <button type="button" class="chip" (click)="closeSpace()">Voltar ao 2D</button>
+  </header>
+  @defer (when spatialOpen()) {
+    @if (spatialOpen() && selected(); as node) {
+      @if (selectedLinks().length) {
+        <app-network-space [title]="node.title" [links]="selectedLinks()" />
+      } @else {
+        <p>Nenhuma ligação visível com os filtros atuais.</p>
+      }
+    }
+  } @loading {
+    <p role="status">Abrindo a vista em 3D…</p>
+  }
+</dialog>

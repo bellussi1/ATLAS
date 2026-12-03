@@ -3498,24 +3498,6 @@
       }
     },
     {
-      "id": "rel-wiki-wd-q76422-p737-q35802",
-      "fromEntityId": "wiki-topic-ludwig-feuerbach",
-      "toEntityId": "wiki-topic-baruch-espinoza",
-      "type": "associated_with",
-      "label": "é classificado em associação com",
-      "reverseLabel": "recebe classificação de associação de",
-      "context": "Classificação de catálogo colaborativo. Não é influência documentada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-wd-q76422-p737-q35802"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q76422#P737",
-        "retrievedAt": "2026-11-17"
-      }
-    },
-    {
       "id": "rel-onda6b-escolastica-aristoteles",
       "fromEntityId": "wiki-topic-escolastica",
       "toEntityId": "wiki-topic-aristoteles",
@@ -3594,6 +3576,84 @@
         "url": "https://pt.wikipedia.org/wiki/Antigo_Testamento",
         "retrievedAt": "2026-11-17"
       }
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-tanakh-wiki-topic-judaismo-c53ded",
+      "fromEntityId": "wiki-topic-tanakh",
+      "toEntityId": "wiki-topic-judaismo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] O Texto Massorético é uma versão medieval e um dos vários textos considerados autoritativos por diferentes tipos de judaísmo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-tanakh-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-leandro-k-wiki-topic-intelectu-e1717d",
+      "fromEntityId": "wiki-topic-leandro-konder",
+      "toEntityId": "wiki-topic-intelectual",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Publicou o livro Memórias de um intelectual comunista. (2008).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-leandro-konder-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-universid-wiki-topic-universid-4a69c4",
+      "fromEntityId": "wiki-topic-universidade-do-chile",
+      "toEntityId": "wiki-topic-universidade",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] A universidade foi estabelecida pelo Estado chileno em 17 de setembro de 1842, em substituição à Universidade Colonial de Sán Felipe.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-universidade-do-chile-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-universid-wiki-topic-estado-206c71",
+      "fromEntityId": "wiki-topic-universidade-do-chile",
+      "toEntityId": "wiki-topic-estado",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A universidade foi estabelecida pelo Estado chileno em 17 de setembro de 1842, em substituição à Universidade Colonial de Sán Felipe.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-universidade-do-chile-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-universid-wiki-topic-instituic-6884e5",
+      "fromEntityId": "wiki-topic-universidade-humboldt-de-berlim",
+      "toEntityId": "wiki-topic-instituicao",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] O modelo universitário da instituição influenciou fortemente outras universidades europeias e ocidentais.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-universidade-humboldt-de-berlim-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-ludwig-fe-wiki-topic-religiao-5d7aea",
+      "fromEntityId": "wiki-topic-ludwig-feuerbach",
+      "toEntityId": "wiki-topic-religiao",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Para Feuerbach, a religião é uma autoalienação em que a humanidade projeta sua essência de espécie em um ser divino.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-ludwig-feuerbach-001"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

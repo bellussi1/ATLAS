@@ -18,6 +18,9 @@ import {
   ideologyBundleSchema,
   layoutsSchema,
   type NetworkBundle,
+  type NetworkClaim,
+  networkDetailsSchema,
+  networkDetailsShard,
   publishedContentBundleSchema,
   publishedNetworkBundleSchema,
   publishedNetworkGraphSchema,
@@ -55,7 +58,12 @@ import {
 } from '@core/content/queries/knowledge-graph';
 import { defer, from, type Observable } from 'rxjs';
 
-import { CONTENT_ASSET_READER, CONTENT_INITIAL_PACKAGE, CONTENT_PREFETCH } from './content-assets';
+import {
+  CONTENT_ASSET_READER,
+  CONTENT_BASE_URL,
+  CONTENT_INITIAL_PACKAGE,
+  CONTENT_PREFETCH,
+} from './content-assets';
 
 /** Largest object, in characters, that the server hands to the browser through TransferState. */
 const TRANSFER_LIMIT_CHARS = 16_000;
@@ -80,6 +88,7 @@ export class ContentRepository {
     Map<string, Promise<ServerSnapshot>>
   >();
   private readonly read = inject(CONTENT_ASSET_READER);
+  private readonly localPreview = inject(CONTENT_BASE_URL) === '/content';
   private readonly transfer = inject(TransferState);
   private readonly browser = isPlatformBrowser(inject(PLATFORM_ID));
   private readonly prefetchEnabled = inject(CONTENT_PREFETCH);
@@ -149,6 +158,14 @@ export class ContentRepository {
     options: { readonly transfer?: boolean } = {},
   ): Promise<unknown> {
     return this.resource(resource, label, options.transfer ?? true);
+  }
+
+  async loadNetworkClaims(entityId: string): Promise<NetworkClaim[]> {
+    const shard = networkDetailsShard(entityId);
+    const entry = (await this.getManifest()).networkDetails?.[shard];
+    if (!entry) return [];
+    const details = networkDetailsSchema.parse(await this.resource(entry, entry.file, false));
+    return details[entityId] ?? [];
   }
 
   async loadCollection(id: string): Promise<Atlas | undefined> {
@@ -586,9 +603,13 @@ export class ContentRepository {
     try {
       const text = await this.asset(key, transfer);
       const bytes = new TextEncoder().encode(text);
-      const hash = Array.from(
-        new Uint8Array(await globalThis.crypto.subtle.digest('SHA-256', bytes)),
-      )
+      // Browsers expose Web Crypto on localhost and HTTPS, but not on a phone accessing LAN HTTP.
+      const subtle = globalThis.crypto?.subtle;
+      const digest =
+        !subtle && this.localPreview
+          ? (await import('@noble/hashes/sha2.js')).sha256(bytes)
+          : new Uint8Array(await subtle.digest('SHA-256', bytes));
+      const hash = Array.from(digest)
         .map((value) => value.toString(16).padStart(2, '0'))
         .join('');
       if (bytes.byteLength !== resource.bytes || hash !== resource.sha256)
