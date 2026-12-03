@@ -1,0 +1,24 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.25"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  [attr.width]="size()"
+  [attr.height]="size()"
+  [attr.aria-hidden]="label() === null ? 'true' : null"
+  [class]="svgClass()"
+>
+  @if (label(); as title) {
+    <title>{{ title }}</title>
+  }
+  @for (shape of glyph(); track $index) {
+    @if (typeof shape === 'string') {
+      <path [attr.d]="shape" />
+    } @else {
+      <circle [attr.cx]="shape.cx" [attr.cy]="shape.cy" [attr.r]="shape.r" />
+    }
+  }
+</svg>
