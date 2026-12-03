@@ -245,7 +245,7 @@ describe('KnowledgeNetworkComponent', () => {
   it('names the graph and lists every node type and relation type in the legend', async () => {
     const fixture = await render();
     const el = root(fixture);
-    expect(el.querySelector('svg.canvas')?.getAttribute('aria-label')).toContain('Grafo');
+    expect(el.querySelector('.canvas')?.getAttribute('aria-label')).toContain('Grafo');
     const legend = el.querySelector('#graph-controls')!.textContent!;
     for (const label of [
       'Pessoas e ideias',
@@ -332,7 +332,7 @@ describe('KnowledgeNetworkComponent', () => {
     fixture.componentInstance.size.set({ width: 1000, height: 600 });
     fixture.componentInstance.fit();
     const before = fixture.componentInstance.view();
-    const canvas = root(fixture).querySelector('svg.canvas')!;
+    const canvas = root(fixture).querySelector('.canvas')!;
     canvas.dispatchEvent(new KeyboardEvent('keydown', { key: '+', bubbles: true }));
     await vi.waitFor(() => expect(fixture.componentInstance.view().k).toBeGreaterThan(before.k));
     canvas.dispatchEvent(new KeyboardEvent('keydown', { key: '0', bubbles: true }));
@@ -682,7 +682,7 @@ describe('KnowledgeNetworkComponent', () => {
     expect(root(fixture).querySelector('[data-hit]')).toBeNull();
     const item = component.drawnNodes()[0];
     const { k, x: vx, y: vy } = component.view();
-    const canvas = root(fixture).querySelector('svg.canvas')!;
+    const canvas = root(fixture).querySelector('.canvas')!;
     canvas.dispatchEvent(
       new MouseEvent('click', {
         clientX: item.x * k + vx,
@@ -911,7 +911,7 @@ describe('KnowledgeNetworkComponent', () => {
 
     const item = component.drawnNodes()[0];
     const { k, x: vx, y: vy } = component.view();
-    const canvas = root(fixture).querySelector<SVGSVGElement>('svg.canvas')!;
+    const canvas = root(fixture).querySelector<HTMLDivElement>('.canvas')!;
     const clearSpy = vi.spyOn(component, 'clearSelection');
 
     // Pointer sequence on a node must select without clearing first on pointerup.
@@ -970,7 +970,7 @@ describe('KnowledgeNetworkComponent', () => {
     const item = component.drawnNodes()[0];
     const { k, x: vx, y: vy } = component.view();
     const stage = root(fixture).querySelector('.stage')!;
-    const canvas = root(fixture).querySelector('svg.canvas')!;
+    const canvas = root(fixture).querySelector('.canvas')!;
 
     canvas.dispatchEvent(
       new MouseEvent('pointermove', {

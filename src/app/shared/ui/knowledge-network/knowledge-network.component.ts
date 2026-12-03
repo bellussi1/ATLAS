@@ -244,7 +244,7 @@ export class KnowledgeNetworkComponent {
   private readonly bar = viewChild<ElementRef<HTMLElement>>('bar');
   private readonly spaceDialog = viewChild<ElementRef<HTMLDialogElement>>('spaceDialog');
   readonly spatialOpen = signal(false);
-  private readonly worldEl = viewChild<ElementRef<SVGGElement>>('world');
+  private readonly worldEl = viewChild<ElementRef<HTMLDivElement>>('world');
   private readonly runtime = runtimeForGraph(this.repository.knowledgeGraph);
   private readonly network = this.runtime.network;
   private readonly nodeIndex = this.runtime.nodeIndex;
@@ -1281,7 +1281,15 @@ export class KnowledgeNetworkComponent {
             this.zoomBy(1.45, { x: this.size().width / 2, y: this.size().height / 2 });
         }
       });
+      const listeners = new AbortController();
       if (element) {
+        // Template event handlers mark the view dirty even when the gesture only updates
+        // the SVG transform. Let signal writes drive rendering when the gesture needs it.
+        const canvas = element.querySelector<HTMLDivElement>('.canvas');
+        const { signal } = listeners;
+        canvas?.addEventListener('wheel', (event) => this.wheel(event), { passive: false, signal });
+        canvas?.addEventListener('pointermove', (event) => this.pointerMove(event), { signal });
+        element.addEventListener('pointermove', (event) => this.stagePointer(event), { signal });
         observer.observe(element);
         const bar = this.bar()?.nativeElement;
         if (bar) observer.observe(bar);
@@ -1331,6 +1339,7 @@ export class KnowledgeNetworkComponent {
             }
           });
       this.destroyRef.onDestroy(() => {
+        listeners.abort();
         cancelled = true;
         if (timer) clearTimeout(timer);
         clearTimeout(this.hoverTimer);
@@ -1796,7 +1805,7 @@ export class KnowledgeNetworkComponent {
       return;
     }
     const target = event.target as Element | null;
-    if (target && !target.closest('svg.canvas')) {
+    if (target && !target.closest('.canvas')) {
       if (this.pointerOverNode()) this.pointerOverNode.set(false);
       if (this.hoverTargetId !== null) this.scheduleHover(null);
       return;
@@ -1980,14 +1989,6 @@ export class KnowledgeNetworkComponent {
     if (!event.deltaY) return;
     const box = this.stageBox();
     if (!box) return;
-    if (!this.wheeling()) {
-      this.clearHover();
-      this.stopGlide();
-      this.autoFit = false;
-      this.wheeling.set(true);
-    }
-    clearTimeout(this.wheelTimer);
-    this.wheelTimer = setTimeout(() => this.finishWheel(), 120);
     const rawDelta =
       event.deltaMode === 1
         ? event.deltaY * 16
@@ -1996,11 +1997,24 @@ export class KnowledgeNetworkComponent {
           : event.deltaY;
     const clampedDelta = Math.max(-600, Math.min(600, rawDelta));
     const anchor = { x: event.clientX - box.left, y: event.clientY - box.top };
-    this.wheelView = this.zoomedView(
-      this.wheelView ?? this.view(),
-      Math.exp(-clampedDelta * 0.0015),
-      anchor,
-    );
+    const factor = Math.exp(-clampedDelta * 0.0015);
+    const pointer = this.pointer;
+    if (pointer?.moved) {
+      const last = this.touches.get(pointer.id);
+      const next = this.zoomedView(this.livePanView ?? this.view(), factor, anchor);
+      if (last) this.pointer = { ...pointer, ...last, origin: next };
+      this.schedulePan(next);
+      return;
+    }
+    if (!this.wheeling()) {
+      this.clearHover();
+      this.stopGlide();
+      this.autoFit = false;
+      this.wheeling.set(true);
+    }
+    clearTimeout(this.wheelTimer);
+    this.wheelTimer = setTimeout(() => this.finishWheel(), 120);
+    this.wheelView = this.zoomedView(this.wheelView ?? this.view(), factor, anchor);
     if (this.wheelFrame) return;
     this.wheelFrame = requestAnimationFrame(() => this.renderWheel());
   }

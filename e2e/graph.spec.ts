@@ -198,7 +198,7 @@ test('on a phone the cards float above the map with a gap, and pinch zooms', asy
   const cdp = await page.context().newCDPSession(page);
   const touch = (type: string, points: { x: number; y: number }[]) =>
     cdp.send('Input.dispatchTouchEvent', { type, touchPoints: points });
-  const world = page.locator('svg .world').first();
+  const world = page.locator('.world').first();
   const transform = await world.getAttribute('style');
   await touch('touchStart', [
     { x: 150, y: 400 },
@@ -472,7 +472,7 @@ test('mouse: the wheel zooms, dragging pans and a double click on the background
   await expect(page.locator('[data-node]').first()).toBeVisible();
   const zoom = page.locator('.zoom__level');
   const start = await zoom.textContent();
-  const world = page.locator('g.world');
+  const world = page.locator('.world');
   const edges = world.locator('.edge-rest');
   const initialTransform = await world.getAttribute('style');
   await page.mouse.move(640, 420);
@@ -482,12 +482,21 @@ test('mouse: the wheel zooms, dragging pans and a double click on the background
   await expect(edges).toBeVisible();
   const before = await world.getAttribute('style');
   await page.mouse.move(640, 700);
+  const dragStartScale = await world.evaluate(
+    (element) => new DOMMatrix(element.style.transform).a,
+  );
   await page.mouse.down();
   await page.mouse.move(700, 660, { steps: 6 });
+  await page.mouse.wheel(0, -140);
+  const scale = () => world.evaluate((element) => new DOMMatrix(element.style.transform).a);
+  await expect.poll(scale).toBeGreaterThan(dragStartScale);
+  const zoomedScale = await scale();
+  await page.mouse.move(735, 640, { steps: 4 });
   await page.mouse.up();
+  await expect.poll(scale).toBeCloseTo(zoomedScale);
   await expect(world).not.toHaveAttribute('style', before ?? '');
   const level = await zoom.textContent();
-  const background = await page.locator('svg.canvas').evaluate((canvas) => {
+  const background = await page.locator('.canvas').evaluate((canvas) => {
     const rect = canvas.getBoundingClientRect();
     for (let y = rect.top + 40; y < rect.bottom - 40; y += 24) {
       for (let x = rect.left + 40; x < rect.right - 40; x += 24) {
@@ -720,7 +729,7 @@ test('loads the selected node’s assertions from its shard on demand', async ({
   await page.goto('/grafos');
   await expect(page.locator('[data-node]').first()).toBeVisible();
   await expect
-    .poll(() => page.locator('g.world').evaluate((world: SVGGElement) => world.style.transform))
+    .poll(() => page.locator('.world').evaluate((world: HTMLDivElement) => world.style.transform))
     .not.toMatch(/scale\(1\)$/);
   expect(requests).toEqual([]);
 
