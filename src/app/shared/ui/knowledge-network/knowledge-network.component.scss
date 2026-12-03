@@ -289,7 +289,7 @@ summary::-webkit-details-marker {
   border: 1px solid var(--rule);
   border-radius: var(--radius-tight);
   background: var(--paper);
-  summary {
+  > summary {
     display: flex;
     align-items: center;
     gap: 0.45rem;
@@ -311,14 +311,18 @@ summary::-webkit-details-marker {
     margin-bottom: 0.5rem;
   }
 }
-:is(.panel summary, .link-group__toggle)::after {
+:is(.panel > summary, .path-relations > summary, .link-group__toggle)::after {
   content: '';
   width: 1em;
   height: 1em;
   background: var(--ink-muted);
   mask: var(--icon-mask-chevron-down) 50% / contain no-repeat;
 }
-:is(.panel[open] summary, .link-group__toggle[aria-expanded='true'])::after {
+:is(
+  .panel[open] > summary,
+  .path-relations[open] > summary,
+  .link-group__toggle[aria-expanded='true']
+)::after {
   rotate: 180deg;
 }
 :is(.legend, .path-slots, .detail__path-list, .claims, .links) {
@@ -574,6 +578,38 @@ summary::-webkit-details-marker {
 .path-step__sep {
   color: var(--ink-muted);
   font: 600 var(--cap)/1 var(--serif);
+}
+.path-relations {
+  border-top: 1px solid var(--rule);
+
+  > summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.45rem;
+    min-height: 44px;
+    padding-inline: 0.25rem;
+    color: var(--ink);
+    font: 650 var(--text-small)/1.25 var(--serif);
+    list-style: none;
+    cursor: pointer;
+
+    &::after {
+      flex: none;
+    }
+  }
+}
+.path-relations__list {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0 0.25rem 0.25rem;
+  list-style: none;
+
+  li + li {
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--rule);
+  }
 }
 
 // ---- canvas ----
@@ -1455,6 +1491,15 @@ summary::-webkit-details-marker {
   }
   .floating {
     grid-template-columns: minmax(0, 1fr);
+
+    // Keep the bottom controls from covering focusable rows as the filter panel scrolls.
+    &.has-controls:not(.has-detail) {
+      grid-template-rows: auto minmax(0, 1fr) auto;
+
+      > .hud {
+        grid-row: 3;
+      }
+    }
   }
   :is(.bar__title, .floating.has-detail .hud) {
     display: none;

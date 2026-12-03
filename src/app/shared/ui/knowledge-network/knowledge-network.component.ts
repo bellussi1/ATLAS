@@ -17,7 +17,7 @@ import {
 } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
-import { readerProse } from '@core/content/editorial/reader-voice';
+import { readerPredicate, readerProse } from '@core/content/editorial/reader-voice';
 import { entityMedia } from '@core/content/media/asset-license';
 import { ContentMediaPipe } from '@core/content/media/content-media.pipe';
 import type { KnowledgeGraph, Scope } from '@core/content/models/content-schema';
@@ -74,6 +74,7 @@ import { AtlasGeometricIllustrationComponent } from '@shared/ui/geometric-illust
 import { illustrationPalette } from '@shared/ui/geometric-illustration/illustration';
 import { AtlasIconComponent } from '@shared/ui/icon/icon.component';
 import { AtlasKindIconComponent } from '@shared/ui/kind-icon/kind-icon.component';
+import { RelationEntryComponent } from '@shared/ui/relation-entry/relation-entry.component';
 import { AtlasSectionSwitcherComponent } from '@shared/ui/section-switcher/section-switcher.component';
 import { TourService } from '@shared/ui/tour/tour.service';
 
@@ -212,6 +213,7 @@ const classificationLabels: Record<string, string> = {
     AtlasNetworkNextComponent,
     AtlasNetworkStartComponent,
     AtlasIconComponent,
+    RelationEntryComponent,
     ContentMediaPipe,
     TranslatePipe,
   ],
@@ -540,6 +542,29 @@ export class KnowledgeNetworkComponent {
     return path.nodes
       .map((id) => this.nodeIndex.get(id))
       .filter((node): node is NetworkNode => !!node);
+  });
+  readonly pathRelations = computed(() => {
+    const path = this.visible().path;
+    if (!path?.found) return [];
+    return path.edges.flatMap((id, index) => {
+      const edge = this.edgeIndex.get(id);
+      const from = this.nodeIndex.get(path.nodes[index]);
+      const to = this.nodeIndex.get(path.nodes[index + 1]);
+      if (!edge || !from || !to) return [];
+      const verb = readerPredicate(this.linkVerb({ edge, outgoing: edge.source === from.id }));
+      return [
+        {
+          id,
+          sentence: `${from.title} ${verb} ${to.title}`,
+          nature: this.natureOf(edge).label,
+          family: relationFamilyDefinition(edge.family).label,
+          evidence:
+            edge.sourceName && edge.sourceUrl
+              ? [{ id, title: edge.sourceName, url: edge.sourceUrl, quote: null, locator: null }]
+              : [],
+        },
+      ];
+    });
   });
   /**
    * The node whose surroundings are lit. Hovering takes precedence; without a hover, the

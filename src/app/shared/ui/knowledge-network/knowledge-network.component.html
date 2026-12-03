@@ -319,6 +319,24 @@
               }
             </ol>
           }
+          @if (pathRelations().length) {
+            <details class="path-relations">
+              <summary>Relações do caminho</summary>
+              <ol class="path-relations__list">
+                @for (relation of pathRelations(); track relation.id) {
+                  <li>
+                    <app-relation-entry
+                      [nature]="relation.family"
+                      [meta]="relation.nature"
+                      [evidence]="relation.evidence"
+                    >
+                      {{ relation.sentence }}
+                    </app-relation-entry>
+                  </li>
+                }
+              </ol>
+            </details>
+          }
         }
       </details>
 
