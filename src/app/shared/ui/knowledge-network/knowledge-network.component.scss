@@ -22,25 +22,6 @@
   color: var(--ink);
 }
 
-:host(.is-embedded) {
-  height: clamp(30rem, 68vh, 46rem);
-  border: 1px solid var(--rule-strong);
-  .bar {
-    gap: 0.4rem 0.5rem;
-    padding: 0.4rem 0.5rem;
-  }
-  .search {
-    flex-basis: 12rem;
-  }
-  .bar__actions {
-    gap: 0.35rem;
-  }
-  .stage {
-    /* One finger scrolls the reading; two fingers still pinch the map. */
-    touch-action: pan-y;
-  }
-}
-
 :is(.visually-hidden, .legend__note) {
   position: absolute;
   width: 1px;
@@ -869,47 +850,6 @@ summary::-webkit-details-marker {
   color: var(--ink-muted);
   font: 500 var(--text-meta)/1.3 var(--serif);
 }
-.selection-pill {
-  display: flex;
-  flex: 0 1 auto;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.25rem 0.6rem;
-  min-width: 0;
-  max-width: min(100%, 36rem);
-  padding: 0.35rem 0.45rem 0.35rem 0.7rem;
-  border-left: 4px solid var(--signal);
-  strong {
-    min-width: 0;
-    overflow-wrap: anywhere;
-    font: 700 var(--text-small)/1.3 var(--serif);
-  }
-}
-.selection-pill__label {
-  color: var(--signal);
-  font: 700 var(--text-micro)/1.2 var(--serif);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-:is(.selection-pill__action, .selection-pill__open) {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.2rem;
-  min-height: 2.25rem;
-  padding: 0 0.4rem;
-  border: 1px solid transparent;
-  border-radius: var(--radius-tight);
-  background: transparent;
-  color: var(--ink);
-  font: 600 var(--cap)/1.3 var(--serif);
-  text-decoration: underline;
-  text-underline-offset: 0.15em;
-  cursor: pointer;
-  &:hover {
-    background: var(--paper-shade);
-    text-decoration-thickness: 2px;
-  }
-}
 .zoom {
   display: flex;
   align-items: stretch;
@@ -1490,14 +1430,6 @@ summary::-webkit-details-marker {
   .zoom__level {
     padding-inline: 0.4rem;
     font-size: var(--text-micro);
-  }
-  // The pill and the zoom sit on two rows instead of fighting for one.
-  .selection-pill {
-    flex: 1 1 100%;
-    max-width: 100%;
-  }
-  :is(.selection-pill__action, .selection-pill__open) {
-    min-height: 2.75rem;
   }
   .detail {
     max-height: 46%;

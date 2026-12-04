@@ -568,17 +568,6 @@ describe('KnowledgeNetworkComponent', () => {
     await vi.waitFor(() => expect(component.dragging()).toBe(false));
   });
 
-  // 3c36b88a: inside a chapter, one finger scrolls the reading instead of panning the map.
-  it('leaves single-finger touch to the page scroll when embedded', async () => {
-    const fixture = TestBed.createComponent(KnowledgeNetworkComponent);
-    fixture.componentRef.setInput('embedded', true);
-    fixture.detectChanges();
-    const component = fixture.componentInstance;
-    component.pointerDown(pointer('touch', 50, 50));
-    component.pointerMove(pointer('touch', 50, 200));
-    expect(component.dragging()).toBe(false);
-  });
-
   it('opens at the whole graph and calls that framing 100%', async () => {
     const fixture = await render();
     const component = fixture.componentInstance;
@@ -590,26 +579,6 @@ describe('KnowledgeNetworkComponent', () => {
     component.fit(false);
     expect(component.view().k).toBeCloseTo(base, 6);
     expect(component.zoomPercent()).toBe(100);
-  });
-
-  it('embeds in an atlas scope, selects its root and frames that atlas as 100%', async () => {
-    const fixture = TestBed.createComponent(KnowledgeNetworkComponent);
-    fixture.componentRef.setInput('embedded', true);
-    fixture.componentRef.setInput('scope', ['atlas-liberalism']);
-    fixture.componentRef.setInput('focus', 'ideology-liberalism');
-    fixture.detectChanges();
-    await vi.waitFor(() => expect(fixture.componentInstance.positions()).not.toBeNull());
-    const component = fixture.componentInstance;
-    component.size.set({ width: 1000, height: 700 });
-    component.fit(false);
-    fixture.detectChanges();
-    expect(component.visible().nodes.length).toBeGreaterThan(0);
-    expect(
-      component.visible().nodes.every((node) => node.collections.includes('atlas-liberalism')),
-    ).toBe(true);
-    expect(component.selectedId()).toBe('ideology-liberalism');
-    expect(component.zoomPercent()).toBe(100);
-    expect(root(fixture).querySelector('.detail')).toBeNull();
   });
 
   it('reframes with Home, ignores letter shortcuts on buttons and unwinds Escape in steps', async () => {

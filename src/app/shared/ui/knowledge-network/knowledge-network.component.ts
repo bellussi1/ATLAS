@@ -8,9 +8,7 @@ import {
   ElementRef,
   inject,
   Injector,
-  input,
   linkedSignal,
-  output,
   signal,
   untracked,
   viewChild,
@@ -36,7 +34,6 @@ import {
   networkKindGroups,
   type NetworkKindId,
   networkKinds,
-  type NetworkLayout,
   type NetworkNode,
   type NetworkPoint,
   type NodeLink,
@@ -223,7 +220,6 @@ const classificationLabels: Record<string, string> = {
   changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     '(document:keydown)': 'globalKey($event)',
-    '[class.is-embedded]': 'embedded()',
   },
 })
 export class KnowledgeNetworkComponent {
@@ -258,17 +254,6 @@ export class KnowledgeNetworkComponent {
   private readonly incidentEdges = this.runtime.incidentEdges;
   readonly counts = this.runtime.counts;
 
-  /** In a chapter, the graph keeps its own toolbar but gives up the page chrome and detail panel. */
-  readonly embedded = input(false);
-  /** Atlas ids that bound the graph; when set, the reader cannot widen the scope from the legend. */
-  readonly scope = input<readonly string[] | null>(null);
-  /** Selected node, kept in step with the record shown under the graph. */
-  readonly focus = input<string | null>(null);
-  /** Node picked in the map, so the chapter can open its record in place. */
-  readonly picked = output<string | null>();
-  /** The reader asked to see the selected record under the map. */
-  readonly inspect = output<string>();
-
   readonly kinds = networkKinds;
   readonly kindGroups = networkKindGroups.map((group) => ({
     ...group,
@@ -278,7 +263,6 @@ export class KnowledgeNetworkComponent {
   private readonly familyById = new Map(this.families.map((family) => [family.id, family]));
   readonly collections = this.network.collections.filter((c) => c.count > 0);
   readonly shape = shapePath;
-  readonly radius = nodeRadius;
   readonly world = signal({ width: 1600, height: 1000 });
   private readonly fitK = signal(1);
 
@@ -287,13 +271,6 @@ export class KnowledgeNetworkComponent {
     new Set(relationFamilies.map((f) => f.id)),
   );
   readonly collectionsOn = signal<ReadonlySet<string>>(new Set(this.collections.map((c) => c.id)));
-  /** Atlas ids merged into the scope, or null when the reader can pick any collection. */
-  readonly scopeIds = computed(() => {
-    const scope = this.scope();
-    return scope?.length ? new Set(scope) : null;
-  });
-  /** The collections actually filter the map: the fixed scope wins over the legend checkboxes. */
-  readonly activeCollections = computed(() => this.scopeIds() ?? this.collectionsOn());
   readonly onlyConnected = signal(false);
   readonly query = signal('');
   readonly selectedId = signal<string | null>(null);
@@ -327,7 +304,6 @@ export class KnowledgeNetworkComponent {
       this.controlsOpen() ??
       (this.wide() &&
         (this.roomy() ||
-          this.embedded() ||
           !this.selected() ||
           this.pathMode() ||
           !!this.pathFrom() ||
@@ -353,14 +329,9 @@ export class KnowledgeNetworkComponent {
   readonly busy = computed(
     () => this.dragging() || this.animating() || this.wheeling() || this.sliding(),
   );
-  private lastLabels: { k: number; items: readonly LabelView[] } = {
-    k: 0,
-    items: [],
-  };
+  private lastLabels: readonly LabelView[] = [];
   /** Semantic zoom level kept between frames so thresholds do not flicker. */
   private lastTier: LabelTier | null = null;
-  /** Names to draw: keep last placed labels tracking nodes smoothly while moving, then recompute on settle. */
-  readonly shownLabels = computed(() => this.labels());
   readonly zoomTierLabel = computed(() => {
     const tier = stableLabelTier(this.zoomK() / this.fitK(), this.lastTier);
     switch (tier) {
@@ -386,7 +357,7 @@ export class KnowledgeNetworkComponent {
       kinds: this.kindsOn(),
       scopes: ALL_SCOPES,
       families: this.familiesOn(),
-      collections: this.activeCollections(),
+      collections: this.collectionsOn(),
       onlyConnected: this.onlyConnected(),
     }),
   );
@@ -407,7 +378,7 @@ export class KnowledgeNetworkComponent {
     () =>
       this.kindsOn().size < this.kinds.length ||
       this.familiesOn().size < this.families.length ||
-      (!this.scopeIds() && this.collectionsOn().size < this.collections.length) ||
+      this.collectionsOn().size < this.collections.length ||
       this.onlyConnected() ||
       !!this.pathEndpoints(),
   );
@@ -453,7 +424,7 @@ export class KnowledgeNetworkComponent {
   readonly openGroups = signal<ReadonlySet<RelationWeight>>(new Set(['historical', 'action']));
   readonly expandedGroups = signal<ReadonlySet<RelationWeight>>(new Set());
   private readonly deferredClaims = signal<{ id: string; claims: NetworkClaim[] } | null>(null);
-  private readonly canLoadClaims = signal(false);
+  private readonly browserReady = signal(false);
   readonly selectedClaims = computed(() => {
     const node = this.selected();
     if (!node) return [];
@@ -483,7 +454,6 @@ export class KnowledgeNetworkComponent {
   readonly startDismissed = signal(false);
   readonly startShown = computed(
     () =>
-      !this.embedded() &&
       !this.startDismissed() &&
       !this.selected() &&
       !this.pathMode() &&
@@ -652,18 +622,14 @@ export class KnowledgeNetworkComponent {
     const wide = this.wide();
     return {
       left: wide && this.controlsShown() ? 19 * rem + 32 : 12,
-      right:
-        wide && (this.startShown() || (!this.embedded() && this.selected())) ? 23 * rem + 32 : 12,
+      right: wide && (this.startShown() || this.selected()) ? 23 * rem + 32 : 12,
       top: this.barBottom() ? this.barBottom() + 12 : wide ? 92 : 84,
-      // On a phone the pill and the zoom stack over the bottom of the map; keep labels clear.
       bottom:
-        !wide && this.embedded() && this.selectedVisible()
-          ? 172
-          : !wide && !this.embedded() && this.selected()
-            ? Math.round(height * 0.5)
-            : !wide && this.startShown()
-              ? Math.round(height * 0.3)
-              : 64,
+        !wide && this.selected()
+          ? Math.round(height * 0.5)
+          : !wide && this.startShown()
+            ? Math.round(height * 0.3)
+            : 64,
       width,
     };
   });
@@ -745,11 +711,6 @@ export class KnowledgeNetworkComponent {
   /** Zoom in quarter-octave steps: what depends on it is redrawn per step, not per frame. */
   private readonly zoomStep4 = computed(() => Math.round(Math.log2(this.zoomK()) * 4));
   private readonly steppedK = computed(() => 2 ** (this.zoomStep4() / 4));
-  /** True when the selected record is one of the shapes drawn in this cut of the map. */
-  readonly selectedVisible = computed(() => {
-    const id = this.selectedId();
-    return !!id && this.visibleIds().has(id);
-  });
   private readonly baseEdges = computed(() => {
     const positions = this.positions();
     if (!positions) return [];
@@ -779,11 +740,9 @@ export class KnowledgeNetworkComponent {
     const { x, y, k } = this.view();
     return `translate3d(${x}px, ${y}px, 0) scale(${k})`;
   });
-  /** Shapes keep a readable size on screen: larger when zoomed out, smaller when zoomed in. */
+  /** Stabilize the hit area while the camera moves. */
   private lastNodeScale = 1;
   readonly nodeScale = computed(() => {
-    // Recomputing the scale for every wheel step invalidates the style of 1.100+ shapes mid-zoom.
-    // Keep the last value while the view moves and apply one step when it settles.
     if (this.busy()) return this.lastNodeScale;
     const value = Math.round(nodeScaleFor(this.steppedK()) * 20) / 20;
     this.lastNodeScale = value;
@@ -796,7 +755,7 @@ export class KnowledgeNetworkComponent {
    */
   readonly labels = computed(() => {
     // While the view moves, names wait: placing hundreds of them every frame is what stutters.
-    if (this.busy()) return this.lastLabels.items;
+    if (this.busy()) return this.lastLabels;
     const nodes = this.drawnNodes();
     if (!nodes.length) return [];
     const k = this.zoomK();
@@ -828,7 +787,7 @@ export class KnowledgeNetworkComponent {
       return x >= bounds.left && x <= bounds.right && y >= bounds.top && y <= bounds.bottom;
     });
     // A name that was already on the map keeps a small edge, so thresholds do not make it blink.
-    const previous = new Set(this.lastLabels.items.map((item) => item.id));
+    const previous = new Set(this.lastLabels.map((item) => item.id));
     const forcedItems = visible.filter((item) => forced.has(item.node.id));
     // Hovering or selecting narrows the map to one neighbourhood: score and place only that
     // subset instead of sorting every visible record on each pointer settle.
@@ -915,7 +874,7 @@ export class KnowledgeNetworkComponent {
           : [];
       },
     );
-    this.lastLabels = { k: this.zoomK(), items: placed };
+    this.lastLabels = placed;
     return placed;
   });
   /** Short phrases on the links of the active node, placed at the middle of each link. */
@@ -1050,8 +1009,6 @@ export class KnowledgeNetworkComponent {
   private urlSyncTimer: ReturnType<typeof setTimeout> | undefined;
   private allK = 0.1;
   private cycleOrigin: string | null = null;
-  /** Last selection received from the chapter, so the graph does not echo it back. */
-  private lastFocus: string | null = null;
   /** Path already framed, so a resize does not re-frame it behind the reader. */
   private frameRestoredPath = false;
 
@@ -1065,30 +1022,12 @@ export class KnowledgeNetworkComponent {
       }
       this.world.set({ width: compiled.width, height: compiled.height });
       this.positions.set(positions);
-      const initialFocus = this.focus();
-      if (initialFocus) {
-        this.selectedId.set(initialFocus);
-        this.focusId.set(initialFocus);
-      }
     }
-    // The chapter owns the record panel; the map only mirrors the record it is showing.
-    effect(() => {
-      const id = this.focus();
-      if (id === this.lastFocus) return;
-      this.lastFocus = id;
-      untracked(() => {
-        if (!id || id === this.selectedId()) return;
-        this.selectedId.set(id);
-        this.focusId.set(id);
-        if (this.positions()) this.reveal(id);
-      });
-    });
     // A shared ?no= link selects its node and ?de/?para restore the whole path, without rewriting
     // the address: the endpoints are restored before the selection so nothing drops them.
     effect(() => {
       const params = this.queryParams();
       const positions = this.positions();
-      if (this.embedded()) return;
       untracked(() => {
         const de = params.get('de');
         const para = params.get('para');
@@ -1121,13 +1060,9 @@ export class KnowledgeNetworkComponent {
       this.frameRestoredPath = false;
       untracked(() => this.fitPath(false));
     });
-    // In a chapter the legend starts folded: the map should read as a map, not as a dashboard.
-    effect(() => {
-      if (this.embedded() && this.controlsOpen() === null) this.controlsOpen.set(false);
-    });
     effect((onCleanup) => {
       const node = this.selected();
-      if (!this.canLoadClaims() || !node || node.claims.length) return;
+      if (!this.browserReady() || !node || node.claims.length) return;
       let active = true;
       onCleanup(() => {
         active = false;
@@ -1141,7 +1076,7 @@ export class KnowledgeNetworkComponent {
     });
     effect((onCleanup) => {
       const host = this.sigmaHost()?.nativeElement;
-      if (!host || !this.canLoadClaims()) return;
+      if (!host || !this.browserReady()) return;
       let active = true;
       this.sigmaFailed.set(false);
       const fail = () => {
@@ -1200,10 +1135,10 @@ export class KnowledgeNetworkComponent {
     });
     effect(() => this.sigma()?.move(this.view(), this.size()));
     afterNextRender(() => {
-      this.canLoadClaims.set(true);
+      this.browserReady.set(true);
       const element = this.stage()?.nativeElement;
-      if (!this.embedded() && window.matchMedia?.('(max-width: 40rem)').matches)
-        this.onlyConnected.set(true);
+      const mobile = window.matchMedia?.('(max-width: 40rem)');
+      if (mobile?.matches) this.onlyConnected.set(true);
       const media = window.matchMedia?.('(prefers-reduced-motion: reduce)');
       this.reducedMotion.set(media?.matches ?? false);
       const onMedia = (event: MediaQueryListEvent) => this.reducedMotion.set(event.matches);
@@ -1220,24 +1155,26 @@ export class KnowledgeNetworkComponent {
       };
       wideMedia?.addEventListener('change', onWide);
       let fitted = false;
-      const observer = new (globalThis.ResizeObserver ?? FallbackObserver)(() => {
-        // A hidden or collapsed stage reports no size; keep the last real one.
+      const fitMeasuredStage = () => {
+        const { width, height } = this.size();
+        if (!this.positions() || !width || !height || (fitted && !this.autoFit)) return;
+        const initialFit = !fitted;
+        fitted = true;
+        this.fit();
+        if (initialFit && mobile?.matches) this.zoomBy(1.45, { x: width / 2, y: height / 2 });
+      };
+      const measureStage = () => {
         if (!element?.clientWidth || !element.clientHeight) return;
         this.stageRect = element.getBoundingClientRect();
         this.measureBar(element);
         this.size.set({ width: element.clientWidth, height: element.clientHeight });
-        if (this.positions() && (!fitted || this.autoFit)) {
-          const initialFit = !fitted;
-          fitted = true;
-          this.fit();
-          if (initialFit && !this.embedded() && window.matchMedia?.('(max-width: 40rem)').matches)
-            this.zoomBy(1.45, { x: this.size().width / 2, y: this.size().height / 2 });
-        }
-      });
+        fitMeasuredStage();
+      };
+      const observer = new (globalThis.ResizeObserver ?? FallbackObserver)(measureStage);
       const listeners = new AbortController();
       if (element) {
         // Template event handlers mark the view dirty even when the gesture only updates
-        // the SVG transform. Let signal writes drive rendering when the gesture needs it.
+        // the camera and label transform. Let signal writes notify Angular when needed.
         const canvas = element.querySelector<HTMLDivElement>('.canvas');
         const { signal } = listeners;
         canvas?.addEventListener('wheel', (event) => this.wheel(event), { passive: false, signal });
@@ -1246,50 +1183,22 @@ export class KnowledgeNetworkComponent {
         observer.observe(element);
         const bar = this.bar()?.nativeElement;
         if (bar) observer.observe(bar);
-        this.measureBar(element);
-        this.size.set({ width: element.clientWidth, height: element.clientHeight });
-        if (this.positions() && this.size().width && !fitted) {
-          fitted = true;
-          this.fit();
-          if (!this.embedded() && window.matchMedia?.('(max-width: 40rem)').matches)
-            this.zoomBy(1.45, { x: this.size().width / 2, y: this.size().height / 2 });
-        }
+        measureStage();
       }
-      // Without a precompiled layout, run the simulation after first paint so the loading state shows.
+      // Releases without a precompiled layout load the simulation after the first paint.
       let cancelled = false;
       const timer = this.positions()
         ? undefined
         : setTimeout(async () => {
-            const compiled = this.repository.layouts.network;
-            let layout: NetworkLayout;
-            if (compiled) {
-              let positions = layoutPositionsCache.get(compiled);
-              if (!positions) {
-                positions = new Map(Object.entries(compiled.positions));
-                layoutPositionsCache.set(compiled, positions);
-              }
-              layout = { ...compiled, positions };
-            } else {
-              // Only a release without the compiled layout pays for the simulation chunk.
-              const { layoutNetwork } = await import('@core/content/queries/network-layout');
-              if (cancelled) return;
-              layout = layoutNetwork(this.network.nodes, this.network.edges);
-            }
+            const { layoutNetwork } = await import('@core/content/queries/network-layout');
             if (cancelled) return;
-            this.world.set({ width: layout.width, height: layout.height });
-            this.positions.set(layout.positions);
-            const selected = this.focus();
-            if (selected) {
-              this.selectedId.set(selected);
-              this.focusId.set(selected);
-            }
-            if (this.size().width && !fitted) {
-              fitted = true;
-              this.fit();
-              // On a phone the whole map is too small to read; start one step closer.
-              if (!this.embedded() && window.matchMedia?.('(max-width: 40rem)').matches)
-                this.zoomBy(1.45, { x: this.size().width / 2, y: this.size().height / 2 });
-            }
+            const { width, height, positions } = layoutNetwork(
+              this.network.nodes,
+              this.network.edges,
+            );
+            this.world.set({ width, height });
+            this.positions.set(positions);
+            fitMeasuredStage();
           });
       this.destroyRef.onDestroy(() => {
         listeners.abort();
@@ -1351,11 +1260,9 @@ export class KnowledgeNetworkComponent {
     this.select(picked.id, true);
   }
   toggleCollection(id: string): void {
-    if (this.scopeIds()) return;
     this.collectionsOn.update((set) => toggled(set, id));
   }
   showAllCollections(): void {
-    if (this.scopeIds()) return;
     this.collectionsOn.set(new Set(this.collections.map((c) => c.id)));
   }
   soloKind(id: NetworkKindId): void {
@@ -1364,7 +1271,7 @@ export class KnowledgeNetworkComponent {
   resetFilters(): void {
     this.kindsOn.set(new Set(networkKinds.map((k) => k.id)));
     this.familiesOn.set(new Set(relationFamilies.map((f) => f.id)));
-    if (!this.scopeIds()) this.collectionsOn.set(new Set(this.collections.map((c) => c.id)));
+    this.collectionsOn.set(new Set(this.collections.map((c) => c.id)));
     this.onlyConnected.set(false);
     this.pathMode.set(false);
     this.pathTargetSlot.set('from');
@@ -1476,8 +1383,6 @@ export class KnowledgeNetworkComponent {
     if (this.spatialOpen()) return;
     if (event.ctrlKey || event.metaKey || event.altKey) return;
     const target = event.target as HTMLElement | null;
-    // Embedded in a reading page, the map listens only while the reader is inside it.
-    if (this.embedded() && (!target || !this.host.nativeElement.contains(target))) return;
     if (target?.closest('input, textarea, select, [contenteditable]')) return;
     if (event.key === 'Escape') {
       try {
@@ -1501,7 +1406,7 @@ export class KnowledgeNetworkComponent {
       Home: () => this.fit(true),
       Escape: () => {
         if (this.shortcutsOpen()) this.shortcutsOpen.set(false);
-        else if (this.selectedId() && !this.embedded()) this.clearSelection();
+        else if (this.selectedId()) this.clearSelection();
         else if (this.controlsOpen() && !this.wide()) this.controlsOpen.set(false);
       },
     };
@@ -1581,31 +1486,17 @@ export class KnowledgeNetworkComponent {
       if (reveal) {
         // Choosing a result closes the results list; the map returns to the whole cut.
         this.query.set('');
-        if (this.embedded()) this.reveal(id);
-        else this.center(id);
+        this.center(id);
       } else {
         // Opening the right detail card can cover a node near the edge; nudge only if hidden.
         this.reveal(id);
       }
     }
-    this.picked.emit(id);
     this.scheduleUrlSync(id);
-  }
-  /** Brings the record of the selected node into view under the map. */
-  inspectSelected(): void {
-    const node = this.selected();
-    if (node) this.inspect.emit(node.id);
-  }
-  /** The selected node itself, used to restore focus after the shared context closes. */
-  selectedTrigger(): HTMLElement | null {
-    const id = this.selectedId();
-    if (!id) return null;
-    return this.host.nativeElement.querySelector<HTMLElement>(`[data-node="${id}"]`);
   }
   clearSelection(): void {
     this.selectedId.set(null);
     this.detailsCollapsed.set(false);
-    this.picked.emit(null);
     this.scheduleUrlSync(null);
   }
   edgeLit(edge: NetworkEdge): boolean {
@@ -1672,7 +1563,7 @@ export class KnowledgeNetworkComponent {
     if (!box) return;
     const node = this.nodeAt({ x: event.clientX - box.left, y: event.clientY - box.top });
     if (node) this.pickNode(node.id);
-    else if (!this.embedded()) this.clearSelection();
+    else this.clearSelection();
   }
   nodeKey(event: KeyboardEvent, id: string): void {
     if (event.key === 'Enter' || event.key === ' ') {
@@ -1781,11 +1672,21 @@ export class KnowledgeNetworkComponent {
     const { width, height } = this.size();
     if (!width || !height) return;
     this.autoFit = true;
-    if (this.embedded() && this.scopeIds()) {
-      this.fitScope(animate);
-      return;
-    }
-    this.fitWhole(animate);
+    const world = this.world();
+    const inset = this.insets();
+    const freeW = Math.max(120, width - inset.left - inset.right);
+    const freeH = Math.max(120, height - inset.top - inset.bottom);
+    const k = Math.min(freeW / world.width, freeH / world.height) * 0.98;
+    this.allK = k;
+    this.fitK.set(k);
+    this.glideTo(
+      {
+        k,
+        x: inset.left + freeW / 2 - (world.width / 2) * k,
+        y: inset.top + freeH / 2 - (world.height / 2) * k,
+      },
+      animate,
+    );
   }
   zoomStep(factor: number): void {
     this.clearHover();
@@ -1906,8 +1807,6 @@ export class KnowledgeNetworkComponent {
   }
 
   wheel(event: WheelEvent): void {
-    // In a chapter the page keeps the wheel; Ctrl/Meta or the zoom buttons operate the graph.
-    if (this.embedded() && !event.ctrlKey && !event.metaKey) return;
     event.preventDefault();
     if (!event.deltaY) return;
     const box = this.stageBox();
@@ -1965,11 +1864,6 @@ export class KnowledgeNetworkComponent {
       this.dragging.set(true);
       return;
     }
-    // Inside a chapter, one finger belongs to the reading scroll, not to the map.
-    if (this.embedded() && event.pointerType === 'touch') {
-      this.pointer = null;
-      return;
-    }
     this.pointer = {
       id: event.pointerId,
       x: event.clientX,
@@ -2023,7 +1917,7 @@ export class KnowledgeNetworkComponent {
       if (this.touches.size < 2) {
         this.pinch = null;
         const remaining = this.touches.entries().next().value;
-        if (remaining && !this.embedded()) {
+        if (remaining) {
           const [id, point] = remaining;
           this.pointer = { id, ...point, origin: this.livePanView ?? this.view(), moved: true };
         } else {
@@ -2235,68 +2129,6 @@ export class KnowledgeNetworkComponent {
       if (this.lastPointer && !this.busy()) this.pointerAt.set(this.lastPointer);
     });
   }
-  /** The whole map is the 100% mark of the page view. */
-  private fitWhole(animate: boolean): void {
-    const { width, height } = this.size();
-    const world = this.world();
-    const inset = this.insets();
-    const freeW = Math.max(120, width - inset.left - inset.right);
-    const freeH = Math.max(120, height - inset.top - inset.bottom);
-    const k = Math.min(freeW / world.width, freeH / world.height) * 0.98;
-    this.allK = k;
-    this.fitK.set(k);
-    this.glideTo(
-      {
-        k,
-        x: inset.left + freeW / 2 - (world.width / 2) * k,
-        y: inset.top + freeH / 2 - (world.height / 2) * k,
-      },
-      animate,
-    );
-  }
-  /** In a chapter, the 100% mark is the atlas it shows, not the whole archive. */
-  private fitScope(animate: boolean): void {
-    const positions = this.positions();
-    const nodes = this.visible().nodes;
-    if (!positions || !nodes.length) {
-      this.fitWhole(animate);
-      return;
-    }
-    let minX = Infinity;
-    let maxX = -Infinity;
-    let minY = Infinity;
-    let maxY = -Infinity;
-    for (const node of nodes) {
-      const point = positions.get(node.id);
-      if (!point) continue;
-      minX = Math.min(minX, point.x);
-      maxX = Math.max(maxX, point.x);
-      minY = Math.min(minY, point.y);
-      maxY = Math.max(maxY, point.y);
-    }
-    if (!Number.isFinite(minX) || !Number.isFinite(minY)) {
-      this.fitWhole(animate);
-      return;
-    }
-    const inset = this.insets();
-    const freeW = Math.max(120, this.size().width - inset.left - inset.right);
-    const freeH = Math.max(120, this.size().height - inset.top - inset.bottom);
-    const spanX = Math.max(1, maxX - minX);
-    const spanY = Math.max(1, maxY - minY);
-    const padX = Math.max(48, spanX * 0.08);
-    const padY = Math.max(48, spanY * 0.08);
-    const k = Math.min(freeW / (spanX + padX * 2), freeH / (spanY + padY * 2)) * 0.98;
-    this.allK = k;
-    this.fitK.set(k);
-    this.glideTo(
-      {
-        k,
-        x: inset.left + freeW / 2 - ((minX + maxX) / 2) * k,
-        y: inset.top + freeH / 2 - ((minY + maxY) / 2) * k,
-      },
-      animate,
-    );
-  }
   private minK(): number {
     return Math.min(this.allK * 0.9, this.fitK() * 0.5);
   }
@@ -2357,7 +2189,6 @@ export class KnowledgeNetworkComponent {
    */
   /** Keeps the selected node in the address so a recorte can be shared or restored. */
   private syncUrl(id: string | null, replace = false): void {
-    if (this.embedded()) return;
     const params = this.route.snapshot.queryParamMap;
     const de = this.pathFrom();
     const para = this.pathTo();
@@ -2476,7 +2307,7 @@ export class KnowledgeNetworkComponent {
     };
     // The detail panel opens on the right: aim at the middle of what stays free.
     const inset = this.insets();
-    const right = this.wide() && !this.embedded() ? 23 * 16 + 32 : inset.right;
+    const right = this.wide() ? 23 * 16 + 32 : inset.right;
     const freeW = Math.max(120, width - inset.left - right);
     const freeH = Math.max(120, height - inset.top - inset.bottom);
     const fitted = Math.min(
