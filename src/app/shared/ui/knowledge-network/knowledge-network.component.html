@@ -511,7 +511,7 @@
             }
           }
         </defs>
-        <g class="world" [style.transform]="transform()">
+        <g class="world" #world [style.transform]="transform()">
           <g class="edges" [class.is-near]="near()">
             @let edges = edgeBatches();
             <g
