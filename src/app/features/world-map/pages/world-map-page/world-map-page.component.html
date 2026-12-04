@@ -311,6 +311,7 @@
       tabindex="0"
       role="region"
       [attr.aria-label]="'map.stage.aria' | t"
+      [attr.aria-describedby]="hasSelection() ? null : 'map-explore-hint'"
       [class.is-dragging]="dragging()"
       [class.is-pointer]="pointerOverTarget() && !dragging()"
       [class.is-instant]="reducedMotion()"
@@ -477,10 +478,15 @@
       }
 
       <div class="hud__row">
-        <p class="status card" role="status">
-          {{ filtered().activeTerritories.length }} territórios,
-          {{ filtered().activeConnections.length }} conexões
-        </p>
+        <div class="status card">
+          @if (!hasSelection()) {
+            <p id="map-explore-hint">{{ 'map.exploreHint' | t }}</p>
+          }
+          <span role="status">
+            {{ filtered().activeTerritories.length }} territórios,
+            {{ filtered().activeConnections.length }} conexões
+          </span>
+        </div>
 
         @if (hasSelection() && detailsCollapsed()) {
           <div class="selection-pill card">
