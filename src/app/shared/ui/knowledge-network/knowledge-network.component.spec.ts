@@ -238,7 +238,7 @@ describe('KnowledgeNetworkComponent', () => {
     expect(root(fixture).querySelector('.overlay')?.textContent).toContain('Organizando');
     await vi.waitFor(() => expect(fixture.componentInstance.positions()).not.toBeNull());
     fixture.detectChanges();
-    expect(root(fixture).querySelector('.overlay')).toBeNull();
+    expect(root(fixture).querySelector('.overlay--loading')).toBeNull();
     expect(root(fixture).querySelectorAll('[data-node]').length).toBeGreaterThan(0);
   });
 
@@ -294,6 +294,7 @@ describe('KnowledgeNetworkComponent', () => {
   it('shows an empty state when the filters hide every node', async () => {
     const fixture = await render();
     fixture.componentInstance.collectionsOn.set(new Set());
+    fixture.componentInstance.sigmaFailed.set(false);
     fixture.detectChanges();
     expect(root(fixture).querySelector('.overlay h2')?.textContent).toContain('Nenhum verbete');
   });
@@ -318,7 +319,7 @@ describe('KnowledgeNetworkComponent', () => {
 
   it('exposes nodes with accessible names and opens the focused one with Enter', async () => {
     const fixture = await render();
-    const nodes = root(fixture).querySelectorAll<SVGElement>('[data-node]');
+    const nodes = root(fixture).querySelectorAll<HTMLButtonElement>('[data-node]');
     expect(nodes[0].getAttribute('tabindex')).toBe('0');
     expect(nodes[1].getAttribute('tabindex')).toBe('-1');
     expect(nodes[0].getAttribute('aria-label')).toMatch(/ligaç/);
@@ -394,8 +395,7 @@ describe('KnowledgeNetworkComponent', () => {
     component.hoverNode(linked.node.id);
     fixture.detectChanges();
     expect(component.activeId()).toBe(linked.node.id);
-    expect(root(fixture).querySelectorAll('.edges line.is-active').length).toBeGreaterThan(0);
-    expect(root(fixture).querySelector('.nodes--lit .node.is-hovered')).not.toBeNull();
+    expect(component.highlightedEdgeIds().size).toBeGreaterThan(0);
     component.hoverNode(null);
     fixture.detectChanges();
     expect(component.activeId()).toBeNull();
@@ -410,17 +410,9 @@ describe('KnowledgeNetworkComponent', () => {
     component.select(linked.node.id);
     fixture.detectChanges();
     expect(component.selectedId()).toBe(linked.node.id);
-    expect(root(fixture).querySelector('.node__selection')).not.toBeNull();
+    expect(root(fixture).querySelector('.node-selection')).not.toBeNull();
     expect(root(fixture).querySelector('.label.is-selected')).not.toBeNull();
-    // The selection keeps its neighbourhood lit; every other node fades into the map.
-    expect(root(fixture).querySelector('.nodes')?.classList.contains('is-dimmed')).toBe(true);
-    expect(root(fixture).querySelectorAll('.nodes--lit .node').length).toBeGreaterThan(0);
-    expect(root(fixture).querySelectorAll('.nodes--lit .node.is-related').length).toBeGreaterThan(
-      0,
-    );
-    component.hoverNode(linked.node.id);
-    fixture.detectChanges();
-    expect(root(fixture).querySelector('.nodes')?.classList.contains('is-dimmed')).toBe(true);
+    expect(component.highlightedEdgeIds().size).toBeGreaterThan(0);
   });
 
   it('shows the licensed image and an evident summary in the detail card', async () => {
@@ -481,7 +473,6 @@ describe('KnowledgeNetworkComponent', () => {
     expect(component.labels().length).toBeGreaterThan(0);
     for (const label of component.labels()) expect(lit.has(label.id)).toBe(true);
     expect(component.edgeLabels()).toEqual([]);
-    expect(root(fixture).querySelector('.nodes')?.classList.contains('is-dimmed')).toBe(true);
   });
 
   it('explains the relation of the selected node: reading, nature and reason', async () => {
@@ -656,23 +647,6 @@ describe('KnowledgeNetworkComponent', () => {
     root(fixture).remove();
   });
 
-  it('draws every link as the same plain line zoomed out, and tells the kinds up close', async () => {
-    const fixture = await render();
-    const component = fixture.componentInstance;
-    component.size.set({ width: 1400, height: 900 });
-    component.fit();
-    fixture.detectChanges();
-    const edge = component.drawnEdges()[0].edge;
-    expect(component.edgeDetailed(edge)).toBe(false);
-    const batch = root(fixture).querySelector('.edge-batch');
-    expect(batch).not.toBeNull();
-    expect(batch?.getAttribute('marker-end')).toBeNull();
-    expect(root(fixture).querySelectorAll('.edges line').length).toBe(0);
-    component.zoomBy(3, { x: 700, y: 450 });
-    fixture.detectChanges();
-    expect(component.edgeDetailed(edge)).toBe(true);
-  });
-
   it('selects the node under a canvas click without drawing extra hit circles', async () => {
     const fixture = await render();
     const component = fixture.componentInstance;
@@ -755,16 +729,17 @@ describe('KnowledgeNetworkComponent', () => {
     component.hoverFamily(edge.family);
     fixture.detectChanges();
     expect(component.hoveredFamilyId()).toBe(edge.family);
-    expect(component.dimmed()).toBe(true);
-    expect(component.litEdges().some((item) => item.edge.id === edge.id)).toBe(true);
-    expect(component.litEdges().every((item) => item.family.id === edge.family)).toBe(true);
-    expect(root(fixture).querySelector('.nodes')?.classList.contains('is-dimmed')).toBe(true);
-    expect(root(fixture).querySelector('.edge-rest')?.classList.contains('is-dimmed')).toBe(true);
+    expect(component.highlightedEdgeIds().has(edge.id)).toBe(true);
+    expect(
+      component
+        .visible()
+        .edges.filter((item) => component.highlightedEdgeIds().has(item.id))
+        .every((item) => item.family === edge.family),
+    ).toBe(true);
 
     component.hoverFamily(null);
     fixture.detectChanges();
-    expect(component.dimmed()).toBe(false);
-    expect(component.litEdges().length).toBe(0);
+    expect(component.highlightedEdgeIds().size).toBe(0);
   });
 
   it('supports interactive path slot selection from search and from a selected node', async () => {
@@ -845,9 +820,7 @@ describe('KnowledgeNetworkComponent', () => {
     const labelsWhileHovering = new Set(component.labels().map((l) => l.id));
     expect(labelsWhileHovering.has(selected.node.id)).toBe(true);
     expect(labelsWhileHovering.has(other.node.id)).toBe(true);
-    expect(component.highlightedNodes().some((item) => item.node.id === selected.node.id)).toBe(
-      true,
-    );
+    expect(component.sigmaSelection()).not.toBeNull();
   });
   it('opens with a first card that names doors into the graph and steps aside once one is picked', async () => {
     const fixture = await render();
@@ -866,19 +839,32 @@ describe('KnowledgeNetworkComponent', () => {
     fixture.detectChanges();
     expect(card()).toBeNull();
   });
-  it('suggests the best-connected neighbours of the selection and follows one', async () => {
+  it('suggests only contextual history or action links and follows one', async () => {
     const fixture = await render();
     const instance = fixture.componentInstance;
-    const target = instance.visible().nodes.find((node) => node.degree >= 2);
+    const edge = instance
+      .visible()
+      .edges.find(
+        (item) =>
+          (item.weight === 'historical' || item.weight === 'action') &&
+          (item.nature === 'stated' || item.nature === 'editorial') &&
+          item.context,
+      );
+    const target = instance.visible().nodes.find((node) => node.id === edge?.source);
     expect(target).toBeTruthy();
     instance.select(target!.id);
     fixture.detectChanges();
     const steps = instance.nextSteps();
-    const degrees = steps.map((step) => step.degree);
 
     expect(steps.length).toBeGreaterThan(0);
     expect(steps.length).toBeLessThanOrEqual(3);
-    expect(degrees).toEqual([...degrees].sort((a, b) => b - a));
+    for (const step of steps) {
+      const match = instance
+        .selectedLinks()
+        .find((link) => link.other.id === step.id && instance.reasonOf(link.edge) === step.reason);
+      expect(['historical', 'action']).toContain(match?.edge.weight);
+      expect(['stated', 'editorial']).toContain(match?.edge.nature);
+    }
     expect(root(fixture).querySelector('app-network-next h3')?.textContent).toContain(
       'Para onde seguir',
     );

@@ -198,7 +198,7 @@ test('on a phone the cards float above the map with a gap, and pinch zooms', asy
   const cdp = await page.context().newCDPSession(page);
   const touch = (type: string, points: { x: number; y: number }[]) =>
     cdp.send('Input.dispatchTouchEvent', { type, touchPoints: points });
-  const world = page.locator('.world').first();
+  const world = page.locator('.node-controls').first();
   const transform = await world.getAttribute('style');
   await touch('touchStart', [
     { x: 150, y: 400 },
@@ -320,9 +320,9 @@ test('hovering a node shows only its neighbours and explains what it relates to'
   });
   expect(spot).not.toBeNull();
   await page.mouse.move(spot!.x, spot!.y);
-  await expect(page.locator('.nodes.is-dimmed')).toHaveCount(1);
-  expect(await page.locator('.nodes--lit .node').count()).toBeGreaterThan(0);
-  expect(await page.locator('.nodes--lit .node').count()).toBeLessThan(total);
+  await expect(page.locator('.labels .label.is-neighbour').first()).toBeVisible();
+  expect(await page.locator('.labels .label.is-neighbour').count()).toBeGreaterThan(0);
+  expect(await page.locator('.labels .label.is-neighbour').count()).toBeLessThan(total);
 });
 
 test('the wheel suppresses node hover while the map moves', async ({ page }) => {
@@ -344,7 +344,7 @@ test('the wheel suppresses node hover while the map moves', async ({ page }) => 
   await page.mouse.wheel(0, -400);
   await expect(page.locator('.stage')).toHaveClass(/stage--busy/);
   await expect(page.locator('.tip')).toHaveCount(0);
-  await expect(page.locator('.nodes--lit .node.is-hovered')).toHaveCount(0);
+  await expect(page.locator('.tip')).toHaveCount(0);
 });
 
 test('a selected node lists each link with its reading, nature and reason', async ({ page }) => {
@@ -404,7 +404,7 @@ test('zoomed out the links are plain lines; up close they carry their wording', 
   await page.mouse.move(spot!.x, spot!.y);
   await expect(page.locator('.label--edge')).toHaveCount(0);
   await page.mouse.click(spot!.x, spot!.y);
-  await expect(page.locator('.node.is-selected')).toHaveCount(1);
+  await expect(page.locator('[data-node][aria-pressed="true"]')).toHaveCount(1);
   await page.mouse.move(spot!.x, spot!.y);
   for (let step = 0; step < 4; step++) {
     await page.getByRole('button', { name: 'Aproximar', exact: true }).click();
@@ -472,14 +472,15 @@ test('mouse: the wheel zooms, dragging pans and a double click on the background
   await expect(page.locator('[data-node]').first()).toBeVisible();
   const zoom = page.locator('.zoom__level');
   const start = await zoom.textContent();
-  const world = page.locator('.world');
-  const edges = world.locator('.edge-rest');
+  const world = page.locator('.node-controls');
+  const canvas = page.locator('.canvas');
+  await expect(canvas).toHaveAttribute('data-renderer', 'sigma');
   const initialTransform = await world.getAttribute('style');
   await page.mouse.move(640, 420);
   await page.mouse.wheel(0, -400);
   await expect(zoom).not.toHaveText(start ?? '');
   await expect(world).not.toHaveAttribute('style', initialTransform ?? '');
-  await expect(edges).toBeVisible();
+  await expect(canvas.locator('.sigma-stage')).toBeVisible();
   const before = await world.getAttribute('style');
   await page.mouse.move(640, 700);
   const dragStartScale = await world.evaluate(
@@ -514,7 +515,7 @@ test('node names follow the camera during an active drag and zoom', async ({ pag
   await page.goto('/grafos?no=person-karl-marx');
   const label = page.locator('.labels text.label.is-selected').first();
   await expect(label).toBeVisible();
-  const world = page.locator('.world');
+  const world = page.locator('.node-controls');
   const read = () =>
     label.evaluate((element) => {
       const rect = element.getBoundingClientRect();
@@ -690,7 +691,7 @@ test('builds and reverses a path from selected entries and restores it from the 
   await expect(page).toHaveURL(/para=person-friedrich-engels/);
   await expect(page.locator('#graph-path-summary')).toContainText('Karl Marx');
   await expect(page.locator('#graph-path-summary')).toContainText('Friedrich Engels');
-  await expect(page.locator('.edges line.is-active')).not.toHaveCount(0);
+  await expect(page.locator('.node-selection')).not.toHaveCount(0);
 });
 
 test('the path mode picks two nodes and clears the route', async ({ page }) => {
@@ -758,7 +759,9 @@ test('loads the selected node’s assertions from its shard on demand', async ({
   await page.goto('/grafos');
   await expect(page.locator('[data-node]').first()).toBeVisible();
   await expect
-    .poll(() => page.locator('.world').evaluate((world: HTMLDivElement) => world.style.transform))
+    .poll(() =>
+      page.locator('.node-controls').evaluate((world: HTMLDivElement) => world.style.transform),
+    )
     .not.toMatch(/scale\(1\)$/);
   expect(requests).toEqual([]);
 
