@@ -1410,8 +1410,11 @@ export class KnowledgeNetworkComponent {
         else if (this.controlsOpen() && !this.wide()) this.controlsOpen.set(false);
       },
     };
-    // Letter shortcuts stay out of the way of links, buttons and menus, which keep their own keys.
-    if (/^[a-z]$/i.test(event.key) && target?.closest('a, button, summary, [role="menuitem"]'))
+    // Graph nodes belong to the canvas shortcuts. Other controls keep their own keys.
+    if (
+      /^[a-z]$/i.test(event.key) &&
+      target?.closest('a, button:not(.node-control), summary, [role="menuitem"]')
+    )
       return;
     const action = actions[event.key];
     if (!action) return;
