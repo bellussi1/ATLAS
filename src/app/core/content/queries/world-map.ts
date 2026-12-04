@@ -172,16 +172,6 @@ export interface WorldMapFilteredState {
   readonly excludedUndatedConnections: number;
 }
 
-export interface WorldMapLabelPlacement {
-  readonly territoryId: string;
-  readonly title: string;
-  readonly x: number;
-  readonly y: number;
-  readonly width: number;
-  readonly height: number;
-  readonly priority: 'selected' | 'hovered' | 'active';
-}
-
 export const WORLD_MAP_WIDTH = 960;
 export const WORLD_MAP_HEIGHT = 500;
 const MAP_MARGIN = 14;
@@ -1023,89 +1013,6 @@ export function filterWorldMap(
     excludedUndatedRecords,
     excludedUndatedConnections,
   };
-}
-
-/** Places collision-free labels inside the visible SVG frame so no panel can obscure them. */
-export function placeMapLabels(
-  territories: readonly WorldMapFilteredTerritory[],
-  options: {
-    readonly selectedTerritoryId: string | null;
-    readonly hoveredTerritoryId: string | null;
-    readonly highlightedIds: ReadonlySet<string> | null;
-    readonly view: { readonly x: number; readonly y: number; readonly k: number };
-    readonly width?: number;
-    readonly height?: number;
-    readonly maxLabels?: number;
-  },
-): WorldMapLabelPlacement[] {
-  const width = options.width ?? WORLD_MAP_WIDTH;
-  const height = options.height ?? WORLD_MAP_HEIGHT;
-  const maxLabels = options.maxLabels ?? 18;
-  const candidates: {
-    entry: WorldMapFilteredTerritory;
-    screenX: number;
-    screenY: number;
-    priority: 'selected' | 'hovered' | 'active';
-    score: number;
-  }[] = [];
-
-  for (const entry of territories) {
-    const id = entry.territory.id;
-    const isSelected = id === options.selectedTerritoryId;
-    const isHovered = id === options.hoveredTerritoryId;
-    const isHighlighted = options.highlightedIds?.has(id) ?? false;
-    if (!isSelected && !isHovered && !isHighlighted && entry.activityCount === 0) continue;
-
-    const screenX = entry.territory.point.x * options.view.k + options.view.x;
-    const screenY = entry.territory.point.y * options.view.k + options.view.y;
-    if (screenX < 28 || screenX > width - 28 || screenY < 22 || screenY > height - 42) continue;
-
-    const priority: 'selected' | 'hovered' | 'active' = isSelected
-      ? 'selected'
-      : isHovered
-        ? 'hovered'
-        : 'active';
-    const score =
-      (isSelected ? 100000 : 0) +
-      (isHovered ? 50000 : 0) +
-      (isHighlighted ? 5000 : 0) +
-      entry.activityCount * 10 +
-      (entry.territory.layer === 'country' ? 5 : 0);
-    candidates.push({ entry, screenX, screenY, priority, score });
-  }
-
-  candidates.sort((a, b) => b.score - a.score);
-
-  const placed: WorldMapLabelPlacement[] = [];
-  for (const cand of candidates) {
-    if (placed.length >= maxLabels && cand.priority === 'active') break;
-    const text = cand.entry.territory.title;
-    const boxWidth = Math.min(148, Math.max(46, text.length * 6.5 + 14));
-    const boxHeight = 18;
-    const x = Math.max(8, Math.min(width - boxWidth - 8, cand.screenX - boxWidth / 2));
-    const y = Math.max(8, Math.min(height - boxHeight - 36, cand.screenY - 22));
-
-    const overlaps = placed.some(
-      (other) =>
-        x < other.x + other.width + 4 &&
-        x + boxWidth + 4 > other.x &&
-        y < other.y + other.height + 3 &&
-        y + boxHeight + 3 > other.y,
-    );
-    if (overlaps && cand.priority === 'active') continue;
-
-    placed.push({
-      territoryId: cand.entry.territory.id,
-      title: text,
-      x: round1(x),
-      y: round1(y),
-      width: round1(boxWidth),
-      height: boxHeight,
-      priority: cand.priority,
-    });
-  }
-
-  return placed;
 }
 
 /** Picks an evidence-rich territory + era pair for the "Surpreenda-me" exploratory button. */

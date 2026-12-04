@@ -1,7 +1,28 @@
-import { type KnowledgeGraph, placeTypeOf } from '@core/content/models/content-schema';
+import {
+  type Entity,
+  type KnowledgeGraph,
+  type PlaceType,
+  placeTypeOf,
+} from '@core/content/models/content-schema';
 import { type NetworkKindId, networkKindOfEntity } from '@core/content/queries/knowledge-network';
 import type { KnowledgeTerm } from '@ideologies/models/knowledge-term';
-import { kindLabel } from '@ideologies/utils/desk-graph';
+
+const deskKindLabels: Partial<Record<Entity['kind'], string>> = {
+  person: 'Pessoa',
+  work: 'Obra',
+  concept: 'Conceito',
+  event: 'Acontecimento',
+  ideology: 'Corrente',
+  institution: 'Instituição',
+  party: 'Partido',
+  place: 'Lugar',
+};
+
+const kindLabel = (kind: Entity['kind'], placeType?: PlaceType) => {
+  if (kind === 'place')
+    return placeType === 'country' ? 'País' : placeType === 'regime' ? 'Regime' : 'Lugar';
+  return deskKindLabels[kind] ?? 'Registro';
+};
 
 /** Labels shorter than this are too ambiguous to link automatically. */
 const MIN_LABEL = 4;

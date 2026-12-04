@@ -1,12 +1,11 @@
 import type { PositionClaim } from '@ideologies/models/ideology-page.schema';
+import { positionAxes } from '@ideologies/models/position-axes';
 
 import {
   axisInterpretation,
   axisShortInterpretation,
   confidenceSummary,
   estimateAxis,
-  estimateEntity,
-  largestPairDifference,
   positionPhrase,
   statusLabel,
 } from './positions';
@@ -85,28 +84,13 @@ describe('positions estimates', () => {
       claim('a', 'person-x', 0.5, 'alta', ['s1'], 'propriedade'),
       claim('b', 'person-y', -0.9, 'alta', ['s1'], 'propriedade'),
     ];
-    const axes = estimateEntity(claims, 'person-x');
+    const axes = positionAxes.map((axis) => estimateAxis(claims, 'person-x', axis.id));
     expect(axes.find((axis) => axis.axisId === 'propriedade')).toMatchObject({
       value: 0.5,
       claims: 1,
     });
     expect(axes.find((axis) => axis.axisId === 'mercado')?.status).toBe('insuficiente');
     expect(axes).toHaveLength(6);
-  });
-
-  it('finds the largest difference on a shared axis and nothing when no axis is shared', () => {
-    const rows = [
-      { id: 'a', axes: [{ axisId: 'revolucao', value: 0.76 }] as never },
-      { id: 'b', axes: [{ axisId: 'revolucao', value: -0.8 }] as never },
-      { id: 'c', axes: [{ axisId: 'propriedade', value: 0.1 }] as never },
-    ];
-    expect(largestPairDifference(rows)).toEqual({
-      first: 'a',
-      second: 'b',
-      axisId: 'revolucao',
-      difference: 1.56,
-    });
-    expect(largestPairDifference([rows[0], rows[2]])).toBeNull();
   });
 
   it('phrases a position by its side instead of a bare headline number', () => {
