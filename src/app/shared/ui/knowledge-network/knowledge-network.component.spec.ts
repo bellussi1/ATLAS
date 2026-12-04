@@ -1,3 +1,4 @@
+import { Component } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { provideRouter, Router } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
@@ -9,6 +10,9 @@ import { methodologyKnowledgeGraph } from '@testing/content-fixture';
 import { vi } from 'vitest';
 
 import { KnowledgeNetworkComponent } from './knowledge-network.component';
+
+@Component({ template: '' })
+class TestRecordComponent {}
 
 describe('KnowledgeNetworkComponent', () => {
   beforeEach(async () => {
@@ -742,6 +746,51 @@ describe('KnowledgeNetworkComponent', () => {
     expect(component.pathMode()).toBe(true);
     expect(component.pathFrom()).toBe(edge.target);
     expect(component.pathTargetSlot()).toBe('to');
+  });
+
+  it('lets the record link navigate while a search selection has a pending URL update', async () => {
+    const router = TestBed.inject(Router);
+    let startRecord!: () => void;
+    let finishRecord!: (ready: boolean) => void;
+    const recordStarted = new Promise<void>((resolve) => (startRecord = resolve));
+    const recordReady = new Promise<boolean>((resolve) => (finishRecord = resolve));
+    router.resetConfig([
+      ...router.config,
+      {
+        path: 'verbete/:slug',
+        component: TestRecordComponent,
+        resolve: {
+          record: () => {
+            startRecord();
+            return recordReady;
+          },
+        },
+      },
+    ]);
+    const harness = await RouterTestingHarness.create();
+    const component = await harness.navigateByUrl('/grafos', KnowledgeNetworkComponent);
+    await vi.waitFor(() => expect(component.positions()).not.toBeNull());
+    harness.detectChanges();
+    const node = component.visible().nodes[0];
+    const syncSelection = vi.spyOn(router, 'navigate');
+
+    vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] });
+    try {
+      component.selectFromSearch(node.id);
+      harness.detectChanges();
+      const recordLink =
+        harness.routeNativeElement!.querySelector<HTMLAnchorElement>('.detail__open');
+      expect(recordLink).not.toBeNull();
+      recordLink!.click();
+      await recordStarted;
+      await vi.advanceTimersByTimeAsync(0);
+      expect(syncSelection).not.toHaveBeenCalled();
+    } finally {
+      finishRecord(true);
+      vi.useRealTimers();
+    }
+
+    await vi.waitFor(() => expect(router.url).toBe(`/verbete/${node.slug}`));
   });
 
   it('auto-opens at least one connection group for every connected node (including navigation-only nodes)', async () => {

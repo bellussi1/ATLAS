@@ -14,7 +14,7 @@ import {
   viewChild,
 } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
-import { ActivatedRoute, Router, RouterLink } from '@angular/router';
+import { ActivatedRoute, PRIMARY_OUTLET, Router, RouterLink } from '@angular/router';
 import { readerPredicate, readerProse } from '@core/content/editorial/reader-voice';
 import { entityMedia } from '@core/content/media/asset-license';
 import { ContentMediaPipe } from '@core/content/media/content-media.pipe';
@@ -2192,6 +2192,11 @@ export class KnowledgeNetworkComponent {
    */
   /** Keeps the selected node in the address so a recorte can be shared or restored. */
   private syncUrl(id: string | null, replace = false): void {
+    // A queued selection update must not supersede a link that is leaving the graph.
+    const navigation = this.router.currentNavigation();
+    const destination = navigation?.initialUrl.root.children[PRIMARY_OUTLET]?.segments[0]?.path;
+    if (navigation && destination !== this.route.snapshot.url[0]?.path) return;
+
     const params = this.route.snapshot.queryParamMap;
     const de = this.pathFrom();
     const para = this.pathTo();

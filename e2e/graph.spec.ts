@@ -125,7 +125,7 @@ test('filters, searches and opens a node with a link to its entry', async ({ pag
   const detail = page.getByRole('complementary', { name: 'Detalhes do verbete' });
   await expect(detail.getByRole('heading', { level: 2 })).toContainText('Liberalismo');
   await detail.getByRole('link', { name: /Abrir o verbete/ }).click();
-  await expect(page).toHaveURL(/\/verbete\//);
+  await expect(page).toHaveURL(/\/verbete\/liberalism\/?$/);
 });
 
 test('works from the keyboard and has no detectable accessibility violations', async ({ page }) => {
