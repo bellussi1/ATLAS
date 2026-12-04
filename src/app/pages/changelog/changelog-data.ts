@@ -23,6 +23,38 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.27.1',
+    date: '04/12/2026',
+    isoDate: '2026-12-04',
+    title: 'Grafo em 2D e atualização da versão publicada',
+    summary:
+      'A ficha do grafo reúne as ações e as conexões em 2D. A publicação atualiza o cache do ATLAS e confere a versão na home e no catálogo de itinerários.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.27.1',
+    sections: [
+      {
+        title: 'Grafo do acervo',
+        items: [
+          {
+            scope: 'Exploração',
+            text: 'A vista 3D foi removida. As ações Abrir o verbete e Ver conexões seguem disponíveis na ficha do grafo.',
+            route: '/grafos',
+          },
+        ],
+      },
+      {
+        title: 'Publicação',
+        items: [
+          {
+            scope: 'Versão',
+            text: 'Após cada publicação, o ATLAS invalida o cache do próprio domínio e confere a versão no rodapé da home e do catálogo.',
+            route: '/itinerarios',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.27.0',
     date: '04/12/2026',
     isoDate: '2026-12-04',

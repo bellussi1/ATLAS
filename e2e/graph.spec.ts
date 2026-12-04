@@ -244,7 +244,7 @@ test('on a phone the cards float above the map with a gap, and pinch zooms', asy
 });
 
 for (const mobile of [false, true]) {
-  test(`the 3D neighbourhood preserves the 2D state on ${mobile ? 'mobile' : 'desktop'}`, async ({
+  test(`the record panel stays in the 2D graph on ${mobile ? 'mobile' : 'desktop'}`, async ({
     page,
   }) => {
     await page.setViewportSize(mobile ? { width: 390, height: 780 } : { width: 1280, height: 800 });
@@ -262,63 +262,10 @@ for (const mobile of [false, true]) {
 
     const detail = page.getByRole('complementary', { name: 'Detalhes do verbete' });
     await expect(detail.getByRole('heading', { name: 'Karl Marx', exact: true })).toBeVisible();
-    const explore = detail.getByRole('button', { name: 'Explorar em 3D' });
-    const zoom = page.locator('.zoom__level');
-    const initialScale = await zoom.innerText();
-    await explore.click();
-    const dialog = page.getByRole('dialog', { name: 'Explorar em 3D' });
-    await expect(dialog).toBeVisible();
-    await expect(dialog.getByRole('heading', { name: 'Karl Marx', exact: true })).toBeVisible();
-    const canvas = dialog.locator('canvas');
-    await expect(canvas).toBeVisible();
-    const image = () => canvas.evaluate((element: HTMLCanvasElement) => element.toDataURL());
-    const beforeDrag = await image();
-    const { x, y, width, height } = (await canvas.boundingBox())!;
-    const start = { x: Math.round(x + width / 2), y: Math.round(y + height / 2) };
-    const end = { x: start.x + 45, y: start.y + 20 };
-    if (mobile) {
-      const cdp = await page.context().newCDPSession(page);
-      await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [start] });
-      await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [end] });
-      await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
-      await cdp.detach();
-    } else {
-      await page.mouse.move(start.x, start.y);
-      await page.mouse.down();
-      await page.mouse.move(end.x, end.y, { steps: 4 });
-      await page.mouse.up();
-    }
-    await expect.poll(image).not.toBe(beforeDrag);
-    const beforeZoom = await image();
-    if (mobile) {
-      const cdp = await page.context().newCDPSession(page);
-      await cdp.send('Input.dispatchTouchEvent', {
-        type: 'touchStart',
-        touchPoints: [
-          { x: start.x - 25, y: start.y },
-          { x: start.x + 25, y: start.y },
-        ],
-      });
-      await cdp.send('Input.dispatchTouchEvent', {
-        type: 'touchMove',
-        touchPoints: [
-          { x: start.x - 50, y: start.y },
-          { x: start.x + 50, y: start.y },
-        ],
-      });
-      await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
-      await cdp.detach();
-    } else {
-      await page.mouse.move(start.x, start.y);
-      await page.mouse.wheel(0, -160);
-    }
-    await expect.poll(image).not.toBe(beforeZoom);
-    if (mobile) await dialog.getByRole('button', { name: 'Voltar ao 2D' }).click();
-    else await page.keyboard.press('Escape');
-    await expect(dialog).toBeHidden();
-    await expect(explore).toBeFocused();
-    await expect(detail.getByRole('heading', { name: 'Karl Marx', exact: true })).toBeVisible();
-    await expect(zoom).toHaveText(initialScale);
+    await expect(detail.getByRole('button', { name: 'Explorar em 3D' })).toHaveCount(0);
+    await expect(page.getByRole('dialog', { name: 'Explorar em 3D' })).toHaveCount(0);
+    await expect(detail.getByRole('link', { name: 'Abrir o verbete' })).toBeVisible();
+    await expect(detail.getByRole('button', { name: 'Ver conexões' })).toBeVisible();
     if (!(await legend.isVisible())) await legendToggle.click();
     await expect(books).toHaveAttribute('aria-pressed', 'false');
   });

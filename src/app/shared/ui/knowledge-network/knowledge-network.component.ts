@@ -82,7 +82,6 @@ import {
 } from './network-next/network-next.component';
 import { shapePath } from './network-shapes';
 import type { createNetworkSigma } from './network-sigma';
-import { NetworkSpaceComponent } from './network-space/network-space.component';
 import { SpatialNodeIndex } from './network-spatial-index';
 import {
   AtlasNetworkStartComponent,
@@ -209,7 +208,6 @@ const classificationLabels: Record<string, string> = {
     AtlasGeometricIllustrationComponent,
     AtlasNetworkNextComponent,
     AtlasNetworkStartComponent,
-    NetworkSpaceComponent,
     AtlasIconComponent,
     RelationEntryComponent,
     ContentMediaPipe,
@@ -236,8 +234,6 @@ export class KnowledgeNetworkComponent {
   protected readonly theme = inject(ThemeService);
   private readonly stage = viewChild<ElementRef<HTMLElement>>('stage');
   private readonly bar = viewChild<ElementRef<HTMLElement>>('bar');
-  private readonly spaceDialog = viewChild<ElementRef<HTMLDialogElement>>('spaceDialog');
-  readonly spatialOpen = signal(false);
   private readonly nodeControls = viewChild<ElementRef<HTMLDivElement>>('nodeControls');
   readonly sigmaFailed = signal(false);
   private readonly sigmaHost = viewChild<ElementRef<HTMLElement>>('sigmaHost');
@@ -1380,7 +1376,6 @@ export class KnowledgeNetworkComponent {
   }
   /** Shortcuts that work anywhere on the page, unless the reader is typing in a field. */
   globalKey(event: KeyboardEvent): void {
-    if (this.spatialOpen()) return;
     if (event.ctrlKey || event.metaKey || event.altKey) return;
     const target = event.target as HTMLElement | null;
     if (target?.closest('input, textarea, select, [contenteditable]')) return;
@@ -1790,23 +1785,6 @@ export class KnowledgeNetworkComponent {
     this.stopGlide();
     this.autoFit = false;
     this.view.update(({ x, y, k }) => ({ k, x: x + dx, y: y + dy }));
-  }
-
-  openSpace(): void {
-    const dialog = this.spaceDialog()?.nativeElement;
-    if (!dialog || dialog.open) return;
-    this.finishWheel();
-    this.stopGlide();
-    dialog.showModal();
-    this.spatialOpen.set(true);
-  }
-
-  closeSpace(): void {
-    this.spaceDialog()?.nativeElement.close();
-  }
-
-  onSpaceClosed(): void {
-    this.spatialOpen.set(false);
   }
 
   wheel(event: WheelEvent): void {

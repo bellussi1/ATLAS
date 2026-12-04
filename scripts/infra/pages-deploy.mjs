@@ -10,6 +10,11 @@ import { join, relative } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { npxInvocation } from './pages-deploy-command.mjs';
+import {
+  purgeProductionCache,
+  readCacheConfig,
+  verifyDeployedVersion,
+} from './production-cache.mjs';
 
 const root = fileURLToPath(new URL('../../dist/atlas/browser/', import.meta.url));
 const project =
@@ -80,7 +85,17 @@ if (dryRun) {
   console.log(`Plano apenas: npx ${command.join(' ')}`);
   process.exitCode = 0;
 } else {
-  const result = spawnSync(...npxInvocation(command));
+  const cacheConfig =
+    project === 'atlas-bellussi' && branch === 'master' ? readCacheConfig() : null;
+  const invocation = npxInvocation(command);
+  const wranglerEnv = { ...process.env };
+  delete wranglerEnv.CLOUDFLARE_CACHE_PURGE_TOKEN;
+  invocation.at(-1).env = wranglerEnv;
+  const result = spawnSync(...invocation);
   if (result.error) throw result.error;
   if (result.status !== 0) process.exitCode = result.status ?? 1;
+  else if (cacheConfig) {
+    await purgeProductionCache(cacheConfig);
+    await verifyDeployedVersion();
+  }
 }
