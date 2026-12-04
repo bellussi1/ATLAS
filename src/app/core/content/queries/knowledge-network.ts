@@ -622,6 +622,12 @@ export function buildKnowledgeNetwork(graph: KnowledgeGraph | NetworkGraph): Kno
     for (const relation of atlas.relations) {
       if (edges.has(relation.id)) continue;
       if (!nodes.has(relation.fromEntityId) || !nodes.has(relation.toEntityId)) continue;
+      if (
+        relation.id.startsWith('rel-graph-enrich-') &&
+        relation.editorialStatus === 'pending' &&
+        relation.context.startsWith('[conferência de IA] Associação contextual entre ')
+      )
+        continue;
       const mapped = classifyRelation(relation);
       if (!mapped) continue;
       const reverse = mapped.reverse;

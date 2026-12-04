@@ -18279,24 +18279,6 @@
       }
     },
     {
-      "id": "rel-wiki-topic-fernando-henrique-cardoso-002",
-      "fromEntityId": "wiki-topic-fernando-henrique-cardoso",
-      "toEntityId": "wiki-topic-fundacao-fernando-henrique-cardoso",
-      "type": "documented-association",
-      "label": "fundou",
-      "reverseLabel": "foi fundado por",
-      "context": "Fernando Henrique Cardoso fundou a Fundação Fernando Henrique Cardoso em 2004.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-topic-fernando-henrique-cardoso-rel-002"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Fernando_Henrique_Cardoso",
-        "retrievedAt": "2026-11-05"
-      }
-    },
-    {
       "id": "rel-wiki-topic-fernando-henrique-cardoso-004",
       "fromEntityId": "person-florestan-fernandes",
       "toEntityId": "wiki-topic-fernando-henrique-cardoso",
@@ -18383,24 +18365,6 @@
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Fernando_Henrique_Cardoso",
-        "retrievedAt": "2026-11-05"
-      }
-    },
-    {
-      "id": "rel-wiki-topic-francois-rabelais-002",
-      "fromEntityId": "wiki-topic-francois-rabelais",
-      "toEntityId": "wiki-topic-honore-de-balzac",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "As obras de Rabelais inspiraram Honoré de Balzac a escrever Les Cent Contes Drolatiques.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-topic-francois-rabelais-rel-002"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Fran%C3%A7ois_Rabelais",
         "retrievedAt": "2026-11-05"
       }
     },
@@ -18801,24 +18765,6 @@
       }
     },
     {
-      "id": "rel-wiki-topic-santos-001",
-      "fromEntityId": "wiki-topic-bras-cubas",
-      "toEntityId": "wiki-topic-santos",
-      "type": "documented-association",
-      "label": "fundou",
-      "reverseLabel": "foi fundado por",
-      "context": "Brás Cubas fundou Santos em 1546, segundo o artigo.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-topic-santos-rel-001"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Santos",
-        "retrievedAt": "2026-11-05"
-      }
-    },
-    {
       "id": "rel-wiki-topic-social-democracia-001",
       "fromEntityId": "wiki-topic-ferdinand-lassalle",
       "toEntityId": "wiki-topic-social-democracia",
@@ -18981,42 +18927,6 @@
       }
     },
     {
-      "id": "rel-wiki-wd-q5749-p737-q6527",
-      "fromEntityId": "wiki-topic-pierre-joseph-proudhon",
-      "toEntityId": "wiki-topic-jean-jacques-rousseau",
-      "type": "associated_with",
-      "label": "é classificado em associação com",
-      "reverseLabel": "recebe classificação de associação de",
-      "context": "Classificação de catálogo colaborativo. Não é influência documentada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-wd-q5749-p737-q6527"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q5749#P737",
-        "retrievedAt": "2026-11-05"
-      }
-    },
-    {
-      "id": "rel-wiki-wd-q5749-p737-q82934",
-      "fromEntityId": "wiki-topic-pierre-joseph-proudhon",
-      "toEntityId": "wiki-topic-henri-de-saint-simon",
-      "type": "associated_with",
-      "label": "é classificado em associação com",
-      "reverseLabel": "recebe classificação de associação de",
-      "context": "Classificação de catálogo colaborativo. Não é influência documentada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-wd-q5749-p737-q82934"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q5749#P737",
-        "retrievedAt": "2026-11-05"
-      }
-    },
-    {
       "id": "rel-wiki-wd-q5749-p737-q9061",
       "fromEntityId": "wiki-topic-pierre-joseph-proudhon",
       "toEntityId": "person-karl-marx",
@@ -19027,24 +18937,6 @@
       "temporalExtent": null,
       "uncertainty": "unknown",
       "evidenceIds": ["ev-wiki-wd-q5749-p737-q9061"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q5749#P737",
-        "retrievedAt": "2026-11-05"
-      }
-    },
-    {
-      "id": "rel-wiki-wd-q5749-p737-q9235",
-      "fromEntityId": "wiki-topic-pierre-joseph-proudhon",
-      "toEntityId": "wiki-topic-georg-wilhelm-friedrich-hegel",
-      "type": "associated_with",
-      "label": "é classificado em associação com",
-      "reverseLabel": "recebe classificação de associação de",
-      "context": "Classificação de catálogo colaborativo. Não é influência documentada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-wd-q5749-p737-q9235"],
       "editorialStatus": "pending",
       "provenance": {
         "source": "wikidata",
@@ -19081,24 +18973,6 @@
       "temporalExtent": null,
       "uncertainty": "unknown",
       "evidenceIds": ["ev-wiki-wd-q5752-p737-q27645"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q5752#P737",
-        "retrievedAt": "2026-11-05"
-      }
-    },
-    {
-      "id": "rel-wiki-wd-q5752-p737-q5749",
-      "fromEntityId": "wiki-topic-piotr-kropotkin",
-      "toEntityId": "wiki-topic-pierre-joseph-proudhon",
-      "type": "associated_with",
-      "label": "é classificado em associação com",
-      "reverseLabel": "recebe classificação de associação de",
-      "context": "Classificação de catálogo colaborativo. Não é influência documentada.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-wd-q5752-p737-q5749"],
       "editorialStatus": "pending",
       "provenance": {
         "source": "wikidata",
@@ -19247,24 +19121,6 @@
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Lao_Zi",
-        "retrievedAt": "2026-11-05"
-      }
-    },
-    {
-      "id": "rel-wiki-topic-porto-rico-001",
-      "fromEntityId": "wiki-lugar-aeroporto-internacional-luis-munoz-marin",
-      "toEntityId": "wiki-topic-porto-rico",
-      "type": "documented-association",
-      "label": "governou",
-      "reverseLabel": "foi governado por",
-      "context": "Luis Muñoz Marín tornou-se o primeiro governador eleito popularmente de Porto Rico em 1948.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-topic-porto-rico-rel-001"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Porto_Rico",
         "retrievedAt": "2026-11-05"
       }
     },
@@ -19549,19 +19405,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-colonialismo-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-cuba-wiki-topic-plebiscito-38",
-      "fromEntityId": "wiki-topic-cuba",
-      "toEntityId": "wiki-topic-plebiscito",
-      "type": "event_influenced_ideology",
-      "label": "influenciou a ideologia",
-      "reverseLabel": "foi influenciada por",
-      "context": "[conferência de IA] Uma nova constituição foi aprovada por plebiscito nacional. (2019).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-cuba-005"],
       "editorialStatus": "pending"
     },
     {
@@ -20176,19 +20019,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-peru-wiki-topic-ditadura-mili-88",
-      "fromEntityId": "wiki-topic-peru",
-      "toEntityId": "wiki-topic-ditadura-militar",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Foi imposta uma ditadura militar que introduziu reformas nacionalistas. (1968).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-peru-005"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-peru-wiki-topic-ditadura-89",
       "fromEntityId": "wiki-topic-peru",
       "toEntityId": "wiki-topic-ditadura",
@@ -20225,19 +20055,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-pierre-joseph-proudhon-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-pierre-joseph-wiki-conceito-revolucao-92",
-      "fromEntityId": "wiki-topic-pierre-joseph-proudhon",
-      "toEntityId": "wiki-conceito-revolucao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Após a Revolução de 1848, Proudhon passou a se denominar federalista.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-pierre-joseph-proudhon-003"],
       "editorialStatus": "pending"
     },
     {
@@ -20345,19 +20162,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-revolucao-hun-wiki-conceito-revolucao-101",
-      "fromEntityId": "wiki-topic-revolucao-hungara-de-1956",
-      "toEntityId": "wiki-conceito-revolucao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O artigo registra que o evento é também chamado de Contra-Revolução, designação que confronta a caracterização como revolta popular.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-revolucao-hungara-de-1956-003"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-salvador-alle-wiki-topic-classe-media-102",
       "fromEntityId": "wiki-topic-salvador-allende",
       "toEntityId": "wiki-topic-classe-media",
@@ -20407,19 +20211,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-salvador-allende-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-salvador-alle-wiki-topic-suicidio-106",
-      "fromEntityId": "wiki-topic-salvador-allende",
-      "toEntityId": "wiki-topic-suicidio",
-      "type": "causal-claim",
-      "label": "contribuiu para",
-      "reverseLabel": "decorreu de",
-      "context": "[conferência de IA] A perícia de 2011 confirmou que a morte de Allende foi por ferimento de projétil e corresponde a suicídio.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-salvador-allende-008"],
       "editorialStatus": "pending"
     },
     {
@@ -20537,19 +20328,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-uruguai-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-uruguai-wiki-topic-ditadura-mili-117",
-      "fromEntityId": "wiki-topic-uruguai",
-      "toEntityId": "wiki-topic-ditadura-militar",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A ditadura militar dissolveu partidos políticos e suspendeu a Constituição.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-uruguai-008"],
       "editorialStatus": "pending"
     },
     {
@@ -20878,35 +20656,9 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-porto-ric-wiki-topic-guerra-a84fd6",
-      "fromEntityId": "wiki-topic-porto-rico",
-      "toEntityId": "wiki-topic-guerra",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Após a Guerra Hispano-Americana, Porto Rico passou ao domínio dos Estados Unidos pelo Tratado de Paris.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-porto-rico-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-porto-ric-wiki-topic-estados-u-aadd58",
       "fromEntityId": "wiki-topic-porto-rico",
       "toEntityId": "wiki-topic-estados-unidos",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Após a Guerra Hispano-Americana, Porto Rico passou ao domínio dos Estados Unidos pelo Tratado de Paris.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-porto-rico-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-porto-ric-wiki-topic-guerra-hi-e2acee",
-      "fromEntityId": "wiki-topic-porto-rico",
-      "toEntityId": "wiki-topic-guerra-hispano-americana",
       "type": "influenced",
       "label": "influenciou",
       "reverseLabel": "foi influenciado por",
@@ -21788,19 +21540,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-renascime-wiki-topic-risorgime-8741d5",
-      "fromEntityId": "wiki-topic-renascimento",
-      "toEntityId": "wiki-topic-risorgimento",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] [Renascimento] O movimento manifestou-se primeiro na região da Toscana, sobretudo nas cidades de Florença e Siena, de onde se difundiu para o resto da península Itálica. | [Renascimento] Após a peste de 1348, a economia florentina emergiu renovada e mais pujante. (1348). | [Risorgimento] A unificação foi buscada pela monarquia constitucional sob a Casa de Saboia e também por correntes democráticas e republicanas, que tiveram papéis distintos no processo. | [Risorgimento] Autores revisionistas sustentam que a crise financeira do Reino de Sardenha influenciou sua participação na conquista dos Estados pré-unitários, em contraste com a explicação centrada no idealismo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-renascimento-001", "ev-wiki-topic-renascimento-002"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-guerra-da-wiki-topic-coreia-do-43d17d",
       "fromEntityId": "wiki-topic-guerra-da-coreia",
       "toEntityId": "wiki-topic-coreia-do-sul",
@@ -22113,1929 +21852,1065 @@
       }
     },
     {
-      "id": "rel-graph-enrich-53514fc79f71",
-      "fromEntityId": "wiki-topic-ciencia-politica",
-      "toEntityId": "wiki-topic-tribo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Ciência política e Tribo no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-francois-rabelais-010"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-70d84fafd0d1",
-      "fromEntityId": "wiki-topic-ciencia-politica",
-      "toEntityId": "wiki-topic-diogenes-de-sinope",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Ciência política e Diógenes de Sinope no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-francois-rabelais-012"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-02b3f15dfbfd",
-      "fromEntityId": "wiki-topic-diogenes-de-sinope",
-      "toEntityId": "wiki-topic-francois-rabelais",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Diógenes de Sinope e François Rabelais no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-francois-rabelais-012"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-19e83245ce78",
-      "fromEntityId": "wiki-topic-diogenes-de-sinope",
-      "toEntityId": "wiki-topic-tribo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Diógenes de Sinope e Tribo no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-getulio-vargas-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-738c4f9a9a2a",
-      "fromEntityId": "wiki-topic-diogenes-de-sinope",
-      "toEntityId": "wiki-topic-porto-alegre",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Diógenes de Sinope e Porto Alegre no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-getulio-vargas-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-6247c1f016c1",
-      "fromEntityId": "wiki-topic-diogenes-de-sinope",
-      "toEntityId": "wiki-topic-renascimento",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Diógenes de Sinope e Renascimento no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-getulio-vargas-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-8d7b4d22952d",
-      "fromEntityId": "wiki-topic-diogenes-de-sinope",
-      "toEntityId": "wiki-topic-emma-goldman",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Diógenes de Sinope e Emma Goldman no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-governo-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-844b8cb67f9c",
-      "fromEntityId": "wiki-topic-emma-goldman",
-      "toEntityId": "wiki-topic-francois-rabelais",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Emma Goldman e François Rabelais no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-getulio-vargas-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-85c486e1f4be",
-      "fromEntityId": "wiki-topic-emma-goldman",
-      "toEntityId": "wiki-topic-tribo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Emma Goldman e Tribo no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-getulio-vargas-rel-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-e09d4d66c529",
-      "fromEntityId": "wiki-topic-emma-goldman",
-      "toEntityId": "wiki-topic-porto-alegre",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Emma Goldman e Porto Alegre no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-governo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-3fd3291d6a44",
-      "fromEntityId": "wiki-topic-francois-rabelais",
-      "toEntityId": "wiki-topic-renascimento",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre François Rabelais e Renascimento no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-governo-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-2f3d2f395a54",
-      "fromEntityId": "wiki-topic-francois-rabelais",
-      "toEntityId": "wiki-topic-rio-da-prata",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre François Rabelais e Rio da Prata no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-governo-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-3909764bd40b",
-      "fromEntityId": "wiki-topic-francois-rabelais",
-      "toEntityId": "wiki-topic-tribo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre François Rabelais e Tribo no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-guerra-da-coreia-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-afdb3a1e0b75",
-      "fromEntityId": "wiki-topic-guerra-da-coreia",
-      "toEntityId": "wiki-topic-porto-alegre",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Guerra da Coreia e Porto Alegre no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-governo-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-d89165409073",
-      "fromEntityId": "wiki-topic-porto-rico",
-      "toEntityId": "wiki-topic-renascimento",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Porto Rico e Renascimento no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-guerra-da-coreia-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-7f46861d82e5",
-      "fromEntityId": "wiki-topic-rio-da-prata",
-      "toEntityId": "wiki-topic-tribo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Rio da Prata e Tribo no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-guerra-da-coreia-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-d5c9749949d6",
-      "fromEntityId": "wiki-topic-rio-da-prata",
-      "toEntityId": "wiki-topic-venezuela",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Rio da Prata e Venezuela no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-guerra-da-coreia-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-c42d328f29be",
-      "fromEntityId": "wiki-topic-rio-da-prata",
-      "toEntityId": "wiki-topic-ciencia-politica",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Rio da Prata e Ciência política no acervo undefined.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-guerra-da-coreia-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-46a8765c289c",
-      "fromEntityId": "wiki-topic-colonialismo",
-      "toEntityId": "wiki-topic-guerra-da-coreia",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Colonialismo e Guerra da Coreia no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-imperialismo-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-83ce42d604f3",
-      "fromEntityId": "wiki-topic-guerra-da-coreia",
-      "toEntityId": "wiki-topic-lao-zi",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Guerra da Coreia e Lao Zi no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-imperialismo-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-ff247a53b1d6",
-      "fromEntityId": "wiki-topic-lao-zi",
-      "toEntityId": "wiki-topic-porto-alegre",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Lao Zi e Porto Alegre no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-imperialismo-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-b58c071a6d57",
-      "fromEntityId": "wiki-topic-porto-alegre",
-      "toEntityId": "wiki-topic-porto-rico",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Porto Alegre e Porto Rico no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-imperialismo-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-f0d19381158b",
-      "fromEntityId": "wiki-topic-porto-rico",
-      "toEntityId": "wiki-topic-revolucao-hungara-de-1956",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Porto Rico e Revolução Húngara de 1956 no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-imperialismo-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-41e7f1ac30ff",
-      "fromEntityId": "wiki-topic-renascimento",
-      "toEntityId": "wiki-topic-revolucao-hungara-de-1956",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Renascimento e Revolução Húngara de 1956 no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-imperialismo-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-0c340eb19d65",
-      "fromEntityId": "wiki-topic-revolucao-hungara-de-1956",
-      "toEntityId": "wiki-topic-tribo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Revolução Húngara de 1956 e Tribo no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-imperialismo-010"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-2d6b966211d2",
-      "fromEntityId": "wiki-topic-tribo",
-      "toEntityId": "wiki-topic-venezuela",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Tribo e Venezuela no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-imperialismo-011"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-6f98a09c6861",
-      "fromEntityId": "wiki-topic-venezuela",
-      "toEntityId": "wiki-topic-autoritarismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Venezuela e Autoritarismo no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-imperialismo-012"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-fc0f98d27add",
-      "fromEntityId": "wiki-topic-autoritarismo",
-      "toEntityId": "wiki-topic-ciencia-politica",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Autoritarismo e Ciência política no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-imperialismo-013"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-d8b969def563",
-      "fromEntityId": "wiki-topic-ciencia-politica",
-      "toEntityId": "wiki-topic-francois-rabelais",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Ciência política e François Rabelais no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-lao-zi-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-d1bc6132e91c",
-      "fromEntityId": "wiki-topic-francois-rabelais",
-      "toEntityId": "wiki-topic-maximilien-de-robespierre",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre François Rabelais e Maximilien de Robespierre no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-lao-zi-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-af653c436966",
-      "fromEntityId": "wiki-topic-diogenes-de-sinope",
-      "toEntityId": "wiki-topic-maximilien-de-robespierre",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Diógenes de Sinope e Maximilien de Robespierre no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-lao-zi-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-96070016c912",
-      "fromEntityId": "wiki-topic-emma-goldman",
-      "toEntityId": "wiki-topic-maximilien-de-robespierre",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Emma Goldman e Maximilien de Robespierre no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-lao-zi-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-fb550bdbe813",
-      "fromEntityId": "wiki-topic-maximilien-de-robespierre",
-      "toEntityId": "wiki-topic-rio-da-prata",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Maximilien de Robespierre e Rio da Prata no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-lao-zi-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-075acc8f3102",
-      "fromEntityId": "wiki-topic-rio-da-prata",
-      "toEntityId": "wiki-topic-santos",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Rio da Prata e Santos no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-lao-zi-rel-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-fe32050093a3",
-      "fromEntityId": "wiki-topic-santos",
-      "toEntityId": "wiki-topic-piotr-kropotkin",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Santos e Piotr Kropotkin no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-maximilien-de-robespierre-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-e3a43c672bea",
-      "fromEntityId": "wiki-topic-piotr-kropotkin",
-      "toEntityId": "wiki-topic-cuba",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Piotr Kropotkin e Cuba no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-maximilien-de-robespierre-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-b4c43939a853",
-      "fromEntityId": "wiki-topic-cuba",
-      "toEntityId": "wiki-topic-daniel-ortega",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Cuba e Daniel Ortega no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-maximilien-de-robespierre-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-3ac2646e469a",
-      "fromEntityId": "wiki-topic-daniel-ortega",
-      "toEntityId": "wiki-topic-errico-malatesta",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Daniel Ortega e Errico Malatesta no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-maximilien-de-robespierre-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-6ede42cf7046",
-      "fromEntityId": "wiki-topic-errico-malatesta",
-      "toEntityId": "wiki-topic-guerra-do-vietna",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Errico Malatesta e Guerra do Vietnã no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-maximilien-de-robespierre-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-dd51fed6d28b",
-      "fromEntityId": "wiki-topic-guerra-do-vietna",
-      "toEntityId": "wiki-topic-peru",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Guerra do Vietnã e Peru no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-maximilien-de-robespierre-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-9b71617444b7",
-      "fromEntityId": "wiki-topic-peru",
-      "toEntityId": "wiki-topic-rafael-correa",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Peru e Rafael Correa no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-maximilien-de-robespierre-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-0e12f0d389da",
-      "fromEntityId": "wiki-topic-rafael-correa",
-      "toEntityId": "wiki-topic-salvador-allende",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Rafael Correa e Salvador Allende no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-maximilien-de-robespierre-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-2e91fc6f7271",
-      "fromEntityId": "wiki-topic-salvador-allende",
-      "toEntityId": "wiki-topic-guerra",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Salvador Allende e Guerra no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-maximilien-de-robespierre-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-c3720af58386",
-      "fromEntityId": "wiki-topic-guerra",
-      "toEntityId": "wiki-topic-hugo-chavez",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Guerra e Hugo Chávez no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-maximilien-de-robespierre-rel-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-09a376c13869",
-      "fromEntityId": "wiki-topic-hugo-chavez",
-      "toEntityId": "wiki-topic-paraguai",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Hugo Chávez e Paraguai no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-mexico-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-88bd50ce19fd",
-      "fromEntityId": "wiki-topic-paraguai",
-      "toEntityId": "wiki-topic-imperialismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Paraguai e Imperialismo no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-mexico-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-bc2449f23959",
-      "fromEntityId": "wiki-topic-imperialismo",
-      "toEntityId": "wiki-topic-mikhail-bakunin",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Imperialismo e Mikhail Bakunin no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-mexico-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-4a44b639e27f",
-      "fromEntityId": "wiki-topic-mikhail-bakunin",
-      "toEntityId": "wiki-topic-sindicato",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Mikhail Bakunin e Sindicato no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-mexico-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-11c65d8590c3",
-      "fromEntityId": "wiki-topic-sindicato",
-      "toEntityId": "wiki-topic-uruguai",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Sindicato e Uruguai no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-mikhail-bakunin-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-3e5897210a8c",
-      "fromEntityId": "wiki-topic-uruguai",
-      "toEntityId": "wiki-topic-evo-morales",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Uruguai e Evo Morales no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-mikhail-bakunin-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-4de2b51a81f1",
-      "fromEntityId": "wiki-topic-evo-morales",
-      "toEntityId": "wiki-topic-racismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Evo Morales e Racismo no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-mikhail-bakunin-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-60f0488e0a1f",
-      "fromEntityId": "wiki-topic-racismo",
-      "toEntityId": "wiki-topic-america-do-sul",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Racismo e América do Sul no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-mikhail-bakunin-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-69a9926041f8",
-      "fromEntityId": "wiki-topic-america-do-sul",
-      "toEntityId": "wiki-topic-mexico",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre América do Sul e México no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-mikhail-bakunin-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-14ac16e18f30",
-      "fromEntityId": "wiki-topic-mexico",
-      "toEntityId": "wiki-topic-anarquismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre México e Anarquismo no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-mikhail-bakunin-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-2d673c60bb6b",
-      "fromEntityId": "wiki-topic-anarquismo",
-      "toEntityId": "wiki-topic-fernando-henrique-cardoso",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Anarquismo e Fernando Henrique Cardoso no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-mikhail-bakunin-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-52731f4506cd",
-      "fromEntityId": "wiki-topic-fernando-henrique-cardoso",
-      "toEntityId": "wiki-topic-iluminismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Fernando Henrique Cardoso e Iluminismo no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-mikhail-bakunin-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-d21e30ca7160",
-      "fromEntityId": "wiki-topic-iluminismo",
-      "toEntityId": "wiki-topic-argentina",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Iluminismo e Argentina no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-mikhail-bakunin-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-70ec8b0252b6",
-      "fromEntityId": "wiki-topic-argentina",
-      "toEntityId": "wiki-topic-chile",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Argentina e Chile no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-organizacao-das-nacoes-unidas-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-82c2f0a0117b",
-      "fromEntityId": "wiki-topic-chile",
-      "toEntityId": "wiki-topic-pierre-joseph-proudhon",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Chile e Pierre-Joseph Proudhon no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-organizacao-das-nacoes-unidas-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-c9fb6a2403a1",
-      "fromEntityId": "wiki-topic-pierre-joseph-proudhon",
-      "toEntityId": "wiki-topic-governo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Pierre-Joseph Proudhon e Governo no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-organizacao-das-nacoes-unidas-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-069f055c3cd3",
-      "fromEntityId": "wiki-topic-governo",
-      "toEntityId": "wiki-topic-social-democracia",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Governo e Social-democracia no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-organizacao-das-nacoes-unidas-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-fbef011f5636",
-      "fromEntityId": "wiki-topic-social-democracia",
-      "toEntityId": "wiki-topic-getulio-vargas",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Social-democracia e Getúlio Vargas no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-organizacao-das-nacoes-unidas-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-91fb90c6b6c0",
+      "id": "rel-ai-exp-wiki-topic-getulio-v-wiki-topic-suicidio-5f869d",
       "fromEntityId": "wiki-topic-getulio-vargas",
-      "toEntityId": "wiki-topic-organizacao-das-nacoes-unidas",
+      "toEntityId": "wiki-topic-suicidio",
       "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Getúlio Vargas e Organização das Nações Unidas no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-organizacao-das-nacoes-unidas-006"],
+      "label": "associação documentada com",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Getúlio Vargas (1882–1954) chefiou o Governo Provisório após a Revolução de 1930, o governo constitucional pós-1934 e o Estado Novo (1937–1945), retornando à Presidência pelo voto direto em 1951 até seu suicídio em 24 de agosto de 1954.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-primary-presidencia-getulio-vargas",
+        "ev-academic-fgv-carta-testamento-1954"
+      ],
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-graph-enrich-97af15aeca67",
-      "fromEntityId": "wiki-topic-colonialismo",
-      "toEntityId": "wiki-topic-renascimento",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Colonialismo e Renascimento no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-autoritarismo-012"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-72b3b8c03161",
-      "fromEntityId": "wiki-topic-renascimento",
-      "toEntityId": "wiki-topic-guerra-da-coreia",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Renascimento e Guerra da Coreia no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-getulio-vargas-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-ae88bb7ca6bb",
-      "fromEntityId": "wiki-topic-guerra-da-coreia",
-      "toEntityId": "wiki-topic-porto-rico",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Guerra da Coreia e Porto Rico no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-getulio-vargas-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-78f095a5c09e",
-      "fromEntityId": "wiki-topic-lao-zi",
-      "toEntityId": "wiki-topic-porto-rico",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Lao Zi e Porto Rico no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-getulio-vargas-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-95b59c2a25f5",
-      "fromEntityId": "wiki-topic-porto-alegre",
-      "toEntityId": "wiki-topic-tribo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Porto Alegre e Tribo no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-getulio-vargas-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-aa167f80d915",
-      "fromEntityId": "wiki-topic-porto-rico",
-      "toEntityId": "wiki-topic-tribo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Porto Rico e Tribo no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-governo-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-ac9038005bf5",
-      "fromEntityId": "wiki-topic-tribo",
-      "toEntityId": "wiki-topic-autoritarismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Tribo e Autoritarismo no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-ciencia-politica-011"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-a4c597fd28c8",
-      "fromEntityId": "wiki-topic-venezuela",
-      "toEntityId": "wiki-topic-ciencia-politica",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Venezuela e Ciência política no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-getulio-vargas-010"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-286ce22f0ea9",
-      "fromEntityId": "wiki-topic-autoritarismo",
-      "toEntityId": "wiki-topic-diogenes-de-sinope",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Autoritarismo e Diógenes de Sinope no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-getulio-vargas-011"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-765aabc2c495",
-      "fromEntityId": "wiki-topic-ciencia-politica",
-      "toEntityId": "wiki-topic-emma-goldman",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Ciência política e Emma Goldman no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-getulio-vargas-012"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-e8eb9dabca1d",
-      "fromEntityId": "wiki-topic-diogenes-de-sinope",
-      "toEntityId": "wiki-topic-revolucao-hungara-de-1956",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Diógenes de Sinope e Revolução Húngara de 1956 no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-getulio-vargas-rel-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-373e7069b71e",
-      "fromEntityId": "wiki-topic-emma-goldman",
-      "toEntityId": "wiki-topic-revolucao-hungara-de-1956",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Emma Goldman e Revolução Húngara de 1956 no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-iluminismo-013"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-1f48dc3e2dd7",
-      "fromEntityId": "wiki-topic-francois-rabelais",
-      "toEntityId": "wiki-topic-revolucao-hungara-de-1956",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre François Rabelais e Revolução Húngara de 1956 no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-iluminismo-rel-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-0111bef5c0e7",
-      "fromEntityId": "wiki-topic-revolucao-hungara-de-1956",
-      "toEntityId": "wiki-topic-rio-da-prata",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Revolução Húngara de 1956 e Rio da Prata no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-getulio-vargas-rel-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-4aab033aba43",
-      "fromEntityId": "wiki-topic-rio-da-prata",
-      "toEntityId": "wiki-topic-piotr-kropotkin",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Rio da Prata e Piotr Kropotkin no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-guerra-da-coreia-010"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-26b68f9cf23a",
-      "fromEntityId": "wiki-topic-santos",
-      "toEntityId": "wiki-topic-cuba",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Santos e Cuba no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-guerra-da-coreia-011"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-a55d5b00222c",
-      "fromEntityId": "wiki-topic-piotr-kropotkin",
-      "toEntityId": "wiki-topic-daniel-ortega",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Piotr Kropotkin e Daniel Ortega no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-guerra-do-vietna-016"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-ff28466bb866",
-      "fromEntityId": "wiki-topic-cuba",
-      "toEntityId": "wiki-topic-errico-malatesta",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Cuba e Errico Malatesta no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-guerra-do-vietna-017"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-4fb36efa3acf",
+      "id": "rel-ai-exp-wiki-topic-daniel-or-wiki-topic-prisao-c59ee1",
       "fromEntityId": "wiki-topic-daniel-ortega",
-      "toEntityId": "wiki-topic-guerra-do-vietna",
+      "toEntityId": "wiki-topic-prisao",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Ortega é reeleito, com prisão de diversos opositores. (2021).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-daniel-ortega-012"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-errico-ma-wiki-topic-prisao-6a438f",
+      "fromEntityId": "wiki-topic-errico-malatesta",
+      "toEntityId": "wiki-topic-prisao",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] As autoridades ordenaram a prisão de Malatesta. (1868-03-25).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-errico-malatesta-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-francois--wiki-topic-escolasti-71e936",
+      "fromEntityId": "wiki-topic-francois-rabelais",
+      "toEntityId": "wiki-topic-escolastica",
+      "type": "reacted_against",
+      "label": "criticou / reagiu contra",
+      "reverseLabel": "foi criticado por",
+      "context": "[conferência de IA] Rabelais foi crítico da escolástica medieval e satirizou os abusos de príncipes e papas poderosos.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-francois-rabelais-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-piotr-kro-wiki-topic-prisao-f97265",
+      "fromEntityId": "wiki-topic-piotr-kropotkin",
+      "toEntityId": "wiki-topic-prisao",
       "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Daniel Ortega e Guerra do Vietnã no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
+      "label": "associação documentada com",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Desembarca em Hull, na Inglaterra, após fuga da prisão na Rússia. (1876-08).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-piotr-kropotkin-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-venezuela-wiki-topic-assemblei-54524b",
+      "fromEntityId": "wiki-topic-venezuela",
+      "toEntityId": "wiki-topic-assembleia-constituinte",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Início da Revolução Bolivariana com a Assembleia Constituinte. (1999).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-venezuela-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-guerra-do-wiki-topic-politica--042056",
+      "fromEntityId": "wiki-topic-guerra-do-vietna",
+      "toEntityId": "wiki-topic-politica-externa",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A derrota americana provocou a chamada Síndrome do Vietnã, com reflexos na cultura, no cinema e na política externa.",
+      "temporalExtent": null,
+      "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-guerra-do-vietna-018"],
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-graph-enrich-03e61ba6eb93",
-      "fromEntityId": "wiki-topic-errico-malatesta",
-      "toEntityId": "wiki-topic-maximilien-de-robespierre",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Errico Malatesta e Maximilien de Robespierre no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-porto-rico-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-ceb35c0b5082",
-      "fromEntityId": "wiki-topic-guerra-do-vietna",
-      "toEntityId": "wiki-topic-maximilien-de-robespierre",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Guerra do Vietnã e Maximilien de Robespierre no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-porto-rico-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-a520acf13603",
-      "fromEntityId": "wiki-topic-maximilien-de-robespierre",
-      "toEntityId": "wiki-topic-peru",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Maximilien de Robespierre e Peru no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-porto-rico-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-bda3ff86aebe",
-      "fromEntityId": "wiki-topic-peru",
-      "toEntityId": "wiki-topic-salvador-allende",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Peru e Salvador Allende no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-guerra-da-coreia-012"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-0e38fb299797",
-      "fromEntityId": "wiki-topic-rafael-correa",
-      "toEntityId": "wiki-topic-guerra",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Rafael Correa e Guerra no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-guerra-da-coreia-013"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-5fb90b812e80",
-      "fromEntityId": "wiki-topic-salvador-allende",
-      "toEntityId": "wiki-topic-hugo-chavez",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Salvador Allende e Hugo Chávez no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-guerra-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-bfea0674b437",
-      "fromEntityId": "wiki-topic-guerra",
-      "toEntityId": "wiki-topic-imperialismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Guerra e Imperialismo no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-guerra-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-e35617de7185",
-      "fromEntityId": "wiki-topic-hugo-chavez",
-      "toEntityId": "wiki-topic-imperialismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Hugo Chávez e Imperialismo no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-guerra-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-6428bc50eb29",
-      "fromEntityId": "wiki-topic-paraguai",
-      "toEntityId": "wiki-topic-mikhail-bakunin",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Paraguai e Mikhail Bakunin no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-guerra-010"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-53d25e9c66dc",
-      "fromEntityId": "wiki-topic-imperialismo",
-      "toEntityId": "wiki-topic-sindicato",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Imperialismo e Sindicato no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-guerra-011"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-5362a9f79030",
-      "fromEntityId": "wiki-topic-mikhail-bakunin",
-      "toEntityId": "wiki-topic-uruguai",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Mikhail Bakunin e Uruguai no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
+      "id": "rel-ai-exp-wiki-topic-porto-ric-wiki-topic-plebiscit-6ccfe6",
+      "fromEntityId": "wiki-topic-porto-rico",
+      "toEntityId": "wiki-topic-plebiscito",
+      "type": "event_influenced_ideology",
+      "label": "influenciou a ideologia",
+      "reverseLabel": "foi influenciada por",
+      "context": "[conferência de IA] Foi realizado um plebiscito sobre o status político de Porto Rico. (2012-08-12).",
+      "temporalExtent": null,
+      "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-porto-rico-009"],
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-graph-enrich-8fb6b804b944",
+      "id": "rel-ai-exp-wiki-topic-guerra-do-wiki-topic-cultura-711353",
+      "fromEntityId": "wiki-topic-guerra-do-vietna",
+      "toEntityId": "wiki-topic-cultura",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A derrota americana provocou a chamada Síndrome do Vietnã, com reflexos na cultura, no cinema e na política externa.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-guerra-do-vietna-018"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-porto-ric-wiki-topic-universid-372534",
+      "fromEntityId": "wiki-topic-porto-rico",
+      "toEntityId": "wiki-topic-universidade",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] A Universidade de Porto Rico foi oficialmente fundada. (1903-03-12).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-porto-rico-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-america-d-wiki-topic-organizac-7e34e2",
+      "fromEntityId": "wiki-topic-america-do-sul",
+      "toEntityId": "wiki-topic-organizacao",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Criação da Organização dos Estados Americanos (OEA). (1948).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-america-do-sul-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-argentina-wiki-topic-democraci-6ef851",
+      "fromEntityId": "wiki-topic-argentina",
+      "toEntityId": "wiki-topic-democracia",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Raúl Alfonsín tomou posse como presidente, assinalando o retorno da democracia. (1983-12-10).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-argentina-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-argentina-wiki-topic-organizac-6db725",
+      "fromEntityId": "wiki-topic-argentina",
+      "toEntityId": "wiki-topic-organizacao",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] A Argentina é membro fundador da Organização das Nações Unidas, do Mercosul, da União de Nações Sul-Americanas e da Organização Mundial do Comércio.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-argentina-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-autoritar-wiki-topic-forma-de--668434",
+      "fromEntityId": "wiki-topic-autoritarismo",
+      "toEntityId": "wiki-topic-forma-de-governo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Aristóteles considerava a tirania a pior forma de governo corrompido, equivalente ao que mais tarde se chamaria também autoritarismo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-autoritarismo-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-cuba-wiki-topic-governo-dfadd3",
+      "fromEntityId": "wiki-topic-cuba",
+      "toEntityId": "wiki-topic-governo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] O Movimento 26 de Julho derrubou o governo de Batista. (1959-01).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-cuba-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-cuba-wiki-topic-guerra-4ef8be",
+      "fromEntityId": "wiki-topic-cuba",
+      "toEntityId": "wiki-topic-guerra",
+      "type": "event_influenced_ideology",
+      "label": "influenciou a ideologia",
+      "reverseLabel": "foi influenciada por",
+      "context": "[conferência de IA] Ocorreu a crise dos mísseis cubanos, em plena Guerra Fria. (1962-10).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-cuba-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-cuba-wiki-topic-guerra-fr-2942f3",
+      "fromEntityId": "wiki-topic-cuba",
+      "toEntityId": "wiki-topic-guerra-fria",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Ocorreu a crise dos mísseis cubanos, em plena Guerra Fria. (1962-10).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-cuba-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-cuba-wiki-topic-constitui-077b92",
+      "fromEntityId": "wiki-topic-cuba",
+      "toEntityId": "wiki-topic-constituicao",
+      "type": "developed_into",
+      "label": "desenvolveu-se em",
+      "reverseLabel": "originou-se de",
+      "context": "[conferência de IA] Uma nova constituição foi aprovada por plebiscito nacional. (2019).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-cuba-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-maximilie-concept-igualdade-pe-5bd645",
+      "fromEntityId": "wiki-topic-maximilien-de-robespierre",
+      "toEntityId": "concept-igualdade-perante-lei",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Defendia a soberania do povo e a igualdade perante a lei, argumentando que todos os indivíduos participam da elaboração das leis.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-maximilien-de-robespierre-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-organizac-wiki-topic-organizac-a1ec5f",
+      "fromEntityId": "wiki-topic-organizacao-das-nacoes-unidas",
+      "toEntityId": "wiki-topic-organizacao",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] A organização foi estabelecida em 24 de outubro de 1945, após o término da Segunda Guerra Mundial, com a intenção de impedir outro conflito como aquele.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-organizacao-das-nacoes-unidas-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-sindicato-wiki-topic-associaca-47fe62",
       "fromEntityId": "wiki-topic-sindicato",
-      "toEntityId": "wiki-topic-racismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Sindicato e Racismo no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
+      "toEntityId": "wiki-topic-associacao",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Criação da Associação Nacional para a Proteção do Trabalho (ANPT) (1830).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-sindicato-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-america-d-wiki-acontecimento-h-aadbe9",
+      "fromEntityId": "wiki-topic-america-do-sul",
+      "toEntityId": "wiki-acontecimento-historia",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Obra de referência sobre a história dos povos nativos das Américas, listada na bibliografia do artigo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-america-do-sul-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-america-d-wiki-topic-organizac-419ca5",
+      "fromEntityId": "wiki-topic-america-do-sul",
+      "toEntityId": "wiki-topic-organizacao-dos-estados-americanos",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Criação da Organização dos Estados Americanos (OEA). (1948).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-america-do-sul-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-anarquism-wiki-topic-meios-de--06f4f0",
+      "fromEntityId": "wiki-topic-anarquismo",
+      "toEntityId": "wiki-topic-meios-de-producao",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] O anarcocomunismo defende uma sociedade comunista com propriedade comum dos meios de produção e o princípio \"De cada um segundo sua capacidade, a cada um segundo sua necessidade\".",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-anarchism-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-ciencia-p-wiki-topic-aristotel-d63f95",
+      "fromEntityId": "wiki-topic-ciencia-politica",
+      "toEntityId": "wiki-topic-aristoteles",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Aristóteles é considerado o pai da ciência política por ter tratado a política como a ciência mais importante de seu tempo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-ciencia-politica-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-emma-gold-wiki-topic-anarquism-f35d62",
+      "fromEntityId": "wiki-topic-emma-goldman",
+      "toEntityId": "wiki-topic-anarquismo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Goldman teve papel fundamental no desenvolvimento do anarquismo na América do Norte na primeira metade do século XX.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-emma-goldman-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-imperiali-wiki-topic-bonaparti-a9ad14",
+      "fromEntityId": "wiki-topic-imperialismo",
+      "toEntityId": "wiki-topic-bonapartismo",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Os primeiros usos modernos documentados ocorreram no contexto político francês ligado ao bonapartismo, associados ao regime napoleônico.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-imperialismo-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-paraguai-wiki-acontecimento-h-1cb000",
+      "fromEntityId": "wiki-topic-paraguai",
+      "toEntityId": "wiki-acontecimento-historia",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] A Guerra do Paraguai é o conflito internacional mais sangrento da história das Américas, segundo o artigo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-paraguai-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-ciencia-p-wiki-topic-segunda-g-2d2d76",
+      "fromEntityId": "wiki-topic-ciencia-politica",
+      "toEntityId": "wiki-topic-segunda-guerra-mundial",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Só após a Segunda Guerra Mundial a ciência política voltou a ganhar relevo e se tornou disciplina autônoma nas universidades europeias.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-ciencia-politica-011"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-guerra-wiki-acontecimento-h-20cb3b",
+      "fromEntityId": "wiki-topic-guerra",
+      "toEntityId": "wiki-acontecimento-historia",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Ao longo da história humana, o número médio de mortes por guerra oscilou relativamente pouco, de cerca de 1 a 10 por 100 000 pessoas.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-guerra-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-porto-ric-wiki-topic-referendo-c41c7c",
+      "fromEntityId": "wiki-topic-porto-rico",
+      "toEntityId": "wiki-topic-referendo",
+      "type": "event_influenced_ideology",
+      "label": "influenciou a ideologia",
+      "reverseLabel": "foi influenciada por",
+      "context": "[conferência de IA] Outro referendo sobre o status político foi realizado, com apoio ao estatuto de estado. (2017-06-11).",
+      "temporalExtent": null,
+      "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-porto-rico-010"],
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-graph-enrich-d2a42a569952",
-      "fromEntityId": "wiki-topic-uruguai",
-      "toEntityId": "wiki-topic-racismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Uruguai e Racismo no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-porto-rico-011"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-974d72463a4c",
-      "fromEntityId": "wiki-topic-evo-morales",
-      "toEntityId": "wiki-topic-america-do-sul",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Evo Morales e América do Sul no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-porto-rico-012"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-52d1dd709df0",
-      "fromEntityId": "wiki-topic-racismo",
-      "toEntityId": "wiki-topic-mexico",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Racismo e México no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-governo-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-23d84dac2baa",
-      "fromEntityId": "wiki-topic-america-do-sul",
-      "toEntityId": "wiki-topic-anarquismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre América do Sul e Anarquismo no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-governo-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-9d9577dddaeb",
-      "fromEntityId": "wiki-topic-mexico",
-      "toEntityId": "wiki-topic-fernando-henrique-cardoso",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre México e Fernando Henrique Cardoso no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-iluminismo-rel-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-e5ed2a9136bf",
+      "id": "rel-ai-exp-wiki-topic-anarquism-wiki-topic-associaca-231afe",
       "fromEntityId": "wiki-topic-anarquismo",
-      "toEntityId": "wiki-topic-iluminismo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Anarquismo e Iluminismo no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-guerra-do-vietna-rel-003"],
+      "toEntityId": "wiki-topic-associacao-internacional-dos-trabalhadores",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] O anarquismo surge no final da década de 1860, no seio da Associação Internacional dos Trabalhadores, por meio da radicalização do mutualismo proudhoniano.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-anarquismo-001"],
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-graph-enrich-022b20a69c36",
-      "fromEntityId": "wiki-topic-fernando-henrique-cardoso",
-      "toEntityId": "wiki-topic-argentina",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Fernando Henrique Cardoso e Argentina no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-rafael-correa-rel-004"],
+      "id": "rel-ai-exp-wiki-topic-anarquism-wiki-topic-anarquism-e4fc8d",
+      "fromEntityId": "wiki-topic-anarquismo",
+      "toEntityId": "wiki-topic-anarquismo-individualista",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] O anarquismo se divide em duas grandes tradições históricas: o anarquismo social e o anarquismo individualista.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-anarchism-003"],
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-graph-enrich-c48a9efd33c8",
+      "id": "rel-ai-exp-wiki-topic-guerra-da-wiki-topic-guerra-fr-c75c4b",
+      "fromEntityId": "wiki-topic-guerra-da-coreia",
+      "toEntityId": "wiki-topic-guerra-fria",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A guerra foi talvez o conflito mais mortal da Guerra Fria.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-guerra-da-coreia-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-iluminism-wiki-topic-monarquia-8b5847",
       "fromEntityId": "wiki-topic-iluminismo",
-      "toEntityId": "wiki-topic-chile",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Iluminismo e Chile no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-revolucao-hungara-de-1956-008"],
+      "toEntityId": "wiki-topic-monarquia-absoluta",
+      "type": "reacted_against",
+      "label": "criticou / reagiu contra",
+      "reverseLabel": "foi criticado por",
+      "context": "[conferência de IA] Tinha como doutrinas centrais a liberdade individual e a tolerância religiosa, em oposição à monarquia absoluta e ao poder das autoridades religiosas.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-iluminismo-001"],
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-graph-enrich-b50c98e11aa6",
-      "fromEntityId": "wiki-topic-argentina",
-      "toEntityId": "wiki-topic-pierre-joseph-proudhon",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Argentina e Pierre-Joseph Proudhon no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-revolucao-hungara-de-1956-rel-004"],
+      "id": "rel-ai-exp-wiki-topic-mikhail-b-wiki-topic-associaca-51be9b",
+      "fromEntityId": "wiki-topic-mikhail-bakunin",
+      "toEntityId": "wiki-topic-associacao-internacional-dos-trabalhadores",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Bakunin se junta à Associação Internacional dos Trabalhadores. (1868).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-mikhail-bakunin-005"],
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-graph-enrich-b813ec00ca0a",
-      "fromEntityId": "wiki-topic-chile",
-      "toEntityId": "wiki-topic-governo",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Chile e Governo no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-primary-presidencia-getulio-vargas"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-graph-enrich-f47b19678f96",
+      "id": "rel-ai-exp-wiki-topic-pierre-jo-wiki-topic-associaca-3a7148",
       "fromEntityId": "wiki-topic-pierre-joseph-proudhon",
+      "toEntityId": "wiki-topic-associacao-internacional-dos-trabalhadores",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A disputa com Marx é apontada como uma das origens da divisão entre marxistas e anarquistas na Associação Internacional dos Trabalhadores.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-pierre-joseph-proudhon-015"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-rafael-co-wiki-topic-banco-mun-0f61e2",
+      "fromEntityId": "wiki-topic-rafael-correa",
+      "toEntityId": "wiki-topic-banco-mundial",
+      "type": "reacted_against",
+      "label": "criticou / reagiu contra",
+      "reverseLabel": "foi criticado por",
+      "context": "[conferência de IA] Correa propôs uma postura nacionalista, contrária aos organismos multilaterais como o Banco Mundial e o FMI, e favorável à maior participação do Estado na exploração do petróleo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-rafael-correa-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-salvador--wiki-topic-democraci-d65bf9",
+      "fromEntityId": "wiki-topic-salvador-allende",
+      "toEntityId": "wiki-topic-democracia-representativa",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Seus pilares ideológicos foram o socialismo, o marxismo e a social-democracia, e ele acreditava na via eleitoral da democracia representativa.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-salvador-allende-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-porto-ric-wiki-topic-politico-daa633",
+      "fromEntityId": "wiki-topic-porto-rico",
+      "toEntityId": "wiki-topic-politico",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Foi realizado um plebiscito sobre o status político de Porto Rico. (2012-08-12).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-porto-rico-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-getulio-v-wiki-conceito-revolu-93742a",
+      "fromEntityId": "wiki-topic-getulio-vargas",
+      "toEntityId": "wiki-conceito-revolucao",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Getúlio Vargas (1882–1954) chefiou o Governo Provisório após a Revolução de 1930, o governo constitucional pós-1934 e o Estado Novo (1937–1945), retornando à Presidência pelo voto direto em 1951 até seu suicídio em 24 de agosto de 1954.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-primary-presidencia-getulio-vargas",
+        "ev-academic-fgv-carta-testamento-1954"
+      ],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-anarquism-wiki-topic-anarcocap-9c0cfc",
+      "fromEntityId": "wiki-topic-anarquismo",
+      "toEntityId": "wiki-topic-anarcocapitalismo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Há divergência entre estudiosos sobre se o anarcocapitalismo pode ser considerado anarquista; muitos o rejeitam.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-anarchism-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-revolucao-wiki-topic-governo-9b9e41",
+      "fromEntityId": "wiki-topic-revolucao-hungara-de-1956",
+      "toEntityId": "wiki-topic-governo",
+      "type": "reacted_against",
+      "label": "criticou / reagiu contra",
+      "reverseLabel": "foi criticado por",
+      "context": "[conferência de IA] O movimento é descrito como uma revolta popular espontânea contra as políticas impostas pelo governo húngaro e pela União Soviética.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-revolucao-hungara-de-1956-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-porto-ric-wiki-topic-governo-b63292",
+      "fromEntityId": "wiki-topic-porto-rico",
+      "toEntityId": "wiki-topic-governo",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] A maioria dos economistas porto-riquenhos rejeitou as recomendações do Conselho e do governo Rosselló.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-porto-rico-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-porto-ric-wiki-topic-estado-d948b2",
+      "fromEntityId": "wiki-topic-porto-rico",
+      "toEntityId": "wiki-topic-estado",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Outro referendo sobre o status político foi realizado, com apoio ao estatuto de estado. (2017-06-11).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-porto-rico-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-autoritar-wiki-topic-governo-de6d6a",
+      "fromEntityId": "wiki-topic-autoritarismo",
+      "toEntityId": "wiki-topic-governo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Aristóteles considerava a tirania a pior forma de governo corrompido, equivalente ao que mais tarde se chamaria também autoritarismo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-autoritarismo-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-autoritar-wiki-topic-aristotel-675c51",
+      "fromEntityId": "wiki-topic-autoritarismo",
+      "toEntityId": "wiki-topic-aristoteles",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Aristóteles considerava a tirania a pior forma de governo corrompido, equivalente ao que mais tarde se chamaria também autoritarismo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-autoritarismo-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-mikhail-b-wiki-topic-ditadura--7677b9",
+      "fromEntityId": "wiki-topic-mikhail-bakunin",
+      "toEntityId": "wiki-topic-ditadura-do-proletariado",
+      "type": "reacted_against",
+      "label": "criticou / reagiu contra",
+      "reverseLabel": "foi criticado por",
+      "context": "[conferência de IA] Bakunin criticava a ideia de ditadura do proletariado defendida pelos seguidores de Marx.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-mikhail-bakunin-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-errico-ma-wiki-topic-sindicali-4e3348",
+      "fromEntityId": "wiki-topic-errico-malatesta",
+      "toEntityId": "wiki-topic-sindicalismo-revolucionario",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Inicialmente apoiou a propaganda pelo ato revolucionário e depois aderiu ao sindicalismo revolucionário.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-errico-malatesta-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-guerra-do-wiki-topic-militar-d7d9a0",
+      "fromEntityId": "wiki-topic-guerra-do-vietna",
+      "toEntityId": "wiki-topic-militar",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Envolvimento militar americano direto na guerra foi encerrado formalmente. (1973-08-15).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-guerra-do-vietna-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-guerra-wiki-topic-militar-2d8b78",
+      "fromEntityId": "wiki-topic-guerra",
+      "toEntityId": "wiki-topic-militar",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Desde a ascensão do Estado, cerca de 5 000 anos atrás, a atividade militar ocorreu em grande parte do globo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-guerra-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-maximilie-wiki-topic-governo-2c4a8a",
+      "fromEntityId": "wiki-topic-maximilien-de-robespierre",
+      "toEntityId": "wiki-topic-governo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Sustentou que o governo revolucionário, em tempos de revolução, deve combinar virtude e terror.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-maximilien-de-robespierre-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-maximilie-event-french-revolut-591a0f",
+      "fromEntityId": "wiki-topic-maximilien-de-robespierre",
+      "toEntityId": "event-french-revolution",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Robespierre é amplamente reconhecido como uma das figuras mais influentes da Revolução Francesa.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-maximilien-de-robespierre-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-rafael-co-wiki-topic-governo-3e6730",
+      "fromEntityId": "wiki-topic-rafael-correa",
+      "toEntityId": "wiki-topic-governo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Correa tomou posse em 15 de janeiro de 2007 e seu governo se autodenominou Revolução Cidadã.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-rafael-correa-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-rafael-co-ideology-socialism-aa0195",
+      "fromEntityId": "wiki-topic-rafael-correa",
+      "toEntityId": "ideology-socialism",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Na interpretação de analistas, o governo Correa significou a aproximação de uma forma de socialismo no Equador.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-rafael-correa-013"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-mexico-wiki-topic-constitui-bc5ac4",
+      "fromEntityId": "wiki-topic-mexico",
+      "toEntityId": "wiki-topic-constituicao",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Promulgação da Constituição atual. (1917).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-mexico-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-salvador--ideology-marxism-ba1a51",
+      "fromEntityId": "wiki-topic-salvador-allende",
+      "toEntityId": "ideology-marxism",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Seus pilares ideológicos foram o socialismo, o marxismo e a social-democracia, e ele acreditava na via eleitoral da democracia representativa.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-salvador-allende-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-salvador--ideology-socialism-0c369d",
+      "fromEntityId": "wiki-topic-salvador-allende",
+      "toEntityId": "ideology-socialism",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Seus pilares ideológicos foram o socialismo, o marxismo e a social-democracia, e ele acreditava na via eleitoral da democracia representativa.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-salvador-allende-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-salvador--wiki-topic-social-de-bf9a54",
+      "fromEntityId": "wiki-topic-salvador-allende",
       "toEntityId": "wiki-topic-social-democracia",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Pierre-Joseph Proudhon e Social-democracia no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-academic-fgv-carta-testamento-1954"],
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Seus pilares ideológicos foram o socialismo, o marxismo e a social-democracia, e ele acreditava na via eleitoral da democracia representativa.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-salvador-allende-002"],
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-graph-enrich-5ae70929bc61",
-      "fromEntityId": "wiki-topic-governo",
-      "toEntityId": "wiki-topic-getulio-vargas",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Governo e Getúlio Vargas no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-mapa2-01"],
+      "id": "rel-ai-exp-wiki-topic-argentina-wiki-topic-constitui-616d45",
+      "fromEntityId": "wiki-topic-argentina",
+      "toEntityId": "wiki-topic-constituicao",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Urquiza promulgou a Constituição liberal e federal. (1853).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-argentina-003"],
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-graph-enrich-c5236c441863",
-      "fromEntityId": "wiki-topic-social-democracia",
+      "id": "rel-ai-exp-wiki-topic-racismo-wiki-topic-apartheid-da91ce",
+      "fromEntityId": "wiki-topic-racismo",
+      "toEntityId": "wiki-topic-apartheid",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Na África do Sul, o apartheid passou a manter a população africana sob o domínio de um povo de origem europeia. (1948).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-racismo-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-daniel-or-wiki-topic-governo-360bd2",
+      "fromEntityId": "wiki-topic-daniel-ortega",
+      "toEntityId": "wiki-topic-governo",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Seu governo é chamado de ditadura por jornalistas, pela oposição e por observadores internacionais.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-daniel-ortega-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-hugo-chav-ideology-socialism-bfa7ec",
+      "fromEntityId": "wiki-topic-hugo-chavez",
+      "toEntityId": "ideology-socialism",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Chávez promovia a doutrina bolivarianista e o que chamava de socialismo do século XXI, e era inspirado no gramscismo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-hugo-chavez-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-errico-ma-wiki-topic-anarquism-45b559",
+      "fromEntityId": "wiki-topic-errico-malatesta",
+      "toEntityId": "wiki-topic-anarquismo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Malatesta abandonou as ideias republicanas e aderiu ao anarquismo. (1871).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-errico-malatesta-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-evo-moral-wiki-topic-governo-4e4e2c",
+      "fromEntityId": "wiki-topic-evo-morales",
+      "toEntityId": "wiki-topic-governo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Seu governo teve orientação socialista, com foco na reforma agrária e na nacionalização de setores chave da economia, em contraposição à influência dos Estados Unidos e de grandes corporações.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-evo-morales-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-guerra-do-wiki-topic-guerra-7ea605",
+      "fromEntityId": "wiki-topic-guerra-do-vietna",
+      "toEntityId": "wiki-topic-guerra",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Envolvimento militar americano direto na guerra foi encerrado formalmente. (1973-08-15).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-guerra-do-vietna-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-racismo-wiki-topic-governo-a8fb42",
+      "fromEntityId": "wiki-topic-racismo",
+      "toEntityId": "wiki-topic-governo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Foram convocadas as primeiras eleições para um governo multirracial de transição na África do Sul, encerrando o regime do apartheid. (1994-04).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-racismo-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-iluminism-event-french-revolut-402d4f",
+      "fromEntityId": "wiki-topic-iluminismo",
+      "toEntityId": "event-french-revolution",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Eclosão da Revolução Francesa, tradicionalmente apontada como fim do Iluminismo. (1789).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-iluminismo-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-argentina-wiki-topic-guerra-3d846c",
+      "fromEntityId": "wiki-topic-argentina",
+      "toEntityId": "wiki-topic-guerra",
+      "type": "documented-association",
+      "label": "associação documentada com",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] A Argentina invadiu as Ilhas Malvinas, iniciando a Guerra das Malvinas. (1982).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-argentina-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-argentina-wiki-topic-organizac-91788c",
+      "fromEntityId": "wiki-topic-argentina",
       "toEntityId": "wiki-topic-organizacao-das-nacoes-unidas",
-      "type": "documented-association",
-      "label": "articula-se com",
-      "reverseLabel": "articula-se com",
-      "context": "[conferência de IA] Associação contextual entre Social-democracia e Organização das Nações Unidas no acervo Anarquismo: registros em revisão.",
-      "temporalExtent": {
-        "startYear": null,
-        "endYear": null,
-        "precision": "unknown",
-        "label": null
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-mapa2-02"],
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] A Argentina é membro fundador da Organização das Nações Unidas, do Mercosul, da União de Nações Sul-Americanas e da Organização Mundial do Comércio.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-argentina-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-argentina-wiki-topic-organizac-6f144c",
+      "fromEntityId": "wiki-topic-argentina",
+      "toEntityId": "wiki-topic-organizacao-mundial-do-comercio",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] A Argentina é membro fundador da Organização das Nações Unidas, do Mercosul, da União de Nações Sul-Americanas e da Organização Mundial do Comércio.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-argentina-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-social-de-wiki-topic-luta-de-c-ae7364",
+      "fromEntityId": "wiki-topic-social-democracia",
+      "toEntityId": "wiki-topic-luta-de-classes",
+      "type": "reacted_against",
+      "label": "criticou / reagiu contra",
+      "reverseLabel": "foi criticado por",
+      "context": "[conferência de IA] O SPD aprovou o Programa Godesberg, que rejeitou a luta de classes e o marxismo. (1959).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-social-democracia-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-anarquism-wiki-topic-pierre-jo-029ea2",
+      "fromEntityId": "wiki-topic-anarquismo",
+      "toEntityId": "wiki-topic-pierre-joseph-proudhon",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Pierre-Joseph Proudhon foi o primeiro filósofo político a chamar-se anarquista e a atribuir à palavra um sentido positivo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-anarchism-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-anarquism-ideology-socialism-4cb3cf",
+      "fromEntityId": "wiki-topic-anarquismo",
+      "toEntityId": "ideology-socialism",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] O anarquismo é descrito como parte da ala libertária do movimento socialista, conhecida como socialismo libertário.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-anarchism-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-social-de-ideology-marxism-383739",
+      "fromEntityId": "wiki-topic-social-democracia",
+      "toEntityId": "ideology-marxism",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A social-democracia se distingue do marxismo ortodoxo pela crença na supremacia da ação política sobre a ação econômica ou o determinismo econômico-socioindustrial.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-social-democracia-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-social-de-ideology-socialism-c12d70",
+      "fromEntityId": "wiki-topic-social-democracia",
+      "toEntityId": "ideology-socialism",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Anthony Crosland publicou O Futuro do Socialismo. (1956).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-social-democracia-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-organizac-wiki-topic-guerra-fr-51dfca",
+      "fromEntityId": "wiki-topic-organizacao-das-nacoes-unidas",
+      "toEntityId": "wiki-topic-guerra-fria",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Os Estados Unidos e a União Soviética frequentemente paralisaram a organização durante a Guerra Fria.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-organizacao-das-nacoes-unidas-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-getulio-v-wiki-topic-governo-5e0234",
+      "fromEntityId": "wiki-topic-getulio-vargas",
+      "toEntityId": "wiki-topic-governo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Getúlio Vargas (1882–1954) chefiou o Governo Provisório após a Revolução de 1930, o governo constitucional pós-1934 e o Estado Novo (1937–1945), retornando à Presidência pelo voto direto em 1951 até seu suicídio em 24 de agosto de 1954.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-primary-presidencia-getulio-vargas",
+        "ev-academic-fgv-carta-testamento-1954"
+      ],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-guerra-wiki-topic-primeira--76cc96",
+      "fromEntityId": "wiki-topic-guerra",
+      "toEntityId": "wiki-topic-primeira-guerra-mundial",
+      "type": "event_influenced_ideology",
+      "label": "influenciou a ideologia",
+      "reverseLabel": "foi influenciada por",
+      "context": "[conferência de IA] A Primeira Guerra Mundial matou mais de 16 milhões de pessoas.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-guerra-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-organizac-wiki-topic-guerra-8a034c",
+      "fromEntityId": "wiki-topic-organizacao-das-nacoes-unidas",
+      "toEntityId": "wiki-topic-guerra",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A organização foi estabelecida em 24 de outubro de 1945, após o término da Segunda Guerra Mundial, com a intenção de impedir outro conflito como aquele.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-organizacao-das-nacoes-unidas-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-organizac-wiki-topic-segunda-g-028fc7",
+      "fromEntityId": "wiki-topic-organizacao-das-nacoes-unidas",
+      "toEntityId": "wiki-topic-segunda-guerra-mundial",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A organização foi estabelecida em 24 de outubro de 1945, após o término da Segunda Guerra Mundial, com a intenção de impedir outro conflito como aquele.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-organizacao-das-nacoes-unidas-001"],
       "editorialStatus": "pending"
     }
   ],
