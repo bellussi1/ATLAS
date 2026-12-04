@@ -31,7 +31,7 @@
           class="search__input"
           type="search"
           autocomplete="off"
-          placeholder="Buscar verbete, pessoa, obra…"
+          placeholder="Buscar"
           [value]="query()"
           (input)="setQuery($any($event.target).value)"
           (keydown)="searchKey($event)"
@@ -63,8 +63,13 @@
         }
       </form>
       <div class="bar__actions">
-        <button type="button" class="chip" (click)="tour.start('grafo')">
-          <app-icon name="help" />Tour guiado
+        <button
+          type="button"
+          class="chip bar__quick"
+          aria-label="Tour guiado"
+          (click)="tour.start('grafo')"
+        >
+          <app-icon name="help" /><span>Tour guiado</span>
         </button>
         <button
           type="button"
@@ -77,11 +82,12 @@
         </button>
         <button
           type="button"
-          class="chip chip--surprise"
+          class="chip chip--surprise bar__quick"
+          aria-label="Surpreenda-me"
           [disabled]="visible().nodes.length === 0"
           (click)="selectRandomNode()"
         >
-          Surpreenda-me
+          <app-icon name="shuffle" /><span>Surpreenda-me</span>
         </button>
         <button
           type="button"
@@ -769,13 +775,16 @@
       @if (selected(); as node) {
         @if (selectedKind(); as kind) {
           <header class="detail__head">
-            <p class="detail__kind">
-              <app-kind-icon [kind]="kind.icon" />
-              <span>{{ kind.label }}</span>
-              @if (node.period) {
-                <span class="detail__period">{{ node.period }}</span>
-              }
-            </p>
+            <div class="detail__identity">
+              <h2 class="detail__title">{{ node.title }}</h2>
+              <p class="detail__kind">
+                <app-kind-icon [kind]="kind.icon" />
+                <span>{{ kind.label }}</span>
+                @if (node.period) {
+                  <span class="detail__period">{{ node.period }}</span>
+                }
+              </p>
+            </div>
             <button
               type="button"
               class="detail__collapse"
@@ -793,7 +802,6 @@
               <app-icon name="close" />
             </button>
           </header>
-          <h2 class="detail__title">{{ node.title }}</h2>
           <p class="detail__count">
             {{ node.degree }} {{ node.degree === 1 ? 'conexão' : 'conexões' }} no acervo
             @if (node.politicalConnections) {
@@ -801,6 +809,21 @@
             }
           </p>
           <p class="detail__definition">{{ node.definition }}</p>
+          <div class="detail__reading-actions">
+            <a class="chip chip--solid detail__open" [routerLink]="['/verbete', node.slug]">
+              Abrir o verbete <app-chevron />
+            </a>
+            @if (selectedLinks().length) {
+              <button
+                type="button"
+                class="chip"
+                aria-controls="detail-links"
+                (click)="connectionsHeading.focus()"
+              >
+                Ver conexões
+              </button>
+            }
+          </div>
           @if (node.summary !== node.definition) {
             <details class="detail__more">
               <summary>
@@ -814,59 +837,20 @@
             <p class="detail__note">Texto ainda em revisão editorial.</p>
           }
           <div class="detail__cta-row">
-            <a class="chip chip--solid detail__open" [routerLink]="['/verbete', node.slug]"
-              >Abrir o verbete <app-chevron
-            /></a>
-            <button type="button" class="chip detail__path-btn" (click)="startPathFromSelected()">
+            <button type="button" class="detail__tool" (click)="startPathFromSelected()">
               {{
                 pathFrom() && pathFrom() !== node.id && !pathTo()
                   ? 'Definir como destino'
-                  : 'Traçar caminho daqui'
+                  : 'Traçar caminho'
               }}
             </button>
-            <button type="button" class="chip" (click)="openSpace()">Explorar em 3D</button>
+            <button type="button" class="detail__tool" (click)="openSpace()">Explorar em 3D</button>
             @if (selectedMapParams(); as mp) {
-              <a class="chip" [routerLink]="['/mapa']" [queryParams]="mp">Ver no mapa</a>
+              <a class="detail__tool" [routerLink]="['/mapa']" [queryParams]="mp">Ver no mapa</a>
             }
           </div>
           @if (nextSteps().length) {
             <app-network-next [steps]="nextSteps()" (pick)="select($event, true)" />
-          }
-          @if (selectedMedia(); as media) {
-            <figure class="detail__media">
-              <img
-                [src]="media.assetPath | contentMedia"
-                [alt]="'Imagem de ' + node.title"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>
-                @if (media.filePageUrl) {
-                  <a [href]="media.filePageUrl" target="_blank" rel="noopener noreferrer"
-                    >{{ media.attribution
-                    }}<span class="visually-hidden"> (abre em nova aba)</span></a
-                  >
-                } @else {
-                  {{ media.attribution }}
-                }
-                @if (
-                  media.license &&
-                  media.license.trim().toLowerCase() !==
-                    (media.attribution ?? '').trim().toLowerCase()
-                ) {
-                  <span> · {{ media.license }}</span>
-                }
-              </figcaption>
-            </figure>
-          } @else if (selectedIllustration(); as art) {
-            <div class="detail__media detail__media--art">
-              <app-geometric-illustration
-                [entityId]="art.id"
-                [kind]="art.kind"
-                [palette]="art.palette"
-                [title]="node.title"
-              />
-            </div>
           }
           @if (selectedReadings().length || selectedItineraries().length) {
             <section class="detail__paths" aria-label="Leituras e itinerários relacionados">
@@ -895,7 +879,7 @@
             </section>
           }
           <section aria-labelledby="detail-links">
-            <h3 id="detail-links">
+            <h3 id="detail-links" tabindex="-1" #connectionsHeading>
               Conexões <span class="detail__count-inline">{{ selectedLinks().length }}</span>
             </h3>
             @if (selectedLinks().length) {
@@ -989,6 +973,42 @@
                 }
               </ul>
             </section>
+          }
+          @if (selectedMedia(); as media) {
+            <figure class="detail__media">
+              <img
+                [src]="media.assetPath | contentMedia"
+                [alt]="'Imagem de ' + node.title"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                @if (media.filePageUrl) {
+                  <a [href]="media.filePageUrl" target="_blank" rel="noopener noreferrer"
+                    >{{ media.attribution
+                    }}<span class="visually-hidden"> (abre em nova aba)</span></a
+                  >
+                } @else {
+                  {{ media.attribution }}
+                }
+                @if (
+                  media.license &&
+                  media.license.trim().toLowerCase() !==
+                    (media.attribution ?? '').trim().toLowerCase()
+                ) {
+                  <span> · {{ media.license }}</span>
+                }
+              </figcaption>
+            </figure>
+          } @else if (selectedIllustration(); as art) {
+            <div class="detail__media detail__media--art">
+              <app-geometric-illustration
+                [entityId]="art.id"
+                [kind]="art.kind"
+                [palette]="art.palette"
+                [title]="node.title"
+              />
+            </div>
           }
         }
       } @else if (startShown()) {

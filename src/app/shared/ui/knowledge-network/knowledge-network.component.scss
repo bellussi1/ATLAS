@@ -202,6 +202,10 @@ kbd {
   color: var(--ink);
   font: 400 var(--text-body)/1 var(--serif);
   transition: box-shadow 140ms;
+  &::placeholder {
+    color: var(--ink-muted);
+    opacity: 1;
+  }
   &:focus-visible {
     box-shadow: var(--shadow-offset-sm) var(--color-focus);
   }
@@ -959,6 +963,7 @@ summary::-webkit-details-marker {
   width: 23rem;
   padding: 1rem;
   animation: slide-in var(--rise) both;
+  scrollbar-color: var(--rule-strong) transparent;
   h3 {
     margin: 0 0 0.35rem;
   }
@@ -968,12 +973,20 @@ summary::-webkit-details-marker {
 }
 .detail__head {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
+  align-items: flex-start;
   gap: 0.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--rule);
+}
+.detail__identity {
+  display: grid;
+  flex: 1;
+  gap: 0.4rem;
+  min-width: 0;
 }
 .detail__kind {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.5rem;
   margin: 0;
@@ -984,6 +997,7 @@ summary::-webkit-details-marker {
   font-weight: 500;
 }
 :is(.detail__collapse, .detail__close) {
+  flex: none;
   width: 44px;
   height: 44px;
   border: 2px solid var(--ink);
@@ -999,17 +1013,18 @@ summary::-webkit-details-marker {
 }
 .detail__title {
   margin: 0;
-  font: 800 1.5rem/1.15 var(--serif);
-  text-wrap: balance;
+  font: 800 clamp(1.7rem, 2.4vw, 2.3rem)/1.06 var(--serif);
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
 }
 .detail__count {
-  margin: -0.4rem 0 0;
+  margin: 0;
   color: var(--ink-muted);
   font: 600 var(--text-meta)/1.3 var(--serif);
 }
 .detail__definition {
   margin: 0;
-  font: 400 var(--text-subhead)/1.5 var(--serif);
+  font: 400 var(--text-subhead)/1.42 var(--serif);
 }
 .detail__media {
   display: grid;
@@ -1094,13 +1109,40 @@ summary::-webkit-details-marker {
   color: var(--color-warning);
   font: 500 var(--text-meta)/1.35 var(--serif);
 }
-.detail__cta-row {
+.detail__reading-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
 }
-:is(.detail__open, .detail__path-btn) {
+#detail-links {
+  scroll-margin-block-start: 0.75rem;
+}
+.detail__cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.85rem;
+  border-block-start: 1px solid var(--rule);
+}
+.detail__open {
   flex: 1 1 auto;
+}
+.detail__tool {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 0.2rem;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: 650 var(--text-small)/1.2 var(--serif);
+  text-decoration: underline;
+  text-decoration-color: var(--rule-strong);
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+  &:is(:hover, :focus-visible) {
+    color: var(--link);
+    text-decoration-color: currentColor;
+  }
 }
 .detail__paths {
   display: grid;
@@ -1379,18 +1421,18 @@ summary::-webkit-details-marker {
     min-width: 0;
   }
   .search__input {
-    min-height: 40px;
-    padding-inline: 2.35rem 0.75rem;
-    font-size: var(--text-small);
+    min-height: 44px;
+    padding-inline: 1.9rem 0.5rem;
+    font-size: max(1rem, var(--text-small));
   }
   .search__icon {
-    left: 0.7rem;
+    left: 0.55rem;
   }
   /* Wrap action chips cleanly instead of horizontal clipping mid-label. */
   .bar__actions {
     order: 4;
     flex: 1 1 100%;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     overflow: visible;
     margin-inline: 0;
     padding-inline: 0;
@@ -1402,11 +1444,19 @@ summary::-webkit-details-marker {
     padding: 0 0.65rem;
     font-size: var(--cap);
   }
-  .bar__actions > .chip--icon {
-    width: 40px;
+  .bar__actions > :is(.chip--icon, .bar__quick) {
+    width: 44px;
+    min-height: 44px;
     padding: 0;
   }
-  :is(.search__key, .zoom .zoom__tier, .zoom__slider) {
+  .bar__actions > [aria-controls='graph-controls'] {
+    flex: 1 1 auto;
+    min-height: 44px;
+  }
+  .bar__quick span {
+    display: none;
+  }
+  :is(.search__key, .zoom .zoom__tier) {
     display: none;
   }
   .hud > .hud__row {
@@ -1423,8 +1473,6 @@ summary::-webkit-details-marker {
     line-height: 1.25;
   }
   .zoom button {
-    width: 34px;
-    height: 34px;
     font-size: 1rem;
   }
   .zoom__level {
@@ -1432,17 +1480,29 @@ summary::-webkit-details-marker {
     font-size: var(--text-micro);
   }
   .detail {
+    gap: 0.6rem;
     max-height: 46%;
     padding: 0.75rem;
   }
-  .detail__media {
-    order: 1;
+  .detail__reading-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    .chip {
+      padding-inline: 0.65rem;
+    }
   }
   .detail__media img {
     max-height: 9rem;
   }
   .detail__title {
-    font-size: 1.3rem;
+    font-size: 1.65rem;
+  }
+}
+
+@media (max-width: 22.5rem) {
+  .bar__home img {
+    height: 1.25rem;
+    width: auto;
   }
 }
 

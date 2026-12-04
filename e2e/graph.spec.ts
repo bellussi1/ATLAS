@@ -35,6 +35,31 @@ test('the graph page fills the window without page scroll and explains its legen
     await expect(legend.getByRole('button', { name: new RegExp(name) })).toBeVisible();
 });
 
+test('a narrow screen keeps reading actions visible and gives zoom controls room to tap', async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 320, height: 800 });
+  await page.goto('/grafos?no=ideology-liberalism');
+  await expect(page.locator('.canvas')).toHaveAttribute('data-renderer', 'sigma');
+  await page.evaluate(() => document.fonts.ready);
+
+  const detail = page.getByRole('complementary', { name: 'Detalhes do verbete' });
+  const openEntry = detail.getByRole('link', { name: /Abrir o verbete/ });
+  const openConnections = detail.getByRole('button', { name: 'Ver conexões' });
+  await expect(openEntry).toBeInViewport({ ratio: 1 });
+  await expect(openConnections).toBeInViewport({ ratio: 1 });
+
+  await openConnections.press('Enter');
+  await expect(detail.getByRole('heading', { name: /^Conexões/ })).toBeFocused();
+
+  await detail.getByRole('button', { name: 'Recolher detalhes' }).click();
+  const zoom = page.getByRole('button', { name: 'Aproximar', exact: true });
+  const target = await zoom.boundingBox();
+  expect(target?.width).toBeGreaterThanOrEqual(44);
+  expect(target?.height).toBeGreaterThanOrEqual(44);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+});
+
 test('names a small, spread set of references at the global view and more up close', async ({
   page,
 }) => {
