@@ -48,13 +48,27 @@
         <p class="itinerary__question">{{ item.question }}</p>
         <p class="itinerary__deck">{{ item.deck }}</p>
 
-        @if (pathReadings().length) {
-          <p class="itinerary__readings">
-            <span class="itinerary__readings-label">{{ 'itinerary.readings.label' | t }}</span>
-            @for (reading of pathReadings(); track reading.slug) {
-              <a [routerLink]="reading.path">{{ reading.title }}</a>
-            }
-          </p>
+        @if (nextUnreadStop(); as resume) {
+          <a
+            class="itinerary__start atlas-press"
+            [routerLink]="[]"
+            [fragment]="'parada-' + resume.id"
+            queryParamsHandling="preserve"
+            (click)="focusWaypoint('parada-' + resume.id, $event)"
+          >
+            {{ (readCount() ? 'itinerary.progress.continue' : 'itinerary.start') | t }}
+            <app-icon name="chevron-down" />
+          </a>
+        } @else {
+          <a
+            class="itinerary__start atlas-press"
+            [routerLink]="[]"
+            fragment="depois-do-percurso"
+            queryParamsHandling="preserve"
+            (click)="focusWaypoint('depois-do-percurso', $event)"
+          >
+            {{ 'itinerary.nextStop.endTitle' | t }} <app-icon name="chevron-down" />
+          </a>
         }
 
         @if (item.status === 'reviewed-ai') {
@@ -71,24 +85,8 @@
           <p class="itinerary__coverage" role="note">{{ item.coverageNote }}</p>
         }
 
-        <app-itinerary-progress [marks]="stopMarks()" (resetProgress)="resetProgress()" />
-
-        @if (readCount() && nextUnreadStop(); as resume) {
-          <a
-            class="itinerary__start atlas-press"
-            [href]="pagePath() + '#parada-' + resume.id"
-            (click)="$event.preventDefault(); selectStop(resume.id, true)"
-          >
-            {{ 'itinerary.progress.continue' | t }} <app-icon name="chevron-down" />
-          </a>
-        } @else if (item.stops[0]; as firstStop) {
-          <a
-            class="itinerary__start atlas-press"
-            [href]="pagePath() + '#parada-' + firstStop.id"
-            (click)="$event.preventDefault(); selectStop(firstStop.id, true)"
-          >
-            {{ 'itinerary.start' | t }} <app-icon name="chevron-down" />
-          </a>
+        @if (readCount()) {
+          <app-itinerary-progress [marks]="stopMarks()" (resetProgress)="resetProgress()" />
         }
       </div>
       <app-geometric-mosaic
@@ -101,112 +99,71 @@
     </header>
 
     <div class="itinerary__body">
-      <nav class="itinerary-index" aria-labelledby="itinerary-index-title">
-        <p id="itinerary-index-title" class="itinerary-index__title">
-          {{ 'itinerary.index.title' | t }}
-          <span>{{
-            'itinerary.index.progress'
-              | t: { current: activeStopIndex() + 1, total: item.stops.length }
-          }}</span>
-        </p>
-        <ol class="itinerary-index__list">
-          @for (stop of item.stops; track stop.id; let i = $index) {
-            <li
-              class="itinerary-index__item"
-              [attr.data-type]="stop.destination.type"
-              [class.is-read]="isStopRead(stop.id)"
-              [class.is-past]="i < activeStopIndex()"
-              [class.is-active]="i === activeStopIndex()"
-            >
-              <a
-                [href]="pagePath() + '#parada-' + stop.id"
-                [attr.aria-current]="i === activeStopIndex() ? 'step' : null"
-                (click)="$event.preventDefault(); selectStop(stop.id, true)"
-              >
-                <span
-                  class="itinerary-index__marker"
-                  [attr.data-shape]="nodeShape(stop.destination.type)"
-                  aria-hidden="true"
-                  >{{ i + 1 }}</span
-                >
-                <span class="itinerary-index__text">
-                  <span class="itinerary-index__name">{{ stop.title }}</span>
-                  <small
-                    >{{ destinationOf(stop.destination).kindLabel }}
-                    @if (isStopRead(stop.id)) {
-                      · {{ 'itinerary.stop.readState' | t }}
-                    }
-                  </small>
-                </span>
-              </a>
-              @if (branchesByStop().get(stop.id); as branches) {
-                <ul
-                  class="itinerary-index__branches"
-                  [attr.aria-label]="'itinerary.index.branchesAria' | t"
-                >
-                  @for (branch of branches; track branch.id) {
-                    <li><app-icon name="chevron-right" /> {{ branch.title }}</li>
-                  }
-                </ul>
-              }
-            </li>
-          }
-          <li class="itinerary-index__item itinerary-index__item--end">
-            <a
-              [href]="pagePath() + '#depois-do-percurso'"
-              (click)="$event.preventDefault(); goToEnd()"
-            >
-              <span class="itinerary-index__marker" aria-hidden="true"
-                ><app-icon name="arrow-right"
-              /></span>
-              <span class="itinerary-index__text">
-                <span class="itinerary-index__name">Depois do percurso</span>
-                <small>{{ 'itinerary.index.endSub' | t }}</small>
-              </span>
-            </a>
-          </li>
-        </ol>
-      </nav>
-
-      <section class="roadmap-section" [attr.aria-label]="'itinerary.stops.aria' | t">
-        <nav class="roadmap-overview" aria-label="Mapa visual das paradas">
-          <ol class="roadmap-overview__list">
+      <nav class="itinerary-index" [attr.aria-label]="'itinerary.index.title' | t">
+        <details #stopIndex class="itinerary-index__panel" [open]="wideIndex()">
+          <summary class="itinerary-index__title">
+            <app-icon name="chevron-down" />
+            {{ 'itinerary.index.viewStops' | t }}
+            <span>{{
+              'itinerary.index.progress'
+                | t: { current: activeStopIndex() + 1, total: item.stops.length }
+            }}</span>
+          </summary>
+          <ol class="itinerary-index__list">
             @for (stop of item.stops; track stop.id; let i = $index) {
               <li
-                class="roadmap-overview__node"
+                class="itinerary-index__item"
                 [attr.data-type]="stop.destination.type"
                 [class.is-read]="isStopRead(stop.id)"
                 [class.is-past]="i < activeStopIndex()"
                 [class.is-active]="i === activeStopIndex()"
-                [class.has-branch]="!!branchesByStop().get(stop.id)?.length"
               >
                 <a
-                  class="roadmap-overview__link"
-                  [href]="pagePath() + '#parada-' + stop.id"
-                  [attr.title]="stop.title"
-                  [attr.aria-label]="
-                    'Parada ' +
-                    (i + 1) +
-                    ': ' +
-                    stop.title +
-                    (isStopRead(stop.id) ? ' (' + ('itinerary.stop.readState' | t) + ')' : '')
-                  "
-                  (click)="$event.preventDefault(); selectStop(stop.id, true)"
+                  [routerLink]="[]"
+                  [fragment]="'parada-' + stop.id"
+                  queryParamsHandling="preserve"
+                  [attr.aria-current]="i === activeStopIndex() ? 'step' : null"
+                  (click)="focusWaypoint('parada-' + stop.id, $event, stopIndex)"
                 >
                   <span
-                    class="roadmap-overview__pin"
+                    class="itinerary-index__marker"
                     [attr.data-shape]="nodeShape(stop.destination.type)"
                     aria-hidden="true"
+                    >{{ i + 1 }}</span
                   >
-                    {{ i + 1 }}
+                  <span class="itinerary-index__text">
+                    <span class="itinerary-index__name">{{ stop.title }}</span>
+                    <small
+                      >{{ destinationOf(stop.destination).kindLabel }}
+                      @if (isStopRead(stop.id)) {
+                        · {{ 'itinerary.stop.readState' | t }}
+                      }
+                    </small>
                   </span>
-                  <span class="roadmap-overview__label">{{ stop.title }}</span>
                 </a>
               </li>
             }
+            <li class="itinerary-index__item itinerary-index__item--end">
+              <a
+                [routerLink]="[]"
+                fragment="depois-do-percurso"
+                queryParamsHandling="preserve"
+                (click)="focusWaypoint('depois-do-percurso', $event, stopIndex)"
+              >
+                <span class="itinerary-index__marker" aria-hidden="true"
+                  ><app-icon name="arrow-right"
+                /></span>
+                <span class="itinerary-index__text">
+                  <span class="itinerary-index__name">{{ 'itinerary.nextStop.endTitle' | t }}</span>
+                  <small>{{ 'itinerary.index.endSub' | t }}</small>
+                </span>
+              </a>
+            </li>
           </ol>
-        </nav>
+        </details>
+      </nav>
 
+      <section class="roadmap-section" [attr.aria-label]="'itinerary.stops.aria' | t">
         <ol class="roadmap-track">
           @for (stop of item.stops; track stop.id; let i = $index; let last = $last) {
             @let dest = destinationOf(stop.destination);
@@ -252,17 +209,7 @@
                     <p class="stop__question">{{ stop.question }}</p>
                     <p class="stop__reason">{{ stop.reason }}</p>
 
-                    @if (stop.justification) {
-                      <p class="stop__justification">
-                        <strong>{{ 'itinerary.stop.whyHere' | t }}</strong> {{ stop.justification }}
-                      </p>
-                    }
-
                     <div class="stop__actions">
-                      <app-stop-mark
-                        [read]="isStopRead(stop.id)"
-                        (toggled)="toggleStopRead(stop.id)"
-                      />
                       <a
                         class="stop__link atlas-press"
                         [routerLink]="dest.commands"
@@ -272,89 +219,112 @@
                         {{ 'itinerary.stop.open' | t: { kind: dest.kindLabel } }}
                         <app-icon name="arrow-right" />
                       </a>
-                      @if (entityId) {
-                        <button
-                          type="button"
-                          class="stop__preview atlas-press"
-                          (click)="openContext(entityId, $event)"
-                        >
-                          {{ 'itinerary.stop.preview' | t }}
-                        </button>
-                      }
+                      <app-stop-mark
+                        [read]="isStopRead(stop.id)"
+                        (toggled)="toggleStopRead(stop.id)"
+                      />
                     </div>
 
-                    @if (ctx && (ctx.readings.length || ctx.neighbors.length)) {
-                      <div class="stop__related">
-                        <p class="stop__related-label">{{ 'itinerary.stop.relatedLabel' | t }}</p>
-                        <ul class="stop__related-list">
-                          @for (reading of ctx.readings; track reading.slug) {
-                            <li>
-                              <a
-                                class="neighbor-chip neighbor-chip--reading"
-                                [routerLink]="reading.path"
-                              >
-                                <small>{{ 'itinerary.stop.readingChip' | t }}</small>
-                                <span>{{ reading.title }}</span>
-                              </a>
-                            </li>
-                          }
-                          @for (neighbor of ctx.neighbors; track neighbor.slug) {
-                            <li>
-                              <a class="neighbor-chip" [routerLink]="['/verbete', neighbor.slug]">
-                                <small>{{ neighbor.label }}</small>
-                                <span>{{ neighbor.title }}</span>
-                              </a>
-                            </li>
-                          }
-                        </ul>
-                      </div>
-                    }
-
-                    @if (ctx) {
+                    @if (ctx || entityId || stop.justification || stop.sourceIds?.length) {
                       <details class="stop__context">
                         <summary>
                           <span class="stop__context-toggle" aria-hidden="true">
                             <app-icon class="stop__context-plus" name="plus" />
                             <app-icon class="stop__context-minus" name="minus" />
                           </span>
-                          {{
-                            'itinerary.stop.contextSummary'
-                              | t
-                                : {
-                                    count: ctx.relationCount,
-                                    word:
-                                      ((ctx.relationCount === 1
-                                        ? 'itinerary.stop.relationSingular'
-                                        : 'itinerary.stop.relationPlural'
-                                      ) | t),
-                                  }
-                          }}
+                          @if (ctx || entityId || stop.justification) {
+                            {{
+                              (stop.sourceIds?.length
+                                ? 'itinerary.stop.support'
+                                : 'itinerary.stop.contextOnly'
+                              ) | t
+                            }}
+                          } @else {
+                            {{ 'itinerary.stop.sourcesAria' | t }}
+                          }
                         </summary>
-                        <p class="stop__context-summary">{{ ctx.summary }}</p>
-                        @if (ctx.claims.length) {
-                          <ul
-                            class="stop__claims"
-                            [attr.aria-label]="'itinerary.stop.claimsAria' | t"
+                        @if (stop.justification) {
+                          <p class="stop__justification">
+                            <strong>{{ 'itinerary.stop.whyHere' | t }}</strong>
+                            {{ stop.justification }}
+                          </p>
+                        }
+                        @if (entityId) {
+                          <button
+                            type="button"
+                            class="stop__preview atlas-press"
+                            (click)="openContext(entityId, $event)"
                           >
-                            @for (claim of ctx.claims; track $index) {
-                              <li>{{ claim }}</li>
+                            {{ 'itinerary.stop.preview' | t }}
+                          </button>
+                        }
+                        @if (ctx && (ctx.readings.length || ctx.neighbors.length)) {
+                          <div class="stop__related">
+                            <p class="stop__related-label">
+                              {{ 'itinerary.stop.relatedLabel' | t }}
+                            </p>
+                            <ul class="stop__related-list">
+                              @for (reading of ctx.readings; track reading.slug) {
+                                <li>
+                                  <a
+                                    class="neighbor-chip neighbor-chip--reading"
+                                    [routerLink]="reading.path"
+                                  >
+                                    <small>{{ 'itinerary.stop.readingChip' | t }}</small>
+                                    <span>{{ reading.title }}</span>
+                                  </a>
+                                </li>
+                              }
+                              @for (neighbor of ctx.neighbors; track neighbor.slug) {
+                                <li>
+                                  <a
+                                    class="neighbor-chip"
+                                    [routerLink]="['/verbete', neighbor.slug]"
+                                  >
+                                    <small>{{ neighbor.label }}</small>
+                                    <span>{{ neighbor.title }}</span>
+                                  </a>
+                                </li>
+                              }
+                            </ul>
+                          </div>
+                        }
+
+                        @if (ctx) {
+                          <p class="stop__context-summary">{{ ctx.summary }}</p>
+                          @if (ctx.claims.length) {
+                            <ul
+                              class="stop__claims"
+                              [attr.aria-label]="'itinerary.stop.claimsAria' | t"
+                            >
+                              @for (claim of ctx.claims; track $index) {
+                                <li>{{ claim }}</li>
+                              }
+                            </ul>
+                          }
+                        }
+
+                        @if (stop.sourceIds?.length) {
+                          <ul
+                            class="stop__sources"
+                            [attr.aria-label]="'itinerary.stop.sourcesAria' | t"
+                          >
+                            @for (sid of stop.sourceIds; track sid) {
+                              @if (sourceById().get(sid); as src) {
+                                <li>
+                                  @if (src.url) {
+                                    <a [href]="src.url" rel="noopener noreferrer" target="_blank">{{
+                                      src.title
+                                    }}</a>
+                                  } @else {
+                                    {{ src.title }}
+                                  }
+                                </li>
+                              }
                             }
                           </ul>
                         }
                       </details>
-                    }
-
-                    @if (stop.sourceIds?.length) {
-                      <ul
-                        class="stop__sources"
-                        [attr.aria-label]="'itinerary.stop.sourcesAria' | t"
-                      >
-                        @for (sid of stop.sourceIds; track sid) {
-                          @if (sourceById().get(sid); as src) {
-                            <li>{{ src.title }}</li>
-                          }
-                        }
-                      </ul>
                     }
 
                     @if (stop.coverage && stop.coverage !== 'complete' && stop.gap) {
@@ -366,16 +336,26 @@
                 </div>
 
                 @if (branchesByStop().get(stop.id); as branches) {
-                  <aside
+                  <details
                     class="branches"
                     [attr.aria-label]="'itinerary.branches.aria' | t: { index: i + 1 }"
                   >
+                    <summary>
+                      <app-icon name="chevron-down" />
+                      <span>
+                        @if (branches.length === 1) {
+                          {{ 'itinerary.branch.kicker' | t }}
+                          <small>{{ branches[0].title }}</small>
+                        } @else {
+                          {{ 'itinerary.branch.optionalPlural' | t: { count: branches.length } }}
+                        }
+                      </span>
+                    </summary>
                     @for (branch of branches; track branch.id) {
                       <div class="branch">
-                        <p class="branch__kicker">
-                          <app-icon name="chevron-right" /> {{ 'itinerary.branch.kicker' | t }}
-                        </p>
-                        <h3>{{ branch.title }}</h3>
+                        @if (branches.length > 1) {
+                          <h3>{{ branch.title }}</h3>
+                        }
                         <p>{{ branch.reason }}</p>
                         @if (branch.justification) {
                           <p class="branch__justification">{{ branch.justification }}</p>
@@ -399,11 +379,15 @@
                           @if (branch.convergesAt; as targetId) {
                             <p class="branch__target">
                               <app-icon name="arrow-left" />
-                              Volta ao percurso na parada
-                              {{ stopNumberById().get(targetId) ?? '' }}:
+                              {{
+                                'itinerary.branch.returnsTo'
+                                  | t: { index: stopNumberById().get(targetId) ?? '' }
+                              }}
                               <a
-                                [href]="pagePath() + '#parada-' + targetId"
-                                (click)="$event.preventDefault(); selectStop(targetId, true)"
+                                [routerLink]="[]"
+                                [fragment]="'parada-' + targetId"
+                                queryParamsHandling="preserve"
+                                (click)="focusWaypoint('parada-' + targetId, $event)"
                               >
                                 {{ stopTitles().get(targetId) ?? targetId }}
                               </a>
@@ -417,14 +401,16 @@
                         </div>
                       </div>
                     }
-                  </aside>
+                  </details>
                 }
 
                 @if (!last && item.stops[i + 1]; as nextStop) {
-                  <button
-                    type="button"
+                  <a
                     class="roadmap-connector atlas-press"
-                    (click)="selectStop(nextStop.id, true)"
+                    [routerLink]="[]"
+                    [fragment]="'parada-' + nextStop.id"
+                    queryParamsHandling="preserve"
+                    (click)="focusWaypoint('parada-' + nextStop.id, $event)"
                   >
                     <span class="roadmap-connector__label">{{
                       'itinerary.nextStop.label' | t: { index: i + 2 }
@@ -433,12 +419,14 @@
                     <span class="roadmap-connector__arrow" aria-hidden="true"
                       ><app-icon name="chevron-down"
                     /></span>
-                  </button>
+                  </a>
                 } @else if (last) {
-                  <button
-                    type="button"
+                  <a
                     class="roadmap-connector roadmap-connector--end atlas-press"
-                    (click)="goToEnd()"
+                    [routerLink]="[]"
+                    fragment="depois-do-percurso"
+                    queryParamsHandling="preserve"
+                    (click)="focusWaypoint('depois-do-percurso', $event)"
                   >
                     <span class="roadmap-connector__label">{{
                       'itinerary.nextStop.endLabel' | t
@@ -449,7 +437,7 @@
                     <span class="roadmap-connector__arrow" aria-hidden="true"
                       ><app-icon name="chevron-down"
                     /></span>
-                  </button>
+                  </a>
                 }
               </div>
             </li>
@@ -516,6 +504,15 @@
         }
       </div>
     </section>
+
+    @if (pathReadings().length) {
+      <p class="itinerary__readings">
+        <span class="itinerary__readings-label">{{ 'itinerary.readings.label' | t }}</span>
+        @for (reading of pathReadings(); track reading.slug) {
+          <a [routerLink]="reading.path">{{ reading.title }}</a>
+        }
+      </p>
+    }
 
     @if (item.sources.length) {
       <section class="itinerary__section" aria-labelledby="sources-title">

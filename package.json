@@ -1,6 +1,6 @@
 {
   "name": "atlas",
-  "version": "0.26.0",
+  "version": "0.27.0",
   "license": "MIT",
   "type": "module",
   "scripts": {
@@ -120,7 +120,9 @@
     "d3-scale": "^4.0.3",
     "d3-shape": "^3.2.1",
     "driver.js": "1.14.0",
+    "graphology": "0.26.0",
     "rxjs": "~7.8.0",
+    "sigma": "4.0.6",
     "tslib": "^2.3.0",
     "zod": "^4.6.7"
   },

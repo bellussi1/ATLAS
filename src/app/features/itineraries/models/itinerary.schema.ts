@@ -231,8 +231,8 @@ export function destinationKey(destination: ItineraryDestination): string {
 
 export interface ItineraryValidationContext {
   graph: Pick<KnowledgeGraph, 'atlases'>;
-  /** Published reading slugs mapped to whether they are listed (`true`) or unlisted drafts (`false`). */
-  readings: ReadonlyMap<string, { listed: boolean; pendingChapters?: readonly string[] }>;
+  /** Chapter anchors are available when the caller loads the reading content. */
+  readings: ReadonlyMap<string, { listed: boolean; chapterAnchors?: ReadonlySet<string> }>;
   cataloguePaths?: ReadonlySet<string>;
 }
 
@@ -271,6 +271,12 @@ export function validateItinerary(
         errors.push(
           `${label}: leitura em rascunho/não listada (${dest.slug}) em itinerário público.`,
         );
+      else if (
+        dest.type === 'leitura' &&
+        dest.anchor &&
+        reading.chapterAnchors?.has(dest.anchor) === false
+      )
+        errors.push(`${label}: capítulo inexistente (${dest.slug}#${dest.anchor}).`);
     } else if (dest.type === 'verbete') {
       const entity = bySlug.get(dest.slug);
       if (!entity) errors.push(`${label}: verbete inexistente (${dest.slug}).`);

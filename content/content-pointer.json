@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "baseUrl": "https://cdn.bellussi.dev",
-  "release": "41c9f539daebdfe5bb8c7232492e41bd7b28ac14a7e9ef3c6b9829a585640338",
+  "release": "bc4a4a4858e0d0cd31d708160a0d9cde096d18ae0b8b96ad7f463d85d3976900",
   "manifest": {
-    "sha256": "028b9334caf088205b8f6b4b2ebfa111735f57d66c7d9532cd8680731613eedf",
+    "sha256": "84afc4ae29dd1b5d5a1c09c158ab87a654026386044dc50877920f6c67d3a031",
     "bytes": 207674
   },
   "bundle": {
-    "sha256": "d130e7668a409dbfaaf95f943f1462618b6e0a5161205093252090b697400107",
-    "bytes": 46534251
+    "sha256": "342498aa68a51d4c0e07c1d35665c6ba92c079e163ac70e78b967799a4dff1bd",
+    "bytes": 46534406
   },
   "networkBundle": {
     "sha256": "b8c722756e683f305de36e6e9104456526d8df3aed0fab6a64909f7748ec12b8",
@@ -19,8 +19,8 @@
     "bytes": 91653
   },
   "readingBundle": {
-    "sha256": "dced290397e20087930dab7ef3db03f9b5fe0bbf470ec81a901c727f1b665771",
-    "bytes": 33890805
+    "sha256": "7716bd9e6f28f6ad0d5abbb55f70dbaf30f27955a4095bde9a2510f754f57f7c",
+    "bytes": 33890960
   },
   "readingPackages": {
     "marxismo": {
@@ -1255,8 +1255,8 @@
         }
       },
       "itineraries": {
-        "sha256": "23c4dfa0bdd003e87341d62f614784e8ac3126d7302be9c9bb8c7a6d61446ce3",
-        "bytes": 263790
+        "sha256": "9e57a25e1020dc3a9aa24893ff3b6dfd3fa42d133b67b6b9b430420e012b6adc",
+        "bytes": 263939
       }
     }
   },
@@ -2762,9 +2762,9 @@
       "file": "itinerary-direitos-humanos-e-efetividade.1895026f5e5bbd480e6d10b17d5b307eae5d3c3f976ad169bbf0ddfb592e3e10.json"
     },
     {
-      "sha256": "736199f8f809afcde7c29da10ce751d87c9910c0ca38a65abf588d2ada3cf650",
-      "bytes": 10911,
-      "file": "itinerary-ditadura-militar-e-redemocratizacao.736199f8f809afcde7c29da10ce751d87c9910c0ca38a65abf588d2ada3cf650.json"
+      "sha256": "005ec2965c991d2922464553078d038ae54f59832ab6439bceb92a1876293d96",
+      "bytes": 11066,
+      "file": "itinerary-ditadura-militar-e-redemocratizacao.005ec2965c991d2922464553078d038ae54f59832ab6439bceb92a1876293d96.json"
     },
     {
       "sha256": "cbb5b9d43b098cb67fda71914880ffeb1ba644a06c9dc87d7f419ed96938a091",
@@ -3317,9 +3317,9 @@
       "file": "network.31a606a9c3fadd0cd9204a55082caa2254baad772fdef6e0d119a15c05f29c61.json"
     },
     {
-      "sha256": "d130e7668a409dbfaaf95f943f1462618b6e0a5161205093252090b697400107",
-      "bytes": 46534251,
-      "file": "bundle.d130e7668a409dbfaaf95f943f1462618b6e0a5161205093252090b697400107.json"
+      "sha256": "342498aa68a51d4c0e07c1d35665c6ba92c079e163ac70e78b967799a4dff1bd",
+      "bytes": 46534406,
+      "file": "bundle.342498aa68a51d4c0e07c1d35665c6ba92c079e163ac70e78b967799a4dff1bd.json"
     },
     {
       "sha256": "b8c722756e683f305de36e6e9104456526d8df3aed0fab6a64909f7748ec12b8",
@@ -3407,9 +3407,9 @@
       "file": "network-details-f.0982089e897370b7beeecc07162887ff99f5b99a3d67cdb45a5bd1798afe2d87.json"
     },
     {
-      "sha256": "dced290397e20087930dab7ef3db03f9b5fe0bbf470ec81a901c727f1b665771",
-      "bytes": 33890805,
-      "file": "reading-bundle.dced290397e20087930dab7ef3db03f9b5fe0bbf470ec81a901c727f1b665771.json"
+      "sha256": "7716bd9e6f28f6ad0d5abbb55f70dbaf30f27955a4095bde9a2510f754f57f7c",
+      "bytes": 33890960,
+      "file": "reading-bundle.7716bd9e6f28f6ad0d5abbb55f70dbaf30f27955a4095bde9a2510f754f57f7c.json"
     },
     {
       "sha256": "a62937a556dcf95bf3a11a712dd2c96ce92e64b6deed64811f37ba97fec80491",
@@ -4942,9 +4942,9 @@
       "file": "locale-en-reading-uniao-sovietica.414363437810f86d8de1bd200965ed1def8d986c4aecf0df11064d607fc6fb60.json"
     },
     {
-      "sha256": "23c4dfa0bdd003e87341d62f614784e8ac3126d7302be9c9bb8c7a6d61446ce3",
-      "bytes": 263790,
-      "file": "locale-en-itineraries.23c4dfa0bdd003e87341d62f614784e8ac3126d7302be9c9bb8c7a6d61446ce3.json"
+      "sha256": "9e57a25e1020dc3a9aa24893ff3b6dfd3fa42d133b67b6b9b430420e012b6adc",
+      "bytes": 263939,
+      "file": "locale-en-itineraries.9e57a25e1020dc3a9aa24893ff3b6dfd3fa42d133b67b6b9b430420e012b6adc.json"
     },
     {
       "sha256": "6a996532a2ba54d3963b97b0b9dc9f78c33e8e83757ad360e2d96ed8dc706338",

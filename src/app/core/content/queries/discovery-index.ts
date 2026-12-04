@@ -12,7 +12,6 @@ import type {
   ContentTranslation,
   LocaleEntitiesPack,
 } from '@core/content/models/content-translation';
-import { readingPath } from '@core/routing/reading-routes';
 
 import { catalogueUrl } from './explorer-catalogues';
 
@@ -42,12 +41,6 @@ export interface DiscoveryIndexEntry {
   context: string;
   backlinks: DiscoveryBacklink[];
   searchText: string;
-}
-
-export interface DiscoveryIndexFilter {
-  query?: string;
-  kind?: string;
-  state?: string;
 }
 
 const kindLabels: Record<string, string> = {
@@ -543,31 +536,6 @@ export function lexicalFallbackMatches(
   return rankByLexicalBM25(entries, terms, minMatch);
 }
 
-export function filterDiscoveryIndex(
-  index: DiscoveryIndexEntry[],
-  filter: DiscoveryIndexFilter,
-): DiscoveryIndexEntry[] {
-  const query = filter.query?.trim() ?? '';
-  const allowed = (entry: DiscoveryIndexEntry) =>
-    (!filter.kind || entry.kind === filter.kind) && (!filter.state || entry.state === filter.state);
-  const base = index.filter(allowed);
-  if (!query) return base;
-  const named = base
-    .map((entry) => ({ entry, score: nameMatchScore(entry, query) }))
-    .filter((match): match is { entry: DiscoveryIndexEntry; score: number } => match.score !== null)
-    .sort(
-      (a, b) =>
-        a.score - b.score ||
-        a.entry.title.localeCompare(b.entry.title, 'pt-BR') ||
-        a.entry.id.localeCompare(b.entry.id),
-    );
-  // A query that names no record still ranks passages by stop-word-free field-weighted BM25 (ADR-001).
-  if (named.length) return named.map((match) => match.entry);
-  const terms = tokenizeSearchQuery(query);
-  const minMatch = terms.length <= 2 ? terms.length : Math.ceil(terms.length * 0.5);
-  return rankByLexicalBM25(base, terms, minMatch);
-}
-
 export function validateDiscoveryDestinations(
   index: DiscoveryIndexEntry[],
   graph: KnowledgeGraph,
@@ -595,80 +563,4 @@ export function validateDiscoveryDestinations(
     }
   }
   return errors;
-}
-
-export function safeDiscoveryOrigin(value: string | null): string | null {
-  if (!value) return null;
-  try {
-    const url = new URL(value, 'https://atlas.invalid');
-    if (url.origin !== 'https://atlas.invalid') return null;
-    if (
-      url.pathname === readingPath('marxismo') ||
-      url.pathname === '/marxismo' ||
-      url.pathname === '/ideologias/marxismo'
-    ) {
-      const allowed = [
-        'argumento',
-        'vinculo',
-        'periodo',
-        'relacao',
-        'bibliografia',
-        'evento',
-        'debate',
-        'pensadores-0',
-        'origens-0',
-        'conceitos-0',
-      ];
-      const anchors = [
-        'introducao',
-        'origens',
-        'principios',
-        'conceitos',
-        'epocas',
-        'pensadores',
-        'vertentes',
-        'experiencias',
-        'debates',
-        'conexoes',
-        'leituras',
-        'fontes',
-      ];
-      if (
-        (url.hash && !anchors.includes(url.hash.slice(1))) ||
-        [...url.searchParams.keys()].some((key) => !allowed.includes(key))
-      )
-        return null;
-      if (
-        url.searchParams.has('argumento') &&
-        !['smith', 'marx'].includes(url.searchParams.get('argumento')!)
-      )
-        return null;
-      if (
-        url.searchParams.has('vinculo') &&
-        !['todas', 'comparacao', 'critica'].includes(url.searchParams.get('vinculo')!)
-      )
-        return null;
-      return `${url.pathname}${url.search}${url.hash}`;
-    }
-    if (url.hash) return null;
-    if (url.pathname === '/atlas/marxismo' && !url.search) return url.pathname;
-    if (url.pathname === '/atlas/marxismo' || url.pathname === '/atlas/marxismo/valor-e-trabalho') {
-      if (
-        [...url.searchParams.keys()].some((key) => !['argumento', 'vinculo'].includes(key)) ||
-        url.searchParams.getAll('argumento').length !== 1 ||
-        !['smith', 'marx'].includes(url.searchParams.get('argumento') ?? '') ||
-        url.searchParams.getAll('vinculo').length > 1 ||
-        (url.searchParams.has('vinculo') &&
-          !['todas', 'comparacao', 'critica'].includes(url.searchParams.get('vinculo') ?? ''))
-      )
-        return null;
-      return `${url.pathname}${url.search}`;
-    }
-    if (url.pathname !== '/acervo' && url.pathname !== '/conhecimento') return null;
-    if ([...url.searchParams.keys()].some((key) => !['q', 'tipo', 'estado'].includes(key)))
-      return null;
-    return `${url.pathname}${url.search}`;
-  } catch {
-    return null;
-  }
 }

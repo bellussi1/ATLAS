@@ -23,6 +23,53 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.27.0',
+    date: '04/12/2026',
+    isoDate: '2026-12-04',
+    title: 'Itinerários mais claros e navegação no grafo',
+    summary:
+      'Os itinerários destacam onde começar e como seguir para a próxima parada. O grafo preserva a abertura do verbete após uma busca, e os sumários das leituras indicam capítulos com cobertura editorial parcial.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.27.0',
+    sections: [
+      {
+        title: 'Itinerários e leituras',
+        items: [
+          {
+            scope: 'Percursos',
+            text: 'Cada parada tem um endereço próprio. No celular, a lista de paradas abre sob demanda. Contexto, fontes e desvios ficam disponíveis em controles próprios.',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'Sumário',
+            text: 'O sumário informa quais capítulos têm cobertura parcial ou pendente.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Conteúdo',
+            text: 'Os links dos itinerários passam a ser conferidos contra os capítulos de destino. O itinerário sobre a redemocratização indica o período de 1987 a 1988 para a Constituinte em português e inglês.',
+            route: '/itinerario/ditadura-militar-e-redemocratizacao',
+          },
+        ],
+      },
+      {
+        title: 'Grafo do acervo',
+        items: [
+          {
+            scope: 'Exploração',
+            text: 'O grafo 2D usa Sigma.js e diferencia tipos de verbete pela forma dos nós.',
+            route: '/grafos',
+          },
+          {
+            scope: 'Navegação',
+            text: 'Abrir o verbete depois de uma busca leva à página selecionada. No celular, os controles da ficha ganharam áreas de toque maiores.',
+            route: '/grafos',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.26.0',
     date: '03/12/2026',
     isoDate: '2026-12-03',

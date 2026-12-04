@@ -1,4 +1,4 @@
-import { DOCUMENT, Location } from '@angular/common';
+import { DOCUMENT } from '@angular/common';
 import {
   afterNextRender,
   ChangeDetectionStrategy,
@@ -11,9 +11,9 @@ import {
   Injector,
   signal,
 } from '@angular/core';
-import { pendingUntilEvent, takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { pendingUntilEvent, takeUntilDestroyed, toSignal } from '@angular/core/rxjs-interop';
 import { Meta, Title } from '@angular/platform-browser';
-import { ActivatedRoute, RouterLink } from '@angular/router';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { readerPredicate, readerProse } from '@core/content/editorial/reader-voice';
 import type { KnowledgeGraph } from '@core/content/models/content-schema';
 import type { ContextStop } from '@core/content/models/knowledge-context';
@@ -104,6 +104,7 @@ interface LabelledDestination extends ResolvedDestination {
 })
 export class ItineraryPageComponent {
   private readonly route = inject(ActivatedRoute);
+  private readonly router = inject(Router);
   private readonly repository = inject(ItineraryRepository);
   private readonly content = inject(ContentRepository);
   private readonly contextPanel = inject(ContextPanelService);
@@ -112,8 +113,8 @@ export class ItineraryPageComponent {
   private readonly title = inject(Title);
   private readonly i18n = inject(I18nService);
   private readonly meta = inject(Meta);
-  private readonly location = inject(Location);
   private readonly injector = inject(Injector);
+  private readonly destroyRef = inject(DestroyRef);
   private readonly progress = inject(ItineraryProgressService);
 
   readonly kindLabels = itineraryKindLabels;
@@ -142,8 +143,8 @@ export class ItineraryPageComponent {
   );
   readonly contentLang = computed(() => (this.activeTranslation() ? 'en' : null));
   readonly activeStopId = signal<string | null>(null);
-  /** Path of this page without fragment, for in-page anchors that bypass the router. */
-  readonly pagePath = signal('');
+  readonly wideIndex = signal(false);
+  private readonly routeFragment = toSignal(this.route.fragment);
   private readonly graphSignal = signal<KnowledgeGraph | null>(null);
   private observer: IntersectionObserver | null = null;
 
@@ -355,6 +356,22 @@ export class ItineraryPageComponent {
   );
 
   constructor() {
+    afterNextRender(() => {
+      const layout = this.document.defaultView?.matchMedia?.('(min-width: 64rem)');
+      if (!layout) return;
+      const update = () => this.wideIndex.set(layout.matches);
+      update();
+      layout.addEventListener('change', update);
+      this.destroyRef.onDestroy(() => layout.removeEventListener('change', update));
+    });
+
+    effect(() => {
+      const fragment = this.routeFragment();
+      const stops = this.rawItinerary()?.stops;
+      const target = stops?.find((stop) => `parada-${stop.id}` === fragment);
+      if (target || !fragment) this.activeStopId.set(target?.id ?? stops?.[0]?.id ?? null);
+    });
+
     effect(() => {
       if (this.i18n.locale() === 'en') {
         void this.content.loadLocaleItineraries?.('en');
@@ -365,6 +382,8 @@ export class ItineraryPageComponent {
       if (this.loading()) return;
       const item = this.itinerary();
       this.i18n.locale();
+      // The router and the shell reapply the generic route metadata after a fragment change.
+      this.routeFragment();
       const pageTitle = item
         ? `${item.title} — ATLAS`
         : this.i18n.t('itinerary.notFound.metaTitle');
@@ -414,24 +433,35 @@ export class ItineraryPageComponent {
       .pipe(
         switchMap((slug) => {
           this.loading.set(true);
-          return from(this.repository.bySlug(slug)).pipe(pendingUntilEvent(this.injector));
+          const fragment =
+            this.router.currentNavigation()?.trigger === 'popstate'
+              ? null
+              : this.route.snapshot?.fragment;
+          return from(this.repository.bySlug(slug)).pipe(
+            map((item) => ({ item, fragment })),
+            pendingUntilEvent(this.injector),
+          );
         }),
         takeUntilDestroyed(),
       )
-      .subscribe((item) => {
+      .subscribe(({ item, fragment }) => {
         this.rawItinerary.set(item);
-        this.pagePath.set(this.location.path(false).split('#')[0]);
-        const hashStop = this.route.snapshot?.fragment?.replace(/^parada-/, '');
-        const initialStop =
-          hashStop && item?.stops.some((s) => s.id === hashStop)
-            ? hashStop
-            : (item?.stops[0]?.id ?? null);
-        this.activeStopId.set(initialStop);
+        this.activeStopId.set(item?.stops[0]?.id ?? null);
         this.loading.set(false);
-        afterNextRender(() => this.observeStops(), { injector: this.injector });
+        afterNextRender(
+          () => {
+            // On a direct load the router can scroll before the itinerary has rendered.
+            if (fragment && fragment === this.routeFragment()) {
+              const waypoint = this.document.getElementById(fragment);
+              if (waypoint && this.host.nativeElement.contains(waypoint)) waypoint.scrollIntoView();
+            }
+            this.observeStops();
+          },
+          { injector: this.injector },
+        );
       });
 
-    inject(DestroyRef).onDestroy(() => this.observer?.disconnect());
+    this.destroyRef.onDestroy(() => this.observer?.disconnect());
   }
 
   destinationOf(destination: ItineraryDestination) {
@@ -464,10 +494,6 @@ export class ItineraryPageComponent {
     return hash;
   }
 
-  /**
-   * Marks a stop as the one being read. With `scrollIntoView`, brings it to the top and moves
-   * focus to its heading so keyboard and screen-reader users land where the eye goes.
-   */
   isStopRead(stopId: string): boolean {
     return this.readStops().has(stopId);
   }
@@ -482,23 +508,14 @@ export class ItineraryPageComponent {
     if (item) this.progress.reset(item.slug);
   }
 
-  selectStop(stopId: string, scrollIntoView = false): void {
-    this.activeStopId.set(stopId);
-    if (!scrollIntoView) return;
-    const el = this.document.getElementById(`parada-${stopId}`);
-    if (!el) return;
-    const reduce = this.document.defaultView?.matchMedia?.('(prefers-reduced-motion: reduce)');
-    el.scrollIntoView({ behavior: reduce?.matches ? 'auto' : 'smooth', block: 'start' });
-    el.querySelector<HTMLElement>('.stop__title')?.focus({ preventScroll: true });
-  }
-
-  /** Jumps to the closing section once the last stop is read. */
-  goToEnd(): void {
-    const el = this.document.getElementById('depois-do-percurso');
-    if (!el) return;
-    const reduce = this.document.defaultView?.matchMedia?.('(prefers-reduced-motion: reduce)');
-    el.scrollIntoView({ behavior: reduce?.matches ? 'auto' : 'smooth', block: 'start' });
-    el.querySelector<HTMLElement>('h2')?.focus({ preventScroll: true });
+  focusWaypoint(fragment: string, event: MouseEvent, index?: HTMLDetailsElement): void {
+    if (event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey)
+      return;
+    if (index && !this.wideIndex()) index.open = false;
+    const waypoint = this.document.getElementById(fragment);
+    // Reopening the current fragment skips router navigation.
+    if (this.routeFragment() === fragment) waypoint?.scrollIntoView();
+    waypoint?.querySelector<HTMLElement>('h2')?.focus({ preventScroll: true });
   }
 
   openContext(entityId: string, event: Event): void {

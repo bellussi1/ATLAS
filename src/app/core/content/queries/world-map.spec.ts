@@ -6,7 +6,6 @@ import {
   filterWorldMap,
   mapQueryParamsForEntity,
   pickSurpriseCandidate,
-  placeMapLabels,
   projectNaturalEarth,
 } from './world-map';
 
@@ -290,14 +289,6 @@ describe('world map queries', () => {
     });
     expect(post1988.territoryMap.has('wiki-topic-alemanha-nazista')).toBe(false);
     expect(post1988.territoryMap.get('country-brazil')?.activeRegimes).toHaveLength(1);
-
-    const labels = placeMapLabels(ww2Slice.activeTerritories, {
-      selectedTerritoryId: 'country-brazil',
-      hoveredTerritoryId: null,
-      highlightedIds: null,
-      view: { x: 0, y: 0, k: 1 },
-    });
-    expect(labels.find((l) => l.territoryId === 'country-brazil')?.priority).toBe('selected');
 
     expect(mapQueryParamsForEntity(graph.atlases[0].entities[0], graph)).toEqual({
       pais: 'brasil',

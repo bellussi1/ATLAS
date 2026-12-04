@@ -1,7 +1,7 @@
 import type { KnowledgeGraph } from '@core/content/models/content-schema';
 import type { IdeologyPage } from '@ideologies/models/ideology-page.schema';
 
-import { curatedOpeningAssets, resolveOpeningFigures } from './opening-media';
+import { curatedOpeningAssets } from './opening-media';
 
 const asset = (id: string, entityId: string, extra: Record<string, unknown> = {}) => ({
   id,
@@ -52,47 +52,8 @@ const page = (extra: Record<string, unknown> = {}) =>
     ...extra,
   }) as unknown as IdeologyPage;
 
-describe('resolveOpeningFigures', () => {
-  it('keeps the curated order, labels, notes and frames', () => {
-    const figures = resolveOpeningFigures(
-      page({
-        poster: {
-          figures: [
-            { entityId: 'person-a', assetId: 'asset-a', note: 'Razão A', frame: 'disc' },
-            {
-              entityId: 'work-d',
-              assetId: 'asset-d',
-              label: 'Obra D, 1900',
-              note: 'Razão D',
-              frame: 'square',
-            },
-          ],
-        },
-      }),
-      graph,
-    );
-    expect(figures.map((figure) => figure.entity.id)).toEqual(['person-a', 'work-d']);
-    expect(figures.map((figure) => figure.label)).toEqual(['Pessoa A', 'Obra D, 1900']);
-    expect(figures.map((figure) => figure.note)).toEqual(['Razão A', 'Razão D']);
-    expect(figures.map((figure) => figure.frame)).toEqual(['disc', 'square']);
-    expect(figures.every((figure) => figure.curated)).toBe(true);
-    expect(figures[0].atlas.id).toBe('atlas-test');
-  });
-
-  it('keeps a single curated figure instead of filling the other slots', () => {
-    const figures = resolveOpeningFigures(
-      page({
-        poster: {
-          figures: [{ entityId: 'person-a', assetId: 'asset-a', note: 'Razão A' }],
-        },
-      }),
-      graph,
-    );
-    expect(figures).toHaveLength(1);
-    expect(figures[0].curated).toBe(true);
-  });
-
-  it('drops a curated figure without a reproducible licence and falls back safely', () => {
+describe('curatedOpeningAssets', () => {
+  it('skips a curated figure without a reproducible licence', () => {
     const unlicensed = {
       ...graph,
       atlases: [
@@ -105,7 +66,7 @@ describe('resolveOpeningFigures', () => {
         },
       ],
     } as KnowledgeGraph;
-    const figures = resolveOpeningFigures(
+    const assets = curatedOpeningAssets(
       page({
         poster: {
           figures: [{ entityId: 'person-c', assetId: 'asset-bad', note: 'Sem licença' }],
@@ -113,36 +74,7 @@ describe('resolveOpeningFigures', () => {
       }),
       unlicensed,
     );
-    expect(figures.every((figure) => figure.curated)).toBe(false);
-    expect(figures.some((figure) => figure.asset.id === 'asset-bad')).toBe(false);
-  });
-
-  it('falls back to cited records, not the first four people, and never repeats an asset', () => {
-    const figures = resolveOpeningFigures(
-      page({
-        chapters: [
-          {
-            blocks: [
-              {
-                type: 'entities',
-                mode: 'thinkers',
-                entityIds: ['person-c', 'person-b', 'person-a', 'work-d', 'event-e'],
-                notes: {},
-              },
-            ],
-          },
-        ],
-      }),
-      graph,
-    );
-    const kinds = figures.map((figure) => figure.entity.kind);
-    expect(figures.length).toBeGreaterThan(0);
-    expect(figures.length).toBeLessThanOrEqual(4);
-    expect(kinds.filter((kind) => kind === 'person').length).toBeLessThanOrEqual(2);
-    expect(kinds).toContain('work');
-    expect(kinds).toContain('event');
-    expect(new Set(figures.map((figure) => figure.asset.assetPath)).size).toBe(figures.length);
-    expect(figures.every((figure) => figure.curated === false)).toBe(true);
+    expect(assets.size).toBe(0);
   });
 
   it('reserves only the curated opening assets for the chapter plan', () => {

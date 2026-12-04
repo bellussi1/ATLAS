@@ -1,6 +1,5 @@
 import { routes } from '@app/app.routes';
-import { safeDiscoveryOrigin } from '@core/content/queries/discovery-index';
-import { estimateAxis, estimateEntity } from '@ideologies/utils/positions';
+import { estimateAxis } from '@ideologies/utils/positions';
 import { methodologyKnowledgeGraph } from '@testing/content-fixture';
 
 import liberalismoSupplement from '../../../../../content/graph/liberalismo.json';
@@ -363,13 +362,6 @@ describe('V4 page contract and editorial integrity', () => {
       ).not.toThrow();
     },
   );
-  it('keeps a local chapter context and refuses external origins or injected parameters', () => {
-    expect(
-      safeDiscoveryOrigin('/ideologias/marxismo?argumento=marx&vinculo=critica#conceitos'),
-    ).toBe('/ideologias/marxismo?argumento=marx&vinculo=critica#conceitos');
-    expect(safeDiscoveryOrigin('https://evil.example/ideologias/marxismo#conceitos')).toBeNull();
-    expect(safeDiscoveryOrigin('/ideologias/marxismo?redirect=https://evil.example')).toBeNull();
-  });
 });
 
 describe('positions layer', () => {
@@ -507,7 +499,6 @@ describe('seeded positions estimates', () => {
     });
     expect(axis('person-rosa-luxemburg', 'revolucao')).toMatchObject({ status: 'indicativa' });
     expect(axis('person-vladimir-lenin', 'revolucao')).toMatchObject({ status: 'indicativa' });
-    expect(estimateEntity(claims, 'person-karl-marx')).toHaveLength(6);
   });
 });
 

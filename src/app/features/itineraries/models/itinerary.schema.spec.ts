@@ -95,6 +95,16 @@ describe('itinerarySchema and validateItinerary', () => {
     if (!result.ok) expect(result.errors.join(' ')).toContain('leitura inexistente');
   });
 
+  it('rejects a missing chapter in an existing reading', () => {
+    const broken = structuredClone(fixture);
+    broken.stops[1].destination = { type: 'leitura', slug: 'marxismo', anchor: 'capitulo-ausente' };
+    const readings = new Map(context.readings);
+    readings.set('marxismo', { listed: true, chapterAnchors: new Set(['principios']) });
+    const result = validateItinerary(broken, { ...context, readings });
+    expect(result.ok).toBe(false);
+    if (!result.ok) expect(result.errors.join(' ')).toContain('marxismo#capitulo-ausente');
+  });
+
   it('rejects draft or unlisted destinations in a verified itinerary', () => {
     const verified = structuredClone(fixture);
     verified.status = 'verified';

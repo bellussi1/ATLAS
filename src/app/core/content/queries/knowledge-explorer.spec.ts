@@ -8,7 +8,6 @@ import {
   explorerFacets,
   explorerMatchKind,
   explorerPage,
-  explorerRecordGroups,
   parseExplorerPage,
   safeExplorerReturn,
 } from './knowledge-explorer';
@@ -126,11 +125,6 @@ describe('Knowledge Explorer', () => {
       facets.layers.filter((layer) => layer.id).reduce((sum, layer) => sum + layer.count, 0),
     ).toBe(all);
     expect(facets.kinds.every((kind) => kind.group === 'registros')).toBe(true);
-  });
-  it('groups record kinds into reader-facing categories', () => {
-    const grouped = explorerRecordGroups.flatMap((group) => group.kinds);
-    for (const kind of ['pessoa', 'ideology', 'concept', 'work', 'evento', 'institution'])
-      expect(grouped).toContain(kind);
   });
   it('routes each place category to its own catalogue', () => {
     const countries = explorerEntries(discoveryIndex, { catalogue: 'paises' });

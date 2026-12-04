@@ -208,7 +208,7 @@ test('all four readings open one shared context sheet from the graph', async ({ 
     const detail = page.getByRole('complementary', { name: 'Detalhes do verbete' });
     await expect(detail).toBeVisible();
     await expect(detail.getByRole('heading', { level: 2 })).toContainText(name);
-    await expect(network.locator('.node.is-selected')).toHaveCount(1);
+    await expect(network.locator('[data-node][aria-pressed="true"]')).toHaveCount(1);
   }
 });
 
@@ -226,7 +226,7 @@ test('mobile: a graph node opens the shared context sheet without losing the sel
   const detail = page.getByRole('complementary', { name: 'Detalhes do verbete' });
   await expect(detail).toBeVisible();
   await expect(detail.getByRole('heading', { level: 2 })).toContainText('Mikhail Bakunin');
-  await expect(network.locator('.node.is-selected')).toHaveCount(1);
+  await expect(network.locator('[data-node][aria-pressed="true"]')).toHaveCount(1);
 });
 
 test('the chapter review explains its purpose and reveals the answer on demand', async ({
@@ -404,6 +404,9 @@ test('ideology reading controls stay in sync on desktop and mobile', async ({ pa
     await chapterBar.click();
     const sheet = page.getByRole('dialog', { name: 'Capítulos' });
     await expect(sheet.locator('a:not(.index-act)')).toHaveCount(12);
+    if (path.includes('marxismo')) {
+      await expect(sheet.getByText('Cobertura parcial').first()).toBeVisible();
+    }
     await sheet.locator(`a[href="#${secondAnchor}"]`).click();
     await expect(sheet).toBeHidden();
     await expect(page.locator(`#${secondAnchor}`)).toBeFocused();
@@ -498,21 +501,21 @@ test('the connections chapter draws the tradition as a graph scoped to its atlas
   expect(count).toBeGreaterThan(40);
   await expect(network.locator('#graph-status')).toContainText(`${count} de`);
   // The tradition's own record is part of the cut and opens selected.
-  await expect(network.locator('[data-node="ideology-marxism"]')).toHaveCount(1);
-  await expect(network.locator('.node.is-selected')).toHaveCount(1);
-  await expect(network.locator('.node__selection')).toHaveCount(1);
+  await expect(network.locator('[data-node="ideology-marxism"]')).toHaveAttribute(
+    'aria-pressed',
+    'true',
+  );
+  await expect(network.locator('.node-selection')).toBeVisible();
   await expect(network.locator('.zoom__level')).toHaveText('100%');
   await network.locator('#graph-search').fill('Friedrich Engels');
   await network.locator('#graph-search').press('Enter');
   const detail = page.getByRole('complementary', { name: 'Detalhes do verbete' });
   await expect(detail).toBeVisible();
   await expect(detail.getByRole('heading', { level: 2 })).toContainText('Friedrich Engels');
-  await expect(network.locator('.node.is-selected')).toHaveCount(1);
-  await expect(network.locator('.node__selection')).toHaveCount(1);
+  await expect(network.locator('[data-node][aria-pressed="true"]')).toHaveCount(1);
+  await expect(network.locator('.node-selection')).toBeVisible();
   await expect(network.locator('.label.is-selected')).toContainText('Friedrich Engels');
-  // The selection lights the node and its neighbours; the rest of the map fades.
-  await expect(network.locator('.nodes.is-dimmed')).toHaveCount(1);
-  await expect(network.locator('.nodes--lit .node.is-related').first()).toBeVisible();
+  await expect(network.locator('.labels .label.is-neighbour').first()).toBeVisible();
   await expect(detail.getByRole('link', { name: /Abrir o verbete/ })).toHaveAttribute(
     'href',
     /\/verbete\//,
@@ -681,7 +684,7 @@ test('chapter sources fold and the integral bibliography stays in its own sectio
     if (await more.count()) {
       await expect(more).toBeVisible();
       await more.click();
-      expect(await bibliography.locator('li').count()).toBeGreaterThan(shown);
+      await expect.poll(() => bibliography.locator('li').count()).toBeGreaterThan(shown);
     }
   }
 

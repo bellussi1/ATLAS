@@ -1,3 +1,4 @@
+import { Component } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { provideRouter, Router } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
@@ -9,6 +10,9 @@ import { methodologyKnowledgeGraph } from '@testing/content-fixture';
 import { vi } from 'vitest';
 
 import { KnowledgeNetworkComponent } from './knowledge-network.component';
+
+@Component({ template: '' })
+class TestRecordComponent {}
 
 describe('KnowledgeNetworkComponent', () => {
   beforeEach(async () => {
@@ -238,7 +242,7 @@ describe('KnowledgeNetworkComponent', () => {
     expect(root(fixture).querySelector('.overlay')?.textContent).toContain('Organizando');
     await vi.waitFor(() => expect(fixture.componentInstance.positions()).not.toBeNull());
     fixture.detectChanges();
-    expect(root(fixture).querySelector('.overlay')).toBeNull();
+    expect(root(fixture).querySelector('.overlay--loading')).toBeNull();
     expect(root(fixture).querySelectorAll('[data-node]').length).toBeGreaterThan(0);
   });
 
@@ -294,6 +298,7 @@ describe('KnowledgeNetworkComponent', () => {
   it('shows an empty state when the filters hide every node', async () => {
     const fixture = await render();
     fixture.componentInstance.collectionsOn.set(new Set());
+    fixture.componentInstance.sigmaFailed.set(false);
     fixture.detectChanges();
     expect(root(fixture).querySelector('.overlay h2')?.textContent).toContain('Nenhum verbete');
   });
@@ -318,7 +323,7 @@ describe('KnowledgeNetworkComponent', () => {
 
   it('exposes nodes with accessible names and opens the focused one with Enter', async () => {
     const fixture = await render();
-    const nodes = root(fixture).querySelectorAll<SVGElement>('[data-node]');
+    const nodes = root(fixture).querySelectorAll<HTMLButtonElement>('[data-node]');
     expect(nodes[0].getAttribute('tabindex')).toBe('0');
     expect(nodes[1].getAttribute('tabindex')).toBe('-1');
     expect(nodes[0].getAttribute('aria-label')).toMatch(/ligaç/);
@@ -394,8 +399,7 @@ describe('KnowledgeNetworkComponent', () => {
     component.hoverNode(linked.node.id);
     fixture.detectChanges();
     expect(component.activeId()).toBe(linked.node.id);
-    expect(root(fixture).querySelectorAll('.edges line.is-active').length).toBeGreaterThan(0);
-    expect(root(fixture).querySelector('.nodes--lit .node.is-hovered')).not.toBeNull();
+    expect(component.highlightedEdgeIds().size).toBeGreaterThan(0);
     component.hoverNode(null);
     fixture.detectChanges();
     expect(component.activeId()).toBeNull();
@@ -410,17 +414,9 @@ describe('KnowledgeNetworkComponent', () => {
     component.select(linked.node.id);
     fixture.detectChanges();
     expect(component.selectedId()).toBe(linked.node.id);
-    expect(root(fixture).querySelector('.node__selection')).not.toBeNull();
+    expect(root(fixture).querySelector('.node-selection')).not.toBeNull();
     expect(root(fixture).querySelector('.label.is-selected')).not.toBeNull();
-    // The selection keeps its neighbourhood lit; every other node fades into the map.
-    expect(root(fixture).querySelector('.nodes')?.classList.contains('is-dimmed')).toBe(true);
-    expect(root(fixture).querySelectorAll('.nodes--lit .node').length).toBeGreaterThan(0);
-    expect(root(fixture).querySelectorAll('.nodes--lit .node.is-related').length).toBeGreaterThan(
-      0,
-    );
-    component.hoverNode(linked.node.id);
-    fixture.detectChanges();
-    expect(root(fixture).querySelector('.nodes')?.classList.contains('is-dimmed')).toBe(true);
+    expect(component.highlightedEdgeIds().size).toBeGreaterThan(0);
   });
 
   it('shows the licensed image and an evident summary in the detail card', async () => {
@@ -481,7 +477,6 @@ describe('KnowledgeNetworkComponent', () => {
     expect(component.labels().length).toBeGreaterThan(0);
     for (const label of component.labels()) expect(lit.has(label.id)).toBe(true);
     expect(component.edgeLabels()).toEqual([]);
-    expect(root(fixture).querySelector('.nodes')?.classList.contains('is-dimmed')).toBe(true);
   });
 
   it('explains the relation of the selected node: reading, nature and reason', async () => {
@@ -577,17 +572,6 @@ describe('KnowledgeNetworkComponent', () => {
     await vi.waitFor(() => expect(component.dragging()).toBe(false));
   });
 
-  // 3c36b88a: inside a chapter, one finger scrolls the reading instead of panning the map.
-  it('leaves single-finger touch to the page scroll when embedded', async () => {
-    const fixture = TestBed.createComponent(KnowledgeNetworkComponent);
-    fixture.componentRef.setInput('embedded', true);
-    fixture.detectChanges();
-    const component = fixture.componentInstance;
-    component.pointerDown(pointer('touch', 50, 50));
-    component.pointerMove(pointer('touch', 50, 200));
-    expect(component.dragging()).toBe(false);
-  });
-
   it('opens at the whole graph and calls that framing 100%', async () => {
     const fixture = await render();
     const component = fixture.componentInstance;
@@ -599,26 +583,6 @@ describe('KnowledgeNetworkComponent', () => {
     component.fit(false);
     expect(component.view().k).toBeCloseTo(base, 6);
     expect(component.zoomPercent()).toBe(100);
-  });
-
-  it('embeds in an atlas scope, selects its root and frames that atlas as 100%', async () => {
-    const fixture = TestBed.createComponent(KnowledgeNetworkComponent);
-    fixture.componentRef.setInput('embedded', true);
-    fixture.componentRef.setInput('scope', ['atlas-liberalism']);
-    fixture.componentRef.setInput('focus', 'ideology-liberalism');
-    fixture.detectChanges();
-    await vi.waitFor(() => expect(fixture.componentInstance.positions()).not.toBeNull());
-    const component = fixture.componentInstance;
-    component.size.set({ width: 1000, height: 700 });
-    component.fit(false);
-    fixture.detectChanges();
-    expect(component.visible().nodes.length).toBeGreaterThan(0);
-    expect(
-      component.visible().nodes.every((node) => node.collections.includes('atlas-liberalism')),
-    ).toBe(true);
-    expect(component.selectedId()).toBe('ideology-liberalism');
-    expect(component.zoomPercent()).toBe(100);
-    expect(root(fixture).querySelector('.detail')).toBeNull();
   });
 
   it('reframes with Home, ignores letter shortcuts on buttons and unwinds Escape in steps', async () => {
@@ -654,23 +618,6 @@ describe('KnowledgeNetworkComponent', () => {
     buttons[0].dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
     expect(document.activeElement).toBe(input);
     root(fixture).remove();
-  });
-
-  it('draws every link as the same plain line zoomed out, and tells the kinds up close', async () => {
-    const fixture = await render();
-    const component = fixture.componentInstance;
-    component.size.set({ width: 1400, height: 900 });
-    component.fit();
-    fixture.detectChanges();
-    const edge = component.drawnEdges()[0].edge;
-    expect(component.edgeDetailed(edge)).toBe(false);
-    const batch = root(fixture).querySelector('.edge-batch');
-    expect(batch).not.toBeNull();
-    expect(batch?.getAttribute('marker-end')).toBeNull();
-    expect(root(fixture).querySelectorAll('.edges line').length).toBe(0);
-    component.zoomBy(3, { x: 700, y: 450 });
-    fixture.detectChanges();
-    expect(component.edgeDetailed(edge)).toBe(true);
   });
 
   it('selects the node under a canvas click without drawing extra hit circles', async () => {
@@ -755,16 +702,17 @@ describe('KnowledgeNetworkComponent', () => {
     component.hoverFamily(edge.family);
     fixture.detectChanges();
     expect(component.hoveredFamilyId()).toBe(edge.family);
-    expect(component.dimmed()).toBe(true);
-    expect(component.litEdges().some((item) => item.edge.id === edge.id)).toBe(true);
-    expect(component.litEdges().every((item) => item.family.id === edge.family)).toBe(true);
-    expect(root(fixture).querySelector('.nodes')?.classList.contains('is-dimmed')).toBe(true);
-    expect(root(fixture).querySelector('.edge-rest')?.classList.contains('is-dimmed')).toBe(true);
+    expect(component.highlightedEdgeIds().has(edge.id)).toBe(true);
+    expect(
+      component
+        .visible()
+        .edges.filter((item) => component.highlightedEdgeIds().has(item.id))
+        .every((item) => item.family === edge.family),
+    ).toBe(true);
 
     component.hoverFamily(null);
     fixture.detectChanges();
-    expect(component.dimmed()).toBe(false);
-    expect(component.litEdges().length).toBe(0);
+    expect(component.highlightedEdgeIds().size).toBe(0);
   });
 
   it('supports interactive path slot selection from search and from a selected node', async () => {
@@ -798,6 +746,51 @@ describe('KnowledgeNetworkComponent', () => {
     expect(component.pathMode()).toBe(true);
     expect(component.pathFrom()).toBe(edge.target);
     expect(component.pathTargetSlot()).toBe('to');
+  });
+
+  it('lets the record link navigate while a search selection has a pending URL update', async () => {
+    const router = TestBed.inject(Router);
+    let startRecord!: () => void;
+    let finishRecord!: (ready: boolean) => void;
+    const recordStarted = new Promise<void>((resolve) => (startRecord = resolve));
+    const recordReady = new Promise<boolean>((resolve) => (finishRecord = resolve));
+    router.resetConfig([
+      ...router.config,
+      {
+        path: 'verbete/:slug',
+        component: TestRecordComponent,
+        resolve: {
+          record: () => {
+            startRecord();
+            return recordReady;
+          },
+        },
+      },
+    ]);
+    const harness = await RouterTestingHarness.create();
+    const component = await harness.navigateByUrl('/grafos', KnowledgeNetworkComponent);
+    await vi.waitFor(() => expect(component.positions()).not.toBeNull());
+    harness.detectChanges();
+    const node = component.visible().nodes[0];
+    const syncSelection = vi.spyOn(router, 'navigate');
+
+    vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] });
+    try {
+      component.selectFromSearch(node.id);
+      harness.detectChanges();
+      const recordLink =
+        harness.routeNativeElement!.querySelector<HTMLAnchorElement>('.detail__open');
+      expect(recordLink).not.toBeNull();
+      recordLink!.click();
+      await recordStarted;
+      await vi.advanceTimersByTimeAsync(0);
+      expect(syncSelection).not.toHaveBeenCalled();
+    } finally {
+      finishRecord(true);
+      vi.useRealTimers();
+    }
+
+    await vi.waitFor(() => expect(router.url).toBe(`/verbete/${node.slug}`));
   });
 
   it('auto-opens at least one connection group for every connected node (including navigation-only nodes)', async () => {
@@ -845,9 +838,7 @@ describe('KnowledgeNetworkComponent', () => {
     const labelsWhileHovering = new Set(component.labels().map((l) => l.id));
     expect(labelsWhileHovering.has(selected.node.id)).toBe(true);
     expect(labelsWhileHovering.has(other.node.id)).toBe(true);
-    expect(component.highlightedNodes().some((item) => item.node.id === selected.node.id)).toBe(
-      true,
-    );
+    expect(component.sigmaSelection()).not.toBeNull();
   });
   it('opens with a first card that names doors into the graph and steps aside once one is picked', async () => {
     const fixture = await render();
@@ -866,19 +857,32 @@ describe('KnowledgeNetworkComponent', () => {
     fixture.detectChanges();
     expect(card()).toBeNull();
   });
-  it('suggests the best-connected neighbours of the selection and follows one', async () => {
+  it('suggests only contextual history or action links and follows one', async () => {
     const fixture = await render();
     const instance = fixture.componentInstance;
-    const target = instance.visible().nodes.find((node) => node.degree >= 2);
+    const edge = instance
+      .visible()
+      .edges.find(
+        (item) =>
+          (item.weight === 'historical' || item.weight === 'action') &&
+          (item.nature === 'stated' || item.nature === 'editorial') &&
+          item.context,
+      );
+    const target = instance.visible().nodes.find((node) => node.id === edge?.source);
     expect(target).toBeTruthy();
     instance.select(target!.id);
     fixture.detectChanges();
     const steps = instance.nextSteps();
-    const degrees = steps.map((step) => step.degree);
 
     expect(steps.length).toBeGreaterThan(0);
     expect(steps.length).toBeLessThanOrEqual(3);
-    expect(degrees).toEqual([...degrees].sort((a, b) => b - a));
+    for (const step of steps) {
+      const match = instance
+        .selectedLinks()
+        .find((link) => link.other.id === step.id && instance.reasonOf(link.edge) === step.reason);
+      expect(['historical', 'action']).toContain(match?.edge.weight);
+      expect(['stated', 'editorial']).toContain(match?.edge.nature);
+    }
     expect(root(fixture).querySelector('app-network-next h3')?.textContent).toContain(
       'Para onde seguir',
     );

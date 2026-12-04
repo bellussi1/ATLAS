@@ -7,10 +7,11 @@ export interface NetworkNextStep {
   readonly icon: IconKind;
   /** How the selected record relates to this one: "influenciou", "foi influenciado por". */
   readonly verb: string;
-  readonly degree: number;
+  readonly reason: string;
+  readonly source: string | null;
 }
 
-/** "Para onde seguir": the best-connected neighbours of the selected record, one click away. */
+/** "Para onde seguir": contextual links of the selected record, one click away. */
 @Component({
   selector: 'app-network-next',
   imports: [AtlasKindIconComponent],

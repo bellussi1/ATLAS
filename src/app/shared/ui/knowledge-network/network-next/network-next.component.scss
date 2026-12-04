@@ -4,17 +4,13 @@
 
 .next {
   display: grid;
-  gap: 0.35rem;
+  gap: 0.55rem;
+  padding-block: 0.85rem;
+  border-block: 1px solid var(--color-border);
   h3 {
     margin: 0;
-    font: 700 var(--text-small)/1.2 var(--font-primary);
+    font: 800 var(--text-body)/1.2 var(--font-primary);
   }
-}
-
-.next__hint {
-  margin: 0;
-  color: var(--color-ink-muted);
-  font: 400 var(--text-caption)/1.4 var(--font-primary);
 }
 
 .next__list {
@@ -22,6 +18,9 @@
   margin: 0;
   padding: 0;
   list-style: none;
+  > li + li {
+    border-top: 1px solid var(--color-border);
+  }
 }
 
 .next__item {
@@ -33,7 +32,6 @@
   min-height: 2.75rem;
   padding: 0.35rem 0.25rem;
   border: 0;
-  border-bottom: 1px solid var(--color-border);
   background: transparent;
   color: var(--color-ink);
   text-align: left;
@@ -54,4 +52,23 @@
 
 .next__name {
   font: 650 var(--text-small)/1.25 var(--font-primary);
+}
+
+.next__reason,
+.next__source {
+  margin: 0 0 0.5rem 2.35rem;
+  font-family: var(--font-primary);
+  line-height: 1.45;
+}
+.next__reason {
+  font-size: var(--text-small);
+}
+.next__source {
+  color: var(--color-ink-muted);
+  font-size: var(--text-caption);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .next__item {
+    transition: background-color var(--motion-fast) var(--ease-out);
+  }
 }

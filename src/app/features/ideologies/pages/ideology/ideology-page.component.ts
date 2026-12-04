@@ -192,6 +192,7 @@ export class IdeologyPageComponent {
       anchor: c.anchor,
       title: c.title,
       minutes: c.minutes,
+      coverage: c.coverage,
       group: chapterGroup(c.id),
       studyStatus: this.chapterStudyStatus(c.anchor),
     })),
