@@ -1074,7 +1074,7 @@
       "branchSingular": ["desvio", "branch"],
       "branchPlural": ["desvios", "branches"]
     },
-    "readings.label": ["Passa pelas leituras", "Crosses readings"],
+    "readings.label": ["Leituras deste itinerário", "Readings on this itinerary"],
     "aiNotice": [
       "Conferência assistida por IA (sem revisão humana).",
       "AI-assisted check (no human review)."
@@ -1082,9 +1082,8 @@
     "start": ["Começar pela parada 1", "Start at stop 1"],
     "index": {
       "title": ["Percurso", "Path"],
+      "viewStops": ["Ver paradas", "View stops"],
       "progress": ["parada {{current}} de {{total}}", "stop {{current}} of {{total}}"],
-      "branchesAria": ["Desvios desta parada", "Branches from this stop"],
-      "endTitle": ["Depois do percurso", "After the path"],
       "endSub": ["Leituras e itinerários", "Readings and itineraries"]
     },
     "stops.aria": ["Paradas do itinerário", "Itinerary stops"],
@@ -1093,17 +1092,13 @@
       "whyHere": ["Por que vem aqui.", "Why it is here."],
       "open": ["Abrir {{kind}}", "Open {{kind}}"],
       "preview": ["Prévia da ficha", "Entry preview"],
+      "support": ["Contexto e fontes", "Context and sources"],
+      "contextOnly": ["Contexto da parada", "Context for this stop"],
       "markRead": ["Marcar como lida", "Mark as read"],
       "markedRead": ["Lida", "Read"],
       "readState": ["lida", "read"],
       "relatedLabel": ["Para ir além desta parada", "To go beyond this stop"],
       "readingChip": ["Leitura", "Reading"],
-      "contextSummary": [
-        "Na ficha do acervo · {{count}} {{word}}",
-        "In the archive record · {{count}} {{word}}"
-      ],
-      "relationSingular": ["ligação", "link"],
-      "relationPlural": ["ligações", "links"],
       "claimsAria": ["Registros documentados da ficha", "Documented claims from the record"],
       "sourcesAria": ["Fontes desta parada", "Sources for this stop"],
       "gapLabel": ["Lacuna registrada:", "Recorded gap:"]
@@ -1118,12 +1113,13 @@
     "branches.aria": ["Desvios a partir da parada {{index}}", "Branches from stop {{index}}"],
     "branch": {
       "kicker": ["Desvio opcional", "Optional branch"],
+      "optionalPlural": ["{{count}} desvios opcionais", "{{count}} optional branches"],
       "questionLabel": ["Pergunta do desvio:", "Branch question:"],
-      "returnsTo": ["Retorna ao eixo na parada:", "Returns to main axis at stop:"],
+      "returnsTo": ["Retome na parada {{index}}", "Resume at stop {{index}}"],
       "exitsTo": ["Termina fora do percurso: {{exit}}", "Exits the path: {{exit}}"]
     },
     "nextStop": {
-      "label": ["Próxima · parada {{index}}", "Next · stop {{index}}"],
+      "label": ["Ir à parada {{index}}", "Go to stop {{index}}"],
       "endLabel": ["Fim do percurso", "End of path"],
       "endTitle": ["Para onde seguir", "Where to go next"]
     },

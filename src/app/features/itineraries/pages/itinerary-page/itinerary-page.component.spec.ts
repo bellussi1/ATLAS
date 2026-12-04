@@ -31,7 +31,10 @@ describe('ItineraryPageComponent', () => {
         ...provideContentFixture(),
         {
           provide: ActivatedRoute,
-          useValue: { paramMap: of(convertToParamMap({ slug: 'comparativo-liberdade' })) },
+          useValue: {
+            paramMap: of(convertToParamMap({ slug: 'comparativo-liberdade' })),
+            fragment: of(null),
+          },
         },
         {
           provide: ItineraryRepository,
@@ -50,7 +53,7 @@ describe('ItineraryPageComponent', () => {
 
     const root = fixture.nativeElement as HTMLElement;
     expect(root.querySelector('h1')?.textContent).toContain(fixtureItinerary.title);
-    expect(root.querySelectorAll('.roadmap-overview__node').length).toBe(6);
+    expect(root.querySelectorAll('.roadmap-overview__node').length).toBe(0);
     expect(root.querySelectorAll('.roadmap-node__pin').length).toBe(6);
     expect(root.querySelectorAll('.stop').length).toBe(6);
     expect(root.querySelectorAll('.branch').length).toBe(2);
@@ -96,7 +99,10 @@ describe('ItineraryPageComponent', () => {
         provideRouter([]),
         provideHttpClient(),
         ...provideContentFixture(),
-        { provide: ActivatedRoute, useValue: { paramMap: params, snapshot: {} } },
+        {
+          provide: ActivatedRoute,
+          useValue: { paramMap: params, fragment: of(null), snapshot: {} },
+        },
         {
           provide: ItineraryRepository,
           useValue: {
@@ -146,7 +152,10 @@ describe('ItineraryPageComponent', () => {
         ...provideContentFixture(),
         {
           provide: ActivatedRoute,
-          useValue: { paramMap: of(convertToParamMap({ slug: 'inexistente' })) },
+          useValue: {
+            paramMap: of(convertToParamMap({ slug: 'inexistente' })),
+            fragment: of(null),
+          },
         },
         {
           provide: ItineraryRepository,
