@@ -366,10 +366,22 @@ test('the wheel suppresses node hover while the map moves', async ({ page }) => 
   expect(spot).not.toBeNull();
   await page.mouse.move(spot!.x, spot!.y);
   await expect(page.locator('.tip')).toBeVisible();
+  const stage = page.locator('.stage');
+  await stage.evaluate((element) => {
+    const observer = new MutationObserver(() => {
+      if (!element.classList.contains('stage--busy') || element.querySelector('.tip')) return;
+      element.setAttribute('data-test-hover-suppressed', 'true');
+      observer.disconnect();
+    });
+    observer.observe(element, {
+      attributes: true,
+      attributeFilter: ['class'],
+      subtree: true,
+      childList: true,
+    });
+  });
   await page.mouse.wheel(0, -400);
-  await expect(page.locator('.stage')).toHaveClass(/stage--busy/);
-  await expect(page.locator('.tip')).toHaveCount(0);
-  await expect(page.locator('.tip')).toHaveCount(0);
+  await expect(stage).toHaveAttribute('data-test-hover-suppressed', 'true');
 });
 
 test('a selected node lists each link with its reading, nature and reason', async ({ page }) => {
