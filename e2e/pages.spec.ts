@@ -684,7 +684,7 @@ test('chapter sources fold and the integral bibliography stays in its own sectio
     if (await more.count()) {
       await expect(more).toBeVisible();
       await more.click();
-      expect(await bibliography.locator('li').count()).toBeGreaterThan(shown);
+      await expect.poll(() => bibliography.locator('li').count()).toBeGreaterThan(shown);
     }
   }
 
