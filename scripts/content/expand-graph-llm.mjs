@@ -5,7 +5,7 @@
  * Cada par candidato passa por verificação profunda com LLM local (Ollama) antes da promoção.
  */
 import { createHash } from 'node:crypto';
-import { readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 
 import { readSourceGraph, writeSourceGraph } from './source-graph.mjs';
@@ -73,27 +73,51 @@ async function verifyWithOllama(pair) {
     `Passagem citada: "${pair.claim.text}"`,
   ].join('\n');
 
-  const response = await fetch(`${OLLAMA_URL}/api/generate`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      model: MODEL,
-      prompt,
-      format: 'json',
-      stream: false,
-      options: { temperature: 0, num_predict: 180 },
-    }),
-  });
-  if (!response.ok) throw new Error(`Ollama HTTP ${response.status}`);
-  const payload = await response.json();
-  const parsed = JSON.parse(payload.response);
-  const type = VALID_TYPES.has(parsed.type) ? parsed.type : 'documented-association';
-  return {
-    sustenta: Boolean(parsed.sustenta),
-    type,
-    reverse_direction: Boolean(parsed.reverse_direction),
-    reason: String(parsed.reason || '').trim(),
-  };
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      const response = await fetch(`${OLLAMA_URL}/api/generate`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        signal: AbortSignal.timeout(60000),
+        body: JSON.stringify({
+          model: MODEL,
+          prompt,
+          format: 'json',
+          stream: false,
+          options: { temperature: 0, num_predict: 180 },
+        }),
+      });
+      if (!response.ok) throw new Error(`Ollama HTTP ${response.status}`);
+      const payload = await response.json();
+      const parsed = JSON.parse(payload.response);
+      if (
+        typeof parsed.sustenta !== 'boolean' ||
+        typeof parsed.reverse_direction !== 'boolean' ||
+        typeof parsed.reason !== 'string' ||
+        !parsed.reason.trim()
+      ) {
+        throw new Error('Ollama devolveu um parecer incompleto');
+      }
+      let type = VALID_TYPES.has(parsed.type) ? parsed.type : 'documented-association';
+      const reverse = parsed.reverse_direction;
+      const effectiveFrom = reverse ? pair.to : pair.from;
+      const effectiveTo = reverse ? pair.from : pair.to;
+      if (
+        (type === 'wrote' || type === 'authored') &&
+        !(effectiveFrom.kind === 'person' && effectiveTo.kind === 'work')
+      ) {
+        type = 'documented-association';
+      }
+      return {
+        sustenta: parsed.sustenta,
+        type,
+        reverse_direction: reverse,
+        reason: parsed.reason.trim(),
+      };
+    } catch (err) {
+      if (attempt === 2) throw err;
+    }
+  }
 }
 
 async function main() {
@@ -114,7 +138,7 @@ async function main() {
   for (const atlas of graph.atlases) {
     for (const entity of atlas.entities) {
       entityById.set(entity.id, entity);
-      degree.set(entity.id, 0);
+      if (!degree.has(entity.id)) degree.set(entity.id, 0);
     }
     for (const citation of atlas.citations) citationById.set(citation.id, citation);
     for (const claim of atlas.claims) {
@@ -295,12 +319,14 @@ async function main() {
   }
 
   if (!dryRun && promoted > 0) {
-    await writeSourceGraph(graph, resolve('content/knowledge'));
+    await writeSourceGraph(graph, { directory: resolve('content/knowledge') });
   }
 
   const outName = brazilOnly ? 'expand_graph_llm_brazil.json' : 'expand_graph_llm.json';
+  const outputDirectory = resolve(dryRun ? 'generated' : 'experiments/rag/eval/runs');
+  await mkdir(outputDirectory, { recursive: true });
   await writeFile(
-    join(resolve('experiments/rag/eval/runs'), outName),
+    join(outputDirectory, outName),
     `${JSON.stringify(
       {
         generated_at: new Date().toISOString(),
