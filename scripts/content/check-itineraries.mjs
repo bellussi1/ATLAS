@@ -20,10 +20,18 @@ const projectRoot = fileURLToPath(new URL('../../', import.meta.url));
 export async function checkItineraries(root = projectRoot) {
   const graph = await readSourceGraph(join(root, 'content/knowledge'));
   const readings = new Map(
-    Object.entries(publishedIdeologies).map(([slug, entry]) => [
-      slug,
-      { listed: !entry?.unlisted },
-    ]),
+    await Promise.all(
+      Object.entries(publishedIdeologies).map(async ([slug, entry]) => {
+        const page = JSON.parse(await readFile(join(root, entry.page), 'utf8'));
+        return [
+          slug,
+          {
+            listed: !entry.unlisted,
+            chapterAnchors: new Set(page.chapters.map((chapter) => chapter.anchor)),
+          },
+        ];
+      }),
+    ),
   );
   const dirs = ['content/itineraries', 'content/itineraries/examples'];
   const report = { checked: 0, verified: 0, reviewedAi: 0, warnings: [], errors: [] };

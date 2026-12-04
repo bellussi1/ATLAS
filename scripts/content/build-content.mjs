@@ -325,9 +325,12 @@ export async function buildContent({
     .filter((name) => name.endsWith('.json'))
     .sort();
   const readingStatusMap = new Map(
-    Object.entries(publishedIdeologies).map(([slug, entry]) => [
+    readings.map(({ slug, page }) => [
       slug,
-      { listed: !entry?.unlisted },
+      {
+        listed: !publishedIdeologies[slug].unlisted,
+        chapterAnchors: new Set(page.chapters.map((chapter) => chapter.anchor)),
+      },
     ]),
   );
   const parsedItineraries = [];
