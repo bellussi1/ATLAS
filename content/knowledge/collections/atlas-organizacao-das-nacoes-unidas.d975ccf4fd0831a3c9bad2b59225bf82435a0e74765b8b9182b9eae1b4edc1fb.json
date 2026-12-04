@@ -2364,42 +2364,6 @@
       }
     },
     {
-      "id": "rel-onda30-wiki-topic-carta-das-nacoes-unidas-wiki-topic-tribunal-internacional-de-justica",
-      "fromEntityId": "wiki-topic-carta-das-nacoes-unidas",
-      "toEntityId": "wiki-topic-tribunal-internacional-de-justica",
-      "type": "documented-association",
-      "label": "instituiu o",
-      "reverseLabel": "foi instituído pela",
-      "context": "[conferência de IA] Carta das Nações Unidas instituiu o Tribunal Internacional de Justiça, segundo Tribunal Internacional de Justiça (Wikipédia pt).",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-tribunal-internacional-de-justica-rel-onda30-01"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Tribunal_Internacional_de_Justi%C3%A7a",
-        "retrievedAt": "2026-11-28"
-      }
-    },
-    {
-      "id": "rel-exp-wiki-topic-declaracao-universal-dos-direitos-humanos-wiki-topic-carta-das-nacoes-unidas",
-      "fromEntityId": "wiki-topic-declaracao-universal-dos-direitos-humanos",
-      "toEntityId": "wiki-topic-carta-das-nacoes-unidas",
-      "type": "influenced",
-      "label": "especificou",
-      "reverseLabel": "foi especificada por",
-      "context": "[conferência de IA] Relação com Carta das Nações Unidas: especificou os direitos previstos na.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-declaracao-universal-dos-direitos-humanos-003"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Declara%C3%A7%C3%A3o_Universal_dos_Direitos_Humanos",
-        "retrievedAt": "2026-11-27"
-      }
-    },
-    {
       "id": "rel-exp-wiki-topic-tribunal-internacional-de-justica-wiki-topic-nova-iorque",
       "fromEntityId": "wiki-topic-tribunal-internacional-de-justica",
       "toEntityId": "wiki-topic-nova-iorque",
@@ -2431,19 +2395,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-exp-person-hansa-mehta-wiki-topic-direitos-humanos",
-      "fromEntityId": "person-hansa-mehta",
-      "toEntityId": "wiki-topic-direitos-humanos",
-      "type": "participated_in",
-      "label": "participou",
-      "reverseLabel": "foi discutido por",
-      "context": "[conferência de IA] Em maio de 1948, Hansa Mehta representou a Índia na Comissão de Direitos Humanos da ONU e interveio na discussão sobre o primeiro artigo da futura declaração.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-acervo-person-hansa-mehta-01"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-exp-work-convencao-estatuto-refugiados-1951-wiki-topic-genebra",
       "fromEntityId": "work-convencao-estatuto-refugiados-1951",
       "toEntityId": "wiki-topic-genebra",
@@ -2470,58 +2421,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-event-conferencia-de-wiki-topic-organizac-e3cfbe",
-      "fromEntityId": "event-conferencia-de-dumbarton-oaks",
-      "toEntityId": "wiki-topic-organizacao-internacional",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] As delegações dos Estados Unidos, do Reino Unido, da União Soviética e da China negociaram propostas para uma organização internacional em 1944.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-acervo-event-conferencia-de-dumbarton-oaks-01"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-event-conferencia-de-wiki-topic-organizac-8291e8",
-      "fromEntityId": "event-conferencia-de-dumbarton-oaks",
-      "toEntityId": "wiki-topic-organizacao",
-      "type": "documented-association",
-      "label": "associação documentada com",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] As delegações dos Estados Unidos, do Reino Unido, da União Soviética e da China negociaram propostas para uma organização internacional em 1944.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-acervo-event-conferencia-de-dumbarton-oaks-01"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-event-conferencia-de-wiki-topic-coloniali-15198b",
-      "fromEntityId": "event-conferencia-de-bandung",
-      "toEntityId": "wiki-topic-colonialismo",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] O comunicado defendeu a autodeterminação dos povos, invocou a Carta das Nações Unidas e pediu o fim do colonialismo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-acervo-event-conferencia-de-bandung-02"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-event-conferencia-de-wiki-topic-autodeter-b6df02",
-      "fromEntityId": "event-conferencia-de-bandung",
-      "toEntityId": "wiki-topic-autodeterminacao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O comunicado defendeu a autodeterminação dos povos, invocou a Carta das Nações Unidas e pediu o fim do colonialismo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-acervo-event-conferencia-de-bandung-02"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-work-convencao-preve-wiki-topic-genocidio-905508",
       "fromEntityId": "work-convencao-prevencao-repressao-genocidio",
       "toEntityId": "wiki-topic-genocidio",
@@ -2532,45 +2431,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-acervo-work-convencao-prevencao-repressao-genocidio-01"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-ideology-ujamaa-wiki-topic-familia-33b421",
-      "fromEntityId": "ideology-ujamaa",
-      "toEntityId": "wiki-topic-familia",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] No folheto de 1962, Nyerere definiu o Ujamaa pela ideia de família extensa e apresentou o cuidado mútuo como base da organização socialista.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-acervo-ideology-ujamaa-01"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-ideology-ujamaa-wiki-topic-organizac-fc4269",
-      "fromEntityId": "ideology-ujamaa",
-      "toEntityId": "wiki-topic-organizacao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] No folheto de 1962, Nyerere definiu o Ujamaa pela ideia de família extensa e apresentou o cuidado mútuo como base da organização socialista.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-acervo-ideology-ujamaa-01"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-ideology-ujamaa-wiki-topic-riqueza-bb065e",
-      "fromEntityId": "ideology-ujamaa",
-      "toEntityId": "wiki-topic-riqueza",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Nyerere defendeu que cada integrante da comunidade contribuísse com trabalho e criticou a acumulação de riqueza à custa do trabalho alheio.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-acervo-ideology-ujamaa-02"],
       "editorialStatus": "pending"
     },
     {
@@ -2651,19 +2511,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-tribunal-internacional-de-justica-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-tribunal--wiki-topic-conselho--f4c9d2",
-      "fromEntityId": "wiki-topic-tribunal-internacional-de-justica",
-      "toEntityId": "wiki-topic-conselho-de-seguranca-das-nacoes-unidas",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Relação com Conselho de Segurança das Nações Unidas: cumprimento de sentenças pode depender do.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-tribunal-internacional-de-justica-006"],
       "editorialStatus": "pending"
     },
     {

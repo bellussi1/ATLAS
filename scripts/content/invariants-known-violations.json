@@ -3,6 +3,7 @@
   "duplicateRelations": [
     "rel-wd-person-leon-trotsky-p112-wiki-topic-quarta-internacional",
     "rel-wiki-ideologia-taoismo-001",
+    "rel-wiki-ideology-ordoliberalism-003",
     "rel-wiki-obra-a-theory-of-justice-001",
     "rel-wiki-obra-que-fazer-lenin-001",
     "rel-wiki-obra-teoria-dos-sentimentos-morais-001",
@@ -11,7 +12,6 @@
     "rel-wiki-pessoa-charles-fourier-004",
     "rel-wiki-pessoa-chuang-tzu-001",
     "rel-wiki-pessoa-henri-de-saint-simon-002",
-    "rel-wiki-pessoa-louis-blanc-005",
     "rel-wiki-pessoa-milton-friedman-001",
     "rel-wiki-pessoa-robert-owen-001",
     "rel-wiki-topic-a-riqueza-das-nacoes-001",
@@ -32,7 +32,6 @@
     "rel-wiki-topic-die-neue-zeit-001",
     "rel-wiki-topic-dietrich-eckart-002",
     "rel-wiki-topic-dinastia-piasta-001",
-    "rel-wiki-topic-direita-politica-001",
     "rel-wiki-topic-equador-003",
     "rel-wiki-topic-eric-hobsbawm-003",
     "rel-wiki-topic-escola-austriaca-001",
@@ -53,7 +52,6 @@
     "rel-wiki-topic-jean-jacques-rousseau-003",
     "rel-wiki-topic-jiang-zemin-002",
     "rel-wiki-topic-joao-goulart-003",
-    "rel-wiki-topic-jose-marti-003",
     "rel-wiki-topic-jose-marti-004",
     "rel-wiki-topic-juan-domingo-peron-002",
     "rel-wiki-topic-l-annee-sociologique-001",
@@ -108,23 +106,13 @@
     "rel-wiki-topic-vaticano-001",
     "rel-wiki-topic-walden-001"
   ],
-  "influenceCycles": [
-    "rel-ai-exp-wiki-ideologia-traba-wiki-topic-partido-d-dcfe07",
-    "rel-ai-exp-wiki-topic-partido-d-wiki-topic-partido-t-755c07",
-    "rel-ai-exp-wiki-topic-partido-t-wiki-ideologia-traba-d63cc6",
-    "rel-ai-exp-wiki-topic-politica-do-b-wiki-topic-presidenciali-223",
-    "rel-ai-exp-wiki-topic-presidenc-wiki-topic-president-437fa6",
-    "rel-ai-exp-wiki-topic-president-wiki-topic-politica--6a5d9e"
-  ],
+  "influenceCycles": [],
   "temporalInfluence": [
     "rel-ai-exp-wiki-topic-leis-antissoc-event-paris-commune-153",
-    "rel-ai-exp-wiki-topic-partido-d-wiki-topic-partido-t-755c07",
-    "rel-ai-exp-wiki-topic-partido-t-wiki-topic-partido-t-380e8f",
     "rel-exp-event-american-revolution-ideology-liberalism",
     "rel-exp-ideology-leninism-wiki-topic-revolucao-de-outubro",
     "rel-exp-wiki-topic-era-dos-extremos-wiki-topic-primeira-guerra-mundial",
     "rel-exp-wiki-topic-guerras-napoleonicas-event-french-revolution",
-    "rel-exp-wiki-topic-pandemia-de-covid-19-wiki-topic-grande-depressao",
     "rel-exp-wiki-topic-partido-trabalhista-brasileiro-1979-wiki-topic-getulio-vargas"
   ],
   "authorshipKinds": [
@@ -148,5 +136,28 @@
     "rel-wiki-topic-metafisica-001",
     "rel-wiki-topic-murray-bookchin-003",
     "rel-wiki-topic-raoul-vaneigem-001"
+  ],
+  "auditIsolatedEntities": [
+    "concept-methodology",
+    "person-jose-carlos-mariategui",
+    "wiki-topic-bolsa-de-valores",
+    "wiki-topic-budismo",
+    "wiki-topic-capital-economia",
+    "wiki-topic-coercao",
+    "wiki-topic-copa-america",
+    "wiki-topic-desigualdade-economica",
+    "wiki-topic-distribuicao-de-renda",
+    "wiki-topic-ensino-medio",
+    "wiki-topic-francois-quesnay",
+    "wiki-topic-international-standard-book-number",
+    "wiki-topic-inverno",
+    "wiki-topic-jaime-ii-de-inglaterra",
+    "wiki-topic-livre-associacao-conceito",
+    "wiki-topic-ludismo",
+    "wiki-topic-objetivismo",
+    "wiki-topic-poesia",
+    "wiki-topic-pseudociencia",
+    "wiki-topic-suicidio",
+    "wiki-topic-wilhelm-weitling"
   ]
 }

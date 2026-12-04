@@ -7325,24 +7325,6 @@
       }
     },
     {
-      "id": "rel-exp-wiki-topic-jaime-ii-de-inglaterra-wiki-topic-londres",
-      "fromEntityId": "wiki-topic-jaime-ii-de-inglaterra",
-      "toEntityId": "wiki-topic-londres",
-      "type": "documented-association",
-      "label": "nasceu",
-      "reverseLabel": "hospedou",
-      "context": "[conferência de IA] Jaime era o segundo filho do rei Carlos I e de Henriqueta Maria da França, nascido em Londres em 1633.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-jaime-ii-de-inglaterra-001"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Jaime_II_de_Inglaterra",
-        "retrievedAt": "2026-11-17"
-      }
-    },
-    {
       "id": "rel-exp-wiki-topic-guerras-civis-afegas-wiki-topic-forcas-armadas",
       "fromEntityId": "wiki-topic-guerras-civis-afegas",
       "toEntityId": "wiki-topic-forcas-armadas",
@@ -7412,24 +7394,6 @@
       },
       "uncertainty": "low",
       "evidenceIds": ["ev-primary-bdsf-dallari-1987"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-institutional-dallari-ditadura-militar",
-      "fromEntityId": "wiki-topic-dalmo-dallari",
-      "toEntityId": "wiki-topic-ditadura-militar-brasileira",
-      "type": "reacted_against",
-      "label": "atuou na resistência jurídica e de direitos humanos contra a",
-      "reverseLabel": "enfrentou a oposição jurídica e de direitos humanos de",
-      "context": "[conferência de IA] Segundo nota institucional da Faculdade de Direito da USP, Dalmo de Abreu Dallari atuou na Comissão de Justiça e Paz de São Paulo em defesa de perseguidos políticos durante a ditadura militar brasileira.",
-      "temporalExtent": {
-        "startYear": 1964,
-        "endYear": 1985,
-        "precision": "range",
-        "label": "1964–1985"
-      },
-      "uncertainty": "low",
-      "evidenceIds": ["ev-institutional-fdusp-dallari-2022"],
       "editorialStatus": "pending"
     },
     {
@@ -7505,24 +7469,6 @@
       }
     },
     {
-      "id": "rel-exp-wiki-topic-miguel-angel-asturias-wiki-topic-guatemala",
-      "fromEntityId": "wiki-topic-miguel-angel-asturias",
-      "toEntityId": "wiki-topic-guatemala",
-      "type": "documented-association",
-      "label": "nasceu na",
-      "reverseLabel": "foi país natal de",
-      "context": "[conferência de IA] Asturias nasceu e cresceu na Guatemala, mas viveu grande parte da vida adulta no exterior.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-miguel-angel-asturias-001"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Miguel_%C3%81ngel_Asturias",
-        "retrievedAt": "2026-11-17"
-      }
-    },
-    {
       "id": "rel-exp-wiki-topic-miguel-angel-asturias-wiki-topic-paris",
       "fromEntityId": "wiki-topic-miguel-angel-asturias",
       "toEntityId": "wiki-topic-paris",
@@ -7566,24 +7512,6 @@
       "label": "representou vertente católica ligada ao",
       "reverseLabel": "incluiu no Brasil a atuação política de",
       "context": "[conferência de IA] A fundação e liderança da Sociedade Brasileira de Defesa da Tradição, Família e Propriedade situam a atuação de Plinio Corrêa de Oliveira no campo conservador e tradicionalista brasileiro.",
-      "temporalExtent": {
-        "startYear": 1960,
-        "endYear": 1995,
-        "precision": "range",
-        "label": "1960–1995"
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-onda1b-plinio-zanotto-2010"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-onda1b-plinio-brasil",
-      "fromEntityId": "wiki-topic-plinio-correa-de-oliveira",
-      "toEntityId": "country-brazil",
-      "type": "documented-association",
-      "label": "fundou e dirigiu a TFP entre 1960 e 1995 no",
-      "reverseLabel": "abrigou a atuação da TFP dirigida por",
-      "context": "[conferência de IA] Segundo estudo de Gizele Zanotto (2010), Plinio Corrêa de Oliveira fundou em 1960 no Brasil a TFP e exerceu sua liderança até 1995.",
       "temporalExtent": {
         "startYear": 1960,
         "endYear": 1995,
@@ -7646,24 +7574,6 @@
       },
       "uncertainty": "low",
       "evidenceIds": ["ev-onda1b-ayacucho-capitulacion-1824"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-onda1b-bolivar-ayacucho",
-      "fromEntityId": "wiki-topic-simon-bolivar",
-      "toEntityId": "wiki-topic-batalha-de-ayacucho",
-      "type": "documented-association",
-      "label": "encarregou Antonio José de Sucre da campanha da",
-      "reverseLabel": "ocorreu na campanha comandada por Sucre sob encargo de",
-      "context": "[conferência de IA] Conforme registro institucional da Biblioteca Nacional del Perú, a campanha que culminou na vitória de 9 de dezembro de 1824 foi comandada por Antonio José de Sucre por encargo de Simón Bolívar.",
-      "temporalExtent": {
-        "startYear": 1824,
-        "endYear": 1824,
-        "precision": "year",
-        "label": "1824"
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-ayacucho-bnp"],
       "editorialStatus": "pending"
     },
     {
@@ -7814,24 +7724,6 @@
       }
     },
     {
-      "id": "rel-exp-wiki-acontecimento-revolucao-de-fevereiro-person-vladimir-lenin",
-      "fromEntityId": "wiki-acontecimento-revolucao-de-fevereiro",
-      "toEntityId": "person-vladimir-lenin",
-      "type": "influenced",
-      "label": "gerou",
-      "reverseLabel": "foi gerado por",
-      "context": "[conferência de IA] Relação com Vladimir Lenin: gerou o contexto do retorno à Rússia de.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-acontecimento-revolucao-de-fevereiro-005"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_de_Fevereiro",
-        "retrievedAt": "2026-11-27"
-      }
-    },
-    {
       "id": "rel-exp-wiki-topic-guerras-civis-afegas-wiki-topic-arabia-saudita",
       "fromEntityId": "wiki-topic-guerras-civis-afegas",
       "toEntityId": "wiki-topic-arabia-saudita",
@@ -7976,24 +7868,6 @@
       }
     },
     {
-      "id": "rel-exp-wiki-acontecimento-revolta-de-kronstadt-wiki-topic-bolchevique",
-      "fromEntityId": "wiki-acontecimento-revolta-de-kronstadt",
-      "toEntityId": "wiki-topic-bolchevique",
-      "type": "reacted_against",
-      "label": "opôs-se a",
-      "reverseLabel": "foi opositor de",
-      "context": "[conferência de IA] Os rebeldes exigiam eleição de novos sovietes, inclusão de partidos socialistas e anarquistas, fim do monopólio bolchevique, liberdade econômica para camponeses e operários e restauração de direitos civis.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-acontecimento-revolta-de-kronstadt-007"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Revolta_de_Kronstadt",
-        "retrievedAt": "2026-11-27"
-      }
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-amish-wiki-topic-liberdade-e57008",
       "fromEntityId": "wiki-topic-amish",
       "toEntityId": "wiki-topic-liberdade-religiosa",
@@ -8004,32 +7878,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-amish-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-guerra-de-wiki-topic-guerra-7a9a22",
-      "fromEntityId": "wiki-topic-guerra-de-independencia-argelina",
-      "toEntityId": "wiki-topic-guerra",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O conflito foi precedido pelo massacre de Setife e Guelma, em 1945, descrito no artigo como um dos acontecimentos que serviram de prelúdio à guerra.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-guerra-de-independencia-argelina-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-guerra-de-wiki-topic-tortura-e21fe3",
-      "fromEntityId": "wiki-topic-guerra-de-independencia-argelina",
-      "toEntityId": "wiki-topic-tortura",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O artigo indica que os métodos usados por ambos os lados, como tortura e repressão da população civil, são considerados controversos por alguns, e justificados por outros como resposta à repressão francesa.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-guerra-de-independencia-argelina-004"],
       "editorialStatus": "pending"
     },
     {
@@ -8072,19 +7920,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-republica-wiki-topic-constitui-018b6b",
-      "fromEntityId": "wiki-topic-republica-islamica",
-      "toEntityId": "wiki-topic-constituicao",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O Paquistão adotou o título de república islâmica pela primeira vez, sob a constituição de 1956. (1956).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-republica-islamica-003"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-republica-wiki-topic-monarquia-0b7ab3",
       "fromEntityId": "wiki-topic-republica-islamica",
       "toEntityId": "wiki-topic-monarquia",
@@ -8095,32 +7930,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-republica-islamica-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-revolucao-wiki-topic-ditadura-252f1e",
-      "fromEntityId": "wiki-topic-revolucao-sandinista",
-      "toEntityId": "wiki-topic-ditadura",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O artigo afirma que a FSLN surgiu no início dos anos 1960 a partir da convergência de movimentos de oposição à ditadura de Somoza.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-revolucao-sandinista-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-revolucao-wiki-topic-alfabetiz-ca1b2e",
-      "fromEntityId": "wiki-topic-revolucao-sandinista",
-      "toEntityId": "wiki-topic-alfabetizacao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A campanha de alfabetização reduziu a taxa de analfabetismo de 50,3% para 12,9% em cinco meses.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-revolucao-sandinista-006"],
       "editorialStatus": "pending"
     },
     {
@@ -8147,32 +7956,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-amish-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-amish-wiki-topic-militar-162ade",
-      "fromEntityId": "wiki-topic-amish",
-      "toEntityId": "wiki-topic-militar",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] Os amish não prestam serviço militar nem pagam a Segurança Social.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-amish-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-amish-wiki-topic-servico-m-fb7419",
-      "fromEntityId": "wiki-topic-amish",
-      "toEntityId": "wiki-topic-servico-militar",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] Os amish não prestam serviço militar nem pagam a Segurança Social.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-amish-006"],
       "editorialStatus": "pending"
     },
     {
@@ -8228,32 +8011,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-acontecimento-g-wiki-topic-salvador-fdf371",
-      "fromEntityId": "wiki-acontecimento-golpe-de-estado-no-chile-em-1973",
-      "toEntityId": "wiki-topic-salvador",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Relação com Salvador Allende: derrubou o governo constitucional de.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-acontecimento-golpe-de-estado-no-chile-em-1973-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-acontecimento-r-wiki-topic-monopolio-550646",
-      "fromEntityId": "wiki-acontecimento-revolta-de-kronstadt",
-      "toEntityId": "wiki-topic-monopolio",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] Os rebeldes exigiam eleição de novos sovietes, inclusão de partidos socialistas e anarquistas, fim do monopólio bolchevique, liberdade econômica para camponeses e operários e restauração de direitos civis.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-acontecimento-revolta-de-kronstadt-007"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-acontecimento-r-wiki-topic-guerra-82c718",
       "fromEntityId": "wiki-acontecimento-revolucao-de-fevereiro",
       "toEntityId": "wiki-topic-guerra",
@@ -8290,32 +8047,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-pessoa-augusto-cesar-sandino-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-pessoa-augusto--wiki-topic-governo-515f42",
-      "fromEntityId": "wiki-pessoa-augusto-cesar-sandino",
-      "toEntityId": "wiki-topic-governo",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] Sandino liderou uma guerrilha contra a ocupação dos Fuzileiros Navais dos Estados Unidos na Nicarágua; o governo estadunidense o rotulava como bandido, enquanto na América Latina ele é visto como herói e símbolo de resistência.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-pessoa-augusto-cesar-sandino-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-pessoa-augusto--wiki-topic-guerrilha-b55498",
-      "fromEntityId": "wiki-pessoa-augusto-cesar-sandino",
-      "toEntityId": "wiki-topic-guerrilha",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Sandino liderou uma guerrilha contra a ocupação dos Fuzileiros Navais dos Estados Unidos na Nicarágua; o governo estadunidense o rotulava como bandido, enquanto na América Latina ele é visto como herói e símbolo de resistência.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-pessoa-augusto-cesar-sandino-007"],
       "editorialStatus": "pending"
     },
     {
@@ -8384,19 +8115,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-guerras-c-wiki-topic-estado-775f5d",
-      "fromEntityId": "wiki-topic-guerras-civis-afegas",
-      "toEntityId": "wiki-topic-estado",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O conflito é apresentado como iniciado em 1978, com o golpe de Estado conduzido pelos partidos comunistas Khalq e Parcham.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-guerras-civis-afegas-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-guerras-c-wiki-topic-golpe-de--997f07",
       "fromEntityId": "wiki-topic-guerras-civis-afegas",
       "toEntityId": "wiki-topic-golpe-de-estado",
@@ -8420,45 +8138,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-guerras-civis-afegas-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-guerras-c-wiki-topic-rebeliao-5c2ada",
-      "fromEntityId": "wiki-topic-guerras-civis-afegas",
-      "toEntityId": "wiki-topic-rebeliao",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] A rebelião que combatia o governo recebia apoio de Paquistão, Estados Unidos e Arábia Saudita.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-guerras-civis-afegas-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-guerras-c-wiki-topic-guerra-288d74",
-      "fromEntityId": "wiki-topic-guerras-civis-afegas",
-      "toEntityId": "wiki-topic-guerra",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O artigo lista como leitura a obra sobre a história da guerra desde outubro de 2001.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-guerras-civis-afegas-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-guerras-c-wiki-acontecimento-h-439c78",
-      "fromEntityId": "wiki-topic-guerras-civis-afegas",
-      "toEntityId": "wiki-acontecimento-historia",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O artigo lista como leitura a obra sobre a história da guerra desde outubro de 2001.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-guerras-civis-afegas-006"],
       "editorialStatus": "pending"
     },
     {
@@ -8498,58 +8177,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-jose-de-san-martin-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-dalmo-dal-wiki-topic-ditadura--404f28",
-      "fromEntityId": "wiki-topic-dalmo-dallari",
-      "toEntityId": "wiki-topic-ditadura-militar",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Dalmo de Abreu Dallari (1931–2022) foi jurista, professor titular e diretor da Faculdade de Direito da USP, atuou na Comissão de Justiça e Paz da Arquidiocese de São Paulo em defesa de perseguidos políticos durante a ditadura militar e interveio no debate sobre a Constituinte de 1987.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-primary-bdsf-dallari-1987", "ev-institutional-fdusp-dallari-2022"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-dalmo-dal-wiki-topic-ditadura-7f8c98",
-      "fromEntityId": "wiki-topic-dalmo-dallari",
-      "toEntityId": "wiki-topic-ditadura",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Dalmo de Abreu Dallari (1931–2022) foi jurista, professor titular e diretor da Faculdade de Direito da USP, atuou na Comissão de Justiça e Paz da Arquidiocese de São Paulo em defesa de perseguidos políticos durante a ditadura militar e interveio no debate sobre a Constituinte de 1987.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-primary-bdsf-dallari-1987", "ev-institutional-fdusp-dallari-2022"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-plinio-co-wiki-topic-familia-7b221d",
-      "fromEntityId": "wiki-topic-plinio-correa-de-oliveira",
-      "toEntityId": "wiki-topic-familia",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Em 26 de julho de 1960 foi fundada em São Paulo a Sociedade Brasileira de Defesa da Tradição, Família e Propriedade (TFP), com Plinio Corrêa de Oliveira como presidente vitalício.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-plinio-correa-de-oliveira-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-plinio-co-wiki-acontecimento-h-057b2e",
-      "fromEntityId": "wiki-topic-plinio-correa-de-oliveira",
-      "toEntityId": "wiki-acontecimento-historia",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Segundo estudo de Gizele Zanotto (História, 2010), Plinio Corrêa de Oliveira fundou em 1960 a Sociedade Brasileira de Defesa da Tradição, Família e Propriedade (TFP), liderando-a até 1995 como expressão do tradicionalismo católico brasileiro.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-onda1b-plinio-zanotto-2010"],
       "editorialStatus": "pending"
     },
     {
@@ -8615,97 +8242,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-acontecimento-golpe-de-estado-no-chile-em-1973-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-acontecimento-g-wiki-topic-guerra-ci-c94686",
-      "fromEntityId": "wiki-acontecimento-golpe-de-estado-no-chile-em-1973",
-      "toEntityId": "wiki-topic-guerra-civil",
-      "type": "event_influenced_ideology",
-      "label": "influenciou a ideologia",
-      "reverseLabel": "foi influenciada por",
-      "context": "[conferência de IA] Nos meses anteriores ao golpe, o Congresso recusou o estado de sítio solicitado por Allende em 2 de junho de 1973, e o país vivia clima de grave confronto político e temor de guerra civil.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-acontecimento-golpe-de-estado-no-chile-em-1973-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-acontecimento-g-wiki-topic-politico-51856d",
-      "fromEntityId": "wiki-acontecimento-golpe-de-estado-no-chile-em-1973",
-      "toEntityId": "wiki-topic-politico",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Nos meses anteriores ao golpe, o Congresso recusou o estado de sítio solicitado por Allende em 2 de junho de 1973, e o país vivia clima de grave confronto político e temor de guerra civil.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-acontecimento-golpe-de-estado-no-chile-em-1973-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-acontecimento-g-wiki-topic-estado-39deb3",
-      "fromEntityId": "wiki-acontecimento-golpe-de-estado-no-chile-em-1973",
-      "toEntityId": "wiki-topic-estado",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Nos meses anteriores ao golpe, o Congresso recusou o estado de sítio solicitado por Allende em 2 de junho de 1973, e o país vivia clima de grave confronto político e temor de guerra civil.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-acontecimento-golpe-de-estado-no-chile-em-1973-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-acontecimento-r-wiki-topic-governo-f202a6",
-      "fromEntityId": "wiki-acontecimento-revolta-de-kronstadt",
-      "toEntityId": "wiki-topic-governo",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] Governo apresenta ultimato exigindo rendição incondicional (1921-03-05).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-acontecimento-revolta-de-kronstadt-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-acontecimento-r-wiki-topic-guerra-cb7876",
-      "fromEntityId": "wiki-acontecimento-revolta-de-kronstadt",
-      "toEntityId": "wiki-topic-guerra",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Relação com Guerra Civil Russa: foi a última grande revolta contra os bolcheviques durante a.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-acontecimento-revolta-de-kronstadt-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-acontecimento-r-wiki-topic-guerra-ci-e5d3ce",
-      "fromEntityId": "wiki-acontecimento-revolta-de-kronstadt",
-      "toEntityId": "wiki-topic-guerra-civil",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Relação com Guerra Civil Russa: foi a última grande revolta contra os bolcheviques durante a.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-acontecimento-revolta-de-kronstadt-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-acontecimento-r-wiki-topic-direitos--679185",
-      "fromEntityId": "wiki-acontecimento-revolta-de-kronstadt",
-      "toEntityId": "wiki-topic-direitos-civis",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Os rebeldes exigiam eleição de novos sovietes, inclusão de partidos socialistas e anarquistas, fim do monopólio bolchevique, liberdade econômica para camponeses e operários e restauração de direitos civis.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-acontecimento-revolta-de-kronstadt-007"],
       "editorialStatus": "pending"
     },
     {

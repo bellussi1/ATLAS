@@ -1,0 +1,37 @@
+<p class="hint" id="space-hint">Arraste para girar. Use a roda ou a pinça para aproximar.</p>
+<canvas
+  #canvas
+  tabindex="0"
+  [attr.aria-label]="'Vizinhança em 3D de ' + title()"
+  aria-describedby="space-hint"
+  (pointerdown)="pointerDown($event)"
+  (pointermove)="pointerMove($event)"
+  (pointerup)="pointerEnd($event)"
+  (pointercancel)="pointerEnd($event)"
+  (lostpointercapture)="pointerEnd($event)"
+  (wheel)="wheel($event)"
+  (keydown)="key($event)"
+></canvas>
+<div class="controls" role="group" aria-label="Controles da vista 3D">
+  <button type="button" aria-label="Girar à esquerda" (click)="rotate(-0.25, 0)">←</button>
+  <button type="button" aria-label="Girar à direita" (click)="rotate(0.25, 0)">→</button>
+  <button type="button" aria-label="Aproximar" (click)="scale(1.2)">+</button>
+  <button type="button" aria-label="Afastar" (click)="scale(1 / 1.2)">−</button>
+  <button type="button" (click)="reset()">Reenquadrar</button>
+</div>
+@if (links().length > limit) {
+  <p class="hint">Mostrando {{ limit }} de {{ links().length }} ligações deste recorte.</p>
+}
+<ul class="relations" aria-label="Ligações neste recorte">
+  @for (link of links().slice(0, limit); track link.edge.id) {
+    <li>
+      <button
+        type="button"
+        [attr.aria-pressed]="active() === link.edge.id"
+        (click)="active.set(link.edge.id)"
+      >
+        {{ phrase(link) }} <strong>{{ link.other.title }}</strong>
+      </button>
+    </li>
+  }
+</ul>

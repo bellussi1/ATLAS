@@ -8639,24 +8639,6 @@
       }
     },
     {
-      "id": "rel-exp-wiki-topic-primeira-guerra-da-indochina-wiki-topic-vietna",
-      "fromEntityId": "wiki-topic-primeira-guerra-da-indochina",
-      "toEntityId": "wiki-topic-vietna",
-      "type": "participated_in",
-      "label": "foi palco de",
-      "reverseLabel": "abrigou",
-      "context": "[conferência de IA] Chegada de chineses comunistas à fronteira norte com o Vietnã (1949).",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-primeira-guerra-da-indochina-007"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Primeira_Guerra_da_Indochina",
-        "retrievedAt": "2026-11-17"
-      }
-    },
-    {
       "id": "rel-exp-wiki-topic-segunda-guerra-sino-japonesa-wiki-topic-universidade-harvard",
       "fromEntityId": "wiki-topic-segunda-guerra-sino-japonesa",
       "toEntityId": "wiki-topic-universidade-harvard",
@@ -8711,24 +8693,6 @@
       }
     },
     {
-      "id": "rel-exp-wiki-topic-eva-peron-wiki-topic-buenos-aires",
-      "fromEntityId": "wiki-topic-eva-peron",
-      "toEntityId": "wiki-topic-buenos-aires",
-      "type": "documented-association",
-      "label": "foi para",
-      "reverseLabel": "recebeu",
-      "context": "[conferência de IA] Em 1935, aos quinze anos, partiu para Buenos Aires para seguir carreira artística.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-eva-peron-001"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Eva_Per%C3%B3n",
-        "retrievedAt": "2026-11-17"
-      }
-    },
-    {
       "id": "rel-exp-wiki-topic-eva-peron-wiki-topic-argentina",
       "fromEntityId": "wiki-topic-eva-peron",
       "toEntityId": "wiki-topic-argentina",
@@ -8769,24 +8733,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-lote2-34",
-      "fromEntityId": "work-ato-institucional-numero-cinco",
-      "toEntityId": "country-brazil",
-      "type": "associated_with",
-      "label": "instaurou regime de exceção jurídico-política no",
-      "reverseLabel": "sofreu endurecimento autoritário com a edição do",
-      "context": "[conferência de IA] Ato institucional de exceção baixado no Brasil em 13 de dezembro de 1968, conferindo ao Executivo federal poderes para decretar recesso parlamentar, intervir nos estados e municípios e suspender direitos políticos.",
-      "temporalExtent": {
-        "startYear": 1968,
-        "endYear": 1968,
-        "precision": "year",
-        "label": "1968"
-      },
-      "uncertainty": "low",
-      "evidenceIds": ["ev-lote2-10"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-lote2-35",
       "fromEntityId": "work-ato-institucional-numero-cinco",
       "toEntityId": "wiki-topic-liberdade-de-expressao",
@@ -8812,37 +8758,6 @@
       "label": "suspendeu garantias processuais e o habeas corpus em afronta aos",
       "reverseLabel": "tiveram garantias suspensas pela aplicação do",
       "context": "[conferência de IA] O artigo 10 suspendeu a garantia de habeas corpus nos crimes políticos e de segurança nacional.",
-      "temporalExtent": {
-        "startYear": 1968,
-        "endYear": 1968,
-        "precision": "year",
-        "label": "1968"
-      },
-      "uncertainty": "low",
-      "evidenceIds": ["ev-lote2-10"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-lote2-37",
-      "fromEntityId": "work-ato-institucional-numero-cinco",
-      "toEntityId": "work-constituicao-federal-1988",
-      "type": "related_to",
-      "label": "representou o modelo autoritário superado pela",
-      "reverseLabel": "reafirmou garantias individuais em oposição ao legado do",
-      "context": "[conferência de IA] Contraste jurídico-institucional entre a suspensão de garantias e a exclusão de apreciação judicial previstas no AI-5 de 1968 e a ordem constitucional de 1988.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-lote2-10"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-lote2-38",
-      "fromEntityId": "work-ato-institucional-numero-cinco",
-      "toEntityId": "wiki-topic-ditadura-militar-brasileira",
-      "type": "associated_with",
-      "label": "marcou a fase de maior fechamento político da",
-      "reverseLabel": "editou como principal instrumento de exceção o",
-      "context": "[conferência de IA] Editado durante o governo Costa e Silva, concentrou poderes excepcionais no Executivo militar.",
       "temporalExtent": {
         "startYear": 1968,
         "endYear": 1968,
@@ -9351,42 +9266,6 @@
       }
     },
     {
-      "id": "rel-exp-wiki-topic-carlos-marighella-wiki-topic-partido-comunista-brasileiro",
-      "fromEntityId": "wiki-topic-carlos-marighella",
-      "toEntityId": "wiki-topic-partido-comunista-brasileiro",
-      "type": "reacted_against",
-      "label": "foi expulso de",
-      "reverseLabel": "expulsou",
-      "context": "[conferência de IA] Relação com Partido Comunista Brasileiro: foi expulso do.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-carlos-marighella-006"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Carlos_Marighella",
-        "retrievedAt": "2026-11-27"
-      }
-    },
-    {
-      "id": "rel-exp-wiki-topic-carlos-marighella-wiki-topic-partido-comunista",
-      "fromEntityId": "wiki-topic-carlos-marighella",
-      "toEntityId": "wiki-topic-partido-comunista",
-      "type": "reacted_against",
-      "label": "foi expulso de",
-      "reverseLabel": "expulsou",
-      "context": "[conferência de IA] Relação com Partido Comunista Brasileiro: foi expulso do.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-carlos-marighella-006"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Carlos_Marighella",
-        "retrievedAt": "2026-11-27"
-      }
-    },
-    {
       "id": "rel-exp-wiki-topic-milagre-economico-brasileiro-wiki-topic-ditadura-militar",
       "fromEntityId": "wiki-topic-milagre-economico-brasileiro",
       "toEntityId": "wiki-topic-ditadura-militar",
@@ -9419,24 +9298,6 @@
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Vladimir_Herzog",
-        "retrievedAt": "2026-11-27"
-      }
-    },
-    {
-      "id": "rel-exp-wiki-topic-emilio-garrastazu-medici-wiki-topic-richard-nixon",
-      "fromEntityId": "wiki-topic-emilio-garrastazu-medici",
-      "toEntityId": "wiki-topic-richard-nixon",
-      "type": "participated_in",
-      "label": "encontrou",
-      "reverseLabel": "foi encontrado por",
-      "context": "[conferência de IA] Visita oficial aos Estados Unidos e encontros com Richard Nixon (1971-12).",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-emilio-garrastazu-medici-002"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Em%C3%ADlio_Garrastazu_M%C3%A9dici",
         "retrievedAt": "2026-11-27"
       }
     },
@@ -9508,24 +9369,6 @@
       }
     },
     {
-      "id": "rel-exp-wiki-topic-ato-institucional-n-2-wiki-topic-costa-e-silva",
-      "fromEntityId": "wiki-topic-ato-institucional-n-2",
-      "toEntityId": "wiki-topic-costa-e-silva",
-      "type": "developed_into",
-      "label": "encerrou",
-      "reverseLabel": "foi sucedido por",
-      "context": "[conferência de IA] Fim da vigência do AI-2 com a posse de Costa e Silva e a entrada em vigor da Constituição de 1967 (1967-03-15).",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-ato-institucional-n-2-002"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Ato_Institucional_n.%C2%BA_2",
-        "retrievedAt": "2026-11-27"
-      }
-    },
-    {
       "id": "rel-exp-wiki-topic-emilio-garrastazu-medici-wiki-topic-costa-e-silva",
       "fromEntityId": "wiki-topic-emilio-garrastazu-medici",
       "toEntityId": "wiki-topic-costa-e-silva",
@@ -9585,32 +9428,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-historia-da-humanidade-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-historia--wiki-topic-revolucao-95f36a",
-      "fromEntityId": "wiki-topic-historia-da-humanidade",
-      "toEntityId": "wiki-topic-revolucao-industrial",
-      "type": "causal-claim",
-      "label": "contribuiu para",
-      "reverseLabel": "decorreu de",
-      "context": "[conferência de IA] A Revolução Industrial surgiu no século XVIII, quando o acúmulo de conhecimentos e técnicas alcançou uma massa crítica.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-historia-da-humanidade-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-historia--wiki-acontecimento-h-79c95e",
-      "fromEntityId": "wiki-topic-historia-da-humanidade",
-      "toEntityId": "wiki-acontecimento-historia",
-      "type": "documented-association",
-      "label": "associação documentada com",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Os pesquisadores dividem a história da humanidade em períodos por meio de diferentes critérios.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-historia-da-humanidade-007"],
       "editorialStatus": "pending"
     },
     {
@@ -9679,19 +9496,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-president-wiki-topic-constitui-6d1f9f",
-      "fromEntityId": "wiki-topic-presidente-da-argentina",
-      "toEntityId": "wiki-topic-constituicao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Uma nova Constituição estabelece eleições presidenciais indiretas a cada seis anos. (1853).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-presidente-da-argentina-006"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-fortaleza-wiki-topic-estado-e382e2",
       "fromEntityId": "wiki-topic-fortaleza",
       "toEntityId": "wiki-topic-estado",
@@ -9702,97 +9506,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-fortaleza-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-maria-est-wiki-topic-governo-b0fd0b",
-      "fromEntityId": "wiki-topic-maria-estela-martinez-de-peron",
-      "toEntityId": "wiki-topic-governo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Assumiu a presidência após a morte de Perón e tornou-se a primeira mulher a exercer a chefia de Estado e de governo na Argentina.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-maria-estela-martinez-de-peron-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-maria-est-wiki-topic-estado-12aaf9",
-      "fromEntityId": "wiki-topic-maria-estela-martinez-de-peron",
-      "toEntityId": "wiki-topic-estado",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Assumiu a presidência após a morte de Perón e tornou-se a primeira mulher a exercer a chefia de Estado e de governo na Argentina.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-maria-estela-martinez-de-peron-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-maria-est-wiki-topic-violencia-623abe",
-      "fromEntityId": "wiki-topic-maria-estela-martinez-de-peron",
-      "toEntityId": "wiki-topic-violencia",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Seu governo foi marcado por instabilidade política e econômica e pelo aumento da violência política.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-maria-estela-martinez-de-peron-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-maria-est-wiki-topic-ditadura--f46a6b",
-      "fromEntityId": "wiki-topic-maria-estela-martinez-de-peron",
-      "toEntityId": "wiki-topic-ditadura-militar",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Foi deposta por golpe de Estado que instaurou ditadura militar. (1976-03-24).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-maria-estela-martinez-de-peron-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-maria-est-wiki-topic-militar-bbae99",
-      "fromEntityId": "wiki-topic-maria-estela-martinez-de-peron",
-      "toEntityId": "wiki-topic-militar",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Foi deposta por golpe de Estado que instaurou ditadura militar. (1976-03-24).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-maria-estela-martinez-de-peron-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-maria-est-wiki-topic-golpe-de--5bf5ab",
-      "fromEntityId": "wiki-topic-maria-estela-martinez-de-peron",
-      "toEntityId": "wiki-topic-golpe-de-estado",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Foi deposta por golpe de Estado que instaurou ditadura militar. (1976-03-24).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-maria-estela-martinez-de-peron-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-fortaleza-wiki-topic-colonizac-b843b8",
-      "fromEntityId": "wiki-topic-fortaleza",
-      "toEntityId": "wiki-topic-colonizacao",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Há teorias sobre passagens de espanhóis pelo litoral de Fortaleza antes da colonização portuguesa, e essas descobertas não puderam ser oficializadas por causa do Tratado de Tordesilhas.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-fortaleza-016"],
       "editorialStatus": "pending"
     },
     {
@@ -9861,19 +9574,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-comissao--wiki-topic-tortura-1a0040",
-      "fromEntityId": "wiki-topic-comissao-nacional-da-verdade",
-      "toEntityId": "wiki-topic-tortura",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O relatório concluiu que detenções ilegais, tortura, execuções e desaparecimentos forçados resultaram de uma política estatal generalizada contra a população civil, configurando crimes contra a humanidade.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-comissao-nacional-da-verdade-007"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-comissao--wiki-topic-estado-abdae8",
       "fromEntityId": "wiki-topic-comissao-nacional-da-verdade",
       "toEntityId": "wiki-topic-estado",
@@ -9887,71 +9587,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-comissao--wiki-topic-forcas-ar-7dca8a",
-      "fromEntityId": "wiki-topic-comissao-nacional-da-verdade",
-      "toEntityId": "wiki-topic-forcas-armadas",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Entre as 29 recomendações estavam o reconhecimento pelas Forças Armadas de sua responsabilidade institucional e a responsabilização legal dos agentes.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-comissao-nacional-da-verdade-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-grupo-tor-wiki-topic-tortura-982d26",
-      "fromEntityId": "wiki-topic-grupo-tortura-nunca-mais",
-      "toEntityId": "wiki-topic-tortura",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Surgimento extraoficial do Grupo Tortura Nunca Mais do Rio de Janeiro (1985-04).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-grupo-tortura-nunca-mais-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-grupo-tor-wiki-topic-ditadura--4b8941",
-      "fromEntityId": "wiki-topic-grupo-tortura-nunca-mais",
-      "toEntityId": "wiki-topic-ditadura-militar-brasileira",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Relação com Ditadura militar brasileira: nasceu da luta de familiares de vítimas da.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-grupo-tortura-nunca-mais-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-grupo-tor-wiki-topic-ditadura--76212b",
-      "fromEntityId": "wiki-topic-grupo-tortura-nunca-mais",
-      "toEntityId": "wiki-topic-ditadura-militar",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Relação com Ditadura militar brasileira: nasceu da luta de familiares de vítimas da.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-grupo-tortura-nunca-mais-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-grupo-tor-wiki-topic-militar-331413",
-      "fromEntityId": "wiki-topic-grupo-tortura-nunca-mais",
-      "toEntityId": "wiki-topic-militar",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Relação com Ditadura militar brasileira: nasceu da luta de familiares de vítimas da.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-grupo-tortura-nunca-mais-004"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-grupo-tor-wiki-topic-ditadura-02e8bc",
       "fromEntityId": "wiki-topic-grupo-tortura-nunca-mais",
       "toEntityId": "wiki-topic-ditadura",
@@ -9962,32 +9597,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-grupo-tortura-nunca-mais-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-pacote-de-wiki-topic-eleicao-2b0855",
-      "fromEntityId": "wiki-topic-pacote-de-abril",
-      "toEntityId": "wiki-topic-eleicao",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Eleição em que um terço dos senadores foi indicado de forma indireta, os biônicos (1978).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-pacote-de-abril-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-pacote-de-wiki-topic-assemblei-53728d",
-      "fromEntityId": "wiki-topic-pacote-de-abril",
-      "toEntityId": "wiki-topic-assembleia-constituinte",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] O pacote consistiu em uma emenda constitucional e seis decretos-leis outorgados sem passar por Assembleia Constituinte ou pelo Legislativo, razão do apelido Constituinte do Alvorada.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-pacote-de-abril-005"],
       "editorialStatus": "pending"
     },
     {
@@ -10040,19 +9649,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-servico-nacional-de-informacoes-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-vladimir--wiki-topic-comissao--784c44",
-      "fromEntityId": "wiki-topic-vladimir-herzog",
-      "toEntityId": "wiki-topic-comissao-nacional-da-verdade",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Relação com Comissão Nacional da Verdade: teve a retificação do óbito solicitada pela.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-vladimir-herzog-006"],
       "editorialStatus": "pending"
     },
     {
@@ -10118,32 +9714,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-primeira-guerra-da-indochina-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-primeira--wiki-topic-federacao-9e65bd",
-      "fromEntityId": "wiki-topic-primeira-guerra-da-indochina",
-      "toEntityId": "wiki-topic-federacao",
-      "type": "documented-association",
-      "label": "associação documentada com",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O conflito levou ao fim da Federação Indochinesa e à partição do Vietnã em dois estados rivais.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-primeira-guerra-da-indochina-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-segunda-g-wiki-topic-universid-d7da73",
-      "fromEntityId": "wiki-topic-segunda-guerra-sino-japonesa",
-      "toEntityId": "wiki-topic-universidade",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] A bibliografia do artigo inclui o estudo plurianual Joint Study of the Sino-Japanese War, da Universidade Harvard.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-segunda-guerra-sino-japonesa-003"],
       "editorialStatus": "pending"
     },
     {
@@ -10248,19 +9818,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-doi-codi-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-doi-codi-wiki-topic-governo-e4c7fd",
-      "fromEntityId": "wiki-topic-doi-codi",
-      "toEntityId": "wiki-topic-governo",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O DOI-CODI foi desativado no governo Figueiredo por uma portaria reservada do ministro do Exército, com funções absorvidas pela Segunda Seção do Exército.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-doi-codi-010"],
       "editorialStatus": "pending"
     },
     {
@@ -10407,19 +9964,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-milagre-e-wiki-topic-crescimen-9e5bfb",
-      "fromEntityId": "wiki-topic-milagre-economico-brasileiro",
-      "toEntityId": "wiki-topic-crescimento-economico",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Segundo o economista Reinaldo Gonçalves, o milagre foi o período de maior crescimento econômico desde a Proclamação da República.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-milagre-economico-brasileiro-009"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-milagre-e-wiki-topic-economist-551a6a",
       "fromEntityId": "wiki-topic-milagre-economico-brasileiro",
       "toEntityId": "wiki-topic-economista",
@@ -10433,58 +9977,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-movimento-wiki-topic-partido-c-ca850c",
-      "fromEntityId": "wiki-topic-movimento-revolucionario-oito-de-outubro",
-      "toEntityId": "wiki-topic-partido-comunista",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Relação com Partido Comunista Brasileiro: originou-se de cisão universitária do.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-movimento-revolucionario-oito-de-outubro-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-movimento-wiki-topic-militar-8fa4c8",
-      "fromEntityId": "wiki-topic-movimento-revolucionario-oito-de-outubro",
-      "toEntityId": "wiki-topic-militar",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Segundo a Comissão Nacional da Verdade, 434 opositores do regime militar morreram ou desapareceram entre 1946 e 1988, a maioria entre 1964 e 1988.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-movimento-revolucionario-oito-de-outubro-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-universid-wiki-topic-governo-6066cf",
-      "fromEntityId": "wiki-topic-universidade-de-havana",
-      "toEntityId": "wiki-topic-governo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Sob o governo de Fulgencio Batista, a partir de 1952, a universidade tornou-se um dos principais centros de atividade oposicionista.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-universidade-de-havana-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-universid-wiki-topic-universid-8935cf",
-      "fromEntityId": "wiki-topic-universidade-de-havana",
-      "toEntityId": "wiki-topic-universidade",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Sob o governo de Fulgencio Batista, a partir de 1952, a universidade tornou-se um dos principais centros de atividade oposicionista.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-universidade-de-havana-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-universid-wiki-conceito-revolu-7614cf",
       "fromEntityId": "wiki-topic-universidade-de-havana",
       "toEntityId": "wiki-conceito-revolucao",
@@ -10495,71 +9987,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-universidade-de-havana-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-eva-peron-wiki-topic-governo-53c04e",
-      "fromEntityId": "wiki-topic-eva-peron",
-      "toEntityId": "wiki-topic-governo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Conforme registro institucional do governo argentino, Eva Perón impulsionou a aprovação da Lei nº 13.010 em 1947 e fundou o Partido Peronista Femenino em 29 de julho de 1949.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-onda1b-eva-peron-argentina-gob"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-acao-libe-wiki-topic-militar-30e663",
-      "fromEntityId": "wiki-topic-acao-libertadora-nacional",
-      "toEntityId": "wiki-topic-militar",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Edição dos Atos Institucionais n.º 13 e n.º 14 pela junta militar, um dia após o sequestro (1969-09-05).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-acao-libertadora-nacional-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-acao-libe-wiki-topic-dissidenc-17e757",
-      "fromEntityId": "wiki-topic-acao-libertadora-nacional",
-      "toEntityId": "wiki-topic-dissidencia",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Relação com Partido Comunista Brasileiro: formou-se a partir de dissidência do.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-acao-libertadora-nacional-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-acao-libe-wiki-topic-partido-c-073914",
-      "fromEntityId": "wiki-topic-acao-libertadora-nacional",
-      "toEntityId": "wiki-topic-partido-comunista",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Relação com Partido Comunista Brasileiro: formou-se a partir de dissidência do.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-acao-libertadora-nacional-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-acao-libe-wiki-topic-organizac-a400e2",
-      "fromEntityId": "wiki-topic-acao-libertadora-nacional",
-      "toEntityId": "wiki-topic-organizacao",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] A ALN realizou assaltos a bancos e carros-fortes para financiar militantes e equipamentos; o verbete observa que, em termos factuais, tratava-se de roubos e ações armadas, embora a organização os chamasse de expropriações.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-acao-libertadora-nacional-007"],
       "editorialStatus": "pending"
     },
     {
@@ -10589,19 +10016,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-carlos-la-ideology-communism-1815ae",
-      "fromEntityId": "wiki-topic-carlos-lacerda",
-      "toEntityId": "ideology-communism",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] Lacerda, que leu o manifesto de lançamento da ANL, rompeu com o comunismo em 1939 e tornou-se um dos principais porta-vozes da direita no país.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-carlos-lacerda-007"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-carlos-la-wiki-topic-joao-goul-3ebb7d",
       "fromEntityId": "wiki-topic-carlos-lacerda",
       "toEntityId": "wiki-topic-joao-goulart",
@@ -10615,32 +10029,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-carlos-ma-wiki-topic-militar-39674c",
-      "fromEntityId": "wiki-topic-carlos-marighella",
-      "toEntityId": "wiki-topic-militar",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Marighella chegou a ser considerado o inimigo número um do regime militar e foi um dos principais organizadores da luta armada contra a ditadura.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-carlos-marighella-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-carlos-ma-wiki-topic-ditadura-f3109c",
-      "fromEntityId": "wiki-topic-carlos-marighella",
-      "toEntityId": "wiki-topic-ditadura",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Marighella chegou a ser considerado o inimigo número um do regime militar e foi um dos principais organizadores da luta armada contra a ditadura.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-carlos-marighella-007"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-vladimir--wiki-topic-partido-c-bf2c55",
       "fromEntityId": "wiki-topic-vladimir-herzog",
       "toEntityId": "wiki-topic-partido-comunista",
@@ -10651,84 +10039,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-vladimir-herzog-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-vladimir--wiki-topic-ditadura-480251",
-      "fromEntityId": "wiki-topic-vladimir-herzog",
-      "toEntityId": "wiki-topic-ditadura",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O ato inter-religioso pela morte de Herzog foi a primeira grande manifestação de protesto da sociedade civil contra as práticas da ditadura após o AI-5.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-vladimir-herzog-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-emilio-ga-wiki-topic-militar-8d5464",
-      "fromEntityId": "wiki-topic-emilio-garrastazu-medici",
-      "toEntityId": "wiki-topic-militar",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Posse na Presidência da República após a junta militar que substituiu Costa e Silva (1969-10-30).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-emilio-garrastazu-medici-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-emilio-ga-wiki-topic-governo-b76ad3",
-      "fromEntityId": "wiki-topic-emilio-garrastazu-medici",
-      "toEntityId": "wiki-topic-governo",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O governo Médici viveu o milagre econômico, com crescimento médio do PIB de 11,16% ao ano, mas a dívida externa subiu de 3,9 bilhões de dólares em 1968 para mais de 12,5 bilhões em 1973.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-emilio-garrastazu-medici-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-emilio-ga-wiki-topic-tortura-ede6f0",
-      "fromEntityId": "wiki-topic-emilio-garrastazu-medici",
-      "toEntityId": "wiki-topic-tortura",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Em seu governo a ditadura atingiu o auge, com reforço da repressão e da censura e uso sistemático de tortura e assassinato; o período ficou conhecido como Anos de Chumbo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-emilio-garrastazu-medici-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-emilio-ga-wiki-topic-ditadura-f0cc0a",
-      "fromEntityId": "wiki-topic-emilio-garrastazu-medici",
-      "toEntityId": "wiki-topic-ditadura",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Em seu governo a ditadura atingiu o auge, com reforço da repressão e da censura e uso sistemático de tortura e assassinato; o período ficou conhecido como Anos de Chumbo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-emilio-garrastazu-medici-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-emilio-ga-wiki-topic-politico-717a84",
-      "fromEntityId": "wiki-topic-emilio-garrastazu-medici",
-      "toEntityId": "wiki-topic-politico",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Segundo Delfim Neto, Médici não cassou mandato de nenhum político nem fechou o Congresso, ao contrário de seus antecessores e de Geisel.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-emilio-garrastazu-medici-009"],
       "editorialStatus": "pending"
     },
     {

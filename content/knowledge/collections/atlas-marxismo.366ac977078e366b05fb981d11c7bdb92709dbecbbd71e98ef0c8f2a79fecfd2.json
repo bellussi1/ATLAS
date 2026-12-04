@@ -2274,6 +2274,42 @@
       }
     },
     {
+      "id": "rel-wiki-topic-eurocomunismo-002",
+      "fromEntityId": "wiki-topic-eurocomunismo",
+      "toEntityId": "ideology-communism",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "O eurocomunismo influenciou o Partido Comunista da Austrália.",
+      "temporalExtent": null,
+      "uncertainty": "unknown",
+      "evidenceIds": ["ev-wiki-topic-eurocomunismo-rel-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Eurocomunismo",
+        "retrievedAt": "2026-11-06"
+      }
+    },
+    {
+      "id": "rel-wiki-topic-eurocomunismo-003",
+      "fromEntityId": "wiki-topic-eurocomunismo",
+      "toEntityId": "wiki-partido-partido-comunista-japones",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "O eurocomunismo influenciou o Partido Comunista Japonês.",
+      "temporalExtent": null,
+      "uncertainty": "unknown",
+      "evidenceIds": ["ev-wiki-topic-eurocomunismo-rel-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Eurocomunismo",
+        "retrievedAt": "2026-11-06"
+      }
+    },
+    {
       "id": "rel-wiki-topic-luta-de-classes-001",
       "fromEntityId": "wiki-topic-luta-de-classes",
       "toEntityId": "wiki-conceito-colaboracao-de-classes",
@@ -2308,32 +2344,6 @@
         "url": "https://pt.wikipedia.org/wiki/Maoismo",
         "retrievedAt": "2026-11-06"
       }
-    },
-    {
-      "id": "rel-ai-cand-rel-114",
-      "fromEntityId": "wiki-topic-burguesia",
-      "toEntityId": "wiki-topic-cidadania",
-      "type": "documented-association",
-      "label": "associação documentada com",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Na Idade Média o conceito de burguesia se limitou a uma classe social formada nos burgos, com direito de cidadania.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-burguesia-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-eurocomunismo-wiki-topic-democracia-68",
-      "fromEntityId": "wiki-topic-eurocomunismo",
-      "toEntityId": "wiki-topic-democracia",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Em Moscou, Berlinguer referiu-se à democracia política como valor universal. (1977).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-eurocomunismo-008"],
-      "editorialStatus": "pending"
     },
     {
       "id": "rel-ai-exp-wiki-topic-maoismo-wiki-topic-lideranca-69",
@@ -2388,19 +2398,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-ditadura-do-p-wiki-topic-ditadura-73",
-      "fromEntityId": "wiki-topic-ditadura-do-proletariado",
-      "toEntityId": "wiki-topic-ditadura",
-      "type": "documented-association",
-      "label": "associação documentada com",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Segundo o texto, a ditadura do proletariado é um Estado democrático com órgãos de governo de classe, em que toda autoridade pública é eleita e revogada por sufrágio universal.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-ditadura-do-proletariado-002"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-ditadura-do-p-wiki-topic-violencia-75",
       "fromEntityId": "wiki-topic-ditadura-do-proletariado",
       "toEntityId": "wiki-topic-violencia",
@@ -2427,19 +2424,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-luta-de-class-wiki-topic-classe-social-77",
-      "fromEntityId": "wiki-topic-luta-de-classes",
-      "toEntityId": "wiki-topic-classe-social",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Críticos sociológicos questionam a homogeneidade de interesses dentro de uma mesma classe social.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-luta-de-classes-005"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-luta-de-class-wiki-conceito-revolucao-78",
       "fromEntityId": "wiki-topic-luta-de-classes",
       "toEntityId": "wiki-conceito-revolucao",
@@ -2463,19 +2447,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-luta-de-classes-010"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-burguesia-wiki-topic-classe-social-80",
-      "fromEntityId": "wiki-topic-burguesia",
-      "toEntityId": "wiki-topic-classe-social",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Na Idade Média o conceito de burguesia se limitou a uma classe social formada nos burgos, com direito de cidadania.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-burguesia-004"],
       "editorialStatus": "pending"
     },
     {
@@ -2541,45 +2512,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-maoismo-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-luta-de-c-wiki-topic-conscienc-0578d7",
-      "fromEntityId": "wiki-topic-luta-de-classes",
-      "toEntityId": "wiki-topic-consciencia-de-classe",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] [Luta de classes] Segundo o artigo, pensadores como David Ricardo, Pierre-Joseph Proudhon, Karl Marx e Mikhail Bakunin viam a luta de classes como força motriz das grandes revoluções na história. | [Luta de classes] Marx argumentava que a luta de classes só acabaria com o fim do capitalismo e das classes sociais. | [Consciência de classe] Marx distinguia a classe em si, definida como categoria de pessoas com relação comum aos meios de produção, da classe para si, um estrato organizado na busca ativa de seus interesses. | [Consciência de classe] Karl Marx raramente usava o termo consciência de classe.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-luta-de-classes-001", "ev-wiki-topic-luta-de-classes-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-luta-de-c-wiki-topic-anticapit-66d4ce",
-      "fromEntityId": "wiki-topic-luta-de-classes",
-      "toEntityId": "wiki-topic-anticapitalismo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] [Luta de classes] Segundo o artigo, pensadores como David Ricardo, Pierre-Joseph Proudhon, Karl Marx e Mikhail Bakunin viam a luta de classes como força motriz das grandes revoluções na história. | [Luta de classes] Marx argumentava que a luta de classes só acabaria com o fim do capitalismo e das classes sociais. | [Anticapitalismo] Em sentido estrito, anticapitalistas são os que querem substituir totalmente o capitalismo por outro sistema econômico. | [Anticapitalismo] O termo passou a designar o esforço de convergência de diversas vertentes do movimento social.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-luta-de-classes-001", "ev-wiki-topic-luta-de-classes-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-luta-de-c-wiki-topic-socialism-891e2a",
-      "fromEntityId": "wiki-topic-luta-de-classes",
-      "toEntityId": "wiki-topic-socialismo-revolucionario",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] [Luta de classes] Segundo o artigo, pensadores como David Ricardo, Pierre-Joseph Proudhon, Karl Marx e Mikhail Bakunin viam a luta de classes como força motriz das grandes revoluções na história. | [Luta de classes] Marx argumentava que a luta de classes só acabaria com o fim do capitalismo e das classes sociais. | [Socialismo revolucionário] Para essas tendências, a revolução é definida como a tomada do poder político por movimentos de massas da classe trabalhadora, de modo que o Estado seja controlado diretamente pela classe operária. | [Socialismo revolucionário] Socialistas revolucionários consideram a revolução condição prévia para o socialismo, enquanto marxistas ortodoxos a consideram inevitável, mas não predeterminada.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-luta-de-classes-001", "ev-wiki-topic-luta-de-classes-002"],
       "editorialStatus": "pending"
     },
     {
@@ -2759,27 +2691,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-onda1b-filosofia-marxista-marxism",
-      "fromEntityId": "wiki-topic-filosofia-marxista",
-      "toEntityId": "ideology-marxism",
-      "type": "developed_into",
-      "label": "forneceu a base filosófica para o",
-      "reverseLabel": "apoiou-se teoricamente na",
-      "context": "[conferência de IA] As formulações sobre práxis e condicionamento material da vida social embasaram a consolidação do marxismo como corrente política e teórica.",
-      "temporalExtent": {
-        "startYear": 1845,
-        "endYear": 1859,
-        "precision": "range",
-        "label": "1845–1859"
-      },
-      "uncertainty": "moderate",
-      "evidenceIds": [
-        "ev-onda1b-filosofia-marxista-theses",
-        "ev-onda1b-filosofia-marxista-preface"
-      ],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-onda1b-ml-mlm",
       "fromEntityId": "ideology-marxism-leninism",
       "toEntityId": "wiki-topic-marxismo-leninismo-maoismo",
@@ -2824,32 +2735,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-onda6b-capital-ocapital",
-      "fromEntityId": "wiki-topic-capital-economia",
-      "toEntityId": "work-capital-volume-i",
-      "type": "related_to",
-      "label": "recebe crítica teórica e distinção entre constante e variável em",
-      "reverseLabel": "desenvolve a análise crítica da composição e valorização do",
-      "context": "[conferência de IA] Em O Capital (volume I), Marx redefine o conceito econômico de capital como relação social de produção entre capital constante e variável.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-onda6b-capital-ocapital"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-onda6b-livre-associacao-marxismo",
-      "fromEntityId": "wiki-topic-livre-associacao-conceito",
-      "toEntityId": "ideology-marxism",
-      "type": "associated_with",
-      "label": "formula a sociedade cooperativa sem classes e sem Estado no",
-      "reverseLabel": "projeta a superação do Estado rumo a uma",
-      "context": "[conferência de IA] Presente tanto no anarquismo quanto no marxismo, a livre associação de produtores aparece na Crítica do Programa de Gotha e no Manifesto.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-onda6b-livre-associacao-marxismo"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-exp-wiki-topic-santiago-carrillo-wiki-topic-eurocomunismo",
       "fromEntityId": "wiki-topic-santiago-carrillo",
       "toEntityId": "wiki-topic-eurocomunismo",
@@ -2868,16 +2753,42 @@
       }
     },
     {
-      "id": "rel-ai-exp-wiki-topic-maoismo-wiki-topic-prisao-984f77",
-      "fromEntityId": "wiki-topic-maoismo",
-      "toEntityId": "wiki-topic-prisao",
+      "id": "rel-ai-exp-wiki-topic-luta-de-class-wiki-topic-classe-social-77",
+      "fromEntityId": "wiki-topic-luta-de-classes",
+      "toEntityId": "wiki-topic-classe-social",
       "type": "associated_with",
       "label": "associado a",
       "reverseLabel": "associado a",
-      "context": "[conferência de IA] Quatro chineses foram condenados a prisão por distribuir panfletos de crítica à linha dos líderes do Partido. (2004-12-24).",
+      "context": "[conferência de IA] Críticos sociológicos questionam a homogeneidade de interesses dentro de uma mesma classe social.",
       "temporalExtent": null,
       "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-maoismo-006"],
+      "evidenceIds": ["ev-wiki-topic-luta-de-classes-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-burguesia-wiki-topic-classe-social-80",
+      "fromEntityId": "wiki-topic-burguesia",
+      "toEntityId": "wiki-topic-classe-social",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Na Idade Média o conceito de burguesia se limitou a uma classe social formada nos burgos, com direito de cidadania.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-burguesia-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-luta-de-c-wiki-topic-conscienc-0578d7",
+      "fromEntityId": "wiki-topic-luta-de-classes",
+      "toEntityId": "wiki-topic-consciencia-de-classe",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] [Luta de classes] Segundo o artigo, pensadores como David Ricardo, Pierre-Joseph Proudhon, Karl Marx e Mikhail Bakunin viam a luta de classes como força motriz das grandes revoluções na história. | [Luta de classes] Marx argumentava que a luta de classes só acabaria com o fim do capitalismo e das classes sociais. | [Consciência de classe] Marx distinguia a classe em si, definida como categoria de pessoas com relação comum aos meios de produção, da classe para si, um estrato organizado na busca ativa de seus interesses. | [Consciência de classe] Karl Marx raramente usava o termo consciência de classe.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-luta-de-classes-001", "ev-wiki-topic-luta-de-classes-002"],
       "editorialStatus": "pending"
     },
     {
@@ -2897,19 +2808,6 @@
       "id": "rel-ai-exp-wiki-topic-mais-vali-wiki-topic-o-capital-a4f72c",
       "fromEntityId": "wiki-topic-mais-valia",
       "toEntityId": "wiki-topic-o-capital",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] No Volume I de O Capital, Karl Marx caracteriza a produção de mais-valia como o prolongamento do processo de criação de valor além do ponto em que o valor pago pela força de trabalho é reposto por um equivalente exato.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-onda1b-mais-valia-capital-ch07"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-mais-vali-wiki-topic-producao-8ab927",
-      "fromEntityId": "wiki-topic-mais-valia",
-      "toEntityId": "wiki-topic-producao",
       "type": "influenced",
       "label": "influenciou",
       "reverseLabel": "foi influenciado por",
@@ -2946,19 +2844,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-economia--wiki-topic-o-capital-328402",
-      "fromEntityId": "wiki-topic-economia-marxiana",
-      "toEntityId": "wiki-topic-o-capital",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] No capítulo inaugural de O Capital, Karl Marx estabelece que a grandeza do valor de uma mercadoria é determinada pelo tempo de trabalho socialmente necessário para produzi-la.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-onda1b-economia-marxiana-capital-ch01"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-filosofia-wiki-topic-producao-5306c3",
       "fromEntityId": "wiki-topic-filosofia-marxista",
       "toEntityId": "wiki-topic-producao",
@@ -2969,19 +2854,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-onda1b-filosofia-marxista-preface"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-meios-de--wiki-topic-producao-d8eecb",
-      "fromEntityId": "wiki-topic-meios-de-producao",
-      "toEntityId": "wiki-topic-producao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Segundo a teoria marxista, os meios de produção são fundamentais para a compreensão da alocação de recursos entre as classes sociais.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-fc-be7441e1"],
       "editorialStatus": "pending"
     },
     {
@@ -2998,19 +2870,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-burguesia-wiki-topic-idade-med-44e909",
-      "fromEntityId": "wiki-topic-burguesia",
-      "toEntityId": "wiki-topic-idade-media",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Na Idade Média o conceito de burguesia se limitou a uma classe social formada nos burgos, com direito de cidadania.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-burguesia-004"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-economia--wiki-topic-mais-vali-5acf64",
       "fromEntityId": "wiki-topic-economia-marxiana",
       "toEntityId": "wiki-topic-mais-valia",
@@ -3021,136 +2880,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-onda1b-economia-marxiana-sep-marx"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-marxismo--ideology-marxism-130795",
-      "fromEntityId": "wiki-topic-marxismo-leninismo-maoismo",
-      "toEntityId": "ideology-marxism",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Conforme o Relatório Final da Comissão da Verdade e Reconciliação do Peru (2003), o Sendero Luminoso codificou o marxismo-leninismo-maoísmo combinando vanguardismo leninista e guerra popular prolongada.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-onda1b-mlm-cvr-peru"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-marxismo--ideology-leninism-fdaff0",
-      "fromEntityId": "wiki-topic-marxismo-leninismo-maoismo",
-      "toEntityId": "ideology-leninism",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Conforme o Relatório Final da Comissão da Verdade e Reconciliação do Peru (2003), o Sendero Luminoso codificou o marxismo-leninismo-maoísmo combinando vanguardismo leninista e guerra popular prolongada.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-onda1b-mlm-cvr-peru"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-marxismo--wiki-topic-guerra-8052a0",
-      "fromEntityId": "wiki-topic-marxismo-leninismo-maoismo",
-      "toEntityId": "wiki-topic-guerra",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Conforme o Relatório Final da Comissão da Verdade e Reconciliação do Peru (2003), o Sendero Luminoso codificou o marxismo-leninismo-maoísmo combinando vanguardismo leninista e guerra popular prolongada.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-onda1b-mlm-cvr-peru"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-luta-de-c-wiki-topic-burguesia-2f37d1",
-      "fromEntityId": "wiki-topic-luta-de-classes",
-      "toEntityId": "wiki-topic-burguesia",
-      "type": "documented-association",
-      "label": "associação documentada com",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Segundo o artigo, a luta de classes existe nas sociedades capitalistas entre a burguesia e o proletariado, em torno de salários, horas de trabalho e lucros.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-luta-de-classes-010"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-maoismo-wiki-topic-deng-xiao-02c51c",
-      "fromEntityId": "wiki-topic-maoismo",
-      "toEntityId": "wiki-topic-deng-xiaoping",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Reformas de Deng Xiaoping. (1978).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-maoismo-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-ditadura--event-paris-commune-f0a0a0",
-      "fromEntityId": "wiki-topic-ditadura-do-proletariado",
-      "toEntityId": "event-paris-commune",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Marx e Engels teriam apontado a Comuna de Paris como exemplo da ditadura do proletariado.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-ditadura-do-proletariado-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-luta-de-c-event-paris-commune-7a8a36",
-      "fromEntityId": "wiki-topic-luta-de-classes",
-      "toEntityId": "event-paris-commune",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Comuna de Paris aparece na cronologia do artigo. (1871).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-luta-de-classes-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-maoismo-ideology-marxism-043caa",
-      "fromEntityId": "wiki-topic-maoismo",
-      "toEntityId": "ideology-marxism",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Há divergência sobre até que ponto Mao modificou o marxismo-leninismo: uns veem apenas adaptação às especificidades chinesas, outros um desenvolvimento substancial do leninismo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-maoismo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-maoismo-ideology-leninism-22fff1",
-      "fromEntityId": "wiki-topic-maoismo",
-      "toEntityId": "ideology-leninism",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Há divergência sobre até que ponto Mao modificou o marxismo-leninismo: uns veem apenas adaptação às especificidades chinesas, outros um desenvolvimento substancial do leninismo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-maoismo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-maoismo-ideology-marxism-len-0f14b5",
-      "fromEntityId": "wiki-topic-maoismo",
-      "toEntityId": "ideology-marxism-leninism",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Há divergência sobre até que ponto Mao modificou o marxismo-leninismo: uns veem apenas adaptação às especificidades chinesas, outros um desenvolvimento substancial do leninismo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-maoismo-002"],
       "editorialStatus": "pending"
     },
     {
@@ -3180,19 +2909,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-ditadura--wiki-topic-governo-79de3c",
-      "fromEntityId": "wiki-topic-ditadura-do-proletariado",
-      "toEntityId": "wiki-topic-governo",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Segundo o texto, a ditadura do proletariado é um Estado democrático com órgãos de governo de classe, em que toda autoridade pública é eleita e revogada por sufrágio universal.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-ditadura-do-proletariado-002"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-ditadura--ideology-communism-ad78bc",
       "fromEntityId": "wiki-topic-ditadura-do-proletariado",
       "toEntityId": "ideology-communism",
@@ -3219,48 +2935,9 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-eurocomun-ideology-socialism-4bf749",
-      "fromEntityId": "wiki-topic-eurocomunismo",
-      "toEntityId": "ideology-socialism",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Propõe o socialismo pelo consenso da maioria, por meio de instituições parlamentares e de governos de coligação.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-eurocomunismo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-eurocomun-person-antonio-grams-7dc013",
-      "fromEntityId": "wiki-topic-eurocomunismo",
-      "toEntityId": "person-antonio-gramsci",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Segundo Perry Anderson, o principal fundamento teórico foi a obra de Antonio Gramsci sobre a teoria marxista.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-eurocomunismo-003"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-eurocomun-ideology-marxism-94587c",
       "fromEntityId": "wiki-topic-eurocomunismo",
       "toEntityId": "ideology-marxism",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Foi criticado como revisionismo do marxismo pelos comunistas ortodoxos e saudado como alternativa ao stalinismo por admiradores.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-eurocomunismo-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-eurocomun-wiki-topic-stalinism-0d21d3",
-      "fromEntityId": "wiki-topic-eurocomunismo",
-      "toEntityId": "wiki-topic-stalinismo",
       "type": "influenced",
       "label": "influenciou",
       "reverseLabel": "foi influenciado por",
@@ -3294,32 +2971,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-luta-de-classes-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-luta-de-c-wiki-topic-pierre-jo-56924a",
-      "fromEntityId": "wiki-topic-luta-de-classes",
-      "toEntityId": "wiki-topic-pierre-joseph-proudhon",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Segundo o artigo, pensadores como David Ricardo, Pierre-Joseph Proudhon, Karl Marx e Mikhail Bakunin viam a luta de classes como força motriz das grandes revoluções na história.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-luta-de-classes-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-luta-de-c-wiki-topic-guerra-87bd2d",
-      "fromEntityId": "wiki-topic-luta-de-classes",
-      "toEntityId": "wiki-topic-guerra",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O representante Edward Hamilton, da ALPA, usou o termo 'guerra de classes' nas audiências do National Labor Board. (1933).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-luta-de-classes-007"],
       "editorialStatus": "pending"
     }
   ],

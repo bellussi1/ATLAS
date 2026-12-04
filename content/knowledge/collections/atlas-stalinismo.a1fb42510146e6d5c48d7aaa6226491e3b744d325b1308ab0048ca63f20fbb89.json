@@ -3420,32 +3420,6 @@
       }
     },
     {
-      "id": "rel-ai-exp-wiki-topic-democracia-wiki-topic-governo-146",
-      "fromEntityId": "wiki-topic-democracia",
-      "toEntityId": "wiki-topic-governo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O termo surgiu no século V a.C. nas cidades-estado gregas, notadamente na Atenas clássica, para significar governo do povo, em contraste com aristocracia.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-democracia-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-democracia-wiki-topic-estado-147",
-      "fromEntityId": "wiki-topic-democracia",
-      "toEntityId": "wiki-topic-estado",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O termo surgiu no século V a.C. nas cidades-estado gregas, notadamente na Atenas clássica, para significar governo do povo, em contraste com aristocracia.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-democracia-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-democracia-wiki-topic-direitos-huma-148",
       "fromEntityId": "wiki-topic-democracia",
       "toEntityId": "wiki-topic-direitos-humanos",
@@ -3574,24 +3548,6 @@
       }
     },
     {
-      "id": "rel-onda30-wiki-obra-arquipelago-gulag-wiki-topic-gulag",
-      "fromEntityId": "wiki-obra-arquipelago-gulag",
-      "toEntityId": "wiki-topic-gulag",
-      "type": "documented-association",
-      "label": "retrata o sistema do",
-      "reverseLabel": "é retratado em",
-      "context": "[conferência de IA] Arquipélago Gulag retrata o sistema do Gulag, segundo Arquipélago Gulag (Wikipédia pt).",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-obra-arquipelago-gulag-rel-onda30-01"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Arquip%C3%A9lago_Gulag",
-        "retrievedAt": "2026-11-28"
-      }
-    },
-    {
       "id": "rel-onda30-wiki-organizacao-nkvd-wiki-topic-grande-expurgo",
       "fromEntityId": "wiki-organizacao-nkvd",
       "toEntityId": "wiki-topic-grande-expurgo",
@@ -3674,24 +3630,6 @@
       "temporalExtent": null,
       "uncertainty": "moderate",
       "evidenceIds": ["ev-wiki-pessoa-viatcheslav-molotov-rel-onda30-01"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Viatcheslav_Molotov",
-        "retrievedAt": "2026-11-28"
-      }
-    },
-    {
-      "id": "rel-onda30-wiki-topic-nikita-khrushchov-wiki-pessoa-viatcheslav-molotov",
-      "fromEntityId": "wiki-topic-nikita-khrushchov",
-      "toEntityId": "wiki-pessoa-viatcheslav-molotov",
-      "type": "documented-association",
-      "label": "afastou da direção do Partido",
-      "reverseLabel": "saiu da direção do Partido por decisão de",
-      "context": "[conferência de IA] Nikita Khrushchov afastou da direção do Partido Viatcheslav Molotov, segundo Viatcheslav Molotov (Wikipédia pt).",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-pessoa-viatcheslav-molotov-rel-onda30-02"],
       "editorialStatus": "pending",
       "provenance": {
         "source": "wikipedia",
@@ -3790,24 +3728,6 @@
       }
     },
     {
-      "id": "rel-exp-wiki-acontecimento-coletivizacao-forcada-na-uniao-sovietica-wiki-topic-stalinismo",
-      "fromEntityId": "wiki-acontecimento-coletivizacao-forcada-na-uniao-sovietica",
-      "toEntityId": "wiki-topic-stalinismo",
-      "type": "reacted_against",
-      "label": "reversou",
-      "reverseLabel": "foi revertido por",
-      "context": "[conferência de IA] Início da expropriação em larga escala, na reversão da política anterior do stalinismo (1929).",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-acontecimento-coletivizacao-forcada-na-uniao-sovietica-002"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Coletiviza%C3%A7%C3%A3o_for%C3%A7ada_na_Uni%C3%A3o_Sovi%C3%A9tica",
-        "retrievedAt": "2026-11-27"
-      }
-    },
-    {
       "id": "rel-exp-wiki-topic-grande-expurgo-wiki-topic-mundo-ocidental",
       "fromEntityId": "wiki-topic-grande-expurgo",
       "toEntityId": "wiki-topic-mundo-ocidental",
@@ -3839,19 +3759,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-organizacao-kgb-wiki-topic-dissidenc-f3ce94",
-      "fromEntityId": "wiki-organizacao-kgb",
-      "toEntityId": "wiki-topic-dissidencia",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] O KGB desempenhava funções de segurança interna, inteligência estrangeira, contraespionagem e polícia secreta, além de proteger a liderança soviética e combater a dissidência e o separatismo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-organizacao-kgb-006"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-organizacao-kgb-wiki-topic-lideranca-f75054",
       "fromEntityId": "wiki-organizacao-kgb",
       "toEntityId": "wiki-topic-lideranca",
@@ -3865,19 +3772,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-organizacao-tch-wiki-topic-guerra-ci-3ff102",
-      "fromEntityId": "wiki-organizacao-tcheka",
-      "toEntityId": "wiki-topic-guerra-civil",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O nome Cheka passou a designar, por extensão, polícias políticas de outros países, como locais de detenção durante a Guerra Civil Espanhola na Espanha republicana.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-organizacao-tcheka-008"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-obra-arquipelag-wiki-acontecimento-h-423b12",
       "fromEntityId": "wiki-obra-arquipelago-gulag",
       "toEntityId": "wiki-acontecimento-historia",
@@ -3888,110 +3782,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-obra-arquipelago-gulag-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-organizacao-tch-wiki-topic-guerra-e01bf7",
-      "fromEntityId": "wiki-organizacao-tcheka",
-      "toEntityId": "wiki-topic-guerra",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O nome Cheka passou a designar, por extensão, polícias políticas de outros países, como locais de detenção durante a Guerra Civil Espanhola na Espanha republicana.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-organizacao-tcheka-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-organizacao-tch-wiki-topic-guerra-ci-050493",
-      "fromEntityId": "wiki-organizacao-tcheka",
-      "toEntityId": "wiki-topic-guerra-civil-espanhola",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O nome Cheka passou a designar, por extensão, polícias políticas de outros países, como locais de detenção durante a Guerra Civil Espanhola na Espanha republicana.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-organizacao-tcheka-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-pessoa-viatches-wiki-topic-inverno-fce21d",
-      "fromEntityId": "wiki-pessoa-viatcheslav-molotov",
-      "toEntityId": "wiki-topic-inverno",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O nome de Molotov ficou associado ao coquetel molotov por declaração sua durante a Guerra de Inverno, quando afirmou que os soviéticos jogavam alimentos, e não bombas, sobre cidades finlandesas.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-pessoa-viatcheslav-molotov-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-acontecimento-c-wiki-topic-industria-2777a0",
-      "fromEntityId": "wiki-acontecimento-coletivizacao-forcada-na-uniao-sovietica",
-      "toEntityId": "wiki-topic-industrializacao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A coletivização forçada ocorreu junto ao primeiro plano quinquenal e à industrialização acelerada, e a resistência dos pequenos produtores levou ao emprego de força militar.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-acontecimento-coletivizacao-forcada-na-uniao-sovietica-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-acontecimento-c-wiki-topic-nova-poli-e1402b",
-      "fromEntityId": "wiki-acontecimento-coletivizacao-forcada-na-uniao-sovietica",
-      "toEntityId": "wiki-topic-nova-politica-economica",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] Relação com Nova Política Econômica: foi contestada por lideranças contrárias à continuidade da.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-acontecimento-coletivizacao-forcada-na-uniao-sovietica-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-acontecimento-c-wiki-topic-militar-3d80f7",
-      "fromEntityId": "wiki-acontecimento-coletivizacao-forcada-na-uniao-sovietica",
-      "toEntityId": "wiki-topic-militar",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A coletivização forçada ocorreu junto ao primeiro plano quinquenal e à industrialização acelerada, e a resistência dos pequenos produtores levou ao emprego de força militar.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-acontecimento-coletivizacao-forcada-na-uniao-sovietica-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-acontecimento-c-wiki-conceito-revolu-107088",
-      "fromEntityId": "wiki-acontecimento-coletivizacao-forcada-na-uniao-sovietica",
-      "toEntityId": "wiki-conceito-revolucao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A linha oficial do PCUS chamou os enfrentamentos de segunda revolução russa; o artigo contesta essa denominação por ignorar a revolução agrária de 1917-1918.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-acontecimento-coletivizacao-forcada-na-uniao-sovietica-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-acontecimento-r-wiki-topic-federacao-612180",
-      "fromEntityId": "wiki-acontecimento-ruptura-tito-stalin",
-      "toEntityId": "wiki-topic-federacao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A Iugoslávia esperava incorporar a Albânia à federação iugoslava, o que aumentou as tensões com a União Soviética.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-acontecimento-ruptura-tito-stalin-007"],
       "editorialStatus": "pending"
     },
     {
@@ -4057,19 +3847,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-outro-pacto-molotov-ribbentrop-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-pessoa-viatches-wiki-topic-guerra-f742b5",
-      "fromEntityId": "wiki-pessoa-viatcheslav-molotov",
-      "toEntityId": "wiki-topic-guerra",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O nome de Molotov ficou associado ao coquetel molotov por declaração sua durante a Guerra de Inverno, quando afirmou que os soviéticos jogavam alimentos, e não bombas, sobre cidades finlandesas.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-pessoa-viatcheslav-molotov-007"],
       "editorialStatus": "pending"
     }
   ],

@@ -7332,19 +7332,6 @@
       }
     },
     {
-      "id": "rel-ai-exp-wiki-topic-poder-leg-wiki-topic-poder-exe-f40632",
-      "fromEntityId": "wiki-topic-poder-legislativo",
-      "toEntityId": "wiki-topic-poder-executivo",
-      "type": "documented-association",
-      "label": "associação documentada com",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] [Poder legislativo] Entre os primeiros poderes legislativos formais reconhecidos estava a Eclésia ateniense. | [Poder legislativo] O poder legislativo é a assembleia deliberativa que detém a autoridade jurídica para elaborar leis e exercer fiscalização política. | [Poder executivo] O poder executivo é o poder do Estado que, conforme a constituição de cada país, governa o povo e administra os interesses públicos, seguindo as normas legais. | [Poder executivo] No presidencialismo, o presidente acumula as funções de chefe de Estado, chefe de governo e chefe da administração pública.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-poder-legislativo-001", "ev-wiki-topic-poder-legislativo-002"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-br-washington-luis-presidente",
       "fromEntityId": "wiki-topic-washington-luis",
       "toEntityId": "wiki-topic-presidente-do-brasil",
@@ -7633,37 +7620,6 @@
       }
     },
     {
-      "id": "rel-exp-wiki-topic-bolsa-de-valores-de-nova-iorque-wiki-topic-nova-iorque",
-      "fromEntityId": "wiki-topic-bolsa-de-valores-de-nova-iorque",
-      "toEntityId": "wiki-topic-nova-iorque",
-      "type": "documented-association",
-      "label": "tem sede em",
-      "reverseLabel": "sediou",
-      "context": "[conferência de IA] A organização de negociação de valores mobiliários entre corretores de Nova Iorque remonta ao Acordo de Buttonwood, assinado por vinte e quatro corretores em 17 de maio de 1792.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-bolsa-de-valores-de-nova-iorque-001"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Bolsa_de_Valores_de_Nova_Iorque",
-        "retrievedAt": "2026-11-17"
-      }
-    },
-    {
-      "id": "rel-onda6b-bolsa-nyse",
-      "fromEntityId": "wiki-topic-bolsa-de-valores",
-      "toEntityId": "wiki-topic-bolsa-de-valores-de-nova-iorque",
-      "type": "related_to",
-      "label": "tem como uma das principais praças históricas a",
-      "reverseLabel": "exemplifica historicamente a categoria",
-      "context": "[conferência de IA] Criada pelo Buttonwood Agreement de 1792, a Bolsa de Valores de Nova Iorque é caso central da instituição bolsa de valores.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-onda6b-bolsa-nyse"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-onda6b-obelisco-egito",
       "fromEntityId": "wiki-topic-obelisco",
       "toEntityId": "wiki-topic-egito",
@@ -7674,19 +7630,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-onda6b-obelisco-egito"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-onda16a-pedro-ii-guerra-paraguai",
-      "fromEntityId": "wiki-topic-pedro-ii-do-brasil",
-      "toEntityId": "wiki-topic-guerra-do-paraguai",
-      "type": "participated_in",
-      "label": "sustentou a recusa de negociação com Solano López durante a",
-      "reverseLabel": "contou com engajamento pessoal do imperador",
-      "context": "[conferência de IA] Pedro II acompanhou a rendição de Uruguaiana em 1865 e condicionou a paz à deposição do governo paraguaio.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-onda16a-pedro-ii-guerra-paraguai"],
       "editorialStatus": "pending"
     },
     {
@@ -7906,24 +7849,6 @@
       }
     },
     {
-      "id": "rel-onda30-wiki-topic-revolucao-constitucionalista-de-1932-wiki-topic-getulio-vargas",
-      "fromEntityId": "wiki-topic-revolucao-constitucionalista-de-1932",
-      "toEntityId": "wiki-topic-getulio-vargas",
-      "type": "reacted_against",
-      "label": "tentou derrubar o governo provisório de",
-      "reverseLabel": "enfrentou a",
-      "context": "[conferência de IA] Revolução Constitucionalista de 1932 tentou derrubar o governo provisório de Getúlio Vargas, segundo Revolução Constitucionalista de 1932 (Wikipédia pt).",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-revolucao-constitucionalista-de-1932-rel-onda30-01"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Constitucionalista_de_1932",
-        "retrievedAt": "2026-11-28"
-      }
-    },
-    {
       "id": "rel-exp-person-luiz-carlos-prestes-wiki-topic-alianca-nacional-libertadora",
       "fromEntityId": "person-luiz-carlos-prestes",
       "toEntityId": "wiki-topic-alianca-nacional-libertadora",
@@ -7942,42 +7867,6 @@
       }
     },
     {
-      "id": "rel-exp-wiki-topic-constituicao-brasileira-de-1937-wiki-acontecimento-levante-integralista",
-      "fromEntityId": "wiki-topic-constituicao-brasileira-de-1937",
-      "toEntityId": "wiki-acontecimento-levante-integralista",
-      "type": "reacted_against",
-      "label": "foi reação a",
-      "reverseLabel": "causou",
-      "context": "[conferência de IA] Levante Integralista, reação ao fechamento da Ação Integralista Brasileira, logo desbaratado (1938-05).",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-constituicao-brasileira-de-1937-002"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Constitui%C3%A7%C3%A3o_brasileira_de_1937",
-        "retrievedAt": "2026-11-27"
-      }
-    },
-    {
-      "id": "rel-exp-wiki-topic-constituicao-brasileira-de-1937-wiki-topic-departamento-de-imprensa-e-propaganda",
-      "fromEntityId": "wiki-topic-constituicao-brasileira-de-1937",
-      "toEntityId": "wiki-topic-departamento-de-imprensa-e-propaganda",
-      "type": "participated_in",
-      "label": "foi subordinado a",
-      "reverseLabel": "supervisou",
-      "context": "[conferência de IA] Relação com Departamento de Imprensa e Propaganda: regime representado pela propaganda e censura do.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-constituicao-brasileira-de-1937-005"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Constitui%C3%A7%C3%A3o_brasileira_de_1937",
-        "retrievedAt": "2026-11-27"
-      }
-    },
-    {
       "id": "rel-exp-wiki-topic-constituicao-brasileira-de-1937-wiki-topic-pena-de-morte",
       "fromEntityId": "wiki-topic-constituicao-brasileira-de-1937",
       "toEntityId": "wiki-topic-pena-de-morte",
@@ -7992,24 +7881,6 @@
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Constitui%C3%A7%C3%A3o_brasileira_de_1937",
-        "retrievedAt": "2026-11-27"
-      }
-    },
-    {
-      "id": "rel-exp-wiki-topic-filinto-muller-wiki-topic-intentona-comunista",
-      "fromEntityId": "wiki-topic-filinto-muller",
-      "toEntityId": "wiki-topic-intentona-comunista",
-      "type": "participated_in",
-      "label": "foi preso após",
-      "reverseLabel": "causou a prisão de",
-      "context": "[conferência de IA] Prisão de Luís Carlos Prestes após a caça aos revolucionários da Intentona Comunista (1936-03).",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-filinto-muller-002"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Filinto_M%C3%BCller",
         "retrievedAt": "2026-11-27"
       }
     },
@@ -8068,24 +7939,6 @@
       }
     },
     {
-      "id": "rel-exp-wiki-topic-o-petroleo-e-nosso-wiki-topic-partido-comunista",
-      "fromEntityId": "wiki-topic-o-petroleo-e-nosso",
-      "toEntityId": "wiki-topic-partido-comunista",
-      "type": "participated_in",
-      "label": "lideraram",
-      "reverseLabel": "foi liderado por",
-      "context": "[conferência de IA] Militantes do Partido Comunista Brasileiro lideraram a campanha e protagonizaram as mobilizações populares.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-o-petroleo-e-nosso-009"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/O_petr%C3%B3leo_%C3%A9_nosso",
-        "retrievedAt": "2026-11-27"
-      }
-    },
-    {
       "id": "rel-exp-wiki-topic-plano-cohen-wiki-topic-acao-integralista-brasileira",
       "fromEntityId": "wiki-topic-plano-cohen",
       "toEntityId": "wiki-topic-acao-integralista-brasileira",
@@ -8104,40 +7957,17 @@
       }
     },
     {
-      "id": "rel-exp-wiki-topic-intentona-comunista-wiki-topic-anticomunismo",
-      "fromEntityId": "wiki-topic-intentona-comunista",
-      "toEntityId": "wiki-topic-anticomunismo",
-      "type": "influenced",
-      "label": "gerou",
-      "reverseLabel": "foi alvo de",
-      "context": "[conferência de IA] O episódio gerou forte anticomunismo nos meios militares e foi um dos fatores que contribuíram para a implantação do Estado Novo em 1937.",
+      "id": "rel-ai-exp-wiki-topic-poder-leg-wiki-topic-poder-exe-f40632",
+      "fromEntityId": "wiki-topic-poder-legislativo",
+      "toEntityId": "wiki-topic-poder-executivo",
+      "type": "documented-association",
+      "label": "associação documentada com",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] [Poder legislativo] Entre os primeiros poderes legislativos formais reconhecidos estava a Eclésia ateniense. | [Poder legislativo] O poder legislativo é a assembleia deliberativa que detém a autoridade jurídica para elaborar leis e exercer fiscalização política. | [Poder executivo] O poder executivo é o poder do Estado que, conforme a constituição de cada país, governa o povo e administra os interesses públicos, seguindo as normas legais. | [Poder executivo] No presidencialismo, o presidente acumula as funções de chefe de Estado, chefe de governo e chefe da administração pública.",
       "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-intentona-comunista-008"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Intentona_Comunista",
-        "retrievedAt": "2026-11-27"
-      }
-    },
-    {
-      "id": "rel-exp-wiki-topic-plano-cohen-wiki-topic-anticomunismo",
-      "fromEntityId": "wiki-topic-plano-cohen",
-      "toEntityId": "wiki-topic-anticomunismo",
-      "type": "influenced",
-      "label": "institucionalizou",
-      "reverseLabel": "foi institucionalizado por",
-      "context": "[conferência de IA] Entre os legados apontados está a institucionalização do anticomunismo como parte central da identidade dos militares brasileiros.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-plano-cohen-008"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Plano_Cohen",
-        "retrievedAt": "2026-11-27"
-      }
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-poder-legislativo-001", "ev-wiki-topic-poder-legislativo-002"],
+      "editorialStatus": "pending"
     },
     {
       "id": "rel-ai-exp-wiki-topic-julio-pre-wiki-topic-exilio-ad8664",
@@ -8150,19 +7980,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-julio-prestes-010"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-sociedade-wiki-topic-academia-3c41d1",
-      "fromEntityId": "wiki-topic-sociedade-esportiva-palmeiras",
-      "toEntityId": "wiki-topic-academia",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Uma obra listada no artigo sobre a história do clube é de Mauro Beting, Palmeiras - 100 Anos de Academia, publicada em 2014.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-sociedade-esportiva-palmeiras-004"],
       "editorialStatus": "pending"
     },
     {
@@ -8205,58 +8022,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-mauricio--wiki-topic-governo-54e667",
-      "fromEntityId": "wiki-topic-mauricio-macri",
-      "toEntityId": "wiki-topic-governo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Ao assumir a presidência, encontrou economia estagnada, contas do governo no vermelho e crise de desconfiança de público e investidores.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-mauricio-macri-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-mauricio--wiki-topic-politica--7ff801",
-      "fromEntityId": "wiki-topic-mauricio-macri",
-      "toEntityId": "wiki-topic-politica-externa",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Segundo analistas, Macri atuou quase em sentido contrário aos Kirchners na política externa.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-mauricio-macri-012"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-poder-leg-wiki-topic-poder-pol-c22dd7",
-      "fromEntityId": "wiki-topic-poder-legislativo",
-      "toEntityId": "wiki-topic-poder-politico",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Os poderes legislativos variam amplamente quanto ao poder político que exercem em comparação com outros atores políticos.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-poder-legislativo-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-poder-leg-wiki-topic-politico-ac8c97",
-      "fromEntityId": "wiki-topic-poder-legislativo",
-      "toEntityId": "wiki-topic-politico",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Os poderes legislativos variam amplamente quanto ao poder político que exercem em comparação com outros atores políticos.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-poder-legislativo-003"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-selecao-b-wiki-topic-confedera-dde36f",
       "fromEntityId": "wiki-topic-selecao-brasileira-de-futebol",
       "toEntityId": "wiki-topic-confederacao",
@@ -8280,45 +8045,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-selecao-brasileira-de-futebol-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-selecao-b-wiki-topic-copa-amer-998089",
-      "fromEntityId": "wiki-topic-selecao-brasileira-de-futebol",
-      "toEntityId": "wiki-topic-copa-america",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Conquista da Copa América realizada no Brasil (2019).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-selecao-brasileira-de-futebol-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-revolucao-wiki-topic-governo-fe9ae3",
-      "fromEntityId": "wiki-topic-revolucao-constitucionalista-de-1932",
-      "toEntityId": "wiki-topic-governo",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] Relação com Getúlio Vargas: reagiu contra o governo provisório de.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-revolucao-constitucionalista-de-1932-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-revolucao-wiki-topic-revolucao-29ecd6",
-      "fromEntityId": "wiki-topic-revolucao-constitucionalista-de-1932",
-      "toEntityId": "wiki-topic-revolucao-de-1930",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] Relação com Revolução de 1930: reação aos desdobramentos da.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-revolucao-constitucionalista-de-1932-005"],
       "editorialStatus": "pending"
     },
     {
@@ -8387,19 +8113,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-sociedade-wiki-topic-futebol-be54fd",
-      "fromEntityId": "wiki-topic-sociedade-esportiva-palmeiras",
-      "toEntityId": "wiki-topic-futebol",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Entre seus títulos mais importantes no futebol estão as Copas Libertadores da América de 1999, 2020 e 2021.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-sociedade-esportiva-palmeiras-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-sociedade-wiki-topic-governo-d3146d",
       "fromEntityId": "wiki-topic-sociedade-esportiva-palmeiras",
       "toEntityId": "wiki-topic-governo",
@@ -8423,32 +8136,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-sociedade-esportiva-palmeiras-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-sociedade-wiki-acontecimento-h-39f1e5",
-      "fromEntityId": "wiki-topic-sociedade-esportiva-palmeiras",
-      "toEntityId": "wiki-acontecimento-historia",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Uma obra listada no artigo sobre a história do clube é de Mauro Beting, Palmeiras - 100 Anos de Academia, publicada em 2014.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-sociedade-esportiva-palmeiras-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-departame-wiki-topic-teatro-30647a",
-      "fromEntityId": "wiki-topic-departamento-de-imprensa-e-propaganda",
-      "toEntityId": "wiki-topic-teatro",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] O DIP tinha por objetivos centralizar a propaganda nacional e censurar teatro, cinema, radiodifusão, literatura e imprensa.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-departamento-de-imprensa-e-propaganda-007"],
       "editorialStatus": "pending"
     },
     {
@@ -8491,19 +8178,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-pedro-ii--wiki-topic-governo-626e36",
-      "fromEntityId": "wiki-topic-pedro-ii-do-brasil",
-      "toEntityId": "wiki-topic-governo",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O governo chefiado por Visconde do Rio Branco tentou convencer bispos a revogar suas ordens.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-pedro-ii-do-brasil-007"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-washingto-wiki-topic-direito-a9c797",
       "fromEntityId": "wiki-topic-washington-luis",
       "toEntityId": "wiki-topic-direito",
@@ -8543,19 +8217,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-michel-te-wiki-topic-direito-747b23",
-      "fromEntityId": "wiki-topic-michel-temer",
-      "toEntityId": "wiki-topic-direito",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Graduou-se em Direito pela Universidade de São Paulo (USP). (1963).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-michel-temer-004"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-michel-te-wiki-topic-universid-d7f4a3",
       "fromEntityId": "wiki-topic-michel-temer",
       "toEntityId": "wiki-topic-universidade",
@@ -8566,19 +8227,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-michel-temer-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-departame-wiki-topic-estado-f54b05",
-      "fromEntityId": "wiki-topic-departamento-de-imprensa-e-propaganda",
-      "toEntityId": "wiki-topic-estado",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Intervenção do DIP no jornal O Estado de S. Paulo, que perdurou até 1945 (1940).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-departamento-de-imprensa-e-propaganda-002"],
       "editorialStatus": "pending"
     },
     {
@@ -8686,32 +8334,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-intentona-wiki-topic-governo-f8a2c0",
-      "fromEntityId": "wiki-topic-intentona-comunista",
-      "toEntityId": "wiki-topic-governo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Início do levante em Natal e arredores, onde foi instalado governo revolucionário provisório (1935-11-23).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-intentona-comunista-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-intentona-wiki-topic-militar-ec2a48",
-      "fromEntityId": "wiki-topic-intentona-comunista",
-      "toEntityId": "wiki-topic-militar",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Levante no Rio de Janeiro (Praia Vermelha, Vila Militar e Campo dos Afonsos), derrotado pelas forças legalistas (1935-11-27).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-intentona-comunista-002"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-intentona-wiki-topic-estado-ff4a2f",
       "fromEntityId": "wiki-topic-intentona-comunista",
       "toEntityId": "wiki-topic-estado",
@@ -8722,19 +8344,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-intentona-comunista-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-plano-coh-wiki-topic-intentona-1684df",
-      "fromEntityId": "wiki-topic-plano-cohen",
-      "toEntityId": "wiki-topic-intentona-comunista",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Relação com Intentona Comunista: explorou o clima anticomunista deixado pela.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-plano-cohen-005"],
       "editorialStatus": "pending"
     },
     {
@@ -8761,32 +8370,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-julio-prestes-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-julio-pre-wiki-conceito-revolu-569e28",
-      "fromEntityId": "wiki-topic-julio-prestes",
-      "toEntityId": "wiki-conceito-revolucao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Foi o último presidente do Brasil eleito na República Velha, mas a Revolução de 1930 impediu sua posse.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-julio-prestes-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-julio-pre-wiki-topic-eleicao-469912",
-      "fromEntityId": "wiki-topic-julio-prestes",
-      "toEntityId": "wiki-topic-eleicao",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O resultado oficial da eleição de 1930 foi recebido com descrédito pelos candidatos derrotados e por parte da opinião pública.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-julio-prestes-003"],
       "editorialStatus": "pending"
     },
     {
@@ -8829,71 +8412,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-alianca-n-wiki-topic-governo-220744",
-      "fromEntityId": "wiki-topic-alianca-nacional-libertadora",
-      "toEntityId": "wiki-topic-governo",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] Leitura do manifesto de Prestes pedindo a derrubada do governo, pretexto para o fechamento da organização (1935-07-05).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-alianca-nacional-libertadora-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-alianca-n-wiki-topic-organizac-17a4a6",
-      "fromEntityId": "wiki-topic-alianca-nacional-libertadora",
-      "toEntityId": "wiki-topic-organizacao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Leitura do manifesto de Prestes pedindo a derrubada do governo, pretexto para o fechamento da organização (1935-07-05).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-alianca-nacional-libertadora-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-alianca-n-wiki-topic-nacionali-52ee02",
-      "fromEntityId": "wiki-topic-alianca-nacional-libertadora",
-      "toEntityId": "wiki-topic-nacionalizacao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O programa básico da ANL previa a suspensão do pagamento da dívida externa, a nacionalização de empresas estrangeiras, a reforma agrária e um governo popular.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-alianca-nacional-libertadora-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-alianca-n-wiki-topic-estado-345616",
-      "fromEntityId": "wiki-topic-alianca-nacional-libertadora",
-      "toEntityId": "wiki-topic-estado",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O levante de 1935 forneceu pretexto para o fechamento do regime, culminando no golpe de 10 de novembro de 1937 que instituiu o Estado Novo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-alianca-nacional-libertadora-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-constitui-wiki-topic-imprensa-978cb4",
-      "fromEntityId": "wiki-topic-constituicao-brasileira-de-1937",
-      "toEntityId": "wiki-topic-imprensa",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Relação com Departamento de Imprensa e Propaganda: regime representado pela propaganda e censura do.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-constituicao-brasileira-de-1937-005"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-plano-coh-wiki-topic-estado-b2931b",
       "fromEntityId": "wiki-topic-plano-cohen",
       "toEntityId": "wiki-topic-estado",
@@ -8907,123 +8425,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-plano-coh-wiki-topic-ditadura-4d0a40",
-      "fromEntityId": "wiki-topic-plano-cohen",
-      "toEntityId": "wiki-topic-ditadura",
-      "type": "causal-claim",
-      "label": "contribuiu para",
-      "reverseLabel": "decorreu de",
-      "context": "[conferência de IA] O Plano Cohen foi um documento forjado por militares para instaurar a ditadura do Estado Novo, apresentado falsamente como apreendido pelas Forças Armadas.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-plano-cohen-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-o-petrole-wiki-topic-petroleo-56fc76",
-      "fromEntityId": "wiki-topic-o-petroleo-e-nosso",
-      "toEntityId": "wiki-topic-petroleo",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Cerimônia no Automóvel Clube do Rio de Janeiro que iniciou a reação nacionalista ao Estatuto do Petróleo (1948-04-21).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-o-petroleo-e-nosso-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-deodoro-d-wiki-topic-familia-da1c11",
-      "fromEntityId": "wiki-topic-deodoro-da-fonseca",
-      "toEntityId": "wiki-topic-familia",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Deodoro vinha de uma família de tradição militar.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-deodoro-da-fonseca-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-deodoro-d-wiki-topic-militar-ea997a",
-      "fromEntityId": "wiki-topic-deodoro-da-fonseca",
-      "toEntityId": "wiki-topic-militar",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Deodoro vinha de uma família de tradição militar.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-deodoro-da-fonseca-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-deodoro-d-wiki-topic-governo-69fb87",
-      "fromEntityId": "wiki-topic-deodoro-da-fonseca",
-      "toEntityId": "wiki-topic-governo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Seu governo constitucional foi marcado pela tensão entre tendências centralizadoras e inclinações federalistas.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-deodoro-da-fonseca-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-deodoro-d-wiki-topic-casamento-f82044",
-      "fromEntityId": "wiki-topic-deodoro-da-fonseca",
-      "toEntityId": "wiki-topic-casamento",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Casamento com Mariana Cecília de Sousa Meireles. (1860-04-16).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-deodoro-da-fonseca-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-deodoro-d-wiki-topic-ditadura--4b3f62",
-      "fromEntityId": "wiki-topic-deodoro-da-fonseca",
-      "toEntityId": "wiki-topic-ditadura-militar",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Historiadores afirmam que o Governo Provisório republicano foi a primeira ditadura militar do Brasil.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-deodoro-da-fonseca-014"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-deodoro-d-wiki-topic-ditadura-927d14",
-      "fromEntityId": "wiki-topic-deodoro-da-fonseca",
-      "toEntityId": "wiki-topic-ditadura",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Historiadores afirmam que o Governo Provisório republicano foi a primeira ditadura militar do Brasil.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-deodoro-da-fonseca-014"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-constitui-wiki-topic-constitui-5746ac",
-      "fromEntityId": "wiki-topic-constituicao-brasileira-de-1937",
-      "toEntityId": "wiki-topic-constituicao",
-      "type": "documented-association",
-      "label": "associação documentada com",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Outorga da Constituição de 1937 e implantação do Estado Novo por Getúlio Vargas (1937-11-10).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-constituicao-brasileira-de-1937-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-constitui-wiki-topic-estado-1dcc50",
       "fromEntityId": "wiki-topic-constituicao-brasileira-de-1937",
       "toEntityId": "wiki-topic-estado",
@@ -9034,32 +8435,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-constituicao-brasileira-de-1937-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-constitui-wiki-topic-acao-inte-f3a89c",
-      "fromEntityId": "wiki-topic-constituicao-brasileira-de-1937",
-      "toEntityId": "wiki-topic-acao-integralista-brasileira",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] Levante Integralista, reação ao fechamento da Ação Integralista Brasileira, logo desbaratado (1938-05).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-constituicao-brasileira-de-1937-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-constitui-wiki-topic-propagand-d87942",
-      "fromEntityId": "wiki-topic-constituicao-brasileira-de-1937",
-      "toEntityId": "wiki-topic-propaganda",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Relação com Departamento de Imprensa e Propaganda: regime representado pela propaganda e censura do.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-constituicao-brasileira-de-1937-005"],
       "editorialStatus": "pending"
     },
     {
@@ -9082,19 +8457,6 @@
       "type": "influenced",
       "label": "influenciou",
       "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Entre suas disposições estavam a concentração dos poderes executivo e legislativo no presidente, eleições indiretas com mandato de seis anos, a pena de morte e a retirada do direito de greve; o plebiscito previsto para referendá-la nunca ocorreu.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-constituicao-brasileira-de-1937-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-constitui-wiki-topic-plebiscit-27e66b",
-      "fromEntityId": "wiki-topic-constituicao-brasileira-de-1937",
-      "toEntityId": "wiki-topic-plebiscito",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
       "context": "[conferência de IA] Entre suas disposições estavam a concentração dos poderes executivo e legislativo no presidente, eleições indiretas com mandato de seis anos, a pena de morte e a retirada do direito de greve; o plebiscito previsto para referendá-la nunca ocorreu.",
       "temporalExtent": null,
       "uncertainty": "low",

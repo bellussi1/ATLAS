@@ -110,6 +110,15 @@ test('build is deterministic offline and emits search, directed adjacency and st
   const networkBundle = await read(manifest.networkBundle);
   assert.equal(networkBundle.graph.atlases.length, (await readSourceGraph()).atlases.length);
   assert.deepEqual(networkBundle.layouts, { network: layouts.network });
+  assert.ok(networkBundle.graph.atlases.every((atlas) => atlas.claims.length === 0));
+  const details = Object.assign(
+    {},
+    ...(await Promise.all(Object.values(manifest.networkDetails).map(read))),
+  );
+  assert.ok(details['person-karl-marx']?.length);
+  assert.ok(Object.values(details).every((claims) => claims.length > 0 && claims.length <= 3));
+  assert.ok(Object.keys(manifest.networkDetails).length <= 16);
+
   const readingBundle = await read(manifest.readingBundle);
   assert.deepEqual(readingBundle.graph, bundle.graph);
   assert.deepEqual(readingBundle.adjacency, bundle.adjacency);

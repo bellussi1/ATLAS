@@ -61,6 +61,8 @@ npm run preview:local
 
 `content:local` grava `generated/content-cache/pointer.json` com `baseUrl` local e os artefatos por hash. O `preview:local` define `window.__ATLAS_CONTENT_BASE__` apenas na porta 4305; a produção continua lendo o R2. `content:prune` remove releases antigos do cache e artefatos órfãos do build, preservando o ponteiro pinado e o release local. `npm run clean -- --deep --yes` remove o cache bruto da Wikipédia e outros diretórios regeneráveis.
 
+Para testar no celular conectado à mesma rede, compile com `npm run build:local` e inicie `npm run preview` com `ATLAS_PREVIEW_HOST` definido para o IPv4 local do computador. Abra `http://<ip-do-computador>:4305/grafos`. O preview escuta em loopback por padrão. Em HTTP na rede local, a verificação SHA-256 usa um módulo carregado sob demanda quando Web Crypto está indisponível.
+
 ## Carregamento, cache e hidratação
 
 A compilação separa os quatro links em destaque da home (`generated/home-stats.json`) dos cartões completos do catálogo de leituras (`generated/reading-cards.json`). A seleção usa as mesmas métricas de popularidade e mantém a vaga editorial. As rotas de conteúdo pedem ao repositório a menor projeção que atende à página.

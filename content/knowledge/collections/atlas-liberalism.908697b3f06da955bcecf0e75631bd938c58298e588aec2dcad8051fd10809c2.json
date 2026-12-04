@@ -10425,6 +10425,24 @@
       }
     },
     {
+      "id": "rel-wiki-topic-ordoliberalismo-002",
+      "fromEntityId": "wiki-topic-aristoteles",
+      "toEntityId": "ideology-ordoliberalism",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "Aristóteles influenciou a filosofia política dos ordoliberais.",
+      "temporalExtent": null,
+      "uncertainty": "unknown",
+      "evidenceIds": ["ev-wiki-topic-ordoliberalismo-rel-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ordoliberalismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
       "id": "rel-wiki-ideology-liberal-socialism-001",
       "fromEntityId": "person-eduard-bernstein",
       "toEntityId": "ideology-liberal-socialism",
@@ -10439,6 +10457,24 @@
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Socialismo_liberal",
+        "retrievedAt": "2026-11-06"
+      }
+    },
+    {
+      "id": "rel-wiki-ideology-ordoliberalism-003",
+      "fromEntityId": "wiki-topic-aristoteles",
+      "toEntityId": "ideology-ordoliberalism",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "Aristóteles influenciou a filosofia política dos ordoliberais.",
+      "temporalExtent": null,
+      "uncertainty": "unknown",
+      "evidenceIds": ["ev-wiki-ideology-ordoliberalism-rel-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ordoliberalismo",
         "retrievedAt": "2026-11-06"
       }
     },
@@ -11651,19 +11687,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-ideology-neoliberalism-wiki-topic-estado-de-bem-244",
-      "fromEntityId": "ideology-neoliberalism",
-      "toEntityId": "wiki-topic-estado-de-bem-estar-social",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] Em 1947, o encontro de Mont Pèlerin, na Suíça, reuniu liberais e conservadores e resultou na fundação de uma sociedade de ativistas contrária ao estado de bem-estar social.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-neoliberalismo-004"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-ideology-classical-liber-wiki-topic-governo-245",
       "fromEntityId": "ideology-classical-liberalism",
       "toEntityId": "wiki-topic-governo",
@@ -11674,32 +11697,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-liberalismo-classico-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-ideology-classical-liber-wiki-topic-riqueza-246",
-      "fromEntityId": "ideology-classical-liberalism",
-      "toEntityId": "wiki-topic-riqueza",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Adam Smith publica A Riqueza das Nações. (1776).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-liberalismo-classico-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-ideology-liberal-sociali-wiki-topic-laissez-faire-248",
-      "fromEntityId": "ideology-liberal-socialism",
-      "toEntityId": "wiki-topic-laissez-faire",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] O socialismo liberal favorece uma economia de livre mercado, mas considera os monopólios legais e artificiais culpa do capitalismo e opõe-se ao laissez-faire do liberalismo econômico.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-ideology-liberal-socialism-001"],
       "editorialStatus": "pending"
     },
     {
@@ -11729,19 +11726,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-person-ion-i-c-brati-wiki-topic-romenia-411215",
-      "fromEntityId": "person-ion-i-c-bratianu",
-      "toEntityId": "wiki-topic-romenia",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Após a Primeira Guerra Mundial, suas atividades políticas, incluindo parte do terceiro e do quarto mandatos, visavam a unificação do Reino da Romênia com Transilvânia, Bukovina e Bessarábia.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-person-ion-i-c-bratianu-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-person-john-stuart-m-wiki-topic-pena-de-m-6e45ee",
       "fromEntityId": "person-john-stuart-mill",
       "toEntityId": "wiki-topic-pena-de-morte",
@@ -11765,32 +11749,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-neoliberalismo-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-ideology-cultural-li-wiki-topic-conservad-45e2ed",
-      "fromEntityId": "ideology-cultural-liberalism",
-      "toEntityId": "wiki-topic-conservadorismo",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] Na política, os desacordos entre o liberalismo cultural e o conservadorismo cultural são chamados de guerras culturais.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-ideology-cultural-liberalism-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-ideology-liberalism-wiki-topic-conservad-0a844a",
-      "fromEntityId": "ideology-liberalism",
-      "toEntityId": "wiki-topic-conservadorismo",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] Os liberais se opuseram ao conservadorismo tradicional e procuraram substituir o absolutismo pela democracia representativa e pelo Estado de direito.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-liberalismo-007"],
       "editorialStatus": "pending"
     },
     {
@@ -11828,22 +11786,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-ideology-green-liber-wiki-topic-politica--b00938",
-      "fromEntityId": "ideology-green-liberalism",
-      "toEntityId": "wiki-topic-politica-verde",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] [Liberalismo verde] O termo foi introduzido em estudos acadêmicos pelo filósofo político Marcel Wissenburg, em livro publicado em 1998. | [Liberalismo verde] A corrente valoriza a integridade do planeta como um todo, buscando deixá-lo preservado para as futuras gerações. | [Política verde] A ideologia começou a tomar forma no mundo ocidental na década de 1970. | [Política verde] A ideologia visa criar uma sociedade ecologicamente sustentável, enraizada no ambientalismo, na não violência, na justiça social e na democracia de base.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": [
-        "ev-wiki-ideology-green-liberalism-001",
-        "ev-wiki-ideology-green-liberalism-002"
-      ],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-ideology-liberalism-wiki-topic-reformism-4a8446",
       "fromEntityId": "ideology-liberalism",
       "toEntityId": "wiki-topic-reformismo",
@@ -11854,38 +11796,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-liberalismo-001", "ev-wiki-topic-liberalismo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-ideology-liberal-soc-wiki-topic-socialism-9d94e4",
-      "fromEntityId": "ideology-liberal-socialism",
-      "toEntityId": "wiki-topic-socialismo-autoritario",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] [Socialismo liberal] O socialismo liberal favorece uma economia de livre mercado, mas considera os monopólios legais e artificiais culpa do capitalismo e opõe-se ao laissez-faire do liberalismo econômico. | [Socialismo liberal] Para o socialismo liberal, liberdade e igualdade são compatíveis e mutuamente dependentes. | [Socialismo autoritário] O socialismo autoritário apoia alguma forma de economia socialista e rejeita o liberalismo político. | [Socialismo autoritário] Os sistemas rotulados assim rejeitam a política multipartidária, a liberdade de reunião, o habeas corpus e a liberdade de expressão, seja por medo da contrarrevolução ou como fim em si mesmos.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": [
-        "ev-wiki-ideology-liberal-socialism-001",
-        "ev-wiki-ideology-liberal-socialism-002"
-      ],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-event-american-revol-wiki-topic-estados-u-3fe7ea",
-      "fromEntityId": "event-american-revolution",
-      "toEntityId": "wiki-topic-estados-unidos",
-      "type": "developed_into",
-      "label": "desenvolveu-se em",
-      "reverseLabel": "originou-se de",
-      "context": "[conferência de IA] [Revolução Americana] A Declaração de Independência, adotada em 4 de julho de 1776, incorporou direitos universais expressos pelo liberalismo e pelo republicanismo. | [Revolução Americana] Festa do Chá de Boston, em que chá tributado foi lançado no Porto de Boston. (1773-12). | [Estados Unidos] O país é descrito como um país desenvolvido, com a maior economia nacional do mundo. | [Estados Unidos] O direito de civis possuírem armas é tema de debate político controverso no país.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": [
-        "ev-wiki-topic-revolucao-americana-001",
-        "ev-wiki-topic-revolucao-americana-002"
-      ],
       "editorialStatus": "pending"
     },
     {
@@ -11902,19 +11812,6 @@
         "ev-wiki-topic-revolucao-francesa-001",
         "ev-wiki-topic-revolucao-francesa-002"
       ],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-ideology-liberalism-wiki-topic-progressi-35474e",
-      "fromEntityId": "ideology-liberalism",
-      "toEntityId": "wiki-topic-progressismo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] [Liberalismo] O liberalismo começou a alcançar notoriedade durante o Iluminismo, quando se tornou popular entre filósofos e economistas. | [Liberalismo] Líderes das revoluções Gloriosa, Americana e Francesa usaram a filosofia liberal para justificar derrubadas armadas contra realezas tiranas. | [Progressismo] A ideia de progresso ganha grande avanço na Europa com o Iluminismo, quando alguns filósofos passaram a entender que o próprio ser humano, e não os deuses, poderia mudar a sociedade e seu modo de vida. | [Progressismo] O progressismo está ligado à ideia de progresso infinito mediante transformações da sociedade, da economia e da política.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-liberalismo-001", "ev-wiki-topic-liberalismo-002"],
       "editorialStatus": "pending"
     },
     {
@@ -12016,24 +11913,6 @@
       }
     },
     {
-      "id": "rel-exp-person-isaiah-berlin-person-karl-marx",
-      "fromEntityId": "person-isaiah-berlin",
-      "toEntityId": "person-karl-marx",
-      "type": "documented-association",
-      "label": "publicou",
-      "reverseLabel": "foi publicado por",
-      "context": "[conferência de IA] A obra Karl Marx: His Life and Environment aparece na lista de publicações com edição britânica de 1939.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-isaiah-berlin-002"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Isaiah_Berlin",
-        "retrievedAt": "2026-11-06"
-      }
-    },
-    {
       "id": "rel-exp-person-friedrich-hayek-ideology-classical-liberalism",
       "fromEntityId": "person-friedrich-hayek",
       "toEntityId": "ideology-classical-liberalism",
@@ -12106,37 +11985,6 @@
       }
     },
     {
-      "id": "rel-lote2-39",
-      "fromEntityId": "wiki-topic-thomas-hobbes",
-      "toEntityId": "work-leviata",
-      "type": "wrote",
-      "label": "escreveu",
-      "reverseLabel": "foi escrito por",
-      "context": "[conferência de IA] Obra principal de filosofia política de Thomas Hobbes, publicada em 1651.",
-      "temporalExtent": {
-        "startYear": 1651,
-        "endYear": 1651,
-        "precision": "year",
-        "label": "1651"
-      },
-      "uncertainty": "low",
-      "evidenceIds": ["ev-lote2-11"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-lote2-40",
-      "fromEntityId": "person-john-locke",
-      "toEntityId": "work-leviata",
-      "type": "reacted_against",
-      "label": "rejeitou o modelo de soberania absoluta associado a",
-      "reverseLabel": "teve a soberania absoluta rejeitada na teoria política de",
-      "context": "[conferência de IA] Locke opôs ao poder indivisível e irrestrito do soberano a limitação fiduciária do governo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-lote2-11", "ev-lote2-24", "ev-reading-lib-edge-locke-classical"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-lote2-41",
       "fromEntityId": "wiki-topic-jean-jacques-rousseau",
       "toEntityId": "work-leviata",
@@ -12147,19 +11995,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-lote2-11", "ev-lote2-24", "ev-lote2-25"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-lote2-42",
-      "fromEntityId": "work-leviata",
-      "toEntityId": "ideology-liberalism",
-      "type": "related_to",
-      "label": "forneceu o contraponto absolutista para o debate contratualista do",
-      "reverseLabel": "debateu os limites do pacto e da soberania em diálogo crítico com",
-      "context": "[conferência de IA] Embora absolutista na forma de governo, o contratualismo hobbesiano partiu do indivíduo e do consentimento.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-lote2-11", "ev-lote2-24"],
       "editorialStatus": "pending"
     },
     {
@@ -12274,19 +12109,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-lote2-50",
-      "fromEntityId": "work-do-contrato-social",
-      "toEntityId": "ideology-liberalism",
-      "type": "related_to",
-      "label": "tensionou a relação entre soberania popular e liberdades individuais no",
-      "reverseLabel": "dialogou criticamente com a soberania popular formulada em",
-      "context": "[conferência de IA] A ênfase na vontade geral gerou debates persistentes no liberalismo sobre os limites da maioria.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-lote2-13", "ev-lote2-25", "ev-reading-lib-edge-social-classical"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-lote2-51",
       "fromEntityId": "person-montesquieu",
       "toEntityId": "work-o-espirito-das-leis",
@@ -12364,49 +12186,6 @@
       },
       "uncertainty": "low",
       "evidenceIds": ["ev-lote2-15"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-lote2-56",
-      "fromEntityId": "work-sobre-a-liberdade",
-      "toEntityId": "ideology-liberalism",
-      "type": "influenced",
-      "label": "formulou a defesa clássica das liberdades civis no",
-      "reverseLabel": "tem como referência central das liberdades individuais a obra",
-      "context": "[conferência de IA] Tornou-se referência canônica da proteção contra a tirania da maioria no pensamento liberal.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-lote2-15", "ev-reading-lib-edge-mill-social"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-lote2-57",
-      "fromEntityId": "work-sobre-a-liberdade",
-      "toEntityId": "ideology-social-liberalism",
-      "type": "influenced",
-      "label": "influenciou a transição ética e cívica para o",
-      "reverseLabel": "incorporou a defesa do desenvolvimento individual de",
-      "context": "[conferência de IA] A concepção milliana de florescimento individual alimentou as formulações do novo liberalismo e do liberalismo social.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-lote2-15", "ev-reading-lib-edge-mill-social"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-lote2-58",
-      "fromEntityId": "work-sobre-a-liberdade",
-      "toEntityId": "ideology-classical-liberalism",
-      "type": "related_to",
-      "label": "aprofundou a crítica à coerção estatal em diálogo com o",
-      "reverseLabel": "convergiu na proteção às liberdades individuais com",
-      "context": "[conferência de IA] Articula a restrição à interferência estatal sobre a esfera privada com a crítica ao conformismo social.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": [
-        "ev-lote2-15",
-        "ev-reading-lib-edge-mill-social",
-        "ev-reading-lib-edge-social-classical"
-      ],
       "editorialStatus": "pending"
     },
     {
@@ -12616,6 +12395,64 @@
       }
     },
     {
+      "id": "rel-ai-exp-ideology-classical-liber-wiki-topic-riqueza-246",
+      "fromEntityId": "ideology-classical-liberalism",
+      "toEntityId": "wiki-topic-riqueza",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Adam Smith publica A Riqueza das Nações. (1776).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-liberalismo-classico-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-person-ion-i-c-brati-wiki-topic-romenia-411215",
+      "fromEntityId": "person-ion-i-c-bratianu",
+      "toEntityId": "wiki-topic-romenia",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Após a Primeira Guerra Mundial, suas atividades políticas, incluindo parte do terceiro e do quarto mandatos, visavam a unificação do Reino da Romênia com Transilvânia, Bukovina e Bessarábia.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-person-ion-i-c-bratianu-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-ideology-green-liber-wiki-topic-politica--b00938",
+      "fromEntityId": "ideology-green-liberalism",
+      "toEntityId": "wiki-topic-politica-verde",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] [Liberalismo verde] O termo foi introduzido em estudos acadêmicos pelo filósofo político Marcel Wissenburg, em livro publicado em 1998. | [Liberalismo verde] A corrente valoriza a integridade do planeta como um todo, buscando deixá-lo preservado para as futuras gerações. | [Política verde] A ideologia começou a tomar forma no mundo ocidental na década de 1970. | [Política verde] A ideologia visa criar uma sociedade ecologicamente sustentável, enraizada no ambientalismo, na não violência, na justiça social e na democracia de base.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-wiki-ideology-green-liberalism-001",
+        "ev-wiki-ideology-green-liberalism-002"
+      ],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-event-american-revol-wiki-topic-estados-u-3fe7ea",
+      "fromEntityId": "event-american-revolution",
+      "toEntityId": "wiki-topic-estados-unidos",
+      "type": "developed_into",
+      "label": "desenvolveu-se em",
+      "reverseLabel": "originou-se de",
+      "context": "[conferência de IA] [Revolução Americana] A Declaração de Independência, adotada em 4 de julho de 1776, incorporou direitos universais expressos pelo liberalismo e pelo republicanismo. | [Revolução Americana] Festa do Chá de Boston, em que chá tributado foi lançado no Porto de Boston. (1773-12). | [Estados Unidos] O país é descrito como um país desenvolvido, com a maior economia nacional do mundo. | [Estados Unidos] O direito de civis possuírem armas é tema de debate político controverso no país.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-wiki-topic-revolucao-americana-001",
+        "ev-wiki-topic-revolucao-americana-002"
+      ],
+      "editorialStatus": "pending"
+    },
+    {
       "id": "rel-ai-exp-person-ion-i-c-brati-wiki-topic-academia-3527fe",
       "fromEntityId": "person-ion-i-c-bratianu",
       "toEntityId": "wiki-topic-academia",
@@ -12642,19 +12479,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-work-sobre-a-liberda-wiki-topic-coercao-83a1c3",
-      "fromEntityId": "work-sobre-a-liberdade",
-      "toEntityId": "wiki-topic-coercao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Em Sobre a Liberdade, Mill sustenta que a única justificativa para a coerção social ou estatal sobre o indivíduo é evitar dano a terceiros.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-lote2-15"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-person-rui-barbosa-wiki-topic-academia-b1bb10",
       "fromEntityId": "person-rui-barbosa",
       "toEntityId": "wiki-topic-academia",
@@ -12668,19 +12492,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-ideology-conservativ-wiki-topic-cristiani-9576f4",
-      "fromEntityId": "ideology-conservative-liberalism",
-      "toEntityId": "wiki-topic-cristianismo",
-      "type": "influenced_by",
-      "label": "foi influenciado por",
-      "reverseLabel": "influenciou",
-      "context": "[conferência de IA] Segundo Robert Kraynak, liberais conservadores recorrem a fontes pré-modernas, como a filosofia clássica, o cristianismo e instituições antigas, em vez do 'liberalismo progressista'.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-ideology-conservative-liberalism-002"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-person-emmanuel-jose-wiki-topic-assemblei-a2894e",
       "fromEntityId": "person-emmanuel-joseph-sieyes",
       "toEntityId": "wiki-topic-assembleia-constituinte",
@@ -12691,19 +12502,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-person-emmanuel-joseph-sieyes-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-person-john-rawls-wiki-topic-riqueza-e86a80",
-      "fromEntityId": "person-john-rawls",
-      "toEntityId": "wiki-topic-riqueza",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Sob o véu da ignorância, os indivíduos não têm informação sobre sua riqueza.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-person-john-rawls-002"],
       "editorialStatus": "pending"
     },
     {
@@ -12772,45 +12570,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-person-john-stuart-m-wiki-topic-liberdade-3774f1",
-      "fromEntityId": "person-john-stuart-mill",
-      "toEntityId": "wiki-topic-liberdade",
-      "type": "documented-association",
-      "label": "foi autor de",
-      "reverseLabel": "teve autoria de",
-      "context": "[conferência de IA] Publicação do livro A Liberdade. (1859).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-john-stuart-mill-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-event-french-revolut-wiki-topic-desiguald-e058b5",
-      "fromEntityId": "event-french-revolution",
-      "toEntityId": "wiki-topic-desigualdade-social",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Historiadores apontam múltiplos fatores como causas da revolução, entre eles desigualdade social, má gestão econômica e dívida nacional.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-revolucao-francesa-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-event-american-revol-wiki-topic-rebeliao-a82cc5",
-      "fromEntityId": "event-american-revolution",
-      "toEntityId": "wiki-topic-rebeliao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A Revolução Americana começou como rebelião e transformou-se em revolução.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-revolucao-americana-008"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-work-segundo-tratado-wiki-topic-liberdade-74b774",
       "fromEntityId": "work-segundo-tratado-sobre-o-governo",
       "toEntityId": "wiki-topic-liberdade",
@@ -12837,19 +12596,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-work-o-espirito-das--wiki-topic-liberdade-893c41",
-      "fromEntityId": "work-o-espirito-das-leis",
-      "toEntityId": "wiki-topic-liberdade",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] No Livro XI de O Espírito das Leis, Montesquieu argumenta que a liberdade política exige que os poderes legislativo, executivo e judicial se limitem mutuamente.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-lote2-14"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-work-sobre-a-liberda-wiki-topic-liberdade-26f2a6",
       "fromEntityId": "work-sobre-a-liberdade",
       "toEntityId": "wiki-topic-liberdade",
@@ -12860,32 +12606,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-lote2-15"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-person-voltaire-wiki-topic-organizac-88f7ea",
-      "fromEntityId": "person-voltaire",
-      "toEntityId": "wiki-topic-organizacao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Voltaire considerava a intolerância religiosa um fator de atraso da organização social francesa.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-person-voltaire-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-event-american-revol-wiki-topic-britanico-81274f",
-      "fromEntityId": "event-american-revolution",
-      "toEntityId": "wiki-topic-britanicos",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Os britânicos entregam o exército de Cornwallis no Cerco de Yorktown. (1781-10).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-revolucao-americana-004"],
       "editorialStatus": "pending"
     },
     {
@@ -12915,32 +12635,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-person-lorenz-von-st-wiki-acontecimento-h-259dc3",
-      "fromEntityId": "person-lorenz-von-stein",
-      "toEntityId": "wiki-acontecimento-historia",
-      "type": "documented-association",
-      "label": "associação documentada com",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Publicação da História dos Movimentos Sociais Franceses. (1850).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-person-lorenz-von-stein-010"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-person-john-locke-event-glorious-revol-f0c5b3",
-      "fromEntityId": "person-john-locke",
-      "toEntityId": "event-glorious-revolution",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Os historiadores discutem se os Dois Tratados foram escritos para defender a Revolução Gloriosa ou se a obra foi composta bem antes disso.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-john-locke-003"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-person-john-stuart-m-wiki-topic-jeremy-be-be63ca",
       "fromEntityId": "person-john-stuart-mill",
       "toEntityId": "wiki-topic-jeremy-bentham",
@@ -12954,84 +12648,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-ideology-liberalism-event-glorious-revol-a5d8d0",
-      "fromEntityId": "ideology-liberalism",
-      "toEntityId": "event-glorious-revolution",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A Revolução Gloriosa consagrou a soberania parlamentar e o direito de revolução na Grã-Bretanha. (1688).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-liberalismo-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-work-leviata-wiki-topic-estado-974f6b",
-      "fromEntityId": "work-leviata",
-      "toEntityId": "wiki-topic-estado",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Thomas Hobbes publicou Leviathan em 1651, estruturando a obra em quatro partes sobre o homem, o Estado, o Estado cristão e o reino das trevas.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-lote2-11"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-person-immanuel-kant-wiki-conceito-revolu-68d29d",
-      "fromEntityId": "person-immanuel-kant",
-      "toEntityId": "wiki-conceito-revolucao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Kant comparou sua proposta filosófica à revolução copernicana.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-person-immanuel-kant-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-person-john-rawls-wiki-topic-direito-e54edc",
-      "fromEntityId": "person-john-rawls",
-      "toEntityId": "wiki-topic-direito",
-      "type": "documented-association",
-      "label": "associação documentada com",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Publicação de O Direito dos Povos. (1999).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-person-john-rawls-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-person-lorenz-von-st-wiki-topic-estado-de-e5db47",
-      "fromEntityId": "person-lorenz-von-stein",
-      "toEntityId": "wiki-topic-estado-de-bem-estar-social",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Defendeu a combinação de Estado liberal constitucional com Estado de bem-estar social.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-person-lorenz-von-stein-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-person-lorenz-von-st-wiki-topic-movimento-9229d1",
-      "fromEntityId": "person-lorenz-von-stein",
-      "toEntityId": "wiki-topic-movimento-social",
-      "type": "documented-association",
-      "label": "associação documentada com",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Stein introduziu o termo movimento social nos debates acadêmicos.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-person-lorenz-von-stein-014"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-ideology-liberalism-wiki-topic-democraci-6ed795",
       "fromEntityId": "ideology-liberalism",
       "toEntityId": "wiki-topic-democracia-representativa",
@@ -13042,19 +12658,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-liberalismo-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-event-american-revol-wiki-conceito-revolu-d4211d",
-      "fromEntityId": "event-american-revolution",
-      "toEntityId": "wiki-conceito-revolucao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A Revolução Americana começou como rebelião e transformou-se em revolução.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-revolucao-americana-008"],
       "editorialStatus": "pending"
     },
     {
@@ -13084,19 +12687,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-person-joaquim-nabuc-wiki-topic-politico-568bb8",
-      "fromEntityId": "person-joaquim-nabuco",
-      "toEntityId": "wiki-topic-politico",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Joaquim Nabuco publicou O Abolicionismo em 1883 como manifesto político e diagnóstico histórico contra o regime escravista no Brasil.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-lote2-17"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-person-alexis-de-toc-wiki-topic-ditadura-a45971",
       "fromEntityId": "person-alexis-de-tocqueville",
       "toEntityId": "wiki-topic-ditadura",
@@ -13107,32 +12697,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-fc-3620a541"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-ideology-neoliberali-wiki-topic-fundo-mon-4f0538",
-      "fromEntityId": "ideology-neoliberalism",
-      "toEntityId": "wiki-topic-fundo-monetario-internacional",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O artigo registra que o Fundo Monetário Internacional publicou, em 2016, um texto admitindo que algumas políticas neoliberais poderiam aumentar a desigualdade e prejudicar o crescimento sustentado.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-neoliberalismo-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-ideology-liberalism-wiki-topic-absolutis-91545d",
-      "fromEntityId": "ideology-liberalism",
-      "toEntityId": "wiki-topic-absolutismo",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] Os liberais se opuseram ao conservadorismo tradicional e procuraram substituir o absolutismo pela democracia representativa e pelo Estado de direito.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-liberalismo-007"],
       "editorialStatus": "pending"
     },
     {
@@ -13162,19 +12726,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-person-immanuel-kant-wiki-topic-religiao-021fb0",
-      "fromEntityId": "person-immanuel-kant",
-      "toEntityId": "wiki-topic-religiao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A natureza exata das crenças religiosas de Kant é discutida, embora sua concepção da religião partisse da moralidade.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-person-immanuel-kant-003"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-event-american-revol-wiki-topic-republica-2b35ff",
       "fromEntityId": "event-american-revolution",
       "toEntityId": "wiki-topic-republicanismo",
@@ -13185,32 +12736,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-revolucao-americana-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-event-american-revol-wiki-topic-constitui-c703fb",
-      "fromEntityId": "event-american-revolution",
-      "toEntityId": "wiki-topic-constituicao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A Constituição entra em vigor. (1789).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-revolucao-americana-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-ideology-liberal-soc-wiki-topic-capitalis-82555c",
-      "fromEntityId": "ideology-liberal-socialism",
-      "toEntityId": "wiki-topic-capitalismo",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] O socialismo liberal favorece uma economia de livre mercado, mas considera os monopólios legais e artificiais culpa do capitalismo e opõe-se ao laissez-faire do liberalismo econômico.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-ideology-liberal-socialism-001"],
       "editorialStatus": "pending"
     },
     {
@@ -13227,32 +12752,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-ideology-conservativ-wiki-topic-conservad-f626d2",
-      "fromEntityId": "ideology-conservative-liberalism",
-      "toEntityId": "wiki-topic-conservadorismo",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Há discordância sobre associar liberalismo com conservadorismo no Brasil.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-ideology-conservative-liberalism-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-ideology-liberalism-wiki-topic-iluminism-5dcefe",
-      "fromEntityId": "ideology-liberalism",
-      "toEntityId": "wiki-topic-iluminismo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O liberalismo começou a alcançar notoriedade durante o Iluminismo, quando se tornou popular entre filósofos e economistas.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-liberalismo-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-ideology-classical-l-wiki-topic-revolucao-c0d2cb",
       "fromEntityId": "ideology-classical-liberalism",
       "toEntityId": "wiki-topic-revolucao-industrial",
@@ -13263,32 +12762,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-liberalismo-classico-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-person-john-locke-wiki-topic-governo-e061b3",
-      "fromEntityId": "person-john-locke",
-      "toEntityId": "wiki-topic-governo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Nos Dois Tratados sobre o Governo, Locke defendeu um governo baseado no consentimento dos governados e o direito de revolta contra um governo tirânico que perdeu o consentimento.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-john-locke-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-ideology-liberalism-ideology-socialism-4fb121",
-      "fromEntityId": "ideology-liberalism",
-      "toEntityId": "ideology-socialism",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Há confusão sobre a relação entre o liberalismo social e o socialismo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-liberalismo-010"],
       "editorialStatus": "pending"
     }
   ],

@@ -3060,6 +3060,20 @@
       "url": "https://www.gacetaoficial.gob.cu/es/constitucion-de-la-republica-de-cuba",
       "edition": "Gaceta Oficial de la República de Cuba (No. 5 Extraordinaria); texto proclamado em 10 de abril de 2019 (ato oficial normativo)",
       "publicationDate": "2019-04-10"
+    },
+    {
+      "id": "src-frus-peru-1968",
+      "title": "Foreign Relations of the United States, 1964–1968, Volume XXXI, documento 515",
+      "url": "https://history.state.gov/historicaldocuments/frus1964-68v31/d515",
+      "edition": "Office of the Historian, U.S. Department of State",
+      "publicationDate": null
+    },
+    {
+      "id": "src-fhc-anos-vermelhos",
+      "title": "Os anos vermelhos de um sociólogo: entrevista com Fernando Henrique Cardoso",
+      "url": "https://www.scielo.br/j/ts/a/bgFGS4gJKr4s6YmvQzkBCVx/?lang=pt",
+      "edition": "Tempo Social, Universidade de São Paulo",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -7087,6 +7101,20 @@
       "locator": "Verbete Wikipedia sobre Pierre-Joseph Proudhon",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-frus-peru-1968",
+      "sourceId": "src-frus-peru-1968",
+      "locator": "Telegrama sobre a queda do governo de Fernando Belaúnde em 3 de outubro de 1968",
+      "accessedAt": "2026-12-03",
+      "note": "Registra que a junta liderada por Juan Velasco depôs o presidente e instalou um gabinete militar."
+    },
+    {
+      "id": "ev-fhc-entrevista-influencia-florestan",
+      "sourceId": "src-fhc-anos-vermelhos",
+      "locator": "Entrevista, discussão sobre Florestan Fernandes e a formação acadêmica na USP",
+      "accessedAt": "2026-12-03",
+      "note": "Fernando Henrique Cardoso descreve a importância de Florestan Fernandes para sua formação e comenta a reação do professor ao prefácio de Capitalismo e escravidão."
     }
   ],
   "citations": [
@@ -18279,16 +18307,37 @@
       }
     },
     {
+      "id": "rel-wiki-topic-fernando-henrique-cardoso-002",
+      "fromEntityId": "wiki-topic-fernando-henrique-cardoso",
+      "toEntityId": "wiki-topic-fundacao-fernando-henrique-cardoso",
+      "type": "documented-association",
+      "label": "fundou",
+      "reverseLabel": "foi fundado por",
+      "context": "Fernando Henrique Cardoso fundou a Fundação Fernando Henrique Cardoso em 2004.",
+      "temporalExtent": null,
+      "uncertainty": "unknown",
+      "evidenceIds": ["ev-wiki-topic-fernando-henrique-cardoso-rel-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Fernando_Henrique_Cardoso",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
       "id": "rel-wiki-topic-fernando-henrique-cardoso-004",
       "fromEntityId": "person-florestan-fernandes",
       "toEntityId": "wiki-topic-fernando-henrique-cardoso",
       "type": "influenced",
       "label": "influenciou",
       "reverseLabel": "foi influenciado por",
-      "context": "Florestan Fernandes influenciou a formação marxista de Fernando Henrique Cardoso.",
+      "context": "Fernando Henrique Cardoso reconheceu a influência de Florestan Fernandes em sua formação como sociólogo na Universidade de São Paulo.",
       "temporalExtent": null,
       "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-topic-fernando-henrique-cardoso-rel-004"],
+      "evidenceIds": [
+        "ev-wiki-topic-fernando-henrique-cardoso-rel-004",
+        "ev-fhc-entrevista-influencia-florestan"
+      ],
       "editorialStatus": "pending",
       "provenance": {
         "source": "wikipedia",
@@ -18765,6 +18814,24 @@
       }
     },
     {
+      "id": "rel-wiki-topic-santos-001",
+      "fromEntityId": "wiki-topic-bras-cubas",
+      "toEntityId": "wiki-topic-santos",
+      "type": "documented-association",
+      "label": "fundou",
+      "reverseLabel": "foi fundado por",
+      "context": "Brás Cubas fundou Santos em 1546, segundo o artigo.",
+      "temporalExtent": null,
+      "uncertainty": "unknown",
+      "evidenceIds": ["ev-wiki-topic-santos-rel-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Santos",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
       "id": "rel-wiki-topic-social-democracia-001",
       "fromEntityId": "wiki-topic-ferdinand-lassalle",
       "toEntityId": "wiki-topic-social-democracia",
@@ -18981,6 +19048,24 @@
       }
     },
     {
+      "id": "rel-wiki-wd-q5752-p737-q5749",
+      "fromEntityId": "wiki-topic-piotr-kropotkin",
+      "toEntityId": "wiki-topic-pierre-joseph-proudhon",
+      "type": "associated_with",
+      "label": "é classificado em associação com",
+      "reverseLabel": "recebe classificação de associação de",
+      "context": "Classificação de catálogo colaborativo. Não é influência documentada.",
+      "temporalExtent": null,
+      "uncertainty": "unknown",
+      "evidenceIds": ["ev-wiki-wd-q5752-p737-q5749"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q5752#P737",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
       "id": "rel-wiki-wd-q8461-p737-q6206",
       "fromEntityId": "wiki-topic-racismo",
       "toEntityId": "wiki-topic-capitalismo",
@@ -19125,6 +19210,24 @@
       }
     },
     {
+      "id": "rel-wiki-topic-porto-rico-001",
+      "fromEntityId": "wiki-lugar-aeroporto-internacional-luis-munoz-marin",
+      "toEntityId": "wiki-topic-porto-rico",
+      "type": "documented-association",
+      "label": "governou",
+      "reverseLabel": "foi governado por",
+      "context": "Luis Muñoz Marín tornou-se o primeiro governador eleito popularmente de Porto Rico em 1948.",
+      "temporalExtent": null,
+      "uncertainty": "unknown",
+      "evidenceIds": ["ev-wiki-topic-porto-rico-rel-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Porto_Rico",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
       "id": "rel-wiki-topic-racismo-001",
       "fromEntityId": "wiki-topic-organizacao-das-nacoes-unidas",
       "toEntityId": "wiki-topic-racismo",
@@ -19161,32 +19264,6 @@
       }
     },
     {
-      "id": "rel-ai-cand-rel-032",
-      "fromEntityId": "wiki-topic-imperialismo",
-      "toEntityId": "wiki-topic-capitalismo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Lenin publicou O imperialismo, fase superior do capitalismo. (1916).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-imperialismo-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-cand-rel-021",
-      "fromEntityId": "wiki-topic-colonialismo",
-      "toEntityId": "wiki-topic-imperialismo",
-      "type": "documented-association",
-      "label": "associação documentada com",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Há debate sobre se colonialismo e imperialismo são intercambiáveis; Robert Young sugere que o imperialismo é o conceito e o colonialismo é a prática.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-colonialismo-007"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-cand-rel-018",
       "fromEntityId": "wiki-topic-ciencia-politica",
       "toEntityId": "wiki-acontecimento-historia",
@@ -19197,19 +19274,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-ciencia-politica-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-cand-rel-035",
-      "fromEntityId": "wiki-topic-panama",
-      "toEntityId": "wiki-topic-peru",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O artigo indica que a palavra Peru provavelmente deriva de Birú, nome de um governante local próximo à Baía de São Miguel, no Panamá.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-peru-001"],
       "editorialStatus": "pending"
     },
     {
@@ -19291,19 +19355,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-argentina-wiki-conceito-revolucao-28",
-      "fromEntityId": "wiki-topic-argentina",
-      "toEntityId": "wiki-conceito-revolucao",
-      "type": "event_influenced_ideology",
-      "label": "influenciou a ideologia",
-      "reverseLabel": "foi influenciada por",
-      "context": "[conferência de IA] Revolução de Maio substituiu o vice-rei pela Primeira Junta em Buenos Aires. (1810).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-argentina-002"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-argentina-wiki-topic-comercio-30",
       "fromEntityId": "wiki-topic-argentina",
       "toEntityId": "wiki-topic-comercio",
@@ -19327,32 +19378,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-autoritarismo-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-chile-wiki-topic-consumo-32",
-      "fromEntityId": "wiki-topic-chile",
-      "toEntityId": "wiki-topic-consumo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Críticos chilenos argumentam que a taxa oficial de pobreza é subestimada, pois a linha de pobreza usa uma pesquisa de consumo desatualizada.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-chile-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-chile-wiki-topic-pobreza-33",
-      "fromEntityId": "wiki-topic-chile",
-      "toEntityId": "wiki-topic-pobreza",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Críticos chilenos argumentam que a taxa oficial de pobreza é subestimada, pois a linha de pobreza usa uma pesquisa de consumo desatualizada.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-chile-005"],
       "editorialStatus": "pending"
     },
     {
@@ -19551,19 +19576,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-evo-morales-wiki-topic-referendo-50",
-      "fromEntityId": "wiki-topic-evo-morales",
-      "toEntityId": "wiki-topic-referendo",
-      "type": "event_influenced_ideology",
-      "label": "influenciou a ideologia",
-      "reverseLabel": "foi influenciada por",
-      "context": "[conferência de IA] Povo boliviano votou no referendo revogatório que incluía o presidente. (2008-08-10).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-evo-morales-010"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-evo-morales-wiki-topic-estado-51",
       "fromEntityId": "wiki-topic-evo-morales",
       "toEntityId": "wiki-topic-estado",
@@ -19616,19 +19628,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-fernando-henr-wiki-topic-plano-real-55",
-      "fromEntityId": "wiki-topic-fernando-henrique-cardoso",
-      "toEntityId": "wiki-topic-plano-real",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A real participação de Fernando Henrique Cardoso na elaboração e condução do Plano Real gera divergências.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-fernando-henrique-cardoso-012"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-getulio-varga-wiki-topic-ditador-56",
       "fromEntityId": "wiki-topic-getulio-vargas",
       "toEntityId": "wiki-topic-ditador",
@@ -19655,32 +19654,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-governo-wiki-topic-estado-58",
-      "fromEntityId": "wiki-topic-governo",
-      "toEntityId": "wiki-topic-estado",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O governo, na distinção entre Estado e governo, refere-se às autoridades transitórias que dirigem o aparato estatal e tomam decisões políticas em um dado período.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-governo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-guerra-wiki-topic-estado-59",
-      "fromEntityId": "wiki-topic-guerra",
-      "toEntityId": "wiki-topic-estado",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Desde a ascensão do Estado, cerca de 5 000 anos atrás, a atividade militar ocorreu em grande parte do globo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-guerra-003"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-hugo-chavez-wiki-topic-doutrina-60",
       "fromEntityId": "wiki-topic-hugo-chavez",
       "toEntityId": "wiki-topic-doutrina",
@@ -19691,19 +19664,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-hugo-chavez-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-hugo-chavez-wiki-topic-referendo-61",
-      "fromEntityId": "wiki-topic-hugo-chavez",
-      "toEntityId": "wiki-topic-referendo",
-      "type": "event_influenced_ideology",
-      "label": "influenciou a ideologia",
-      "reverseLabel": "foi influenciada por",
-      "context": "[conferência de IA] Chávez venceu o referendo revogatório de 2004 com 58,25% dos votos, segundo o artigo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-hugo-chavez-002"],
       "editorialStatus": "pending"
     },
     {
@@ -19834,19 +19794,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-imperialismo-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-imperialismo-wiki-topic-monopolio-72",
-      "fromEntityId": "wiki-topic-imperialismo",
-      "toEntityId": "wiki-topic-monopolio",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Lenin caracterizou o imperialismo por cinco elementos: concentração e monopólio, capital financeiro, exportação de capitais, associações monopolistas internacionais e partilha territorial do mundo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-imperialismo-002"],
       "editorialStatus": "pending"
     },
     {
@@ -20019,6 +19966,19 @@
       "editorialStatus": "pending"
     },
     {
+      "id": "rel-ai-exp-wiki-topic-peru-wiki-topic-ditadura-mili-88",
+      "fromEntityId": "wiki-topic-peru",
+      "toEntityId": "wiki-topic-ditadura-militar",
+      "type": "documented-association",
+      "label": "passou por",
+      "reverseLabel": "foi instaurada em",
+      "context": "Um golpe liderado por Juan Velasco Alvarado depôs Fernando Belaúnde Terry em outubro de 1968 e instaurou um governo militar no Peru.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-peru-005", "ev-frus-peru-1968"],
+      "editorialStatus": "pending"
+    },
+    {
       "id": "rel-ai-exp-wiki-topic-peru-wiki-topic-ditadura-89",
       "fromEntityId": "wiki-topic-peru",
       "toEntityId": "wiki-topic-ditadura",
@@ -20055,6 +20015,19 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-pierre-joseph-proudhon-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-pierre-joseph-wiki-conceito-revolucao-92",
+      "fromEntityId": "wiki-topic-pierre-joseph-proudhon",
+      "toEntityId": "wiki-conceito-revolucao",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Após a Revolução de 1848, Proudhon passou a se denominar federalista.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-pierre-joseph-proudhon-003"],
       "editorialStatus": "pending"
     },
     {
@@ -20227,19 +20200,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-santos-wiki-topic-lisboa-108",
-      "fromEntityId": "wiki-topic-santos",
-      "toEntityId": "wiki-topic-lisboa",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Uma hipótese atribui o nome Santos ao porto de Santos existente em Lisboa.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-santos-013"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-sindicato-wiki-topic-industrializa-109",
       "fromEntityId": "wiki-topic-sindicato",
       "toEntityId": "wiki-topic-industrializacao",
@@ -20263,19 +20223,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-sindicato-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-social-democr-wiki-conceito-revolucao-112",
-      "fromEntityId": "wiki-topic-social-democracia",
-      "toEntityId": "wiki-conceito-revolucao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Após a Primeira Guerra Mundial e a Revolução Russa, os socialistas reformistas mantiveram o nome de social-democratas, enquanto os revolucionários passaram a se chamar comunistas.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-social-democracia-002"],
       "editorialStatus": "pending"
     },
     {
@@ -20396,19 +20343,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-guerra-do-wiki-topic-vietna-02c0bc",
-      "fromEntityId": "wiki-topic-guerra-do-vietna",
-      "toEntityId": "wiki-topic-vietna",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Fontes divergem sobre o grau de participação direta do Vietnã do Norte na insurgência do sul antes de 1960.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-guerra-do-vietna-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-piotr-kro-wiki-topic-czar-1741ac",
       "fromEntityId": "wiki-topic-piotr-kropotkin",
       "toEntityId": "wiki-topic-czar",
@@ -20432,58 +20366,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-racismo-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-rio-da-pr-wiki-topic-uruguai-02ff1b",
-      "fromEntityId": "wiki-topic-rio-da-prata",
-      "toEntityId": "wiki-topic-uruguai",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O rio da Prata é um estuário formado pelo deságue dos rios Paraná e Uruguai e do oceano.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-rio-da-prata-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-rio-da-pr-country-brazil-f59b49",
-      "fromEntityId": "wiki-topic-rio-da-prata",
-      "toEntityId": "country-brazil",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] A livre navegação era objetivo do Império do Brasil e do Uruguai, contrariando interesses das Províncias Unidas do Rio da Prata e do Paraguai.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-rio-da-prata-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-rio-da-pr-wiki-topic-paraguai-1f56fc",
-      "fromEntityId": "wiki-topic-rio-da-prata",
-      "toEntityId": "wiki-topic-paraguai",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] A livre navegação era objetivo do Império do Brasil e do Uruguai, contrariando interesses das Províncias Unidas do Rio da Prata e do Paraguai.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-rio-da-prata-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-rio-da-pr-wiki-topic-imperio-d-098068",
-      "fromEntityId": "wiki-topic-rio-da-prata",
-      "toEntityId": "wiki-topic-imperio-do-brasil",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] A livre navegação era objetivo do Império do Brasil e do Uruguai, contrariando interesses das Províncias Unidas do Rio da Prata e do Paraguai.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-rio-da-prata-007"],
       "editorialStatus": "pending"
     },
     {
@@ -20656,6 +20538,19 @@
       "editorialStatus": "pending"
     },
     {
+      "id": "rel-ai-exp-wiki-topic-porto-ric-wiki-topic-guerra-a84fd6",
+      "fromEntityId": "wiki-topic-porto-rico",
+      "toEntityId": "wiki-topic-guerra",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Após a Guerra Hispano-Americana, Porto Rico passou ao domínio dos Estados Unidos pelo Tratado de Paris.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-porto-rico-001"],
+      "editorialStatus": "pending"
+    },
+    {
       "id": "rel-ai-exp-wiki-topic-porto-ric-wiki-topic-estados-u-aadd58",
       "fromEntityId": "wiki-topic-porto-rico",
       "toEntityId": "wiki-topic-estados-unidos",
@@ -20669,12 +20564,12 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-porto-ric-wiki-topic-paris-674c16",
+      "id": "rel-ai-exp-wiki-topic-porto-ric-wiki-topic-guerra-hi-e2acee",
       "fromEntityId": "wiki-topic-porto-rico",
-      "toEntityId": "wiki-topic-paris",
-      "type": "event_influenced_ideology",
-      "label": "influenciou a ideologia",
-      "reverseLabel": "foi influenciada por",
+      "toEntityId": "wiki-topic-guerra-hispano-americana",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
       "context": "[conferência de IA] Após a Guerra Hispano-Americana, Porto Rico passou ao domínio dos Estados Unidos pelo Tratado de Paris.",
       "temporalExtent": null,
       "uncertainty": "low",
@@ -20747,19 +20642,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-sindicato-country-brazil-85beeb",
-      "fromEntityId": "wiki-topic-sindicato",
-      "toEntityId": "country-brazil",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O artigo indica, em sua bibliografia, a obra Direito do trabalho no Brasil.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-sindicato-004"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-sindicato-wiki-topic-1871-5bc4c4",
       "fromEntityId": "wiki-topic-sindicato",
       "toEntityId": "wiki-topic-1871",
@@ -20786,19 +20668,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-uruguai-wiki-topic-divorcio-31b077",
-      "fromEntityId": "wiki-topic-uruguai",
-      "toEntityId": "wiki-topic-divorcio",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Em 1907 o Uruguai foi o primeiro país a legalizar o divórcio, segundo o artigo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-uruguai-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-chile-wiki-topic-bolivia-a35699",
       "fromEntityId": "wiki-topic-chile",
       "toEntityId": "wiki-topic-bolivia",
@@ -20809,19 +20678,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-chile-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-venezuela-wiki-topic-colombia-49600b",
-      "fromEntityId": "wiki-topic-venezuela",
-      "toEntityId": "wiki-topic-colombia",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] A independência foi consolidada com a saída da Grã-Colômbia. (1830).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-venezuela-003"],
       "editorialStatus": "pending"
     },
     {
@@ -20861,32 +20717,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-america-do-sul-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-chile-wiki-topic-peru-532d12",
-      "fromEntityId": "wiki-topic-chile",
-      "toEntityId": "wiki-topic-peru",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Na Guerra do Pacífico, entre 1879 e 1883, o Chile venceu a Bolívia e o Peru e conquistou as regiões do norte.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-chile-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-chile-wiki-topic-america-d-63d772",
-      "fromEntityId": "wiki-topic-chile",
-      "toEntityId": "wiki-topic-america-do-sul",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O Chile é apresentado no artigo como um dos países mais estáveis e prósperos da América do Sul.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-chile-010"],
       "editorialStatus": "pending"
     },
     {
@@ -21020,19 +20850,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-paraguai-wiki-topic-guerra-a1a20d",
-      "fromEntityId": "wiki-topic-paraguai",
-      "toEntityId": "wiki-topic-guerra",
-      "type": "causal-claim",
-      "label": "contribuiu para",
-      "reverseLabel": "decorreu de",
-      "context": "[conferência de IA] A Guerra do Paraguai é descrita como conflito que causou grande perda populacional e cessão de território.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-paraguai-002"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-santos-wiki-topic-america-f133df",
       "fromEntityId": "wiki-topic-santos",
       "toEntityId": "wiki-topic-america",
@@ -21124,19 +20941,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-fernando--wiki-topic-luiz-inac-f35a89",
-      "fromEntityId": "wiki-topic-fernando-henrique-cardoso",
-      "toEntityId": "wiki-topic-luiz-inacio-lula-da-silva",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Transmite a presidência a Luiz Inácio Lula da Silva (2003-01-01).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-fernando-henrique-cardoso-010"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-wiki-topic-getulio-vargas-002",
       "fromEntityId": "wiki-topic-getulio-vargas",
       "toEntityId": "wiki-topic-eurico-gaspar-dutra",
@@ -21209,32 +21013,6 @@
       }
     },
     {
-      "id": "rel-ai-exp-wiki-topic-coloniali-wiki-topic-colonizac-ef65fe",
-      "fromEntityId": "wiki-topic-colonialismo",
-      "toEntityId": "wiki-topic-colonizacao",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] [Colonialismo] O termo colônia tem origem no latim e designava comunidades de romanos estabelecidas fora de Roma, geralmente para fins agrícolas. | [Colonialismo] Painter e Jeffrey sustentam que a geografia como disciplina não é uma ciência objetiva, ponto que o artigo apresenta como argumento desses autores. | [Colonização] O artigo afirma que a formação de colônias foi, ao longo da história, a forma pela qual a espécie humana se espalhou pelo mundo. | [Colonização] O artigo aponta a dominação, por vezes com extermínio, de povos de territórios longínquos e de seus recursos naturais como traço dessa colonização.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-colonialismo-001", "ev-wiki-topic-colonialismo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-guerra-wiki-topic-guerra-ci-1e3852",
-      "fromEntityId": "wiki-topic-guerra",
-      "toEntityId": "wiki-topic-guerra-civil",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] [Guerra] O termo guerra vem do vocábulo frâncico werra, que significa peleja. | [Guerra] Estudiosos divergem sobre a origem da guerra: uns a veem como aspecto universal e ancestral da natureza humana, outros como resultado de circunstâncias socioculturais, econômicas ou ecológicas específicas. | [Guerra civil] A guerra civil é definida como guerra entre grupos organizados dentro do mesmo Estado-nação ou república, ou, mais raramente, entre dois países surgidos de um Estado antes unido. Seu objetivo pode ser assumir o controle do país ou de uma região, obter independência ou mudar políticas do governo. | [Guerra civil] Acadêmicos discordam sobre o nível de intensidade necessário para que uma perturbação civil seja considerada guerra civil, e os critérios de vítimas variam entre autores.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-guerra-001", "ev-wiki-topic-guerra-002"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-anarquism-wiki-topic-anarquism-f51e0b",
       "fromEntityId": "wiki-topic-anarquismo",
       "toEntityId": "wiki-topic-anarquismo-social",
@@ -21245,100 +21023,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-anarquismo-001", "ev-wiki-topic-anarquismo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-organizac-wiki-topic-assemblei-73395a",
-      "fromEntityId": "wiki-topic-organizacao-das-nacoes-unidas",
-      "toEntityId": "wiki-topic-assembleia-geral-das-nacoes-unidas",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] [Organização das Nações Unidas] A organização foi estabelecida em 24 de outubro de 1945, após o término da Segunda Guerra Mundial, com a intenção de impedir outro conflito como aquele. | [Organização das Nações Unidas] Os Estados Unidos e a União Soviética frequentemente paralisaram a organização durante a Guerra Fria. | [Assembleia Geral das Nações Unidas] A primeira sessão foi convocada em 10 de janeiro de 1946, em Londres. | [Assembleia Geral das Nações Unidas] Cada país membro tem um voto na Assembleia.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": [
-        "ev-wiki-topic-organizacao-das-nacoes-unidas-001",
-        "ev-wiki-topic-organizacao-das-nacoes-unidas-002"
-      ],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-anarquism-wiki-topic-anarcocom-43a1ec",
-      "fromEntityId": "wiki-topic-anarquismo",
-      "toEntityId": "wiki-topic-anarcocomunismo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] [Anarquismo] O anarquismo surge no final da década de 1860, no seio da Associação Internacional dos Trabalhadores, por meio da radicalização do mutualismo proudhoniano. | [Anarquismo] O anarquismo fundamenta-se em três princípios: uma crítica da dominação, uma defesa da autogestão e meios coerentes com os fins. | [Anarcocomunismo] O anarcocomunismo propõe a distribuição dos frutos do trabalho segundo as necessidades de cada indivíduo, expressa na máxima 'de cada qual, segundo sua capacidade; a cada qual, segundo suas necessidades'. | [Anarcocomunismo] A abolição do trabalho assalariado é considerada fundamental para o comunismo anarquista.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-anarquismo-001", "ev-wiki-topic-anarquismo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-governo-wiki-topic-poder-exe-231a40",
-      "fromEntityId": "wiki-topic-governo",
-      "toEntityId": "wiki-topic-poder-executivo",
-      "type": "documented-association",
-      "label": "associação documentada com",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] [Governo] O termo governo deriva do latim gubernare, com sentido de dirigir ou pilotar, e este tem origem no grego antigo kybernân. | [Governo] O governo, na distinção entre Estado e governo, refere-se às autoridades transitórias que dirigem o aparato estatal e tomam decisões políticas em um dado período. | [Poder executivo] O poder executivo é o poder do Estado que, conforme a constituição de cada país, governa o povo e administra os interesses públicos, seguindo as normas legais. | [Poder executivo] No presidencialismo, o presidente acumula as funções de chefe de Estado, chefe de governo e chefe da administração pública.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-governo-001", "ev-wiki-topic-governo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-governo-wiki-topic-governado-180380",
-      "fromEntityId": "wiki-topic-governo",
-      "toEntityId": "wiki-topic-governador",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] [Governo] O termo governo deriva do latim gubernare, com sentido de dirigir ou pilotar, e este tem origem no grego antigo kybernân. | [Governo] O governo, na distinção entre Estado e governo, refere-se às autoridades transitórias que dirigem o aparato estatal e tomam decisões políticas em um dado período. | [Governador] O governador é o cargo político que representa o poder da administração estadual e o Estado em suas relações jurídicas, políticas e administrativas. | [Governador] Em Portugal, o governador civil representa o Governo da República Portuguesa em cada distrito.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-governo-001", "ev-wiki-topic-governo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-imperiali-wiki-topic-imperiali-cb7b02",
-      "fromEntityId": "wiki-topic-imperialismo",
-      "toEntityId": "wiki-topic-imperialismo-americano",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] [Imperialismo] Os primeiros usos modernos documentados ocorreram no contexto político francês ligado ao bonapartismo, associados ao regime napoleônico. | [Imperialismo] Lenin caracterizou o imperialismo por cinco elementos: concentração e monopólio, capital financeiro, exportação de capitais, associações monopolistas internacionais e partilha territorial do mundo. | [Imperialismo americano] O conceito se popularizou após o fim da Guerra Hispano-Americana de 1898. | [Imperialismo americano] Os termos costumam ter conotação negativa, sobretudo ao tratar da superioridade militar americana.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-imperialismo-001", "ev-wiki-topic-imperialismo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-argentina-wiki-topic-buenos-ai-c36d66",
-      "fromEntityId": "wiki-topic-argentina",
-      "toEntityId": "wiki-topic-buenos-aires",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] [Argentina] Há divergência sobre a proporção de ascendência indígena: estudos recentes indicam que menos da metade dos argentinos tem ascendência nativa, segundo uma estimativa. | [Argentina] Revolução de Maio substituiu o vice-rei pela Primeira Junta em Buenos Aires. (1810). | [Buenos Aires] Por muitos anos, a origem do nome foi atribuída a Sancho del Campo, segundo uma versão tradicional. | [Buenos Aires] Em 1882, Eduardo Madero, após pesquisa em arquivos espanhóis, concluiu que o nome se ligava à devoção dos marinheiros à Virgem.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-argentina-001", "ev-wiki-topic-argentina-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-autoritar-wiki-topic-autocraci-00fc64",
-      "fromEntityId": "wiki-topic-autoritarismo",
-      "toEntityId": "wiki-topic-autocracia",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] [Autoritarismo] Segundo alguns historiadores, o termo autoritarismo surgiu logo após a queda do Segundo Império Francês, na década de 1870. | [Autoritarismo] A distinção entre ditaduras autoritárias e totalitárias foi formulada por Hanna Arendt em As Origens do Totalitarismo. | [Autocracia] Autocracia é uma forma de governo em que há um único detentor do poder político-estatal. | [Autocracia] O artigo afirma que autocracia não deve ser tida como sinônimo de regime autoritário ou totalitário, pois estes são formas de exercício de poder e não de origem da legitimidade.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-autoritarismo-001", "ev-wiki-topic-autoritarismo-002"],
       "editorialStatus": "pending"
     },
     {
@@ -21358,45 +21042,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-cuba-wiki-topic-havana-136f74",
-      "fromEntityId": "wiki-topic-cuba",
-      "toEntityId": "wiki-topic-havana",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] [Cuba] O artigo registra que não há consenso sobre a origem do nome Cuba, com diferentes versões de origem taína e aruaque. | [Cuba] Cuba conquistou a independência formal dos Estados Unidos e passou a ser a República de Cuba. (1902-05-20). | [Havana] A área foi conhecida pelos colonizadores espanhóis em 1514, mas o local atual, junto ao porto de Carenas, passou a ser ocupado em 1520, ano oficial da fundação. | [Havana] O escritor Alejo Carpentier chamou a cidade de A Cidade das Colunas.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-cuba-001", "ev-wiki-topic-cuba-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-autoritar-wiki-topic-socialism-72c4cd",
-      "fromEntityId": "wiki-topic-autoritarismo",
-      "toEntityId": "wiki-topic-socialismo-autoritario",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] [Autoritarismo] Segundo alguns historiadores, o termo autoritarismo surgiu logo após a queda do Segundo Império Francês, na década de 1870. | [Autoritarismo] A distinção entre ditaduras autoritárias e totalitárias foi formulada por Hanna Arendt em As Origens do Totalitarismo. | [Socialismo autoritário] O socialismo autoritário apoia alguma forma de economia socialista e rejeita o liberalismo político. | [Socialismo autoritário] Os sistemas rotulados assim rejeitam a política multipartidária, a liberdade de reunião, o habeas corpus e a liberdade de expressão, seja por medo da contrarrevolução ou como fim em si mesmos.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-autoritarismo-001", "ev-wiki-topic-autoritarismo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-anarquism-wiki-topic-mutualism-451dd8",
-      "fromEntityId": "wiki-topic-anarquismo",
-      "toEntityId": "wiki-topic-mutualismo-economia",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] [Anarquismo] O anarquismo surge no final da década de 1860, no seio da Associação Internacional dos Trabalhadores, por meio da radicalização do mutualismo proudhoniano. | [Anarquismo] O anarquismo fundamenta-se em três princípios: uma crítica da dominação, uma defesa da autogestão e meios coerentes com os fins. | [Mutualismo (economia)] Cada pessoa possui um meio de produção, individual ou coletivamente, e o comércio troca quantidades equivalentes de trabalho no livre mercado. | [Mutualismo (economia)] A bibliografia do artigo inclui a obra de Thomas B. Backer sobre os mutualistas como herdeiros de Proudhon na Primeira Internacional.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-anarquismo-001", "ev-wiki-topic-anarquismo-002"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-governo-wiki-topic-chefe-de--eac951",
       "fromEntityId": "wiki-topic-governo",
       "toEntityId": "wiki-topic-chefe-de-governo",
@@ -21410,97 +21055,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-iluminism-wiki-topic-progressi-d1fcac",
-      "fromEntityId": "wiki-topic-iluminismo",
-      "toEntityId": "wiki-topic-progressismo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] [Iluminismo] Tinha como doutrinas centrais a liberdade individual e a tolerância religiosa, em oposição à monarquia absoluta e ao poder das autoridades religiosas. | [Iluminismo] Os estudiosos não chegaram a um acordo sobre a definição do termo nem sobre sua extensão cronológica ou geográfica. | [Progressismo] A ideia de progresso ganha grande avanço na Europa com o Iluminismo, quando alguns filósofos passaram a entender que o próprio ser humano, e não os deuses, poderia mudar a sociedade e seu modo de vida. | [Progressismo] O progressismo está ligado à ideia de progresso infinito mediante transformações da sociedade, da economia e da política.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-iluminismo-001", "ev-wiki-topic-iluminismo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-imperiali-wiki-topic-totalitar-544133",
-      "fromEntityId": "wiki-topic-imperialismo",
-      "toEntityId": "wiki-topic-totalitarismo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] [Imperialismo] Os primeiros usos modernos documentados ocorreram no contexto político francês ligado ao bonapartismo, associados ao regime napoleônico. | [Imperialismo] Lenin caracterizou o imperialismo por cinco elementos: concentração e monopólio, capital financeiro, exportação de capitais, associações monopolistas internacionais e partilha territorial do mundo. | [Totalitarismo] O artigo afirma que a palavra totalitário foi usada pela primeira vez no início da década de 1920 para descrever o governo da Itália Fascista. | [Totalitarismo] Segundo Hannah Arendt, as bases do totalitarismo são o apoio das massas sociais, a ideologia do terror e a solidão organizada.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-imperialismo-001", "ev-wiki-topic-imperialismo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-anarquism-wiki-topic-autonomis-5b9393",
-      "fromEntityId": "wiki-topic-anarquismo",
-      "toEntityId": "wiki-topic-autonomismo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] [Anarquismo] O anarquismo surge no final da década de 1860, no seio da Associação Internacional dos Trabalhadores, por meio da radicalização do mutualismo proudhoniano. | [Anarquismo] O anarquismo fundamenta-se em três princípios: uma crítica da dominação, uma defesa da autogestão e meios coerentes com os fins. | [Autonomismo] Grupos como Socialismo ou Barbárie e a tendência Johnson-Forest são considerados precursores do movimento. | [Autonomismo] O marxismo autonomista enfatiza a capacidade da classe trabalhadora de forçar mudanças no capitalismo independentemente do Estado, sindicatos ou partidos.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-anarquismo-001", "ev-wiki-topic-anarquismo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-social-de-wiki-topic-socialism-50c6ac",
-      "fromEntityId": "wiki-topic-social-democracia",
-      "toEntityId": "wiki-topic-socialismo-revolucionario",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] [Social-democracia] A social-democracia se distingue do marxismo ortodoxo pela crença na supremacia da ação política sobre a ação econômica ou o determinismo econômico-socioindustrial. | [Social-democracia] Após a Primeira Guerra Mundial e a Revolução Russa, os socialistas reformistas mantiveram o nome de social-democratas, enquanto os revolucionários passaram a se chamar comunistas. | [Socialismo revolucionário] Para essas tendências, a revolução é definida como a tomada do poder político por movimentos de massas da classe trabalhadora, de modo que o Estado seja controlado diretamente pela classe operária. | [Socialismo revolucionário] Socialistas revolucionários consideram a revolução condição prévia para o socialismo, enquanto marxistas ortodoxos a consideram inevitável, mas não predeterminada.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-social-democracia-001", "ev-wiki-topic-social-democracia-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-america-d-wiki-topic-africa-do-b2e08a",
-      "fromEntityId": "wiki-topic-america-do-sul",
-      "toEntityId": "wiki-topic-africa-do-sul",
-      "type": "documented-association",
-      "label": "associação documentada com",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] [América do Sul] Define a América do Sul como porção meridional da América, com extensão de cerca de 17 819 100 km², equivalente a 12% da superfície terrestre. | [América do Sul] Na era geológica, a América do Sul estava ligada à África, com a qual compunha o continente da Gonduana. | [África do Sul] O artigo descreve o país como uma democracia constitucional organizada como república parlamentar, em que os cargos de chefe de Estado e de governo se reúnem em um presidente dependente do parlamento. | [África do Sul] Em 1913, a Lei das Terras dos Nativos restringiu severamente a propriedade de terra por negros.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-america-do-sul-001", "ev-wiki-topic-america-do-sul-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-governo-wiki-topic-poder-leg-aa2b42",
-      "fromEntityId": "wiki-topic-governo",
-      "toEntityId": "wiki-topic-poder-legislativo",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] [Governo] O termo governo deriva do latim gubernare, com sentido de dirigir ou pilotar, e este tem origem no grego antigo kybernân. | [Governo] O governo, na distinção entre Estado e governo, refere-se às autoridades transitórias que dirigem o aparato estatal e tomam decisões políticas em um dado período. | [Poder legislativo] Entre os primeiros poderes legislativos formais reconhecidos estava a Eclésia ateniense. | [Poder legislativo] O poder legislativo é a assembleia deliberativa que detém a autoridade jurídica para elaborar leis e exercer fiscalização política.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-governo-001", "ev-wiki-topic-governo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-guerra-wiki-topic-guerrilha-e112c4",
-      "fromEntityId": "wiki-topic-guerra",
-      "toEntityId": "wiki-topic-guerrilha",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] [Guerra] O termo guerra vem do vocábulo frâncico werra, que significa peleja. | [Guerra] Estudiosos divergem sobre a origem da guerra: uns a veem como aspecto universal e ancestral da natureza humana, outros como resultado de circunstâncias socioculturais, econômicas ou ecológicas específicas. | [Guerrilha] A guerrilha pode ser um tipo de guerra de resistência contra uma força de ocupação. | [Guerrilha] O artigo indica que a origem do termo é apenas presumida, não documentada.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-guerra-001", "ev-wiki-topic-guerra-002"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-governo-wiki-topic-empresa-e-eea972",
       "fromEntityId": "wiki-topic-governo",
       "toEntityId": "wiki-topic-empresa-estatal",
@@ -21511,58 +21065,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-governo-001", "ev-wiki-topic-governo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-guerra-da-wiki-topic-coreia-do-ddcbbc",
-      "fromEntityId": "wiki-topic-guerra-da-coreia",
-      "toEntityId": "wiki-topic-coreia-do-norte",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] [Guerra da Coreia] O armistício de 27 de julho de 1953 criou a Zona Desmilitarizada, mas nenhum tratado de paz formal foi assinado entre as partes. | [Guerra da Coreia] Mao ordenou que 300 mil soldados chineses entrassem na Coreia. (1950-10-18). | [Coreia do Norte] Em 1948, após a divisão da península, foram formados governos independentes no norte e no sul, sendo que o norte passou a se chamar República Popular Democrática da Coreia. | [Coreia do Norte] A ideologia Juche, de autossuficiência nacional, foi incorporada à constituição em 1972.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-guerra-da-coreia-001", "ev-wiki-topic-guerra-da-coreia-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-governo-wiki-topic-parlament-6746e2",
-      "fromEntityId": "wiki-topic-governo",
-      "toEntityId": "wiki-topic-parlamentarismo",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] [Governo] O termo governo deriva do latim gubernare, com sentido de dirigir ou pilotar, e este tem origem no grego antigo kybernân. | [Governo] O governo, na distinção entre Estado e governo, refere-se às autoridades transitórias que dirigem o aparato estatal e tomam decisões políticas em um dado período. | [Parlamentarismo] O poder executivo baseia sua legitimidade democrática no poder legislativo, representado pelo parlamento nacional, e por isso os dois poderes ficam interligados. | [Parlamentarismo] Uma vez eleito, o primeiro-ministro deve controlar a maioria dos assentos para evitar um voto de censura que provoque a demissão do gabinete.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-governo-001", "ev-wiki-topic-governo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-guerra-da-wiki-topic-coreia-do-43d17d",
-      "fromEntityId": "wiki-topic-guerra-da-coreia",
-      "toEntityId": "wiki-topic-coreia-do-sul",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] [Guerra da Coreia] O armistício de 27 de julho de 1953 criou a Zona Desmilitarizada, mas nenhum tratado de paz formal foi assinado entre as partes. | [Guerra da Coreia] Mao ordenou que 300 mil soldados chineses entrassem na Coreia. (1950-10-18). | [Coreia do Sul] A divisão da península após a Segunda Guerra Mundial deu origem, em 1948, à Coreia do Sul e à Coreia do Norte, entidades que permanecem desde então. | [Coreia do Sul] O artigo afirma que as eleições presidenciais sofreram grandes irregularidades até 1987, ano das primeiras eleições diretas.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-guerra-da-coreia-001", "ev-wiki-topic-guerra-da-coreia-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-imperiali-wiki-topic-colonizac-01a6b9",
-      "fromEntityId": "wiki-topic-imperialismo",
-      "toEntityId": "wiki-topic-colonizacao",
-      "type": "causal-claim",
-      "label": "contribuiu para",
-      "reverseLabel": "decorreu de",
-      "context": "[conferência de IA] [Imperialismo] Os primeiros usos modernos documentados ocorreram no contexto político francês ligado ao bonapartismo, associados ao regime napoleônico. | [Imperialismo] Lenin caracterizou o imperialismo por cinco elementos: concentração e monopólio, capital financeiro, exportação de capitais, associações monopolistas internacionais e partilha territorial do mundo. | [Colonização] O artigo afirma que a formação de colônias foi, ao longo da história, a forma pela qual a espécie humana se espalhou pelo mundo. | [Colonização] O artigo aponta a dominação, por vezes com extermínio, de povos de territórios longínquos e de seus recursos naturais como traço dessa colonização.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-imperialismo-001", "ev-wiki-topic-imperialismo-002"],
       "editorialStatus": "pending"
     },
     {
@@ -21692,24 +21194,6 @@
       }
     },
     {
-      "id": "rel-exp-wiki-topic-social-democracia-wiki-topic-nazismo",
-      "fromEntityId": "wiki-topic-social-democracia",
-      "toEntityId": "wiki-topic-nazismo",
-      "type": "influenced",
-      "label": "considerou culpada",
-      "reverseLabel": "foi considerado culpado por",
-      "context": "[conferência de IA] Walter Benjamin considerou a social-democracia duplamente culpada pela ascensão do nazismo na Alemanha.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-social-democracia-004"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Social-democracia",
-        "retrievedAt": "2026-11-05"
-      }
-    },
-    {
       "id": "rel-exp-wiki-topic-mikhail-bakunin-wiki-topic-anarquismo",
       "fromEntityId": "wiki-topic-mikhail-bakunin",
       "toEntityId": "wiki-topic-anarquismo",
@@ -21746,24 +21230,6 @@
       }
     },
     {
-      "id": "rel-exp-wiki-topic-getulio-vargas-country-brazil",
-      "fromEntityId": "wiki-topic-getulio-vargas",
-      "toEntityId": "country-brazil",
-      "type": "participated_in",
-      "label": "governou",
-      "reverseLabel": "foi governado",
-      "context": "[conferência de IA] Vargas foi presidente do Brasil em dois períodos, de 1930 a 1945 e de 1951 até 1954.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-getulio-vargas-010"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Get%C3%BAlio_Vargas",
-        "retrievedAt": "2026-11-17"
-      }
-    },
-    {
       "id": "rel-exp-wiki-topic-errico-malatesta-wiki-topic-europa",
       "fromEntityId": "wiki-topic-errico-malatesta",
       "toEntityId": "wiki-topic-europa",
@@ -21792,32 +21258,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-onda13a-argentina-juan-domingo-peron"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-onda13a-america-do-sul-america-latina",
-      "fromEntityId": "wiki-topic-america-do-sul",
-      "toEntityId": "wiki-topic-america-latina",
-      "type": "associated_with",
-      "label": "compõe a porção meridional do espaço histórico e político da",
-      "reverseLabel": "abrange em sua região continental meridional a",
-      "context": "[conferência de IA] A América do Sul integra a América Latina em processos históricos de colonização ibérica, independência e ciclos políticos.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-onda13a-america-do-sul-america-latina"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-onda14a-chile-salvador-allende",
-      "fromEntityId": "wiki-topic-chile",
-      "toEntityId": "wiki-topic-salvador-allende",
-      "type": "associated_with",
-      "label": "teve governo constitucional de unidade popular presidido por",
-      "reverseLabel": "foi presidente constitucional deposto em 1973 no",
-      "context": "[conferência de IA] Salvador Allende exerceu a presidência do Chile entre 1970 e o golpe militar de 1973.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-onda14a-chile-salvador-allende"],
       "editorialStatus": "pending"
     },
     {
@@ -21852,71 +21292,188 @@
       }
     },
     {
-      "id": "rel-ai-exp-wiki-topic-getulio-v-wiki-topic-suicidio-5f869d",
-      "fromEntityId": "wiki-topic-getulio-vargas",
-      "toEntityId": "wiki-topic-suicidio",
-      "type": "documented-association",
-      "label": "associação documentada com",
+      "id": "rel-ai-exp-wiki-topic-governo-wiki-topic-estado-58",
+      "fromEntityId": "wiki-topic-governo",
+      "toEntityId": "wiki-topic-estado",
+      "type": "associated_with",
+      "label": "associado a",
       "reverseLabel": "associado a",
-      "context": "[conferência de IA] Getúlio Vargas (1882–1954) chefiou o Governo Provisório após a Revolução de 1930, o governo constitucional pós-1934 e o Estado Novo (1937–1945), retornando à Presidência pelo voto direto em 1951 até seu suicídio em 24 de agosto de 1954.",
+      "context": "[conferência de IA] O governo, na distinção entre Estado e governo, refere-se às autoridades transitórias que dirigem o aparato estatal e tomam decisões políticas em um dado período.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-governo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-guerra-wiki-topic-estado-59",
+      "fromEntityId": "wiki-topic-guerra",
+      "toEntityId": "wiki-topic-estado",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Desde a ascensão do Estado, cerca de 5 000 anos atrás, a atividade militar ocorreu em grande parte do globo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-guerra-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-social-democr-wiki-conceito-revolucao-112",
+      "fromEntityId": "wiki-topic-social-democracia",
+      "toEntityId": "wiki-conceito-revolucao",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Após a Primeira Guerra Mundial e a Revolução Russa, os socialistas reformistas mantiveram o nome de social-democratas, enquanto os revolucionários passaram a se chamar comunistas.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-social-democracia-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-rio-da-pr-wiki-topic-uruguai-02ff1b",
+      "fromEntityId": "wiki-topic-rio-da-prata",
+      "toEntityId": "wiki-topic-uruguai",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] O rio da Prata é um estuário formado pelo deságue dos rios Paraná e Uruguai e do oceano.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-rio-da-prata-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-rio-da-pr-country-brazil-f59b49",
+      "fromEntityId": "wiki-topic-rio-da-prata",
+      "toEntityId": "country-brazil",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] A livre navegação era objetivo do Império do Brasil e do Uruguai, contrariando interesses das Províncias Unidas do Rio da Prata e do Paraguai.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-rio-da-prata-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-rio-da-pr-wiki-topic-paraguai-1f56fc",
+      "fromEntityId": "wiki-topic-rio-da-prata",
+      "toEntityId": "wiki-topic-paraguai",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] A livre navegação era objetivo do Império do Brasil e do Uruguai, contrariando interesses das Províncias Unidas do Rio da Prata e do Paraguai.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-rio-da-prata-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-rio-da-pr-wiki-topic-imperio-d-098068",
+      "fromEntityId": "wiki-topic-rio-da-prata",
+      "toEntityId": "wiki-topic-imperio-do-brasil",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] A livre navegação era objetivo do Império do Brasil e do Uruguai, contrariando interesses das Províncias Unidas do Rio da Prata e do Paraguai.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-rio-da-prata-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-porto-ric-wiki-topic-paris-674c16",
+      "fromEntityId": "wiki-topic-porto-rico",
+      "toEntityId": "wiki-topic-paris",
+      "type": "event_influenced_ideology",
+      "label": "influenciou a ideologia",
+      "reverseLabel": "foi influenciada por",
+      "context": "[conferência de IA] Após a Guerra Hispano-Americana, Porto Rico passou ao domínio dos Estados Unidos pelo Tratado de Paris.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-porto-rico-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-uruguai-wiki-topic-divorcio-31b077",
+      "fromEntityId": "wiki-topic-uruguai",
+      "toEntityId": "wiki-topic-divorcio",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Em 1907 o Uruguai foi o primeiro país a legalizar o divórcio, segundo o artigo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-uruguai-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-fernando--wiki-topic-luiz-inac-f35a89",
+      "fromEntityId": "wiki-topic-fernando-henrique-cardoso",
+      "toEntityId": "wiki-topic-luiz-inacio-lula-da-silva",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Transmite a presidência a Luiz Inácio Lula da Silva (2003-01-01).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-fernando-henrique-cardoso-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-organizac-wiki-topic-assemblei-73395a",
+      "fromEntityId": "wiki-topic-organizacao-das-nacoes-unidas",
+      "toEntityId": "wiki-topic-assembleia-geral-das-nacoes-unidas",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] [Organização das Nações Unidas] A organização foi estabelecida em 24 de outubro de 1945, após o término da Segunda Guerra Mundial, com a intenção de impedir outro conflito como aquele. | [Organização das Nações Unidas] Os Estados Unidos e a União Soviética frequentemente paralisaram a organização durante a Guerra Fria. | [Assembleia Geral das Nações Unidas] A primeira sessão foi convocada em 10 de janeiro de 1946, em Londres. | [Assembleia Geral das Nações Unidas] Cada país membro tem um voto na Assembleia.",
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": [
-        "ev-primary-presidencia-getulio-vargas",
-        "ev-academic-fgv-carta-testamento-1954"
+        "ev-wiki-topic-organizacao-das-nacoes-unidas-001",
+        "ev-wiki-topic-organizacao-das-nacoes-unidas-002"
       ],
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-daniel-or-wiki-topic-prisao-c59ee1",
-      "fromEntityId": "wiki-topic-daniel-ortega",
-      "toEntityId": "wiki-topic-prisao",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Ortega é reeleito, com prisão de diversos opositores. (2021).",
+      "id": "rel-ai-exp-wiki-topic-iluminism-wiki-topic-progressi-d1fcac",
+      "fromEntityId": "wiki-topic-iluminismo",
+      "toEntityId": "wiki-topic-progressismo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] [Iluminismo] Tinha como doutrinas centrais a liberdade individual e a tolerância religiosa, em oposição à monarquia absoluta e ao poder das autoridades religiosas. | [Iluminismo] Os estudiosos não chegaram a um acordo sobre a definição do termo nem sobre sua extensão cronológica ou geográfica. | [Progressismo] A ideia de progresso ganha grande avanço na Europa com o Iluminismo, quando alguns filósofos passaram a entender que o próprio ser humano, e não os deuses, poderia mudar a sociedade e seu modo de vida. | [Progressismo] O progressismo está ligado à ideia de progresso infinito mediante transformações da sociedade, da economia e da política.",
       "temporalExtent": null,
       "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-daniel-ortega-012"],
+      "evidenceIds": ["ev-wiki-topic-iluminismo-001", "ev-wiki-topic-iluminismo-002"],
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-errico-ma-wiki-topic-prisao-6a438f",
-      "fromEntityId": "wiki-topic-errico-malatesta",
-      "toEntityId": "wiki-topic-prisao",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] As autoridades ordenaram a prisão de Malatesta. (1868-03-25).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-errico-malatesta-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-francois--wiki-topic-escolasti-71e936",
-      "fromEntityId": "wiki-topic-francois-rabelais",
-      "toEntityId": "wiki-topic-escolastica",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] Rabelais foi crítico da escolástica medieval e satirizou os abusos de príncipes e papas poderosos.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-francois-rabelais-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-piotr-kro-wiki-topic-prisao-f97265",
-      "fromEntityId": "wiki-topic-piotr-kropotkin",
-      "toEntityId": "wiki-topic-prisao",
+      "id": "rel-ai-exp-wiki-topic-america-d-wiki-topic-africa-do-b2e08a",
+      "fromEntityId": "wiki-topic-america-do-sul",
+      "toEntityId": "wiki-topic-africa-do-sul",
       "type": "documented-association",
       "label": "associação documentada com",
       "reverseLabel": "associado a",
-      "context": "[conferência de IA] Desembarca em Hull, na Inglaterra, após fuga da prisão na Rússia. (1876-08).",
+      "context": "[conferência de IA] [América do Sul] Define a América do Sul como porção meridional da América, com extensão de cerca de 17 819 100 km², equivalente a 12% da superfície terrestre. | [América do Sul] Na era geológica, a América do Sul estava ligada à África, com a qual compunha o continente da Gonduana. | [África do Sul] O artigo descreve o país como uma democracia constitucional organizada como república parlamentar, em que os cargos de chefe de Estado e de governo se reúnem em um presidente dependente do parlamento. | [África do Sul] Em 1913, a Lei das Terras dos Nativos restringiu severamente a propriedade de terra por negros.",
       "temporalExtent": null,
       "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-piotr-kropotkin-004"],
+      "evidenceIds": ["ev-wiki-topic-america-do-sul-001", "ev-wiki-topic-america-do-sul-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-governo-wiki-topic-parlament-6746e2",
+      "fromEntityId": "wiki-topic-governo",
+      "toEntityId": "wiki-topic-parlamentarismo",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] [Governo] O termo governo deriva do latim gubernare, com sentido de dirigir ou pilotar, e este tem origem no grego antigo kybernân. | [Governo] O governo, na distinção entre Estado e governo, refere-se às autoridades transitórias que dirigem o aparato estatal e tomam decisões políticas em um dado período. | [Parlamentarismo] O poder executivo baseia sua legitimidade democrática no poder legislativo, representado pelo parlamento nacional, e por isso os dois poderes ficam interligados. | [Parlamentarismo] Uma vez eleito, o primeiro-ministro deve controlar a maioria dos assentos para evitar um voto de censura que provoque a demissão do gabinete.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-governo-001", "ev-wiki-topic-governo-002"],
       "editorialStatus": "pending"
     },
     {
@@ -21933,19 +21490,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-guerra-do-wiki-topic-politica--042056",
-      "fromEntityId": "wiki-topic-guerra-do-vietna",
-      "toEntityId": "wiki-topic-politica-externa",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A derrota americana provocou a chamada Síndrome do Vietnã, com reflexos na cultura, no cinema e na política externa.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-guerra-do-vietna-018"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-porto-ric-wiki-topic-plebiscit-6ccfe6",
       "fromEntityId": "wiki-topic-porto-rico",
       "toEntityId": "wiki-topic-plebiscito",
@@ -21956,45 +21500,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-porto-rico-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-guerra-do-wiki-topic-cultura-711353",
-      "fromEntityId": "wiki-topic-guerra-do-vietna",
-      "toEntityId": "wiki-topic-cultura",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A derrota americana provocou a chamada Síndrome do Vietnã, com reflexos na cultura, no cinema e na política externa.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-guerra-do-vietna-018"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-porto-ric-wiki-topic-universid-372534",
-      "fromEntityId": "wiki-topic-porto-rico",
-      "toEntityId": "wiki-topic-universidade",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] A Universidade de Porto Rico foi oficialmente fundada. (1903-03-12).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-porto-rico-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-america-d-wiki-topic-organizac-7e34e2",
-      "fromEntityId": "wiki-topic-america-do-sul",
-      "toEntityId": "wiki-topic-organizacao",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Criação da Organização dos Estados Americanos (OEA). (1948).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-america-do-sul-004"],
       "editorialStatus": "pending"
     },
     {
@@ -22021,19 +21526,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-argentina-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-autoritar-wiki-topic-forma-de--668434",
-      "fromEntityId": "wiki-topic-autoritarismo",
-      "toEntityId": "wiki-topic-forma-de-governo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Aristóteles considerava a tirania a pior forma de governo corrompido, equivalente ao que mais tarde se chamaria também autoritarismo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-autoritarismo-004"],
       "editorialStatus": "pending"
     },
     {
@@ -22076,32 +21568,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-cuba-wiki-topic-constitui-077b92",
-      "fromEntityId": "wiki-topic-cuba",
-      "toEntityId": "wiki-topic-constituicao",
-      "type": "developed_into",
-      "label": "desenvolveu-se em",
-      "reverseLabel": "originou-se de",
-      "context": "[conferência de IA] Uma nova constituição foi aprovada por plebiscito nacional. (2019).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-cuba-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-maximilie-concept-igualdade-pe-5bd645",
-      "fromEntityId": "wiki-topic-maximilien-de-robespierre",
-      "toEntityId": "concept-igualdade-perante-lei",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Defendia a soberania do povo e a igualdade perante a lei, argumentando que todos os indivíduos participam da elaboração das leis.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-maximilien-de-robespierre-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-organizac-wiki-topic-organizac-a1ec5f",
       "fromEntityId": "wiki-topic-organizacao-das-nacoes-unidas",
       "toEntityId": "wiki-topic-organizacao",
@@ -22128,32 +21594,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-america-d-wiki-acontecimento-h-aadbe9",
-      "fromEntityId": "wiki-topic-america-do-sul",
-      "toEntityId": "wiki-acontecimento-historia",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Obra de referência sobre a história dos povos nativos das Américas, listada na bibliografia do artigo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-america-do-sul-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-america-d-wiki-topic-organizac-419ca5",
-      "fromEntityId": "wiki-topic-america-do-sul",
-      "toEntityId": "wiki-topic-organizacao-dos-estados-americanos",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Criação da Organização dos Estados Americanos (OEA). (1948).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-america-do-sul-004"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-anarquism-wiki-topic-meios-de--06f4f0",
       "fromEntityId": "wiki-topic-anarquismo",
       "toEntityId": "wiki-topic-meios-de-producao",
@@ -22164,19 +21604,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-anarchism-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-ciencia-p-wiki-topic-aristotel-d63f95",
-      "fromEntityId": "wiki-topic-ciencia-politica",
-      "toEntityId": "wiki-topic-aristoteles",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Aristóteles é considerado o pai da ciência política por ter tratado a política como a ciência mais importante de seu tempo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-ciencia-politica-009"],
       "editorialStatus": "pending"
     },
     {
@@ -22206,19 +21633,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-paraguai-wiki-acontecimento-h-1cb000",
-      "fromEntityId": "wiki-topic-paraguai",
-      "toEntityId": "wiki-acontecimento-historia",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] A Guerra do Paraguai é o conflito internacional mais sangrento da história das Américas, segundo o artigo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-paraguai-008"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-ciencia-p-wiki-topic-segunda-g-2d2d76",
       "fromEntityId": "wiki-topic-ciencia-politica",
       "toEntityId": "wiki-topic-segunda-guerra-mundial",
@@ -22229,32 +21643,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-ciencia-politica-011"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-guerra-wiki-acontecimento-h-20cb3b",
-      "fromEntityId": "wiki-topic-guerra",
-      "toEntityId": "wiki-acontecimento-historia",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Ao longo da história humana, o número médio de mortes por guerra oscilou relativamente pouco, de cerca de 1 a 10 por 100 000 pessoas.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-guerra-010"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-porto-ric-wiki-topic-referendo-c41c7c",
-      "fromEntityId": "wiki-topic-porto-rico",
-      "toEntityId": "wiki-topic-referendo",
-      "type": "event_influenced_ideology",
-      "label": "influenciou a ideologia",
-      "reverseLabel": "foi influenciada por",
-      "context": "[conferência de IA] Outro referendo sobre o status político foi realizado, com apoio ao estatuto de estado. (2017-06-11).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-porto-rico-010"],
       "editorialStatus": "pending"
     },
     {
@@ -22323,19 +21711,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-pierre-jo-wiki-topic-associaca-3a7148",
-      "fromEntityId": "wiki-topic-pierre-joseph-proudhon",
-      "toEntityId": "wiki-topic-associacao-internacional-dos-trabalhadores",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A disputa com Marx é apontada como uma das origens da divisão entre marxistas e anarquistas na Associação Internacional dos Trabalhadores.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-pierre-joseph-proudhon-015"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-rafael-co-wiki-topic-banco-mun-0f61e2",
       "fromEntityId": "wiki-topic-rafael-correa",
       "toEntityId": "wiki-topic-banco-mundial",
@@ -22346,32 +21721,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-rafael-correa-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-salvador--wiki-topic-democraci-d65bf9",
-      "fromEntityId": "wiki-topic-salvador-allende",
-      "toEntityId": "wiki-topic-democracia-representativa",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Seus pilares ideológicos foram o socialismo, o marxismo e a social-democracia, e ele acreditava na via eleitoral da democracia representativa.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-salvador-allende-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-porto-ric-wiki-topic-politico-daa633",
-      "fromEntityId": "wiki-topic-porto-rico",
-      "toEntityId": "wiki-topic-politico",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Foi realizado um plebiscito sobre o status político de Porto Rico. (2012-08-12).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-porto-rico-009"],
       "editorialStatus": "pending"
     },
     {
@@ -22388,136 +21737,6 @@
         "ev-primary-presidencia-getulio-vargas",
         "ev-academic-fgv-carta-testamento-1954"
       ],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-anarquism-wiki-topic-anarcocap-9c0cfc",
-      "fromEntityId": "wiki-topic-anarquismo",
-      "toEntityId": "wiki-topic-anarcocapitalismo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Há divergência entre estudiosos sobre se o anarcocapitalismo pode ser considerado anarquista; muitos o rejeitam.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-anarchism-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-revolucao-wiki-topic-governo-9b9e41",
-      "fromEntityId": "wiki-topic-revolucao-hungara-de-1956",
-      "toEntityId": "wiki-topic-governo",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] O movimento é descrito como uma revolta popular espontânea contra as políticas impostas pelo governo húngaro e pela União Soviética.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-revolucao-hungara-de-1956-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-porto-ric-wiki-topic-governo-b63292",
-      "fromEntityId": "wiki-topic-porto-rico",
-      "toEntityId": "wiki-topic-governo",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] A maioria dos economistas porto-riquenhos rejeitou as recomendações do Conselho e do governo Rosselló.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-porto-rico-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-porto-ric-wiki-topic-estado-d948b2",
-      "fromEntityId": "wiki-topic-porto-rico",
-      "toEntityId": "wiki-topic-estado",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Outro referendo sobre o status político foi realizado, com apoio ao estatuto de estado. (2017-06-11).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-porto-rico-010"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-autoritar-wiki-topic-governo-de6d6a",
-      "fromEntityId": "wiki-topic-autoritarismo",
-      "toEntityId": "wiki-topic-governo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Aristóteles considerava a tirania a pior forma de governo corrompido, equivalente ao que mais tarde se chamaria também autoritarismo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-autoritarismo-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-autoritar-wiki-topic-aristotel-675c51",
-      "fromEntityId": "wiki-topic-autoritarismo",
-      "toEntityId": "wiki-topic-aristoteles",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Aristóteles considerava a tirania a pior forma de governo corrompido, equivalente ao que mais tarde se chamaria também autoritarismo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-autoritarismo-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-mikhail-b-wiki-topic-ditadura--7677b9",
-      "fromEntityId": "wiki-topic-mikhail-bakunin",
-      "toEntityId": "wiki-topic-ditadura-do-proletariado",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] Bakunin criticava a ideia de ditadura do proletariado defendida pelos seguidores de Marx.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-mikhail-bakunin-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-errico-ma-wiki-topic-sindicali-4e3348",
-      "fromEntityId": "wiki-topic-errico-malatesta",
-      "toEntityId": "wiki-topic-sindicalismo-revolucionario",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Inicialmente apoiou a propaganda pelo ato revolucionário e depois aderiu ao sindicalismo revolucionário.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-errico-malatesta-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-guerra-do-wiki-topic-militar-d7d9a0",
-      "fromEntityId": "wiki-topic-guerra-do-vietna",
-      "toEntityId": "wiki-topic-militar",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Envolvimento militar americano direto na guerra foi encerrado formalmente. (1973-08-15).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-guerra-do-vietna-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-guerra-wiki-topic-militar-2d8b78",
-      "fromEntityId": "wiki-topic-guerra",
-      "toEntityId": "wiki-topic-militar",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Desde a ascensão do Estado, cerca de 5 000 anos atrás, a atividade militar ocorreu em grande parte do globo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-guerra-003"],
       "editorialStatus": "pending"
     },
     {
@@ -22573,19 +21792,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-mexico-wiki-topic-constitui-bc5ac4",
-      "fromEntityId": "wiki-topic-mexico",
-      "toEntityId": "wiki-topic-constituicao",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Promulgação da Constituição atual. (1917).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-mexico-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-salvador--ideology-marxism-ba1a51",
       "fromEntityId": "wiki-topic-salvador-allende",
       "toEntityId": "ideology-marxism",
@@ -22612,19 +21818,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-salvador--wiki-topic-social-de-bf9a54",
-      "fromEntityId": "wiki-topic-salvador-allende",
-      "toEntityId": "wiki-topic-social-democracia",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Seus pilares ideológicos foram o socialismo, o marxismo e a social-democracia, e ele acreditava na via eleitoral da democracia representativa.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-salvador-allende-002"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-argentina-wiki-topic-constitui-616d45",
       "fromEntityId": "wiki-topic-argentina",
       "toEntityId": "wiki-topic-constituicao",
@@ -22635,19 +21828,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-argentina-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-racismo-wiki-topic-apartheid-da91ce",
-      "fromEntityId": "wiki-topic-racismo",
-      "toEntityId": "wiki-topic-apartheid",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Na África do Sul, o apartheid passou a manter a população africana sob o domínio de um povo de origem europeia. (1948).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-racismo-004"],
       "editorialStatus": "pending"
     },
     {
@@ -22716,19 +21896,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-racismo-wiki-topic-governo-a8fb42",
-      "fromEntityId": "wiki-topic-racismo",
-      "toEntityId": "wiki-topic-governo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Foram convocadas as primeiras eleições para um governo multirracial de transição na África do Sul, encerrando o regime do apartheid. (1994-04).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-racismo-005"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-iluminism-event-french-revolut-402d4f",
       "fromEntityId": "wiki-topic-iluminismo",
       "toEntityId": "event-french-revolution",
@@ -22755,19 +21922,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-argentina-wiki-topic-organizac-91788c",
-      "fromEntityId": "wiki-topic-argentina",
-      "toEntityId": "wiki-topic-organizacao-das-nacoes-unidas",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] A Argentina é membro fundador da Organização das Nações Unidas, do Mercosul, da União de Nações Sul-Americanas e da Organização Mundial do Comércio.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-argentina-009"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-argentina-wiki-topic-organizac-6f144c",
       "fromEntityId": "wiki-topic-argentina",
       "toEntityId": "wiki-topic-organizacao-mundial-do-comercio",
@@ -22778,139 +21932,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-argentina-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-social-de-wiki-topic-luta-de-c-ae7364",
-      "fromEntityId": "wiki-topic-social-democracia",
-      "toEntityId": "wiki-topic-luta-de-classes",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] O SPD aprovou o Programa Godesberg, que rejeitou a luta de classes e o marxismo. (1959).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-social-democracia-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-anarquism-wiki-topic-pierre-jo-029ea2",
-      "fromEntityId": "wiki-topic-anarquismo",
-      "toEntityId": "wiki-topic-pierre-joseph-proudhon",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Pierre-Joseph Proudhon foi o primeiro filósofo político a chamar-se anarquista e a atribuir à palavra um sentido positivo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-anarchism-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-anarquism-ideology-socialism-4cb3cf",
-      "fromEntityId": "wiki-topic-anarquismo",
-      "toEntityId": "ideology-socialism",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O anarquismo é descrito como parte da ala libertária do movimento socialista, conhecida como socialismo libertário.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-anarchism-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-social-de-ideology-marxism-383739",
-      "fromEntityId": "wiki-topic-social-democracia",
-      "toEntityId": "ideology-marxism",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A social-democracia se distingue do marxismo ortodoxo pela crença na supremacia da ação política sobre a ação econômica ou o determinismo econômico-socioindustrial.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-social-democracia-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-social-de-ideology-socialism-c12d70",
-      "fromEntityId": "wiki-topic-social-democracia",
-      "toEntityId": "ideology-socialism",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Anthony Crosland publicou O Futuro do Socialismo. (1956).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-social-democracia-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-organizac-wiki-topic-guerra-fr-51dfca",
-      "fromEntityId": "wiki-topic-organizacao-das-nacoes-unidas",
-      "toEntityId": "wiki-topic-guerra-fria",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Os Estados Unidos e a União Soviética frequentemente paralisaram a organização durante a Guerra Fria.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-organizacao-das-nacoes-unidas-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-getulio-v-wiki-topic-governo-5e0234",
-      "fromEntityId": "wiki-topic-getulio-vargas",
-      "toEntityId": "wiki-topic-governo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Getúlio Vargas (1882–1954) chefiou o Governo Provisório após a Revolução de 1930, o governo constitucional pós-1934 e o Estado Novo (1937–1945), retornando à Presidência pelo voto direto em 1951 até seu suicídio em 24 de agosto de 1954.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": [
-        "ev-primary-presidencia-getulio-vargas",
-        "ev-academic-fgv-carta-testamento-1954"
-      ],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-guerra-wiki-topic-primeira--76cc96",
-      "fromEntityId": "wiki-topic-guerra",
-      "toEntityId": "wiki-topic-primeira-guerra-mundial",
-      "type": "event_influenced_ideology",
-      "label": "influenciou a ideologia",
-      "reverseLabel": "foi influenciada por",
-      "context": "[conferência de IA] A Primeira Guerra Mundial matou mais de 16 milhões de pessoas.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-guerra-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-organizac-wiki-topic-guerra-8a034c",
-      "fromEntityId": "wiki-topic-organizacao-das-nacoes-unidas",
-      "toEntityId": "wiki-topic-guerra",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A organização foi estabelecida em 24 de outubro de 1945, após o término da Segunda Guerra Mundial, com a intenção de impedir outro conflito como aquele.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-organizacao-das-nacoes-unidas-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-organizac-wiki-topic-segunda-g-028fc7",
-      "fromEntityId": "wiki-topic-organizacao-das-nacoes-unidas",
-      "toEntityId": "wiki-topic-segunda-guerra-mundial",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A organização foi estabelecida em 24 de outubro de 1945, após o término da Segunda Guerra Mundial, com a intenção de impedir outro conflito como aquele.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-organizacao-das-nacoes-unidas-001"],
       "editorialStatus": "pending"
     }
   ],

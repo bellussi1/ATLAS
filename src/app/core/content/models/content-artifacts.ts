@@ -148,6 +148,14 @@ export const networkGraphSchema = z.object({
 export const publishedNetworkGraphSchema = createNetworkGraphSchema(
   createNetworkEntitySchema(publishedCoordinatesSchema),
 );
+export const networkDetailsSchema = z.record(networkIdentifier, z.array(networkClaimSchema));
+
+export function networkDetailsShard(entityId: string): string {
+  let hash = 0;
+  for (let i = 0; i < entityId.length; i++) hash = Math.imul(hash, 31) + entityId.charCodeAt(i);
+  return (hash & 15).toString(16);
+}
+
 export type NetworkClaim = z.infer<typeof networkClaimSchema>;
 export type NetworkGraph = z.infer<typeof networkGraphSchema>;
 export const contentManifestSchema = z.object({
@@ -168,6 +176,7 @@ export const contentManifestSchema = z.object({
   bundle: resourceSchema.nullable().default(null),
   /** The projection plus compiled layouts for `/grafos`, in one request. */
   networkBundle: resourceSchema.nullable().default(null),
+  networkDetails: z.record(z.string().regex(/^[0-9a-f]$/), resourceSchema).optional(),
   /**
    * The bundle without the weight only the explorer reads (full-text index and backlinks), for
    * readings and records. Optional so older releases fall back to `bundle`.

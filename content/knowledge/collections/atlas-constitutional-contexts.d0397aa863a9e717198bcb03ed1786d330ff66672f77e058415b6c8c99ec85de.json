@@ -3528,32 +3528,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-party-ps-portugal-wiki-topic-partido-s-dd35cd",
-      "fromEntityId": "party-ps-portugal",
-      "toEntityId": "wiki-topic-partido-socialista-portugal",
-      "type": "documented-association",
-      "label": "associação documentada com",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] [Partido Socialista (Portugal)] A Comissão Nacional de Eleições de Portugal identifica o Partido Socialista pela sigla PS e registra sua inscrição em 1 de fevereiro de 1975. | [Partido Socialista (Portugal)] O PS foi fundado a 19 de abril de 1973 por ex-membros da Acção Socialista Portuguesa (ASP). | [Partido Socialista (Portugal)] A Declaração de Princípios afirmava a defesa do socialismo em liberdade e o objetivo último de uma sociedade sem classes, com o marxismo aceito como inspiração teórica predominante.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["evidence-foundation-ps", "ev-wiki-topic-partido-socialista-portugal-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-institution-assembly-wiki-topic-parlament-b3158f",
-      "fromEntityId": "institution-assembly-portugal",
-      "toEntityId": "wiki-topic-parlamento",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] [Assembleia da República (Portugal)] O artigo 147.º da Constituição portuguesa define a Assembleia da República pela representação dos cidadãos portugueses. | [Parlamento] Em geral, o parlamento legisla, representa a população governada e fiscaliza o poder executivo. | [Parlamento] Em Portugal, as Cortes são apontadas como antecessoras de um verdadeiro parlamento.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["evidence-foundation-pt147", "ev-wiki-topic-parlamento-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-country-brazil-wiki-topic-constitui-d4b5be",
       "fromEntityId": "country-brazil",
       "toEntityId": "wiki-topic-constituicao-brasileira-de-1988",
@@ -3567,35 +3541,6 @@
         "evidence-foundation-br1",
         "ev-wiki-topic-constituicao-brasileira-de-1988-001"
       ],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-regime-brazil-consti-wiki-topic-constitui-e703e4",
-      "fromEntityId": "regime-brazil-constitution-1988",
-      "toEntityId": "wiki-topic-constituicao-brasileira-de-1988",
-      "type": "documented-association",
-      "label": "associação documentada com",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] [Brasil: recorte constitucional de 1988] O artigo 1º da Constituição brasileira de 1988 adota a autodescrição Estado democrático de direito. | [Constituição brasileira de 1988] Segundo o artigo, a Constituição de 1988 é um exemplo de Constituição dirigente, pois consagra inúmeras normas programáticas. | [Constituição brasileira de 1988] A Constituição é criticada na doutrina por ser muito extensa, prolixa e analítica, o que obrigou a emendas frequentes.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": [
-        "evidence-foundation-br1",
-        "ev-wiki-topic-constituicao-brasileira-de-1988-001"
-      ],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-regime-brazil-consti-regime-portugal-cons-762df5",
-      "fromEntityId": "regime-brazil-constitution-1988",
-      "toEntityId": "regime-portugal-constitution-1976",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] [Brasil: recorte constitucional de 1988] O artigo 1º da Constituição brasileira de 1988 adota a autodescrição Estado democrático de direito. | [Portugal: recorte constitucional de 1976] O artigo 2.º do texto constitucional português consolidado adota a autodescrição Estado de direito democrático.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["evidence-foundation-br1", "evidence-foundation-pt2"],
       "editorialStatus": "pending"
     },
     {
@@ -4764,6 +4709,24 @@
       }
     },
     {
+      "id": "rel-map-wd-q159583-p159-wiki-topic-vaticano",
+      "fromEntityId": "wiki-topic-santa-se",
+      "toEntityId": "wiki-topic-vaticano",
+      "type": "documented-association",
+      "label": "sediado em",
+      "reverseLabel": "sede de",
+      "context": "[conferência de IA] Declaração P159 (sede) do Wikidata para Santa Sé: Vaticano.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wd-map-q159583-p159-q237"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q159583#P159",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
       "id": "rel-map-wd-q918396-p17-wiki-topic-reino-unido",
       "fromEntityId": "wiki-topic-servico-nacional-de-saude-reino-unido",
       "toEntityId": "wiki-topic-reino-unido",
@@ -5142,42 +5105,6 @@
       }
     },
     {
-      "id": "rel-map-wd-q152120-p17-wiki-topic-alemanha",
-      "fromEntityId": "wiki-topic-conferencia-de-wannsee",
-      "toEntityId": "wiki-topic-alemanha",
-      "type": "documented-association",
-      "label": "ocorreu em",
-      "reverseLabel": "local de",
-      "context": "[conferência de IA] Declaração P17 (país) do Wikidata para Conferência de Wannsee: Alemanha.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wd-map-q152120-p17-q183"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q152120#P17",
-        "retrievedAt": "2026-11-28"
-      }
-    },
-    {
-      "id": "rel-map-wd-q80130-p17-wiki-topic-alemanha",
-      "fromEntityId": "wiki-topic-julgamentos-de-nuremberga",
-      "toEntityId": "wiki-topic-alemanha",
-      "type": "documented-association",
-      "label": "ocorreu em",
-      "reverseLabel": "local de",
-      "context": "[conferência de IA] Declaração P17 (país) do Wikidata para Julgamentos de Nuremberga: Alemanha.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wd-map-q80130-p17-q183"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q80130#P17",
-        "retrievedAt": "2026-11-28"
-      }
-    },
-    {
       "id": "rel-map-wd-q150793-p159-wiki-topic-munique",
       "fromEntityId": "wiki-topic-sturmabteilung",
       "toEntityId": "wiki-topic-munique",
@@ -5264,24 +5191,6 @@
       "provenance": {
         "source": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q130796#P276",
-        "retrievedAt": "2026-11-28"
-      }
-    },
-    {
-      "id": "rel-map-wd-q18482173-p17-country-brazil",
-      "fromEntityId": "wiki-topic-castilhismo",
-      "toEntityId": "country-brazil",
-      "type": "documented-association",
-      "label": "associado ao país",
-      "reverseLabel": "país associado a",
-      "context": "[conferência de IA] Declaração P17 (país) do Wikidata para Castilhismo: Brasil.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wd-map-q18482173-p17-q155"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q18482173#P17",
         "retrievedAt": "2026-11-28"
       }
     },
@@ -6338,6 +6247,19 @@
       }
     },
     {
+      "id": "rel-ai-exp-institution-assembly-wiki-topic-parlament-b3158f",
+      "fromEntityId": "institution-assembly-portugal",
+      "toEntityId": "wiki-topic-parlamento",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] [Assembleia da República (Portugal)] O artigo 147.º da Constituição portuguesa define a Assembleia da República pela representação dos cidadãos portugueses. | [Parlamento] Em geral, o parlamento legisla, representa a população governada e fiscaliza o poder executivo. | [Parlamento] Em Portugal, as Cortes são apontadas como antecessoras de um verdadeiro parlamento.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["evidence-foundation-pt147", "ev-wiki-topic-parlamento-001"],
+      "editorialStatus": "pending"
+    },
+    {
       "id": "rel-ai-exp-event-portugal-const-wiki-topic-assemblei-3c5965",
       "fromEntityId": "event-portugal-constitution-approval-1976",
       "toEntityId": "wiki-topic-assembleia-constituinte",
@@ -6416,45 +6338,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-regime-portugal-cons-wiki-topic-direito-63a4c8",
-      "fromEntityId": "regime-portugal-constitution-1976",
-      "toEntityId": "wiki-topic-direito",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O artigo 2.º do texto constitucional português consolidado adota a autodescrição Estado de direito democrático.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["evidence-foundation-pt2"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-regime-portugal-cons-wiki-topic-estado-de-de5bff",
-      "fromEntityId": "regime-portugal-constitution-1976",
-      "toEntityId": "wiki-topic-estado-de-direito",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O artigo 2.º do texto constitucional português consolidado adota a autodescrição Estado de direito democrático.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["evidence-foundation-pt2"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-regime-portugal-cons-wiki-topic-estado-0ebabc",
-      "fromEntityId": "regime-portugal-constitution-1976",
-      "toEntityId": "wiki-topic-estado",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O artigo 2.º do texto constitucional português consolidado adota a autodescrição Estado de direito democrático.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["evidence-foundation-pt2"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-work-constitution-po-wiki-topic-constitui-ff4589",
       "fromEntityId": "work-constitution-portugal-1976",
       "toEntityId": "wiki-topic-constituicao",
@@ -6465,71 +6348,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["evidence-foundation-pt-date"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-country-portugal-wiki-topic-constitui-b26e07",
-      "fromEntityId": "country-portugal",
-      "toEntityId": "wiki-topic-constituicao",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O artigo 1.º da Constituição portuguesa apresenta Portugal como uma república soberana.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["evidence-foundation-pt1"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-country-portugal-wiki-topic-monarquia-c8dc0c",
-      "fromEntityId": "country-portugal",
-      "toEntityId": "wiki-topic-monarquia",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Revolução de 5 de Outubro de 1910, com abolição da monarquia. (1910).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-portugal-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-country-portugal-wiki-conceito-revolu-7ce0b0",
-      "fromEntityId": "country-portugal",
-      "toEntityId": "wiki-conceito-revolucao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Revolução de 5 de Outubro de 1910, com abolição da monarquia. (1910).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-portugal-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-country-portugal-wiki-topic-ditadura-fdd467",
-      "fromEntityId": "country-portugal",
-      "toEntityId": "wiki-topic-ditadura",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Revolução de 25 de Abril de 1974, que pôs fim à ditadura. (1974).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-portugal-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-country-brazil-wiki-topic-estado-56af85",
-      "fromEntityId": "country-brazil",
-      "toEntityId": "wiki-topic-estado",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] A Constituição de 1988 identifica o Estado brasileiro como República Federativa do Brasil.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["evidence-foundation-br1"],
       "editorialStatus": "pending"
     }
   ],

@@ -1138,19 +1138,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-work-magna-carta-wiki-topic-exilio-394e79",
-      "fromEntityId": "work-magna-carta",
-      "toEntityId": "wiki-topic-exilio",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A cláusula 39 da Magna Carta veda a prisão, o desapossamento ou o exílio de qualquer homem livre sem julgamento legal de seus pares ou pela lei da terra.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-lote2-03"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-work-lei-7716-de-198-wiki-topic-comercio-1dbcf3",
       "fromEntityId": "work-lei-7716-de-1989",
       "toEntityId": "wiki-topic-comercio",
@@ -1187,32 +1174,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-lote2-01"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-work-declaracao-dos--wiki-topic-constitui-30741d",
-      "fromEntityId": "work-declaracao-dos-direitos-do-homem-e-do-cidadao",
-      "toEntityId": "wiki-topic-constituicao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O artigo 16 da Declaração de 1789 estabelece que uma sociedade em que a garantia dos direitos não esteja assegurada nem a separação dos poderes determinada não possui constituição.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-lote2-02"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-work-magna-carta-wiki-topic-prisao-3e4b6c",
-      "fromEntityId": "work-magna-carta",
-      "toEntityId": "wiki-topic-prisao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A cláusula 39 da Magna Carta veda a prisão, o desapossamento ou o exílio de qualquer homem livre sem julgamento legal de seus pares ou pela lei da terra.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-lote2-03"],
       "editorialStatus": "pending"
     }
   ],

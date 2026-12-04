@@ -4566,32 +4566,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-onda6b-g7-ue",
-      "fromEntityId": "wiki-topic-g7",
-      "toEntityId": "wiki-topic-uniao-europeia",
-      "type": "associated_with",
-      "label": "conta com participação permanente nas cúpulas da",
-      "reverseLabel": "participa como membro não enumerado das cúpulas do",
-      "context": "[conferência de IA] Iniciado nos anos 1970 para coordenação econômica das grandes economias industriais, o G7 inclui a União Europeia em suas cúpulas.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-onda6b-g7-ue"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-onda10b-sismo-haiti-2010",
-      "fromEntityId": "wiki-topic-sismo",
-      "toEntityId": "wiki-topic-sismo-do-haiti-de-2010",
-      "type": "associated_with",
-      "label": "tem entre seus eventos contemporâneos de grande impacto o",
-      "reverseLabel": "constitui um episódio sísmico de grande magnitude classificado como",
-      "context": "[conferência de IA] Fenômeno geológico cujo evento de 2010 no Haiti é exemplar em análises de desastres socioambientais.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-onda10b-sismo-haiti-2010"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-onda30-wiki-topic-potencias-do-eixo-wiki-topic-operacao-barbarossa",
       "fromEntityId": "wiki-topic-potencias-do-eixo",
       "toEntityId": "wiki-topic-operacao-barbarossa",
@@ -4684,24 +4658,6 @@
       }
     },
     {
-      "id": "rel-onda30-wiki-topic-winston-churchill-wiki-topic-conferencia-de-ialta",
-      "fromEntityId": "wiki-topic-winston-churchill",
-      "toEntityId": "wiki-topic-conferencia-de-ialta",
-      "type": "participated_in",
-      "label": "participou da",
-      "reverseLabel": "teve a participação de",
-      "context": "[conferência de IA] Winston Churchill participou da Conferência de Ialta, segundo Conferência de Ialta (Wikipédia pt).",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-conferencia-de-ialta-rel-onda30-03"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Confer%C3%AAncia_de_Ialta",
-        "retrievedAt": "2026-11-28"
-      }
-    },
-    {
       "id": "rel-onda30-wiki-topic-conferencia-de-ialta-wiki-topic-guerra-fria",
       "fromEntityId": "wiki-topic-conferencia-de-ialta",
       "toEntityId": "wiki-topic-guerra-fria",
@@ -4734,24 +4690,6 @@
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Guerra_Civil_da_Gr%C3%A9cia",
-        "retrievedAt": "2026-11-28"
-      }
-    },
-    {
-      "id": "rel-onda30-wiki-acontecimento-queda-do-muro-de-berlim-wiki-topic-guerra-fria",
-      "fromEntityId": "wiki-acontecimento-queda-do-muro-de-berlim",
-      "toEntityId": "wiki-topic-guerra-fria",
-      "type": "documented-association",
-      "label": "ocorreu semanas antes do fim declarado da",
-      "reverseLabel": "teve o fim declarado semanas após a",
-      "context": "[conferência de IA] Queda do Muro de Berlim ocorreu semanas antes do fim declarado da Guerra Fria, segundo Queda do Muro de Berlim (Wikipédia pt).",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-acontecimento-queda-do-muro-de-berlim-rel-onda30-01"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Queda_do_Muro_de_Berlim",
         "retrievedAt": "2026-11-28"
       }
     },
@@ -4828,42 +4766,6 @@
       }
     },
     {
-      "id": "rel-exp-wiki-topic-batalha-de-stalingrado-wiki-topic-adolf-hitler",
-      "fromEntityId": "wiki-topic-batalha-de-stalingrado",
-      "toEntityId": "wiki-topic-adolf-hitler",
-      "type": "reacted_against",
-      "label": "ordenou o ataque a",
-      "reverseLabel": "foi alvo de",
-      "context": "[conferência de IA] Após a Operação Urano cercar o 6º Exército alemão, Adolf Hitler proibiu a retirada, mas o general Friedrich Paulus rendeu-se no início de 1943 com as tropas exaustas.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-batalha-de-stalingrado-007"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Batalha_de_Stalingrado",
-        "retrievedAt": "2026-11-27"
-      }
-    },
-    {
-      "id": "rel-exp-person-joseph-stalin-wiki-acontecimento-guerra-civil-da-grecia",
-      "fromEntityId": "person-joseph-stalin",
-      "toEntityId": "wiki-acontecimento-guerra-civil-da-grecia",
-      "type": "participated_in",
-      "label": "incluiu",
-      "reverseLabel": "foi incluída",
-      "context": "[conferência de IA] Relação com Josef Stalin: teve a Grécia incluída no acordo de percentuais entre Churchill e.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-acontecimento-guerra-civil-da-grecia-006"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Guerra_Civil_da_Gr%C3%A9cia",
-        "retrievedAt": "2026-11-27"
-      }
-    },
-    {
       "id": "rel-exp-wiki-ideologia-doutrina-truman-wiki-topic-organizacao-do-tratado-do-atlantico-norte",
       "fromEntityId": "wiki-ideologia-doutrina-truman",
       "toEntityId": "wiki-topic-organizacao-do-tratado-do-atlantico-norte",
@@ -4918,19 +4820,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-risorgimento-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-risorgime-wiki-topic-idealismo-9c89f8",
-      "fromEntityId": "wiki-topic-risorgimento",
-      "toEntityId": "wiki-topic-idealismo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Autores revisionistas sustentam que a crise financeira do Reino de Sardenha influenciou sua participação na conquista dos Estados pré-unitários, em contraste com a explicação centrada no idealismo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-risorgimento-002"],
       "editorialStatus": "pending"
     },
     {
@@ -4999,19 +4888,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-commonwea-wiki-topic-estado-a18491",
-      "fromEntityId": "wiki-topic-commonwealth",
-      "toEntityId": "wiki-topic-estado",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] A Carta da Commonwealth define valores compartilhados de democracia, direitos humanos e Estado de direito.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-commonwealth-003"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-commonwea-wiki-topic-associaca-94c0ca",
       "fromEntityId": "wiki-topic-commonwealth",
       "toEntityId": "wiki-topic-associacao",
@@ -5064,19 +4940,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-g7-wiki-topic-federacao-131530",
-      "fromEntityId": "wiki-topic-g7",
-      "toEntityId": "wiki-topic-federacao",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] O G7 condenou a Federação Russa pela violação da soberania da Ucrânia. (2014-03-02).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-g7-007"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-g7-wiki-topic-soberania-360058",
       "fromEntityId": "wiki-topic-g7",
       "toEntityId": "wiki-topic-soberania",
@@ -5087,19 +4950,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-g7-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-sismo-wiki-topic-lisboa-3124f3",
-      "fromEntityId": "wiki-topic-sismo",
-      "toEntityId": "wiki-topic-lisboa",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Entre as obras listadas, consta um estudo de Deborah R. Coen sobre a ciência dos desastres sísmicos, de Lisboa a Richter.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-sismo-003"],
       "editorialStatus": "pending"
     },
     {
@@ -5126,32 +4976,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-sismo-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-bombardea-wiki-topic-guerra-3d476b",
-      "fromEntityId": "wiki-topic-bombardeamentos-atomicos-de-hiroshima-e-nagasaki",
-      "toEntityId": "wiki-topic-guerra",
-      "type": "event_influenced_ideology",
-      "label": "influenciou a ideologia",
-      "reverseLabel": "foi influenciada por",
-      "context": "[conferência de IA] Assinatura formal da rendição japonesa, encerrando a Segunda Guerra Mundial (1945-09-02).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-bombardeamentos-atomicos-de-hiroshima-e-nagasaki-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-bombardea-wiki-acontecimento-h-ba7c97",
-      "fromEntityId": "wiki-topic-bombardeamentos-atomicos-de-hiroshima-e-nagasaki",
-      "toEntityId": "wiki-acontecimento-historia",
-      "type": "event_influenced_ideology",
-      "label": "influenciou a ideologia",
-      "reverseLabel": "foi influenciada por",
-      "context": "[conferência de IA] Os ataques constituem o primeiro e único momento na história em que armas nucleares foram empregadas em guerra e contra alvos civis.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-bombardeamentos-atomicos-de-hiroshima-e-nagasaki-007"],
       "editorialStatus": "pending"
     },
     {
@@ -5194,32 +5018,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-operacao--wiki-topic-holocaust-bc8d81",
-      "fromEntityId": "wiki-topic-operacao-barbarossa",
-      "toEntityId": "wiki-topic-holocausto",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Relação com Holocausto: assassinato de mais de um milhão de judeus soviéticos no.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-operacao-barbarossa-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-operacao--wiki-topic-judeus-5d46ef",
-      "fromEntityId": "wiki-topic-operacao-barbarossa",
-      "toEntityId": "wiki-topic-judeus",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Relação com Holocausto: assassinato de mais de um milhão de judeus soviéticos no.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-operacao-barbarossa-006"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-batalha-d-wiki-topic-guerra-bb11f0",
       "fromEntityId": "wiki-topic-batalha-de-stalingrado",
       "toEntityId": "wiki-topic-guerra",
@@ -5230,45 +5028,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-batalha-de-stalingrado-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-batalha-d-wiki-topic-segunda-g-181a41",
-      "fromEntityId": "wiki-topic-batalha-de-stalingrado",
-      "toEntityId": "wiki-topic-segunda-guerra-mundial",
-      "type": "event_influenced_ideology",
-      "label": "influenciou a ideologia",
-      "reverseLabel": "foi influenciada por",
-      "context": "[conferência de IA] Relação com Segunda Guerra Mundial: ponto de virada decisivo na Frente Oriental da.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-batalha-de-stalingrado-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-acontecimento-g-wiki-topic-governo-4a8975",
-      "fromEntityId": "wiki-acontecimento-guerra-civil-da-grecia",
-      "toEntityId": "wiki-topic-governo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Início da segunda fase do conflito, com o retorno do governo monárquico do exílio (1944-12).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-acontecimento-guerra-civil-da-grecia-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-acontecimento-g-wiki-topic-exilio-907b20",
-      "fromEntityId": "wiki-acontecimento-guerra-civil-da-grecia",
-      "toEntityId": "wiki-topic-exilio",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Início da segunda fase do conflito, com o retorno do governo monárquico do exílio (1944-12).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-acontecimento-guerra-civil-da-grecia-001"],
       "editorialStatus": "pending"
     },
     {
@@ -5386,19 +5145,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-ideologia-doutrina-truman-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-ideologia-doutr-wiki-topic-organizac-477333",
-      "fromEntityId": "wiki-ideologia-doutrina-truman",
-      "toEntityId": "wiki-topic-organizacao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Relação com Organização do Tratado do Atlântico Norte: levou à formação da.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-ideologia-doutrina-truman-005"],
       "editorialStatus": "pending"
     },
     {

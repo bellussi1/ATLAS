@@ -4392,97 +4392,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-onda16a-corte-independencia",
-      "fromEntityId": "wiki-topic-transferencia-da-corte-portuguesa-para-o-brasil",
-      "toEntityId": "wiki-topic-independencia-do-brasil",
-      "type": "influenced",
-      "label": "reorganizou o aparelho administrativo e abriu caminho à",
-      "reverseLabel": "decorreu do rearranjo político e econômico iniciado pela",
-      "context": "[conferência de IA] A instalação da sede da monarquia portuguesa no Rio de Janeiro em 1808 e a elevação a Reino Unido alteraram o estatuto colonial e antecederam a emancipação de 1822.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-onda16a-corte-independencia"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-onda16a-corte-imperio-br",
-      "fromEntityId": "wiki-topic-transferencia-da-corte-portuguesa-para-o-brasil",
-      "toEntityId": "wiki-topic-imperio-do-brasil",
-      "type": "influenced",
-      "label": "estabeleceu no Rio de Janeiro as instituições centrais herdadas pelo",
-      "reverseLabel": "herdou tribunais, imprensa régia e centralização administrativa da",
-      "context": "[conferência de IA] Bancos, ministérios, academias e tribunais instalados no período joanino serviram de base estatal ao Império proclamado em 1822.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-onda16a-corte-imperio-br"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-contrarre-wiki-topic-igreja-ca-12a719",
-      "fromEntityId": "wiki-topic-contrarreforma",
-      "toEntityId": "wiki-topic-igreja-catolica",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O movimento foi criado pela Igreja Católica a partir de 1545 e, segundo alguns autores, teria sido uma resposta à Reforma Protestante iniciada por Martinho Lutero.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-contrarreforma-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-contrarre-wiki-topic-igreja-a0c248",
-      "fromEntityId": "wiki-topic-contrarreforma",
-      "toEntityId": "wiki-topic-igreja",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O movimento foi criado pela Igreja Católica a partir de 1545 e, segundo alguns autores, teria sido uma resposta à Reforma Protestante iniciada por Martinho Lutero.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-contrarreforma-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-francois--wiki-topic-estado-db360f",
-      "fromEntityId": "wiki-topic-francois-quesnay",
-      "toEntityId": "wiki-topic-estado",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O gráfico econômico de Quesnay retrata um estado de sonho da economia.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-francois-quesnay-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-igreja-da-wiki-topic-igreja-fe0ded",
-      "fromEntityId": "wiki-topic-igreja-da-inglaterra",
-      "toEntityId": "wiki-topic-igreja",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] A Igreja traça sua história ao cristianismo da Grã-Bretanha romana e marca a missão gregoriana de 597 como início de sua história formal.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-igreja-da-inglaterra-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-igreja-da-wiki-acontecimento-h-f4551d",
-      "fromEntityId": "wiki-topic-igreja-da-inglaterra",
-      "toEntityId": "wiki-acontecimento-historia",
-      "type": "documented-association",
-      "label": "associação documentada com",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] A Igreja traça sua história ao cristianismo da Grã-Bretanha romana e marca a missão gregoriana de 597 como início de sua história formal.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-igreja-da-inglaterra-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-igreja-da-wiki-topic-parlament-d1314a",
       "fromEntityId": "wiki-topic-igreja-da-inglaterra",
       "toEntityId": "wiki-topic-parlamento",
@@ -4496,19 +4405,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-igreja-da-wiki-topic-homossexu-c29b36",
-      "fromEntityId": "wiki-topic-igreja-da-inglaterra",
-      "toEntityId": "wiki-topic-homossexualidade",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] As tensões entre os grupos teológicos da Igreja giram em torno de temas como a ordenação feminina ao ministério e a homossexualidade.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-igreja-da-inglaterra-004"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-igreja-da-wiki-topic-governado-722bef",
       "fromEntityId": "wiki-topic-igreja-da-inglaterra",
       "toEntityId": "wiki-topic-governador",
@@ -4519,19 +4415,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-igreja-da-inglaterra-010"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-igreja-da-wiki-topic-guerra-ae46a0",
-      "fromEntityId": "wiki-topic-igreja-da-inglaterra",
-      "toEntityId": "wiki-topic-guerra",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] A Igreja se considera a mesma igreja formalmente organizada por Agostinho, apesar das interrupções da Reforma e da Guerra Civil.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-igreja-da-inglaterra-012"],
       "editorialStatus": "pending"
     },
     {
@@ -4558,32 +4441,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-nova-lima-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-universid-wiki-topic-universid-975860",
-      "fromEntityId": "wiki-topic-universidade-de-cambridge",
-      "toEntityId": "wiki-topic-universidade",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Em 1231 a universidade foi reconhecida com uma carta régia concedida pelo rei Henrique III.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-universidade-de-cambridge-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-universid-wiki-topic-oxford-ad32be",
-      "fromEntityId": "wiki-topic-universidade-de-cambridge",
-      "toEntityId": "wiki-topic-oxford",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O artigo afirma que as duas universidades inglesas, Oxford e Cambridge, são às vezes descritas como rivais, mas compartilham muitas características comuns.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-universidade-de-cambridge-002"],
       "editorialStatus": "pending"
     },
     {
@@ -4636,45 +4493,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-universidade-de-glasgow-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-universid-wiki-topic-universid-738fa5",
-      "fromEntityId": "wiki-topic-universidade-de-oxford",
-      "toEntityId": "wiki-topic-universidade",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] A data de fundação da universidade é desconhecida; ela surgiu no século XII, sem bula papal oficial que a tenha criado.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-universidade-de-oxford-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-universid-wiki-topic-cambridge-cfec9c",
-      "fromEntityId": "wiki-topic-universidade-de-oxford",
-      "toEntityId": "wiki-topic-cambridge",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Acadêmicos fugiram para Cambridge, onde fundaram a Universidade de Cambridge. (1209).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-universidade-de-oxford-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-universid-wiki-topic-universid-a1e1d0",
-      "fromEntityId": "wiki-topic-universidade-de-oxford",
-      "toEntityId": "wiki-topic-universidade-de-cambridge",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Acadêmicos fugiram para Cambridge, onde fundaram a Universidade de Cambridge. (1209).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-universidade-de-oxford-005"],
       "editorialStatus": "pending"
     },
     {

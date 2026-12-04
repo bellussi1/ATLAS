@@ -976,6 +976,13 @@
       "url": "https://pt.wikipedia.org/wiki/Ra%C3%ADzes_do_Brasil",
       "edition": "Wikipédia (pt); licença CC BY-SA 4.0; extração assistida por IA (qwen3:8b-q4_K_M)",
       "publicationDate": null
+    },
+    {
+      "id": "src-fpa-fundacao-pt-1980",
+      "title": "Fundação do PT",
+      "url": "https://fpabramo.org.br/fundacao-pt/",
+      "edition": "Centro Sérgio Buarque de Holanda, Fundação Perseu Abramo",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -1811,6 +1818,13 @@
       "locator": "*Raízes do Brasil* é um livro do historiador brasileiro Sérgio Buarque de Holanda. Escrito como um ensaio, foi publicado originalmente pela Editora José Olympio, em 1936, tendo sido posteriormente objeto de várias reedições ao longo do século XX e é considerado um dos mais importantes clássicos da historiografia e da sociologia brasileiras. A obra foi traduzida e editada também em italiano (1954), espanhol (1955) e japonês (1971, 1976), bem como em alemão, em francês e em inglês.",
       "accessedAt": "2026-11-19",
       "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-sbh-fundacao-pt-1980",
+      "sourceId": "src-fpa-fundacao-pt-1980",
+      "locator": "Fotografia e legenda do encontro no Colégio Sion em 10 de fevereiro de 1980",
+      "accessedAt": "2026-12-03",
+      "note": "A fotografia e a legenda identificam Sérgio Buarque de Holanda no encontro de fundação do PT."
     }
   ],
   "citations": [
@@ -4399,55 +4413,16 @@
       "type": "participated_in",
       "label": "participou de",
       "reverseLabel": "teve a participação de",
-      "context": "Sérgio Buarque participou da fundação do Partido dos Trabalhadores em 1980.",
+      "context": "Sérgio Buarque de Holanda participou do encontro nacional de fundação do Partido dos Trabalhadores no Colégio Sion, em São Paulo, em 10 de fevereiro de 1980.",
       "temporalExtent": null,
       "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-topic-sergio-buarque-de-holanda-rel-001"],
+      "evidenceIds": ["ev-wiki-topic-sergio-buarque-de-holanda-rel-001", "ev-sbh-fundacao-pt-1980"],
       "editorialStatus": "pending",
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/S%C3%A9rgio_Buarque_de_Holanda",
         "retrievedAt": "2026-11-17"
       }
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-estado-un-wiki-topic-autocraci-0f8895",
-      "fromEntityId": "wiki-topic-estado-unitario",
-      "toEntityId": "wiki-topic-autocracia",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] [Estado unitário] O Estado unitário é um Estado soberano governado como entidade única, no qual o governo central é a autoridade suprema do país. | [Estado unitário] O status de Hong Kong é tratado como aberto ao debate, pois depende da interpretação dada à Lei Fundamental: como lei doméstica ou como fonte de relação federativo. | [Autocracia] Autocracia é uma forma de governo em que há um único detentor do poder político-estatal. | [Autocracia] O artigo afirma que autocracia não deve ser tida como sinônimo de regime autoritário ou totalitário, pois estes são formas de exercício de poder e não de origem da legitimidade.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-estado-unitario-001", "ev-wiki-topic-estado-unitario-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-poder-exe-wiki-topic-autocraci-c3e121",
-      "fromEntityId": "wiki-topic-poder-executivo",
-      "toEntityId": "wiki-topic-autocracia",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] [Poder executivo] O poder executivo é o poder do Estado que, conforme a constituição de cada país, governa o povo e administra os interesses públicos, seguindo as normas legais. | [Poder executivo] No presidencialismo, o presidente acumula as funções de chefe de Estado, chefe de governo e chefe da administração pública. | [Autocracia] Autocracia é uma forma de governo em que há um único detentor do poder político-estatal. | [Autocracia] O artigo afirma que autocracia não deve ser tida como sinônimo de regime autoritário ou totalitário, pois estes são formas de exercício de poder e não de origem da legitimidade.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-poder-executivo-001", "ev-wiki-topic-poder-executivo-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-estado-un-wiki-topic-governo-c41086",
-      "fromEntityId": "wiki-topic-estado-unitario",
-      "toEntityId": "wiki-topic-governo",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] [Estado unitário] O Estado unitário é um Estado soberano governado como entidade única, no qual o governo central é a autoridade suprema do país. | [Estado unitário] O status de Hong Kong é tratado como aberto ao debate, pois depende da interpretação dada à Lei Fundamental: como lei doméstica ou como fonte de relação federativo. | [Governo] O termo governo deriva do latim gubernare, com sentido de dirigir ou pilotar, e este tem origem no grego antigo kybernân. | [Governo] O governo, na distinção entre Estado e governo, refere-se às autoridades transitórias que dirigem o aparato estatal e tomam decisões políticas em um dado período.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-estado-unitario-001", "ev-wiki-topic-estado-unitario-002"],
-      "editorialStatus": "pending"
     },
     {
       "id": "rel-ai-exp-wiki-topic-governado-wiki-topic-poder-exe-b4ce6f",
@@ -4477,24 +4452,6 @@
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Lu%C3%ADs_XIV_de_Fran%C3%A7a",
-        "retrievedAt": "2026-11-17"
-      }
-    },
-    {
-      "id": "rel-exp-wiki-topic-jesse-souza-wiki-topic-brasilia",
-      "fromEntityId": "wiki-topic-jesse-souza",
-      "toEntityId": "wiki-topic-brasilia",
-      "type": "participated_in",
-      "label": "estudou",
-      "reverseLabel": "hospedou",
-      "context": "[conferência de IA] Conclusão da graduação em Direito na Universidade de Brasília. (1981).",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-jesse-souza-003"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Jess%C3%A9_Souza",
         "retrievedAt": "2026-11-17"
       }
     },
@@ -4579,19 +4536,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-onda6b-huguenotes-franca",
-      "fromEntityId": "wiki-topic-huguenotes",
-      "toEntityId": "wiki-topic-franca",
-      "type": "associated_with",
-      "label": "formaram a minoria calvinista nas Guerras Religiosas da",
-      "reverseLabel": "enfrentou conflitos confessionais com os",
-      "context": "[conferência de IA] Os huguenotes foram protestantes reformados na França, amparados pelo Édito de Nantes (1598) e perseguidos após 1685.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-onda6b-huguenotes-franca"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-onda6b-tenochtitlan-mexico",
       "fromEntityId": "wiki-topic-tenochtitlan",
       "toEntityId": "wiki-topic-mexico",
@@ -4605,16 +4549,16 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-onda6b-teocracia-vaticano",
-      "fromEntityId": "wiki-topic-teocracia",
-      "toEntityId": "wiki-topic-vaticano",
+      "id": "rel-ai-exp-wiki-topic-estado-un-wiki-topic-autocraci-0f8895",
+      "fromEntityId": "wiki-topic-estado-unitario",
+      "toEntityId": "wiki-topic-autocracia",
       "type": "associated_with",
-      "label": "tem entre seus exemplos institucionais modernos o",
-      "reverseLabel": "é apontado como caso contemporâneo de",
-      "context": "[conferência de IA] Sistema em que a autoridade estatal deriva de ordem religiosa, exemplificado em análises políticas pelo Vaticano desde 1929.",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] [Estado unitário] O Estado unitário é um Estado soberano governado como entidade única, no qual o governo central é a autoridade suprema do país. | [Estado unitário] O status de Hong Kong é tratado como aberto ao debate, pois depende da interpretação dada à Lei Fundamental: como lei doméstica ou como fonte de relação federativo. | [Autocracia] Autocracia é uma forma de governo em que há um único detentor do poder político-estatal. | [Autocracia] O artigo afirma que autocracia não deve ser tida como sinônimo de regime autoritário ou totalitário, pois estes são formas de exercício de poder e não de origem da legitimidade.",
       "temporalExtent": null,
       "uncertainty": "low",
-      "evidenceIds": ["ev-onda6b-teocracia-vaticano"],
+      "evidenceIds": ["ev-wiki-topic-estado-unitario-001", "ev-wiki-topic-estado-unitario-002"],
       "editorialStatus": "pending"
     },
     {
@@ -4657,32 +4601,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-idade-ant-wiki-topic-cultura-9a0f2d",
-      "fromEntityId": "wiki-topic-idade-antiga",
-      "toEntityId": "wiki-topic-cultura",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O critério da invenção da escrita é o mais comum para balizar o início da História, mas estudiosos da cultura material têm procurado repensar essa divisão.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-idade-antiga-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-idade-ant-wiki-acontecimento-h-375975",
-      "fromEntityId": "wiki-topic-idade-antiga",
-      "toEntityId": "wiki-acontecimento-historia",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O critério da invenção da escrita é o mais comum para balizar o início da História, mas estudiosos da cultura material têm procurado repensar essa divisão.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-idade-antiga-004"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-poder-jud-wiki-topic-republica-317080",
       "fromEntityId": "wiki-topic-poder-judiciario",
       "toEntityId": "wiki-topic-republica-romana",
@@ -4696,19 +4614,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-poder-jud-wiki-topic-estado-cb297d",
-      "fromEntityId": "wiki-topic-poder-judiciario",
-      "toEntityId": "wiki-topic-estado",
-      "type": "influence",
-      "label": "influenciou",
-      "reverseLabel": "recebeu influência de",
-      "context": "[conferência de IA] Tribunais com poder de controle judicial podem anular leis e regras do Estado quando as consideram incompatíveis com uma norma superior.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-poder-judiciario-002"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-poder-jud-wiki-topic-constitui-cfc943",
       "fromEntityId": "wiki-topic-poder-judiciario",
       "toEntityId": "wiki-topic-constituicao",
@@ -4719,19 +4624,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-poder-judiciario-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-cidade-es-wiki-topic-estado-ee6d07",
-      "fromEntityId": "wiki-topic-cidade-estado",
-      "toEntityId": "wiki-topic-estado",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Segundo uma das teorias, a emergência das cidades-estado gregas tornou-se possível durante o declínio do sistema tribal entre 1000 e 800 a.C.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-cidade-estado-001"],
       "editorialStatus": "pending"
     },
     {
@@ -4761,32 +4653,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-governado-wiki-acontecimento-h-fb46ae",
-      "fromEntityId": "wiki-topic-governador",
-      "toEntityId": "wiki-acontecimento-historia",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O artigo indica, entre suas referências, a obra História dos governantes de São Paulo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-governador-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-governado-wiki-topic-era-varga-f1dbf4",
-      "fromEntityId": "wiki-topic-governador",
-      "toEntityId": "wiki-topic-era-vargas",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Era Vargas passa a usar a denominação interventor federal. (1930).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-governador-005"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-governado-wiki-topic-eleicao-2cb12e",
       "fromEntityId": "wiki-topic-governador",
       "toEntityId": "wiki-topic-eleicao",
@@ -4797,19 +4663,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-governador-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-hernan-co-wiki-topic-tenochtit-3cebde",
-      "fromEntityId": "wiki-topic-hernan-cortes",
-      "toEntityId": "wiki-topic-tenochtitlan",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Os defensores de Tenochtitlán se renderam após 75 dias de cerco. (1521-08-13).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-hernan-cortes-004"],
       "editorialStatus": "pending"
     },
     {
@@ -4852,19 +4705,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-luis-xiv--wiki-topic-direito-2a23dd",
-      "fromEntityId": "wiki-topic-luis-xiv-de-franca",
-      "toEntityId": "wiki-topic-direito",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Apoiava o conceito do direito divino dos reis e a criação de um governo centralizado a partir da capital.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-luis-xiv-de-franca-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-tenochtit-wiki-topic-agricultu-d66a01",
       "fromEntityId": "wiki-topic-tenochtitlan",
       "toEntityId": "wiki-topic-agricultura",
@@ -4875,71 +4715,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-tenochtitlan-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-teocracia-wiki-topic-governo-1a40a3",
-      "fromEntityId": "wiki-topic-teocracia",
-      "toEntityId": "wiki-topic-governo",
-      "type": "documented-association",
-      "label": "associação documentada com",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Teocracia é o sistema de governo em que as ações políticas, jurídicas e sociais são submetidas às normas de uma religião.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-teocracia-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-teocracia-wiki-topic-religiao-59f234",
-      "fromEntityId": "wiki-topic-teocracia",
-      "toEntityId": "wiki-topic-religiao",
-      "type": "causal-claim",
-      "label": "contribuiu para",
-      "reverseLabel": "decorreu de",
-      "context": "[conferência de IA] Teocracia é o sistema de governo em que as ações políticas, jurídicas e sociais são submetidas às normas de uma religião.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-teocracia-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-teocracia-wiki-topic-estado-5b6389",
-      "fromEntityId": "wiki-topic-teocracia",
-      "toEntityId": "wiki-topic-estado",
-      "type": "documented-association",
-      "label": "associação documentada com",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O Vaticano passou a ser um Estado teocrático católico. (1929).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-teocracia-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-teocracia-wiki-conceito-revolu-9e34fd",
-      "fromEntityId": "wiki-topic-teocracia",
-      "toEntityId": "wiki-conceito-revolucao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O Irã passou a ser controlado pelos aiatolás desde a Revolução Iraniana. (1979).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-teocracia-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-teocracia-wiki-acontecimento-r-f0f320",
-      "fromEntityId": "wiki-topic-teocracia",
-      "toEntityId": "wiki-acontecimento-revolucao-iraniana",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O Irã passou a ser controlado pelos aiatolás desde a Revolução Iraniana. (1979).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-teocracia-004"],
       "editorialStatus": "pending"
     },
     {
@@ -5001,19 +4776,6 @@
       "type": "influenced",
       "label": "influenciou",
       "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Conclusão da graduação em Direito na Universidade de Brasília. (1981).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-jesse-souza-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-jesse-sou-wiki-topic-universid-b328dd",
-      "fromEntityId": "wiki-topic-jesse-souza",
-      "toEntityId": "wiki-topic-universidade",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
       "context": "[conferência de IA] Conclusão da graduação em Direito na Universidade de Brasília. (1981).",
       "temporalExtent": null,
       "uncertainty": "low",

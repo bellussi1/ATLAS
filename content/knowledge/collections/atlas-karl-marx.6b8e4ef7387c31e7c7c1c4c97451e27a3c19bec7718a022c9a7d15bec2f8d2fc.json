@@ -3560,19 +3560,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-onda10b-poesia-literatura",
-      "fromEntityId": "wiki-topic-poesia",
-      "toEntityId": "wiki-topic-literatura",
-      "type": "associated_with",
-      "label": "integra como gênero histórico e expressivo a",
-      "reverseLabel": "compreende como uma de suas formas fundamentais a",
-      "context": "[conferência de IA] A poesia constitui um dos gêneros centrais da literatura e aparece nos interesses juvenis e estéticos de Marx.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-onda10b-poesia-literatura"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-exp-wiki-topic-antigo-testamento-wiki-topic-egito",
       "fromEntityId": "wiki-topic-antigo-testamento",
       "toEntityId": "wiki-topic-egito",
@@ -3591,45 +3578,6 @@
       }
     },
     {
-      "id": "rel-ai-exp-wiki-topic-tanakh-wiki-topic-idade-med-73afad",
-      "fromEntityId": "wiki-topic-tanakh",
-      "toEntityId": "wiki-topic-idade-media",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Foi na Idade Média que os massoretas criaram um sistema que padronizou a vocalização do texto.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-tanakh-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-tanakh-wiki-topic-judeus-7738bb",
-      "fromEntityId": "wiki-topic-tanakh",
-      "toEntityId": "wiki-topic-judeus",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Não há consenso acadêmico sobre quando o cânone dos judeus foi fixado; alguns defendem a dinastia dos Asmoneus, outros o primeiro século ou mais tarde.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-tanakh-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-tanakh-wiki-topic-antigo-te-fbb952",
-      "fromEntityId": "wiki-topic-tanakh",
-      "toEntityId": "wiki-topic-antigo-testamento",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] A obra de Alexander A. Fischer, O Texto do Antigo Testamento, foi publicada pela Sociedade Bíblica do Brasil em 2013.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-tanakh-005"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-tanakh-wiki-topic-judaismo-c53ded",
       "fromEntityId": "wiki-topic-tanakh",
       "toEntityId": "wiki-topic-judaismo",
@@ -3643,19 +3591,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-cristiani-wiki-topic-reforma-p-0e5715",
-      "fromEntityId": "wiki-topic-cristianismo",
-      "toEntityId": "wiki-topic-reforma-protestante",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A Reforma Protestante resultou na divisão da cristandade ocidental em várias denominações.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-cristianismo-009"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-leandro-k-wiki-topic-intelectu-e1717d",
       "fromEntityId": "wiki-topic-leandro-konder",
       "toEntityId": "wiki-topic-intelectual",
@@ -3666,58 +3601,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-leandro-konder-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-leandro-k-wiki-topic-golpe-mil-e5fdf8",
-      "fromEntityId": "wiki-topic-leandro-konder",
-      "toEntityId": "wiki-topic-golpe-militar",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Foi demitido dos sindicatos em que trabalhava em função do golpe militar de 1964.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-leandro-konder-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-leandro-k-wiki-topic-militar-862b61",
-      "fromEntityId": "wiki-topic-leandro-konder",
-      "toEntityId": "wiki-topic-militar",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Foi demitido dos sindicatos em que trabalhava em função do golpe militar de 1964.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-leandro-konder-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-ludwig-fe-wiki-topic-cristiani-52e1e7",
-      "fromEntityId": "wiki-topic-ludwig-feuerbach",
-      "toEntityId": "wiki-topic-cristianismo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Publicação de A Essência do Cristianismo. (1841).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-ludwig-feuerbach-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-museu-bri-wiki-topic-governo-c51a37",
-      "fromEntityId": "wiki-topic-museu-britanico",
-      "toEntityId": "wiki-topic-governo",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Desde 1980 o governo grego realiza esforços diplomáticos para reaver peças do Pártenon que estão no acervo do museu.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-museu-britanico-002"],
       "editorialStatus": "pending"
     },
     {
@@ -3744,32 +3627,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-universidade-do-chile-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-universid-wiki-topic-cultura-21a7e4",
-      "fromEntityId": "wiki-topic-universidade-do-chile",
-      "toEntityId": "wiki-topic-cultura",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] O artigo afirma que a universidade tem contribuído de forma determinante para a cultura do país desde sua criação.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-universidade-do-chile-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-universid-wiki-topic-universid-f078da",
-      "fromEntityId": "wiki-topic-universidade-humboldt-de-berlim",
-      "toEntityId": "wiki-topic-universidade",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O artigo qualifica como controverso o membro do SED e antigo espião da Stasi Heinrich Fink, eleito diretor da universidade em 1990.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-universidade-humboldt-de-berlim-002"],
       "editorialStatus": "pending"
     },
     {

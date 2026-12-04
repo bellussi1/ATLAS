@@ -335,6 +335,7 @@ export function collectManifestResources(manifest) {
     manifest.network,
     manifest.bundle,
     manifest.networkBundle,
+    ...Object.values(manifest.networkDetails ?? {}),
     manifest.readingBundle,
     ...Object.values(manifest.readingPackages ?? {}),
     ...collectLocaleResources(manifest.locales),

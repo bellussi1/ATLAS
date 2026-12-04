@@ -8844,32 +8844,6 @@
       }
     },
     {
-      "id": "rel-ai-exp-wiki-topic-ditadura-wiki-topic-democracia-122",
-      "fromEntityId": "wiki-topic-ditadura",
-      "toEntityId": "wiki-topic-democracia",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] Na ditadura o poder está concentrado em apenas uma instância, diferentemente da democracia, em que ele se distribui entre legislativo, executivo e judiciário.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-ditadura-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-ditadura-wiki-topic-augusto-pinoc-123",
-      "fromEntityId": "wiki-topic-ditadura",
-      "toEntityId": "wiki-topic-augusto-pinochet",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Ditaduras militares foram impostas no século XX em países como o Chile, sob a liderança de Augusto Pinochet.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-ditadura-002"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-ditadura-wiki-topic-lideranca-124",
       "fromEntityId": "wiki-topic-ditadura",
       "toEntityId": "wiki-topic-lideranca",
@@ -8893,19 +8867,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-guilherme-ii-da-alemanha-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-guilherme-ii--wiki-topic-otto-von-bism-126",
-      "fromEntityId": "wiki-topic-guilherme-ii-da-alemanha",
-      "toEntityId": "wiki-topic-otto-von-bismarck",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Demite o chanceler Otto von Bismarck. (1890-03).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-guilherme-ii-da-alemanha-004"],
       "editorialStatus": "pending"
     },
     {
@@ -8961,35 +8922,9 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-hermann-gorin-wiki-topic-reichstag-131",
-      "fromEntityId": "wiki-topic-hermann-goring",
-      "toEntityId": "wiki-topic-reichstag",
-      "type": "causal-claim",
-      "label": "contribuiu para",
-      "reverseLabel": "decorreu de",
-      "context": "[conferência de IA] Segundo o artigo, a própria NSDAP teria sido responsável pelo incêndio do Reichstag, opinião de alguns investigadores.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-hermann-goring-006"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-joseph-goebbe-wiki-topic-guerra-132",
       "fromEntityId": "wiki-topic-joseph-goebbels",
       "toEntityId": "wiki-topic-guerra",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Os temas centrais da propaganda de Goebbels eram o antissemitismo, os ataques ao bolchevismo e, após o início da Segunda Guerra Mundial, a tentativa de moldar a moral.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-joseph-goebbels-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-joseph-goebbe-wiki-topic-antissemitism-133",
-      "fromEntityId": "wiki-topic-joseph-goebbels",
-      "toEntityId": "wiki-topic-antissemitismo",
       "type": "influenced",
       "label": "influenciou",
       "reverseLabel": "foi influenciado por",
@@ -9130,6 +9065,19 @@
       "editorialStatus": "pending"
     },
     {
+      "id": "rel-ai-exp-wiki-topic-munique-wiki-topic-poder-06506f",
+      "fromEntityId": "wiki-topic-munique",
+      "toEntityId": "wiki-topic-poder",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] A cidade tornou-se uma fortaleza nazista quando o partido tomou o poder na Alemanha em 1933.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-munique-004"],
+      "editorialStatus": "pending"
+    },
+    {
       "id": "rel-ai-exp-wiki-topic-heinrich--wiki-topic-munique-3d6eef",
       "fromEntityId": "wiki-topic-heinrich-himmler",
       "toEntityId": "wiki-topic-munique",
@@ -9154,37 +9102,6 @@
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-munique-004"],
       "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-ditadura-wiki-topic-chile-e54e6b",
-      "fromEntityId": "wiki-topic-ditadura",
-      "toEntityId": "wiki-topic-chile",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Ditaduras militares foram impostas no século XX em países como o Chile, sob a liderança de Augusto Pinochet.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-ditadura-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-exp-wiki-topic-guilherme-ii-da-alemanha-wiki-topic-paises-baixos",
-      "fromEntityId": "wiki-topic-guilherme-ii-da-alemanha",
-      "toEntityId": "wiki-topic-paises-baixos",
-      "type": "documented-association",
-      "label": "morreu",
-      "reverseLabel": "hospedou",
-      "context": "[conferência de IA] Morre em Doorn, nos Países Baixos. (1941).",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-guilherme-ii-da-alemanha-006"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Guilherme_II_da_Alemanha",
-        "retrievedAt": "2026-11-09"
-      }
     },
     {
       "id": "rel-onda15a-mein-kampf-nazismo",
@@ -9375,24 +9292,6 @@
       }
     },
     {
-      "id": "rel-onda30-wiki-topic-aliados-da-segunda-guerra-mundial-wiki-topic-desnazificacao",
-      "fromEntityId": "wiki-topic-aliados-da-segunda-guerra-mundial",
-      "toEntityId": "wiki-topic-desnazificacao",
-      "type": "documented-association",
-      "label": "conduziram a",
-      "reverseLabel": "foi um esforço dos",
-      "context": "[conferência de IA] Aliados da Segunda Guerra Mundial conduziram a Desnazificação, segundo Desnazificação (Wikipédia pt).",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-desnazificacao-rel-onda30-01"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Desnazifica%C3%A7%C3%A3o",
-        "retrievedAt": "2026-11-28"
-      }
-    },
-    {
       "id": "rel-onda30-wiki-topic-desnazificacao-wiki-topic-nazismo",
       "fromEntityId": "wiki-topic-desnazificacao",
       "toEntityId": "wiki-topic-nazismo",
@@ -9403,24 +9302,6 @@
       "temporalExtent": null,
       "uncertainty": "moderate",
       "evidenceIds": ["ev-wiki-topic-desnazificacao-rel-onda30-02"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Desnazifica%C3%A7%C3%A3o",
-        "retrievedAt": "2026-11-28"
-      }
-    },
-    {
-      "id": "rel-onda30-wiki-topic-guerra-fria-wiki-topic-desnazificacao",
-      "fromEntityId": "wiki-topic-guerra-fria",
-      "toEntityId": "wiki-topic-desnazificacao",
-      "type": "documented-association",
-      "label": "esvaziou o interesse americano na",
-      "reverseLabel": "perdeu apoio dos Estados Unidos com a",
-      "context": "[conferência de IA] Guerra Fria esvaziou o interesse americano na Desnazificação, segundo Desnazificação (Wikipédia pt).",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-desnazificacao-rel-onda30-03"],
       "editorialStatus": "pending",
       "provenance": {
         "source": "wikipedia",
@@ -9519,42 +9400,6 @@
       }
     },
     {
-      "id": "rel-onda30-wiki-topic-putsch-da-cervejaria-wiki-topic-marcha-sobre-roma",
-      "fromEntityId": "wiki-topic-putsch-da-cervejaria",
-      "toEntityId": "wiki-topic-marcha-sobre-roma",
-      "type": "influenced_by",
-      "label": "inspirou-se na",
-      "reverseLabel": "inspirou o",
-      "context": "[conferência de IA] Putsch da Cervejaria inspirou-se na Marcha sobre Roma, segundo Putsch da Cervejaria (Wikipédia pt).",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-putsch-da-cervejaria-rel-onda30-01"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Putsch_da_Cervejaria",
-        "retrievedAt": "2026-11-28"
-      }
-    },
-    {
-      "id": "rel-onda30-wiki-topic-hermann-goring-wiki-topic-gestapo",
-      "fromEntityId": "wiki-topic-hermann-goring",
-      "toEntityId": "wiki-topic-gestapo",
-      "type": "documented-association",
-      "label": "criou",
-      "reverseLabel": "foi criada por",
-      "context": "[conferência de IA] Hermann Göring criou Gestapo, segundo Gestapo (Wikipédia pt).",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-gestapo-rel-onda30-01"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Gestapo",
-        "retrievedAt": "2026-11-28"
-      }
-    },
-    {
       "id": "rel-onda30-wiki-topic-heinrich-himmler-wiki-topic-gestapo",
       "fromEntityId": "wiki-topic-heinrich-himmler",
       "toEntityId": "wiki-topic-gestapo",
@@ -9587,24 +9432,6 @@
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Gestapo",
-        "retrievedAt": "2026-11-28"
-      }
-    },
-    {
-      "id": "rel-onda30-wiki-topic-alemanha-nazista-wiki-topic-leis-de-nuremberg",
-      "fromEntityId": "wiki-topic-alemanha-nazista",
-      "toEntityId": "wiki-topic-leis-de-nuremberg",
-      "type": "documented-association",
-      "label": "criou",
-      "reverseLabel": "foram criadas pela",
-      "context": "[conferência de IA] Alemanha Nazista criou Leis de Nuremberg, segundo Leis de Nuremberg (Wikipédia pt).",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-leis-de-nuremberg-rel-onda30-01"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Leis_de_Nuremberg",
         "retrievedAt": "2026-11-28"
       }
     },
@@ -9645,38 +9472,38 @@
       }
     },
     {
-      "id": "rel-onda30-wiki-topic-adolf-hitler-wiki-topic-noite-das-facas-longas",
-      "fromEntityId": "wiki-topic-adolf-hitler",
-      "toEntityId": "wiki-topic-noite-das-facas-longas",
-      "type": "documented-association",
-      "label": "teve sua facção à frente da",
-      "reverseLabel": "foi conduzida pela facção de",
-      "context": "[conferência de IA] Adolf Hitler teve sua facção à frente da Noite das Facas Longas, segundo Noite das Facas Longas (Wikipédia pt).",
+      "id": "rel-onda30-wiki-topic-rudolf-hess-wiki-topic-putsch-da-cervejaria",
+      "fromEntityId": "wiki-topic-rudolf-hess",
+      "toEntityId": "wiki-topic-putsch-da-cervejaria",
+      "type": "participated_in",
+      "label": "participou do",
+      "reverseLabel": "teve a participação de",
+      "context": "[conferência de IA] Rudolf Hess participou do Putsch da Cervejaria, segundo Rudolf Hess (Wikipédia pt).",
       "temporalExtent": null,
       "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-noite-das-facas-longas-rel-onda30-01"],
+      "evidenceIds": ["ev-wiki-topic-rudolf-hess-rel-onda30-03"],
       "editorialStatus": "pending",
       "provenance": {
         "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Noite_das_Facas_Longas",
+        "url": "https://pt.wikipedia.org/wiki/Rudolf_Hess",
         "retrievedAt": "2026-11-28"
       }
     },
     {
-      "id": "rel-onda30-wiki-topic-noite-das-facas-longas-wiki-topic-sturmabteilung",
-      "fromEntityId": "wiki-topic-noite-das-facas-longas",
-      "toEntityId": "wiki-topic-sturmabteilung",
+      "id": "rel-onda30-wiki-topic-rudolf-hess-wiki-topic-mein-kampf",
+      "fromEntityId": "wiki-topic-rudolf-hess",
+      "toEntityId": "wiki-topic-mein-kampf",
       "type": "documented-association",
-      "label": "expurgou a liderança da",
-      "reverseLabel": "teve a liderança expurgada na",
-      "context": "[conferência de IA] Noite das Facas Longas expurgou a liderança da Sturmabteilung, segundo Sturmabteilung (Wikipédia pt).",
+      "label": "ajudou Hitler a escrever",
+      "reverseLabel": "teve a escrita auxiliada por",
+      "context": "[conferência de IA] Rudolf Hess ajudou Hitler a escrever Mein Kampf, segundo Rudolf Hess (Wikipédia pt).",
       "temporalExtent": null,
       "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-sturmabteilung-rel-onda30-01"],
+      "evidenceIds": ["ev-wiki-topic-rudolf-hess-rel-onda30-04"],
       "editorialStatus": "pending",
       "provenance": {
         "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Sturmabteilung",
+        "url": "https://pt.wikipedia.org/wiki/Rudolf_Hess",
         "retrievedAt": "2026-11-28"
       }
     },
@@ -9695,42 +9522,6 @@
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Sturmabteilung",
-        "retrievedAt": "2026-11-28"
-      }
-    },
-    {
-      "id": "rel-onda30-wiki-topic-sturmabteilung-wiki-topic-noite-dos-cristais",
-      "fromEntityId": "wiki-topic-sturmabteilung",
-      "toEntityId": "wiki-topic-noite-dos-cristais",
-      "type": "participated_in",
-      "label": "levou a cabo a",
-      "reverseLabel": "foi levada a cabo pelas",
-      "context": "[conferência de IA] Sturmabteilung levou a cabo a Noite dos Cristais, segundo Noite dos Cristais (Wikipédia pt).",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-noite-dos-cristais-rel-onda30-01"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Noite_dos_Cristais",
-        "retrievedAt": "2026-11-28"
-      }
-    },
-    {
-      "id": "rel-onda30-wiki-topic-reinhard-heydrich-wiki-topic-noite-dos-cristais",
-      "fromEntityId": "wiki-topic-reinhard-heydrich",
-      "toEntityId": "wiki-topic-noite-dos-cristais",
-      "type": "participated_in",
-      "label": "ajudou a organizar a",
-      "reverseLabel": "teve a organização auxiliada por",
-      "context": "[conferência de IA] Reinhard Heydrich ajudou a organizar a Noite dos Cristais, segundo Reinhard Heydrich (Wikipédia pt).",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-reinhard-heydrich-rel-onda30-01"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Reinhard_Heydrich",
         "retrievedAt": "2026-11-28"
       }
     },
@@ -10059,24 +9850,6 @@
       }
     },
     {
-      "id": "rel-exp-wiki-topic-noite-dos-cristais-wiki-topic-joseph-goebbels",
-      "fromEntityId": "wiki-topic-noite-dos-cristais",
-      "toEntityId": "wiki-topic-joseph-goebbels",
-      "type": "influenced",
-      "label": "instigou",
-      "reverseLabel": "foi instigado por",
-      "context": "[conferência de IA] Relação com Joseph Goebbels: instigado em discurso por.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-noite-dos-cristais-005"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikipedia",
-        "url": "https://pt.wikipedia.org/wiki/Noite_dos_Cristais",
-        "retrievedAt": "2026-11-27"
-      }
-    },
-    {
       "id": "rel-exp-wiki-topic-reinhard-heydrich-wiki-topic-heinrich-himmler",
       "fromEntityId": "wiki-topic-reinhard-heydrich",
       "toEntityId": "wiki-topic-heinrich-himmler",
@@ -10113,6 +9886,45 @@
       }
     },
     {
+      "id": "rel-ai-exp-wiki-topic-ditadura-wiki-topic-augusto-pinoc-123",
+      "fromEntityId": "wiki-topic-ditadura",
+      "toEntityId": "wiki-topic-augusto-pinochet",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Ditaduras militares foram impostas no século XX em países como o Chile, sob a liderança de Augusto Pinochet.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-ditadura-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-joseph-goebbe-wiki-topic-antissemitism-133",
+      "fromEntityId": "wiki-topic-joseph-goebbels",
+      "toEntityId": "wiki-topic-antissemitismo",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Os temas centrais da propaganda de Goebbels eram o antissemitismo, os ataques ao bolchevismo e, após o início da Segunda Guerra Mundial, a tentativa de moldar a moral.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-joseph-goebbels-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-ai-exp-wiki-topic-ditadura-wiki-topic-chile-e54e6b",
+      "fromEntityId": "wiki-topic-ditadura",
+      "toEntityId": "wiki-topic-chile",
+      "type": "associated_with",
+      "label": "associado a",
+      "reverseLabel": "associado a",
+      "context": "[conferência de IA] Ditaduras militares foram impostas no século XX em países como o Chile, sob a liderança de Augusto Pinochet.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-ditadura-002"],
+      "editorialStatus": "pending"
+    },
+    {
       "id": "rel-ai-exp-wiki-topic-marcha-so-wiki-topic-guerra-ci-67ba78",
       "fromEntityId": "wiki-topic-marcha-sobre-roma",
       "toEntityId": "wiki-topic-guerra-civil",
@@ -10123,19 +9935,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-marcha-sobre-roma-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-noite-das-wiki-topic-schutzsta-818220",
-      "fromEntityId": "wiki-topic-noite-das-facas-longas",
-      "toEntityId": "wiki-topic-schutzstaffel",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Relação com Schutzstaffel: executado pela.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-noite-das-facas-longas-005"],
       "editorialStatus": "pending"
     },
     {
@@ -10191,45 +9990,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-schutzsta-wiki-topic-holocaust-714a53",
-      "fromEntityId": "wiki-topic-schutzstaffel",
-      "toEntityId": "wiki-topic-holocausto",
-      "type": "causal-claim",
-      "label": "contribuiu para",
-      "reverseLabel": "decorreu de",
-      "context": "[conferência de IA] Relação com Holocausto: principal responsável pela execução do.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-schutzstaffel-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-schutzsta-wiki-topic-alemanha--c1d46b",
-      "fromEntityId": "wiki-topic-schutzstaffel",
-      "toEntityId": "wiki-topic-alemanha-nazista",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Após a derrota da Alemanha Nazista, a SS e o Partido Nazista foram julgados como organizações criminosas pelo Tribunal Militar Internacional de Nuremberg.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-schutzstaffel-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-schutzsta-wiki-topic-militar-805be8",
-      "fromEntityId": "wiki-topic-schutzstaffel",
-      "toEntityId": "wiki-topic-militar",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Após a derrota da Alemanha Nazista, a SS e o Partido Nazista foram julgados como organizações criminosas pelo Tribunal Militar Internacional de Nuremberg.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-schutzstaffel-009"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-conferenc-wiki-topic-schutzsta-94057c",
       "fromEntityId": "wiki-topic-conferencia-de-wannsee",
       "toEntityId": "wiki-topic-schutzstaffel",
@@ -10253,19 +10013,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-sturmabteilung-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-mein-kamp-wiki-topic-prisao-19ec04",
-      "fromEntityId": "wiki-topic-mein-kampf",
-      "toEntityId": "wiki-topic-prisao",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] O primeiro volume foi escrito na prisão e editado em 1925; o segundo foi escrito por Hitler fora da prisão e editado em 1926.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-mein-kampf-001"],
       "editorialStatus": "pending"
     },
     {
@@ -10321,19 +10068,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-incendio--wiki-topic-reichstag-3ce882",
-      "fromEntityId": "wiki-topic-incendio-do-reichstag",
-      "toEntityId": "wiki-topic-reichstag",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Incêndio do Palácio do Reichstag em Berlim (1933-02-27).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-incendio-do-reichstag-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-leis-de-n-wiki-topic-reichstag-6a6685",
       "fromEntityId": "wiki-topic-leis-de-nuremberg",
       "toEntityId": "wiki-topic-reichstag",
@@ -10344,45 +10078,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-leis-de-nuremberg-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-leis-de-n-wiki-topic-cidadania-fd84c7",
-      "fromEntityId": "wiki-topic-leis-de-nuremberg",
-      "toEntityId": "wiki-topic-cidadania",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Entrada em vigor da Lei da Cidadania do Reich com decreto definindo quem era considerado judeu (1935-11-14).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-leis-de-nuremberg-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-noite-das-wiki-topic-prisao-3e08ee",
-      "fromEntityId": "wiki-topic-noite-das-facas-longas",
-      "toEntityId": "wiki-topic-prisao",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Execução de Ernst Röhm na prisão de Stadelheim (1934-07-02).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-noite-das-facas-longas-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-noite-das-wiki-topic-reichstag-b81895",
-      "fromEntityId": "wiki-topic-noite-das-facas-longas",
-      "toEntityId": "wiki-topic-reichstag",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Discurso de Hitler no Reichstag justificando o expurgo (1934-07-13).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-noite-das-facas-longas-003"],
       "editorialStatus": "pending"
     },
     {
@@ -10399,19 +10094,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-rudolf-he-wiki-topic-prisao-89a5ff",
-      "fromEntityId": "wiki-topic-rudolf-hess",
-      "toEntityId": "wiki-topic-prisao",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Morte de Rudolf Hess na Prisão de Spandau (1987-08-17).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-rudolf-hess-003"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-sturmabte-wiki-topic-lideranca-2645a3",
       "fromEntityId": "wiki-topic-sturmabteilung",
       "toEntityId": "wiki-topic-lideranca",
@@ -10425,71 +10107,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-partido-n-wiki-topic-alemaes-d2eff4",
-      "fromEntityId": "wiki-topic-partido-nacional-socialista-dos-trabalhadores-alemaes",
-      "toEntityId": "wiki-topic-alemaes",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Drexler criou o Partido dos Trabalhadores Alemães, antecessor do partido. (1919-01-05).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-partido-nacional-socialista-dos-trabalhadores-alemaes-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-campos-de-wiki-topic-holocaust-e65f4f",
-      "fromEntityId": "wiki-topic-campos-de-concentracao-nazistas",
-      "toEntityId": "wiki-topic-holocausto",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Relação com Holocausto: parte do aparato repressivo associado ao.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-campos-de-concentracao-nazistas-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-estado-po-wiki-topic-direito-5b396c",
-      "fromEntityId": "wiki-topic-estado-policial",
-      "toEntityId": "wiki-topic-direito",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Publicação do Allgemeines Landrecht na Prússia, marco da transição ao Estado de direito (1794).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-estado-policial-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-estado-po-wiki-topic-estado-de-cc864b",
-      "fromEntityId": "wiki-topic-estado-policial",
-      "toEntityId": "wiki-topic-estado-de-direito",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Publicação do Allgemeines Landrecht na Prússia, marco da transição ao Estado de direito (1794).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-estado-policial-001"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-estado-po-wiki-topic-forcas-ar-7c98b7",
-      "fromEntityId": "wiki-topic-estado-policial",
-      "toEntityId": "wiki-topic-forcas-armadas",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Um Estado policial baseia-se no controle da população e de dissidentes por meio da polícia política, das forças armadas e de órgãos de repressão ideológica.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-estado-policial-003"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-marcha-so-wiki-topic-chefe-de--4c7bc6",
       "fromEntityId": "wiki-topic-marcha-sobre-roma",
       "toEntityId": "wiki-topic-chefe-de-governo",
@@ -10500,58 +10117,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-marcha-sobre-roma-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-reinhard--wiki-topic-genocidio-63afaf",
-      "fromEntityId": "wiki-topic-reinhard-heydrich",
-      "toEntityId": "wiki-topic-genocidio",
-      "type": "causal-claim",
-      "label": "contribuiu para",
-      "reverseLabel": "decorreu de",
-      "context": "[conferência de IA] Heydrich chefiou a Conferência de Wannsee em janeiro de 1942, que formalizou os planos para a deportação e o genocídio dos judeus na Europa ocupada.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-reinhard-heydrich-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-neonazism-wiki-topic-genocidio-d49e3a",
-      "fromEntityId": "wiki-topic-neonazismo",
-      "toEntityId": "wiki-topic-genocidio",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Muitos grupos neonazistas difundem a negação ou minimização do Holocausto, contestando o consenso historiográfico sobre o genocídio de milhões de judeus.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-neonazismo-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-desnazifi-wiki-topic-segunda-g-5e038f",
-      "fromEntityId": "wiki-topic-desnazificacao",
-      "toEntityId": "wiki-topic-segunda-guerra-mundial",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Relação com Segunda Guerra Mundial: programa dos Aliados após a.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-desnazificacao-003"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-desnazifi-wiki-topic-governo-cf855a",
-      "fromEntityId": "wiki-topic-desnazificacao",
-      "toEntityId": "wiki-topic-governo",
-      "type": "reacted_against",
-      "label": "criticou / reagiu contra",
-      "reverseLabel": "foi criticado por",
-      "context": "[conferência de IA] Na Alemanha Ocidental, o programa foi contestado pelo governo de Konrad Adenauer e muitos ex-nazistas mantiveram cargos no serviço público.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-desnazificacao-007"],
       "editorialStatus": "pending"
     },
     {
@@ -10604,19 +10169,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-marcha-sobre-roma-005"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-gestapo-wiki-topic-organizac-7f2d70",
-      "fromEntityId": "wiki-topic-gestapo",
-      "toEntityId": "wiki-topic-organizacao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A lei básica da Gestapo aprovada em 1936 colocou a organização acima da revisão judicial, permitindo prisões sem processo legal sob o mecanismo de custódia protetora (Schutzhaft).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-gestapo-009"],
       "editorialStatus": "pending"
     },
     {
@@ -10685,32 +10237,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-reinhard--wiki-topic-judeus-e1c002",
-      "fromEntityId": "wiki-topic-reinhard-heydrich",
-      "toEntityId": "wiki-topic-judeus",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Heydrich chefiou a Conferência de Wannsee em janeiro de 1942, que formalizou os planos para a deportação e o genocídio dos judeus na Europa ocupada.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-reinhard-heydrich-009"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-adolf-eic-wiki-topic-guerra-7c05bb",
-      "fromEntityId": "wiki-topic-adolf-eichmann",
-      "toEntityId": "wiki-topic-guerra",
-      "type": "causal-claim",
-      "label": "contribuiu para",
-      "reverseLabel": "decorreu de",
-      "context": "[conferência de IA] Execução de Adolf Eichmann em Israel após condenação por crimes de guerra (1962-06-01).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-adolf-eichmann-003"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-adolf-eic-wiki-topic-holocaust-438b42",
       "fromEntityId": "wiki-topic-adolf-eichmann",
       "toEntityId": "wiki-topic-holocausto",
@@ -10734,32 +10260,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-conferencia-de-wannsee-008"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-neonazism-wiki-topic-judeus-6cb008",
-      "fromEntityId": "wiki-topic-neonazismo",
-      "toEntityId": "wiki-topic-judeus",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Muitos grupos neonazistas difundem a negação ou minimização do Holocausto, contestando o consenso historiográfico sobre o genocídio de milhões de judeus.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-neonazismo-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-sturmabte-wiki-topic-organizac-f4665e",
-      "fromEntityId": "wiki-topic-sturmabteilung",
-      "toEntityId": "wiki-topic-organizacao",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Relação com Adolf Hitler: organização paramilitar original de.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-sturmabteilung-004"],
       "editorialStatus": "pending"
     },
     {
@@ -10841,19 +10341,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-julgament-wiki-topic-militar-d2b0f5",
-      "fromEntityId": "wiki-topic-julgamentos-de-nuremberga",
-      "toEntityId": "wiki-topic-militar",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Assinatura da Carta de Londres instituindo o Tribunal Militar Internacional (1945-08-08).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-julgamentos-de-nuremberga-001"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-julgament-wiki-topic-alemanha--239436",
       "fromEntityId": "wiki-topic-julgamentos-de-nuremberga",
       "toEntityId": "wiki-topic-alemanha-nazista",
@@ -10867,32 +10354,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-julgament-wiki-topic-guerra-b06b76",
-      "fromEntityId": "wiki-topic-julgamentos-de-nuremberga",
-      "toEntityId": "wiki-topic-guerra",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Relação com Segunda Guerra Mundial: realizados após a.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-julgamentos-de-nuremberga-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-julgament-wiki-topic-segunda-g-1510d3",
-      "fromEntityId": "wiki-topic-julgamentos-de-nuremberga",
-      "toEntityId": "wiki-topic-segunda-guerra-mundial",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Relação com Segunda Guerra Mundial: realizados após a.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-julgamentos-de-nuremberga-004"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-julgament-wiki-topic-direito-904719",
       "fromEntityId": "wiki-topic-julgamentos-de-nuremberga",
       "toEntityId": "wiki-topic-direito",
@@ -10903,19 +10364,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-julgamentos-de-nuremberga-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-paul-von--wiki-topic-guerra-ff1920",
-      "fromEntityId": "wiki-topic-paul-von-hindenburg",
-      "toEntityId": "wiki-topic-guerra",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Segundo o artigo, o papel de Hindenburg na guerra baseou-se sobretudo no mito do Vencedor de Tannenberg, e menos em suas realizações militares reais.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-paul-von-hindenburg-001"],
       "editorialStatus": "pending"
     },
     {
@@ -10945,32 +10393,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-gestapo-wiki-topic-estado-762db0",
-      "fromEntityId": "wiki-topic-gestapo",
-      "toEntityId": "wiki-topic-estado",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] A Gestapo tinha autoridade para investigar traição, espionagem, sabotagem e ataques contra o Partido Nazista e o Estado alemão.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-gestapo-010"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-leis-de-n-wiki-topic-gestapo-8b25e1",
-      "fromEntityId": "wiki-topic-leis-de-nuremberg",
-      "toEntityId": "wiki-topic-gestapo",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Relação com Gestapo: prendeu condenados por violar as leis.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-leis-de-nuremberg-007"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-conferenc-wiki-topic-governo-3d10f4",
       "fromEntityId": "wiki-topic-conferencia-de-wannsee",
       "toEntityId": "wiki-topic-governo",
@@ -10994,19 +10416,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-sturmabteilung-004"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-noite-das-wiki-topic-alemanha--1d341d",
-      "fromEntityId": "wiki-topic-noite-das-facas-longas",
-      "toEntityId": "wiki-topic-alemanha-nazista",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Início do expurgo da Noite das Facas Longas na Alemanha Nazista (1934-06-30).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-noite-das-facas-longas-001"],
       "editorialStatus": "pending"
     },
     {

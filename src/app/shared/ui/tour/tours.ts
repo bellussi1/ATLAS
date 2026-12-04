@@ -308,12 +308,6 @@ export const TOURS: Readonly<Record<TourId, TourDefinition>> = {
         side: 'bottom',
       },
       {
-        selector: '.bar__list',
-        title: 'Ver como lista',
-        body: 'Abre os mesmos verbetes no acervo, em lista, para quem prefere ler a navegar na rede.',
-        side: 'bottom',
-      },
-      {
         selector: '.zoom',
         title: 'Zoom',
         body: 'Aproxime, afaste ou reenquadre tudo. Quanto mais perto, mais nomes e palavras de cada ligação aparecem.',
