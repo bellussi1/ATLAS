@@ -11,7 +11,8 @@ Site: `https://atlas.bellussi.dev` (domínio customizado no projeto `atlas-bellu
 
 1. O CI (`.github/workflows/ci.yml`) roda em jobs paralelos: `quality` (lint, tipos, testes unitários, `test:ingestion`, `test:content`, `itinerary:check`), `ingestion` (condicional às mudanças em `scripts/ingestion/` ou `verify-ingestion.mjs`), `build` (compila e gera o site em `dist/atlas/browser` + `check:links`), `e2e` (em 3 shards paralelos com cache do Playwright) e `secrets` (gitleaks).
 2. O build produz `_headers` (com a CSP e os hashes dos scripts inline), `_redirects` e `404.html`, que são o contrato nativo do Pages.
-3. O job `deploy-pages` baixa o artefato verificado (`site`) e roda `wrangler pages deploy` somente em push para a `master` após todos os jobs passarem. Pull requests não publicam.
+3. Em push para a `master`, o job `deploy-pages` aguarda `build` e `secrets`, confere a configuração de cache e publica o artefato `site` com `wrangler pages deploy`. Pull requests não publicam.
+4. Após o upload, o job solicita à Cloudflare a invalidação por hostname de `atlas.bellussi.dev`. Em seguida, verifica o HTTP 200 e a versão do `package.json` no rodapé de `/` e `/itinerarios/`, sem parâmetros ou bypass de cache. Se a invalidação falhar ou o rodapé ainda mostrar outra versão após as tentativas, o job falha.
 
 `public/404.html` é servido pelo Pages com status 404 para endereços desconhecidos; `/verbete/*` continua na SPA para slugs não prerenderizados. O `uptime.yml` exige 404 no caminho inexistente.
 
@@ -28,7 +29,7 @@ npm run release -- --apply          # no develop: content:publish (só se o hash
 1. No `develop` o comando confere a árvore, roda as verificações e compara o hash que `content:build` calcula com `content/content-pointer.json`. Só chama `content:publish` se mudou (com `--apply`), sugere `minor` (há `feat`, `perf` ou mudança incompatível) ou `patch` (`--bump` força), roda `npm run changelog:sync` no bump de versão e cria dois commits: `chore(content): publica release <hash>` e `chore(release): sobe a versao do app`.
 2. Depois, à mão: `git push origin develop`, PR para a `master` (`gh pr create --base master --head develop`) e merge. O CI valida e o job `deploy-pages` publica o Pages.
 3. Na `master`, após o merge: `git pull` e `npm run release -- --apply` cria a tag anotada `vX.Y.Z` no commit de merge; `git push origin vX.Y.Z` a envia.
-4. `npm run infra:doctor` confirma que o rodapé do site mostra a versão nova (falha enquanto o deploy não termina).
+4. Confira no job `deploy-pages` o resultado de `Verify production version`. Para repetir essa checagem localmente, rode `node scripts/infra/production-cache.mjs --verify-only` a partir do checkout da versão publicada.
 
 `--skip a,b` ignora verificações pelo nome (aparece como aviso). Os assuntos dos commits seguem o hook: `tipo(escopo): resumo`, minúsculo e sem ponto final.
 
@@ -50,12 +51,14 @@ Sem o comando, o equivalente manual é `npm version X.Y.Z --no-git-tag-version`,
 
 ## O que fica a cargo de uma pessoa
 
-1. **Token da Cloudflare:** My Profile → API Tokens → Create Token, com a permissão **Account → Cloudflare Pages → Edit** no escopo da conta.
+1. No painel da Cloudflare, crie um token com **Account → Cloudflare Pages → Edit** no escopo da conta e um token de conta dedicado com **Specified Domains → bellussi.dev → Cache → Purge**. Use o ID dessa zona na variável abaixo.
 2. **Segredos do GitHub** (o valor do token é lido da entrada padrão, nunca vai para arquivo nem para o chat):
 
 ```bash
 gh secret set CLOUDFLARE_API_TOKEN
 gh secret set CLOUDFLARE_ACCOUNT_ID
+gh secret set CLOUDFLARE_CACHE_PURGE_TOKEN
+gh variable set CLOUDFLARE_CACHE_ZONE_ID
 gh variable set ATLAS_SITE_URL --body https://atlas.bellussi.dev
 ```
 
@@ -220,7 +223,10 @@ por arquivo. Em 06/11/2026 o build tinha **1.242 arquivos, 133,7 MB** e o maior 
 `marxismo/index.html` com **0,86 MB**, dentro dos limites.
 
 O caminho normal é o CI: o job `deploy-pages` publica o artefato verificado quando a `master`
-avança. Para publicar manualmente em uma emergência:
+avança. Para publicar manualmente em uma emergência, disponibilize
+`CLOUDFLARE_CACHE_ZONE_ID` e `CLOUDFLARE_CACHE_PURGE_TOKEN` no ambiente da sessão.
+O script local também invalida o cache e verifica o rodapé ao publicar no projeto
+`atlas-bellussi` na branch `master`.
 
 ```bash
 npm run build
