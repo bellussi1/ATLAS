@@ -23,6 +23,11 @@
           @if (item.section.minutes !== undefined && item.section.minutes > 1) {
             <small>{{ item.section.minutes }} min</small>
           }
+          @if (item.section.coverage === 'partial') {
+            <small>{{ 'readingIndex.partialCoverage' | t }}</small>
+          } @else if (item.section.coverage === 'pending') {
+            <small>{{ 'readingIndex.pendingCoverage' | t }}</small>
+          }
         </span>
         @if (item.section.studyStatus === 'mastered') {
           <span class="study-badge study-badge--mastered" title="Fixado">

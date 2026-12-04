@@ -404,6 +404,9 @@ test('ideology reading controls stay in sync on desktop and mobile', async ({ pa
     await chapterBar.click();
     const sheet = page.getByRole('dialog', { name: 'Capítulos' });
     await expect(sheet.locator('a:not(.index-act)')).toHaveCount(12);
+    if (path.includes('marxismo')) {
+      await expect(sheet.getByText('Cobertura parcial').first()).toBeVisible();
+    }
     await sheet.locator(`a[href="#${secondAnchor}"]`).click();
     await expect(sheet).toBeHidden();
     await expect(page.locator(`#${secondAnchor}`)).toBeFocused();
