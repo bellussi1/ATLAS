@@ -11,12 +11,6 @@
   }
 }
 
-.next__hint {
-  margin: 0;
-  color: var(--color-ink-muted);
-  font: 400 var(--text-caption)/1.4 var(--font-primary);
-}
-
 .next__list {
   display: grid;
   margin: 0;
@@ -54,4 +48,23 @@
 
 .next__name {
   font: 650 var(--text-small)/1.25 var(--font-primary);
+}
+
+.next__reason,
+.next__source {
+  margin: 0 0 0.5rem 2.35rem;
+  font-family: var(--font-primary);
+  line-height: 1.45;
+}
+.next__reason {
+  font-size: var(--text-small);
+}
+.next__source {
+  color: var(--color-ink-muted);
+  font-size: var(--text-caption);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .next__item {
+    transition: background-color var(--motion-fast) var(--ease-out);
+  }
 }

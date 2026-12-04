@@ -38,3 +38,39 @@ node scripts/metrics/network-renderers.mjs "$env:TEMP/atlas-render-lab" "$env:TE
 ```
 
 O modo `hardware` usa ANGLE/D3D11 no Windows. Sem a variável, o script usa SwiftShader. Cada execução grava as amostras e os timeouts em JSON, por perfil e renderizador.
+
+
+## Protótipo na página do grafo
+
+A rota `/grafos` usa SVG. A rota `/grafos?renderizador=sigma` carrega Sigma.js sob demanda. Os links no painel Legenda e filtros alternam os modos na mesma página. Os dois usam a câmera, o recorte, a seleção e a camada de rótulos do ATLAS. O SVG mantém as formas por tipo e as setas das relações. O protótipo usa círculos e linhas WebGL, apresenta as arestas com maior densidade visual e volta ao SVG se WebGL falhar.
+
+O build gera 2.171 rotas estáticas. O pacote sob demanda do Sigma tem 449,98 kB brutos e 92,06 kB de transferência estimada pelo Angular. O total inicial do build ficou em 500,99 kB brutos, 988 bytes acima do aviso de 500 kB.
+
+### Medição na aplicação
+
+Quatro repetições alternadas por modo e perfil, com 1.508 verbetes e 4.092 ligações. No Pixel 7 emulado, a opção de ocultar verbetes sem ligação foi desativada. O Chromium usou a RTX 4060 via ANGLE/D3D11 nos dois perfis. O arrasto e a roda foram injetados pelo Playwright e os toques e a pinça pelo Chrome DevTools Protocol. A primeira resposta mede a mediana do tempo até mudar a transformação compartilhada da câmera. O P95 mede o intervalo entre callbacks de quadro durante o gesto. A câmera foi reenquadrada antes de cada sequência de zoom.
+
+
+| Perfil | Gesto | Primeira resposta SVG / Sigma | P95 SVG / Sigma | Quadros acima de 32 ms SVG / Sigma |
+| --- | --- | ---: | ---: | ---: |
+| Desktop | Arrasto | 9,8 / 16,8 ms | 33,3 / 49,9 ms | 9/132 · 8/127 |
+| Desktop | Roda | 30,2 / 30,4 ms | 16,8 / 16,8 ms | 5/171 · 5/166 |
+| Desktop | Arrasto + roda | 12,9 / 12,5 ms | 16,8 / 16,8 ms | 6/205 · 5/210 |
+| Pixel 7 emulado | Arrasto | 33,6 / 33,8 ms | 33,2 / 16,8 ms | 5/81 · 4/93 |
+| Pixel 7 emulado | Pinça | 64,7 / 64,3 ms | 16,8 / 16,8 ms | 3/76 · 4/96 |
+| Pixel 7 emulado | Arrasto + pinça | 33,0 / 33,2 ms | 16,8 / 16,8 ms | 4/96 · 3/128 |
+
+No desktop, o SVG teve menor latência e melhor P95 de arrasto. No perfil móvel emulado, Sigma melhorou o P95 de arrasto com a primeira resposta praticamente igual. O P95 de zoom foi igual nos dois perfis, inclusive durante o arrasto. O ganho observado no perfil móvel ainda depende de confirmação em hardware de celular.
+
+
+## Leitura da vizinhança
+
+A vista Sigma usa a opacidade das ligações para reduzir o cruzamento visual no fundo e um contorno de seleção ancorado à camada de rótulos. A ficha abre com título, definição e ações, antes da imagem. No celular, a legenda e a ficha usam o mesmo espaço em momentos distintos e a seleção é preservada.
+
+**Para onde seguir** apresenta até três vizinhos distintos, a partir de relações históricas ou de ação registradas como declaradas ou editoriais que ofereçam uma explicação. Relações com URL de fonte têm precedência. O painel mostra a justificativa e o nome da fonte quando disponível. A alteração reaproveita as relações do acervo e não altera o conjunto de dados.
+
+## Migração para Sigma
+
+`/grafos` usa Sigma como renderizador único de nós e ligações. A camada de texto continua separada, e os alvos de foco são controles HTML. Dez silhuetas distinguem as categorias e as relações direcionadas em destaque recebem setas. No celular, menos nomes concorrem pelo espaço; a seleção e a leitura dos rótulos continuam ancoradas à câmera.
+
+Na validação da migração, duas rodadas por perfil com 1.508 verbetes e 4.092 ligações tiveram P95 de 16,8 ms no arrasto com zoom em desktop e Pixel 7 emulado. O arrasto isolado teve P95 de 50,0 ms no desktop e 16,8 ms no perfil móvel. Os dois perfis usaram Chromium com RTX 4060. O bundle da tela e do renderizador juntos passou de 126,30 kB para 124,78 kB de transferência estimada pelo Angular.

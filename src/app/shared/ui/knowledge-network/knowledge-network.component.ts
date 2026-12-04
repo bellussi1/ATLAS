@@ -79,12 +79,12 @@ import { RelationEntryComponent } from '@shared/ui/relation-entry/relation-entry
 import { AtlasSectionSwitcherComponent } from '@shared/ui/section-switcher/section-switcher.component';
 import { TourService } from '@shared/ui/tour/tour.service';
 
-import { batchEdgeSegments, type EdgeSegment } from './network-batching';
 import {
   AtlasNetworkNextComponent,
   type NetworkNextStep,
 } from './network-next/network-next.component';
 import { shapePath } from './network-shapes';
+import type { createNetworkSigma } from './network-sigma';
 import { NetworkSpaceComponent } from './network-space/network-space.component';
 import { SpatialNodeIndex } from './network-spatial-index';
 import {
@@ -112,7 +112,6 @@ interface View {
 interface PreparedNodeMeta {
   kind: NetworkKindDefinition;
   r: number;
-  path: string;
   label: string;
 }
 
@@ -150,7 +149,6 @@ function runtimeForGraph(graph: KnowledgeGraph): CachedGraphRuntime {
     preparedNodes.set(node.id, {
       kind,
       r,
-      path: shapePath(kind.shape, r),
       label: `${node.title}, ${kind.label.toLowerCase()}, ${node.degree} ${
         node.degree === 1 ? 'ligação' : 'ligações'
       }`,
@@ -244,7 +242,11 @@ export class KnowledgeNetworkComponent {
   private readonly bar = viewChild<ElementRef<HTMLElement>>('bar');
   private readonly spaceDialog = viewChild<ElementRef<HTMLDialogElement>>('spaceDialog');
   readonly spatialOpen = signal(false);
-  private readonly worldEl = viewChild<ElementRef<HTMLDivElement>>('world');
+  private readonly nodeControls = viewChild<ElementRef<HTMLDivElement>>('nodeControls');
+  readonly sigmaFailed = signal(false);
+  private readonly sigmaHost = viewChild<ElementRef<HTMLElement>>('sigmaHost');
+  private readonly sigma = signal<ReturnType<typeof createNetworkSigma> | null>(null);
+  readonly sigmaReady = computed(() => this.sigma() !== null && !this.sigmaFailed());
   private readonly labelLayer = viewChild<ElementRef<SVGSVGElement>>('labelLayer');
   private readonly labelOrigin = signal<View | null>(null);
   protected readonly labelCamera = computed(() => this.labelOrigin() ?? this.view());
@@ -507,20 +509,39 @@ export class KnowledgeNetworkComponent {
     if (!from || !to || !visible.has(from.id) || !visible.has(to.id)) return null;
     return { from: this.startEntry(from), to: this.startEntry(to) };
   });
-  /** The three best-connected neighbours of the selected record, each once. */
   readonly nextSteps = computed<readonly NetworkNextStep[]>(() => {
     const seen = new Set<string>();
-    return [...this.selectedLinks()]
-      .sort((a, b) => b.other.degree - a.other.degree)
-      .filter((link) => !seen.has(link.other.id) && !!seen.add(link.other.id))
+    return this.selectedLinks()
+      .filter(
+        ({ edge }) =>
+          (edge.weight === 'historical' || edge.weight === 'action') &&
+          (edge.nature === 'stated' || edge.nature === 'editorial') &&
+          readerProse(edge.context),
+      )
+      .sort(
+        (a, b) =>
+          Number(Boolean(b.edge.sourceUrl)) - Number(Boolean(a.edge.sourceUrl)) ||
+          this.weightOf(a.edge).rank - this.weightOf(b.edge).rank ||
+          a.other.title.localeCompare(b.other.title, 'pt-BR'),
+      )
+      .filter(({ other }) => !seen.has(other.id) && !!seen.add(other.id))
       .slice(0, 3)
       .map((link) => ({
         id: link.other.id,
         title: link.other.title,
         icon: this.networkIcon(link.other),
         verb: this.linkVerb(link),
-        degree: link.other.degree,
+        reason: this.reasonOf(link.edge),
+        source: link.edge.sourceName,
       }));
+  });
+  readonly sigmaSelection = computed(() => {
+    const id = this.selectedId();
+    const point = id && this.positions()?.get(id);
+    if (!point || !id || !this.visibleIds().has(id)) return null;
+    const { x, y, k } = this.labelCamera();
+    const radius = this.preparedNodes.get(id)?.r ?? 4;
+    return { x: x + point.x * k, y: y + point.y * k, radius: radius * 1.35 * k + 5 };
   });
   readonly pathActive = computed(() => this.pathMode() || !!this.pathFrom() || !!this.pathTo());
   /** Collapsed by default so relation families stay in view; also folds when a path starts. */
@@ -716,32 +737,6 @@ export class KnowledgeNetworkComponent {
     );
   });
   private readonly spatialIndex = computed(() => new SpatialNodeIndex(this.drawnNodes()));
-  /**
-   * Copy of the highlighted records drawn above the dimmed base map: the lit neighbourhood, or
-   * the search matches. Redrawing a few dozen shapes is far cheaper than toggling a dim class on
-   * every one of the 1.100+ nodes at each hover or keystroke.
-   */
-  readonly highlightedNodes = computed(() => {
-    const active = this.activeId();
-    const keep = this.litNodes() ?? (this.query().trim() ? this.matchIds() : null);
-    if (!keep) return [];
-    return this.drawnNodes()
-      .filter((item) => keep.has(item.node.id))
-      .map((item) => ({
-        ...item,
-        hovered: item.node.id === this.hoveredId(),
-        related: !!active && item.node.id !== active,
-      }));
-  });
-  /** The base map dims whenever a path, a legend highlight, a neighbourhood or a search is in focus. */
-  readonly dimmed = computed(
-    () =>
-      !!this.visible().path?.found ||
-      !!this.hoveredFamilyId() ||
-      !!this.hoveredKindId() ||
-      !!this.activeId() ||
-      (this.query().trim() !== '' && this.matchIds().size > 0),
-  );
   /** Single tab stop for the map: the focused node, or the first drawn one. */
   readonly rovingId = computed(() => this.focusId() ?? this.drawnNodes()[0]?.node.id);
   readonly zoomK = computed(() => this.view().k);
@@ -750,152 +745,35 @@ export class KnowledgeNetworkComponent {
   /** Zoom in quarter-octave steps: what depends on it is redrawn per step, not per frame. */
   private readonly zoomStep4 = computed(() => Math.round(Math.log2(this.zoomK()) * 4));
   private readonly steppedK = computed(() => 2 ** (this.zoomStep4() / 4));
-  /** Halos sit behind every well-connected node; keeping them apart lets a node be one path. */
-  readonly haloNodes = computed(() => this.drawnNodes().filter((item) => item.node.degree >= 6));
-  /** The selected node pulses above the map. */
-  readonly pulseNodes = computed(() => {
-    const id = this.selectedId();
-    return id ? this.drawnNodes().filter((item) => item.node.id === id) : [];
-  });
-  /** A persistent ring around the selected node, independent of the pulse animation. */
-  readonly selectionNodes = computed(() => {
-    const id = this.selectedId();
-    return id ? this.drawnNodes().filter((item) => item.node.id === id) : [];
-  });
   /** True when the selected record is one of the shapes drawn in this cut of the map. */
   readonly selectedVisible = computed(() => {
     const id = this.selectedId();
     return !!id && this.visibleIds().has(id);
   });
-  /** Precomputed geometry and fade per visible edge; independent of pan and zoom. */
   private readonly baseEdges = computed(() => {
     const positions = this.positions();
     if (!positions) return [];
     const { width, height } = this.world();
     const spacing = Math.sqrt((width * height) / Math.max(1, this.total));
-    return this.visibleCut().edges.flatMap((edge: NetworkEdge) => {
+    return this.visibleCut().edges.flatMap((edge) => {
       const from = positions.get(edge.source);
       const to = positions.get(edge.target);
-      const targetMeta = this.preparedNodes.get(edge.target);
       const family = this.familyById.get(edge.family);
-      if (!from || !to || !targetMeta || !family) return [];
-      const dx = to.x - from.x;
-      const dy = to.y - from.y;
-      const length = Math.hypot(dx, dy) || 1;
-      // Long links between far regions fade, so the map reads as areas, not a tangle.
-      const fade = Math.max(0.08, 1 - length / (4 * spacing));
-      return [
-        {
-          edge,
-          family,
-          delay: (hash(edge.id) % 10) * 28,
-          fade,
-          x1: from.x,
-          y1: from.y,
-          toX: to.x,
-          toY: to.y,
-          ux: dx / length,
-          uy: dy / length,
-          targetR: targetMeta.r,
-          minX: Math.min(from.x, to.x),
-          maxX: Math.max(from.x, to.x),
-          minY: Math.min(from.y, to.y),
-          maxY: Math.max(from.y, to.y),
-        },
-      ];
+      if (!from || !to || !family) return [];
+      const distance = Math.hypot(to.x - from.x, to.y - from.y);
+      return [{ edge, family, fade: Math.max(0.08, 1 - distance / (4 * spacing)) }];
     });
   });
-  readonly drawnEdges = computed(() => {
-    const base = this.baseEdges();
-    if (!base.length) return [];
-    const scale = this.nodeScale();
-    const invK = 4 / this.steppedK();
-    const bounds = this.contentBounds();
-    const out = [];
-    for (const item of base) {
-      if (
-        bounds &&
-        (item.maxX < bounds.left ||
-          item.minX > bounds.right ||
-          item.maxY < bounds.top ||
-          item.minY > bounds.bottom)
-      )
-        continue;
-      if (item.family.directed) {
-        const pad = item.targetR * scale + invK;
-        out.push({
-          edge: item.edge,
-          family: item.family,
-          delay: item.delay,
-          fade: item.fade,
-          x1: item.x1,
-          y1: item.y1,
-          x2: item.toX - item.ux * pad,
-          y2: item.toY - item.uy * pad,
-        });
-      } else {
-        out.push({
-          edge: item.edge,
-          family: item.family,
-          delay: item.delay,
-          fade: item.fade,
-          x1: item.x1,
-          y1: item.y1,
-          x2: item.toX,
-          y2: item.toY,
-        });
-      }
-    }
-    return out;
-  });
-  /**
-   * Base edges are batched once per zoom step. Selection and hover never rebuild these batches:
-   * their links are drawn as a small individual overlay above the dimmed base.
-   */
-  readonly edgeBatches = computed(() => {
-    const plain: EdgeSegment[] = [];
-    const detailed = new Map<RelationFamilyId, EdgeSegment[]>();
-    for (const item of this.drawnEdges()) {
-      const segment: EdgeSegment = {
-        key: 'plain',
-        x1: item.x1,
-        y1: item.y1,
-        x2: item.x2,
-        y2: item.y2,
-        fade: item.fade,
-      };
-      if (this.near()) {
-        const list = detailed.get(item.family.id) ?? [];
-        list.push({ ...segment, key: item.family.id });
-        detailed.set(item.family.id, list);
-      } else {
-        plain.push(segment);
-      }
-    }
-    return {
-      plain: batchEdgeSegments(plain),
-      detailed: [...detailed].flatMap(([familyId, segments]) =>
-        batchEdgeSegments(segments).map((batch) => ({
-          ...batch,
-          family: this.familyById.get(familyId),
-        })),
-      ),
-    };
-  });
-  /** Links of the path, the hovered relation family or the active node stay individual so they animate above the dimmed base. */
-  readonly litEdges = computed(() => {
-    const hoveredFamily = this.hoveredFamilyId();
-    if (hoveredFamily) {
-      return this.drawnEdges().filter((item) => item.edge.family === hoveredFamily);
-    }
-    if (this.hoveredKindId()) return [];
+  readonly highlightedEdgeIds = computed(() => {
+    const family = this.hoveredFamilyId();
     const path = this.visible().path;
-    if (path?.found) {
-      const ids = new Set(path.edges);
-      return this.drawnEdges().filter((item) => ids.has(item.edge.id));
-    }
-    if (!this.activeId() && !this.selectedId() && !this.hoveredEdgeId()) return [];
-    return this.drawnEdges().filter((item) => this.edgeLit(item.edge));
+    const edges = this.baseEdges();
+    if (family)
+      return new Set(edges.filter(({ edge }) => edge.family === family).map(({ edge }) => edge.id));
+    if (this.hoveredKindId()) return new Set<string>();
+    if (path?.found) return new Set(path.edges);
+    if (!this.activeId() && !this.selectedId() && !this.hoveredEdgeId()) return new Set<string>();
+    return new Set(edges.filter(({ edge }) => this.edgeLit(edge)).map(({ edge }) => edge.id));
   });
   readonly transform = computed(() => {
     const { x, y, k } = this.view();
@@ -982,7 +860,14 @@ export class KnowledgeNetworkComponent {
       if (!important && tier !== 'local' && (item.node.degree === 0 || score <= 0)) return;
       const candidate: LabelCandidate = {
         id,
-        text: important ? item.node.title : shortenLabel(item.node.title, labelTextLimit(tier)),
+        text: shortenLabel(
+          item.node.title,
+          width > 0 && width <= 640
+            ? 30
+            : important
+              ? item.node.title.length
+              : labelTextLimit(tier),
+        ),
         x: item.x * k,
         y: item.y * k,
         radius: item.r * scale * k,
@@ -1003,7 +888,12 @@ export class KnowledgeNetworkComponent {
         radius: item.r * scale * k,
       }));
     const byId = new Map(nodes.map((item) => [item.node.id, item]));
-    const budget = lit ? Infinity : labelBudget(tier);
+    const mobile = width > 0 && width <= 640;
+    const budget = mobile
+      ? Math.min(lit ? 9 : 7, labelBudget(tier))
+      : lit
+        ? Infinity
+        : labelBudget(tier);
     const selected = Number.isFinite(budget)
       ? spreadCandidates(optional, budget, { width, height }, budget * 4)
       : optional;
@@ -1249,6 +1139,66 @@ export class KnowledgeNetworkComponent {
         () => undefined,
       );
     });
+    effect((onCleanup) => {
+      const host = this.sigmaHost()?.nativeElement;
+      if (!host || !this.canLoadClaims()) return;
+      let active = true;
+      this.sigmaFailed.set(false);
+      const fail = () => {
+        this.sigma()?.destroy();
+        this.sigma.set(null);
+        host.replaceChildren();
+        this.sigmaFailed.set(true);
+      };
+      void import('./network-sigma')
+        .then(({ createNetworkSigma }) => {
+          if (active) this.sigma.set(createNetworkSigma(host, fail));
+        })
+        .catch(() => {
+          if (active) fail();
+        });
+      onCleanup(() => {
+        active = false;
+        this.sigma()?.destroy();
+        this.sigma.set(null);
+      });
+    });
+    effect(() => {
+      const sigma = this.sigma();
+      const host = this.sigmaHost()?.nativeElement;
+      if (!sigma || !host) return;
+      this.theme.isDark();
+      const palette = getComputedStyle(host);
+      const color = (token: string) => palette.getPropertyValue(token).trim() || '#55463b';
+      const lit = this.litNodes() ?? (this.query().trim() ? this.matchIds() : null);
+      const selected = this.selectedId();
+      const active = this.activeId();
+      const highlights = this.highlightedEdgeIds();
+      sigma.update(
+        this.positionedNodes().map(({ node, kind, r, x, y }) => ({
+          id: node.id,
+          shape: kind.shape,
+          x,
+          y,
+          size: node.id === selected ? r * 1.35 : r,
+          color: !lit || lit.has(node.id) ? color(kind.color) : 'rgba(110, 97, 82, 0.28)',
+        })),
+        this.baseEdges().map(({ edge, family, fade }) => {
+          const highlighted = highlights.has(edge.id);
+          return {
+            ...edge,
+            active: highlighted,
+            directed: highlighted && family.directed,
+            color: highlighted
+              ? color(family.color)
+              : 'rgba(110, 97, 82, ' + (active || lit ? 0.035 : 0.035 + fade * 0.12) + ')',
+          };
+        }),
+        this.world(),
+      );
+      untracked(() => sigma.move(this.livePanView ?? this.wheelView ?? this.view(), this.size()));
+    });
+    effect(() => this.sigma()?.move(this.view(), this.size()));
     afterNextRender(() => {
       this.canLoadClaims.set(true);
       const element = this.stage()?.nativeElement;
@@ -1658,28 +1608,6 @@ export class KnowledgeNetworkComponent {
     this.picked.emit(null);
     this.scheduleUrlSync(null);
   }
-  edgeDimmed(edge: NetworkEdge): boolean {
-    const active = this.activeId();
-    const selected = this.selectedId();
-    return (
-      !!active &&
-      edge.source !== active &&
-      edge.target !== active &&
-      (!selected || (edge.source !== selected && edge.target !== selected))
-    );
-  }
-  /**
-   * Colour, dash and arrowhead tell the kind of link. Far away every link is the same plain line;
-   * up close, or on the links of the selected node, the kind shows.
-   */
-  edgeDetailed(edge: NetworkEdge): boolean {
-    if (this.near()) return true;
-    if (this.hoveredFamilyId() === edge.family) return true;
-    const path = this.visible().path;
-    if (path?.found && path.edges.includes(edge.id)) return true;
-    const selected = this.selectedId();
-    return !!selected && (edge.source === selected || edge.target === selected);
-  }
   edgeLit(edge: NetworkEdge): boolean {
     const active = this.activeId();
     const selected = this.selectedId();
@@ -1688,14 +1616,6 @@ export class KnowledgeNetworkComponent {
       (!!active && (edge.source === active || edge.target === active)) ||
       (!!selected && (edge.source === selected || edge.target === selected))
     );
-  }
-  /** Selection ring keeps the same screen gap from the shape at every zoom. */
-  selectionRadius(radius: number): number {
-    return radius * this.nodeScale() + 9 / this.steppedK();
-  }
-  /** Pulse starts just outside the shape, also measured on screen. */
-  pulseRadius(radius: number): number {
-    return radius * this.nodeScale() + 4 / this.steppedK();
   }
   networkIcon(node: NetworkNode) {
     return networkKindDefinition(node.kind).icon;
@@ -2033,11 +1953,10 @@ export class KnowledgeNetworkComponent {
     if (this.touches.size === 2) {
       const box = this.stageBox();
       if (!box) return;
-      this.flushPan();
       const [a, b] = [...this.touches.values()];
       this.pinch = {
         distance: Math.hypot(a.x - b.x, a.y - b.y) || 1,
-        origin: this.view(),
+        origin: this.livePanView ?? this.view(),
         midpoint: { x: (a.x + b.x) / 2 - box.left, y: (a.y + b.y) / 2 - box.top },
       };
       const target = event.currentTarget as Element;
@@ -2096,7 +2015,6 @@ export class KnowledgeNetworkComponent {
   }
   pointerUp(event: PointerEvent): void {
     if (!this.touches.delete(event.pointerId)) return;
-    this.flushPan();
     const target = event.currentTarget as Element | null;
     if (target?.hasPointerCapture?.(event.pointerId)) {
       target.releasePointerCapture(event.pointerId);
@@ -2107,8 +2025,11 @@ export class KnowledgeNetworkComponent {
         const remaining = this.touches.entries().next().value;
         if (remaining && !this.embedded()) {
           const [id, point] = remaining;
-          this.pointer = { id, ...point, origin: this.view(), moved: true };
-        } else this.settleDragEnd();
+          this.pointer = { id, ...point, origin: this.livePanView ?? this.view(), moved: true };
+        } else {
+          this.flushPan();
+          this.settleDragEnd();
+        }
         this.suppressClick = true;
         setTimeout(() => (this.suppressClick = false));
       }
@@ -2116,6 +2037,7 @@ export class KnowledgeNetworkComponent {
     }
     const pointer = this.pointer;
     if (!pointer || pointer.id !== event.pointerId) return;
+    this.flushPan();
     if (pointer.moved) {
       this.suppressClick = true;
       // A drag ends with a click on whatever is under the pointer; let it pass first.
@@ -2228,7 +2150,7 @@ export class KnowledgeNetworkComponent {
     return { k: next, x: point.x - (point.x - x) * ratio, y: point.y - (point.y - y) * ratio };
   }
   private renderGesture(next: View): void {
-    const world = this.worldEl()?.nativeElement;
+    const controls = this.nodeControls()?.nativeElement;
     const layer = this.labelLayer()?.nativeElement;
     if (layer) {
       const base = this.labelCamera();
@@ -2243,26 +2165,10 @@ export class KnowledgeNetworkComponent {
         ratio +
         ')';
     }
-    if (world && this.coversGestureViewport(next)) {
-      world.style.transform =
+    this.sigma()?.move(next, this.size());
+    if (controls)
+      controls.style.transform =
         'translate3d(' + next.x + 'px, ' + next.y + 'px, 0) scale(' + next.k + ')';
-    } else this.view.set(next);
-  }
-
-  /** The existing overscan can cover a zoom-in even when the translation changes a lot. */
-  private coversGestureViewport({ x, y, k }: View): boolean {
-    const nodes = this.drawnNodes();
-    if (nodes.length === this.positionedNodes().length) return true;
-    const bounds = this.contentBounds();
-    if (!bounds) return true;
-    const { width, height } = this.size();
-    const inset = this.contentInsets();
-    return (
-      (inset.left - x) / k >= bounds.left &&
-      (inset.top - y) / k >= bounds.top &&
-      (width - inset.right - x) / k <= bounds.right &&
-      (height - inset.bottom - y) / k <= bounds.bottom
-    );
   }
 
   private commitGesture(next: View): void {
@@ -2589,7 +2495,7 @@ export class KnowledgeNetworkComponent {
 
   private focusNode(id: string): void {
     queueMicrotask(() =>
-      [...(this.stage()?.nativeElement.querySelectorAll<SVGElement>('[data-node]') ?? [])]
+      [...(this.stage()?.nativeElement.querySelectorAll<HTMLButtonElement>('[data-node]') ?? [])]
         .find((el) => el.getAttribute('data-node') === id)
         ?.focus({ preventScroll: true }),
     );
@@ -2711,12 +2617,6 @@ function toggled<T>(set: ReadonlySet<T>, value: T): ReadonlySet<T> {
 
 /** Zoom, relative to the first view, from which links show their wording. */
 const EDGE_LABEL_ZOOM = 1.8;
-
-function hash(text: string): number {
-  let value = 2166136261;
-  for (let i = 0; i < text.length; i++) value = Math.imul(value ^ text.charCodeAt(i), 16777619);
-  return value >>> 0;
-}
 
 function easeInOut(t: number): number {
   return t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2;

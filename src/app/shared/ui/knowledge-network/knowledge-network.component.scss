@@ -651,71 +651,27 @@ summary::-webkit-details-marker {
   height: 100%;
   overflow: visible;
 }
-.world {
+.node-controls {
   transform-origin: 0 0;
-  will-change: transform;
 }
-.stage--busy {
-  .node-halos {
-    display: none;
-  }
-  .edge-rest {
-    opacity: 0.35;
-  }
-  .edge-batch {
-    vector-effect: none;
-    stroke-dasharray: none !important;
-    shape-rendering: optimizeSpeed;
-  }
-  .node__shape {
-    vector-effect: none;
-    stroke: none;
-    shape-rendering: optimizeSpeed;
-  }
-}
-
-.edge-batch {
-  fill: none;
-  stroke: var(--rule-strong);
-  stroke-width: 1.15;
-  vector-effect: non-scaling-stroke;
-}
-.edges.is-near .edge-batch {
-  stroke-width: 1.75;
-}
-:is(.edge-rest, .nodes) {
-  transition: opacity 180ms;
-}
-.edge-rest.is-dimmed {
-  opacity: 0.1;
-}
-:is(.edges, .nodes--lit, .stage--busy .nodes) {
+.node-control {
+  position: absolute;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
   pointer-events: none;
 }
-.edges line {
-  fill: none;
-  stroke-width: 1.4;
-  vector-effect: non-scaling-stroke;
-  opacity: calc(0.55 * var(--fade, 1));
-  transition:
-    opacity 180ms,
-    stroke-width 180ms;
-  &.is-active {
-    stroke-width: 2.6;
-    opacity: 1;
-    &.is-family-lit {
-      stroke-width: 3;
-    }
-  }
-  &.is-dimmed {
-    opacity: 0.05;
-  }
+.node-control:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
 }
-.stage--animated .edges line.is-active {
-  animation: fade 360ms var(--ease-out) both;
-  animation-delay: var(--delay, 0ms);
+.sigma-surface {
+  overflow: hidden;
 }
-// While the view moves nothing needs hover: skipping hit tests keeps dragging and zoom smooth.
+.stage--animated .node-selection {
+  animation: fade var(--motion-selection) var(--ease-out) both;
+}
 .skeleton-map {
   position: relative;
   width: min(22rem, 70vw);
@@ -782,74 +738,9 @@ summary::-webkit-details-marker {
 :is(.search__results button, .zoom button, .detail__collapse, .detail__close):hover {
   background: var(--paper-shade);
 }
-.nodes.is-dimmed {
-  opacity: 0.14;
-}
-.node {
-  cursor: pointer;
-  outline: none;
-  transition:
-    opacity 180ms,
-    transform 160ms var(--ease-out);
-  transform: translate(calc(var(--node-x) * 1px), calc(var(--node-y) * 1px))
-    scale(calc(var(--node-scale) * var(--node-hover-scale, 1)));
-  &.is-related {
-    stroke: var(--ink);
-    stroke-width: 2.5;
-  }
-}
-:is(.node__pulse, .node__selection, .node__shape) {
-  vector-effect: non-scaling-stroke;
-  pointer-events: none;
-}
-:is(.node__pulse, .node__selection) {
-  fill: none;
-  stroke: var(--signal);
-}
-:is(.node__pulse, .node__shape) {
-  transform-box: fill-box;
-  transform-origin: center;
-}
-.node__pulse {
-  stroke-width: 2;
-  animation: pulse 1800ms var(--ease-out) infinite;
-}
-.node__selection {
-  stroke-width: 4;
-}
-.node__shape {
-  stroke: var(--paper);
-  stroke-width: 1.5;
-}
-// The scale lives inside the same `transform` as the position: the individual `scale`
-// property ignores `transform-box` on SVG in Chromium and makes the shape drift away.
-.node__shape.is-hovered {
-  --node-hover-scale: 1.22;
-  stroke: var(--ink);
-}
-.node__halo {
-  opacity: 0.16;
-  pointer-events: none;
-  transition: opacity 180ms;
-  &.is-lit {
-    opacity: 0.3;
-  }
-}
-:is(.node.is-selected, .nodes--lit .node.is-focus) {
-  --node-hover-scale: 1.2;
-  stroke: var(--ink);
-  stroke-width: 4;
-}
-.node.is-selected {
-  animation: pop 360ms var(--ease-out);
-}
-.node:focus-visible {
-  stroke: var(--color-focus);
-  stroke-width: 4;
-}
 .label-bg {
   pointer-events: none;
-  fill: color-mix(in srgb, var(--color-surface-raised) 92%, transparent);
+  fill: color-mix(in srgb, var(--color-surface-raised) 98%, transparent);
   stroke: var(--rule);
   stroke-width: 0.75px;
   &.is-selected {
@@ -864,7 +755,7 @@ summary::-webkit-details-marker {
 .label {
   pointer-events: none;
   fill: var(--ink);
-  font: 600 12px/1 var(--serif);
+  font: 600 13px/1 var(--serif);
   &.is-selected {
     fill: var(--signal);
     font-weight: 700;
@@ -1472,16 +1363,6 @@ summary::-webkit-details-marker {
     scale: 1.04;
   }
 }
-@keyframes pulse {
-  from {
-    opacity: 0.9;
-    transform: scale(1);
-  }
-  to {
-    opacity: 0;
-    transform: scale(2.1);
-  }
-}
 @keyframes fade {
   from {
     opacity: 0;
@@ -1506,7 +1387,7 @@ summary::-webkit-details-marker {
       }
     }
   }
-  :is(.bar__title, .floating.has-detail .hud) {
+  :is(.bar__title, .floating.has-detail .hud, .has-controls > .detail) {
     display: none;
   }
   :is(.controls, .detail, .hud) {

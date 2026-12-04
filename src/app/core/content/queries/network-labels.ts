@@ -34,7 +34,7 @@ export interface Box {
   bottom: number;
 }
 
-export const LABEL_HEIGHT = 16;
+export const LABEL_HEIGHT = 21;
 const GAP = 4;
 /** Side of the spatial bucket used to avoid testing every node for every label. */
 const CELL = 64;
@@ -72,7 +72,7 @@ function nearbyObstacles(cells: ObstacleIndex, box: Box): Set<LabelObstacle> {
 }
 
 export function labelWidth(text: string): number {
-  return text.length * 6.6 + 8;
+  return text.length * 7.2 + 8;
 }
 
 /** Semantic zoom levels: few reference names, more names, then local detail. */
