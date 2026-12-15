@@ -35,7 +35,9 @@ export function formatReleaseBody(entry, previousVersion) {
     lines.push('', `## ${section.title.trim()}`);
     for (const item of section.items) {
       const scopePrefix = item.scope ? `**${item.scope.trim()}:** ` : '';
-      const routeSuffix = item.route ? ` ([Abrir](${item.route}))` : '';
+      const routeSuffix = item.route
+        ? ` ([Abrir](${new URL(item.route, 'https://atlas.bellussi.dev').href}))`
+        : '';
       lines.push(`- ${scopePrefix}${item.text.trim()}${routeSuffix}`);
     }
   }
