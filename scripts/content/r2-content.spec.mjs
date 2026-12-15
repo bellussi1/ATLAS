@@ -20,6 +20,7 @@ import {
   putImmutable,
 } from './r2-content.mjs';
 import { syncContentCache } from './fetch-content.mjs';
+import { releaseHealth } from './release-health.mjs';
 
 const body = Buffer.from('{"collection":"atlas"}\n');
 const expected = { sha256: sha256Hex(body), bytes: body.byteLength };
@@ -117,6 +118,43 @@ test('signRequest produces a SigV4 credential scope for R2 with the payload dige
 test('media types are restricted to the published image formats', () => {
   assert.equal(mediaContentType('JPG'), 'image/jpeg');
   assert.throws(() => mediaContentType('exe'), /não suportada/);
+});
+
+test('health counts the pinned manifest even when the checkout differs and rejects corrupt bytes', async () => {
+  const directory = await mkdtemp(join(tmpdir(), 'atlas-health-'));
+  const atlas = { entities: [{}], relations: [], sources: [{ id: 'shared' }] };
+  const bytes = Buffer.from(JSON.stringify(atlas));
+  const collection = { sha256: sha256Hex(bytes), bytes: bytes.length };
+  const data = Buffer.from(
+    JSON.stringify({
+      release: expected.sha256,
+      collections: [collection, collection],
+      ideologies: [{ id: 'marxismo' }],
+    }),
+  );
+  const pointerText = JSON.stringify(
+    buildPointer({
+      baseUrl: 'https://pub.example.test',
+      release: expected.sha256,
+      manifest: { sha256: sha256Hex(data), bytes: data.length },
+      artifacts: [{ file: `collection.${collection.sha256}.json`, ...collection }],
+      media: [],
+    }),
+  );
+  await syncContentCache({
+    pointerText,
+    directory,
+    fetchImpl: async (url) => new Response(url.includes(collection.sha256) ? bytes : data),
+  });
+  assert.deepEqual(await releaseHealth(directory), {
+    release: expected.sha256,
+    entities: 2,
+    relations: 0,
+    sources: 1,
+    readings: 1,
+  });
+  await writeFile(join(directory, 'c', `${collection.sha256}.json`), body);
+  await assert.rejects(releaseHealth(directory), /Falha de integridade/);
 });
 
 test('syncContentCache writes only digest-matching objects and rejects tampered downloads', async () => {
