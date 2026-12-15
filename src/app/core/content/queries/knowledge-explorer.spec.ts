@@ -2,10 +2,12 @@ import { contentFixture } from '@testing/content-fixture';
 
 import { localizeDiscoveryIndex } from './discovery-index';
 import {
+  catalogueForKind,
   explorerCatalogues,
   explorerContentGroup,
   explorerEntries,
   explorerFacets,
+  explorerLayerCounts,
   explorerMatchKind,
   explorerPage,
   parseExplorerPage,
@@ -15,6 +17,22 @@ import {
 const discoveryIndex = contentFixture.search;
 
 describe('Knowledge Explorer', () => {
+  it('counts passages available in the reading layer even when a record matches by name', () => {
+    const query = 'arte';
+    const readings = explorerEntries(discoveryIndex, { query, layer: 'editorial' });
+    expect(readings.length).toBeGreaterThan(0);
+    const layers = explorerLayerCounts(discoveryIndex, 'acervo', query);
+    expect(layers.find((layer) => layer.id === 'editorial')?.count).toBe(readings.length);
+  });
+
+  it('returns grouped place kinds to their own catalogue', () => {
+    for (const kind of ['region', 'continent', 'other', 'place']) {
+      expect(catalogueForKind(kind)).toBe('lugares');
+    }
+    expect(catalogueForKind('country')).toBe('paises');
+    expect(catalogueForKind('unknown')).toBe('entidades');
+  });
+
   it('includes public readings and respects the explicit pending status of imported records', () => {
     expect(discoveryIndex.find((e) => e.id === 'reading-marxismo')?.path).toBe('/leitura/marxismo');
     expect(discoveryIndex.find((e) => e.id === 'ideology-liberalism')?.state).toBe('pending');
@@ -24,6 +42,37 @@ describe('Knowledge Explorer', () => {
       explorerEntries(discoveryIndex, { query: 'guimaraes silveira' }).map((e) => e.title),
     ).toContain('Ulysses Guimarães');
     expect(explorerEntries(discoveryIndex, { query: 'guimaraes impossivel' })).toEqual([]);
+  });
+  it('matches names and aliases with different punctuation or word order', () => {
+    expect(explorerEntries(discoveryIndex, { query: 'CF—88' })[0]?.path).toBe(
+      '/verbete/constituicao-federal-1988',
+    );
+    expect(explorerEntries(discoveryIndex, { query: 'Marx, Karl' })[0]?.title).toBe('Karl Marx');
+    expect(explorerMatchKind(discoveryIndex, { query: 'Guimarães, Silveira' })).toBe('name');
+  });
+  it('prioritizes exact aliases over title prefixes without matching inside words', () => {
+    const arte = explorerEntries(discoveryIndex, { query: 'arte' }).map((entry) => entry.title);
+    expect(arte).toContain('Arte');
+    expect(arte).toContain('A Arte da Guerra (Maquiavel)');
+    expect(arte).not.toContain('Napoleão Bonaparte');
+
+    const entry = { ...discoveryIndex[0], kind: 'concept', path: '/verbete/teste', aliases: [] };
+    const aliasMatch = { ...entry, id: 'alias', title: 'Título alternativo', aliases: ['AB'] };
+    const titlePrefix = { ...entry, id: 'prefix', title: 'ABC' };
+    const exactTitle = { ...entry, id: 'exact', title: 'AB' };
+    expect(explorerEntries([titlePrefix, aliasMatch, exactTitle], { query: 'AB' })).toEqual([
+      exactTitle,
+      aliasMatch,
+      titlePrefix,
+    ]);
+  });
+  it('offers text matches when query words only match across separate names', () => {
+    const entry = { ...discoveryIndex[0], kind: 'concept', path: '/verbete/teste', searchText: '' };
+    const separateNames = { ...entry, id: 'names', title: 'Alfa', aliases: ['Beta'] };
+    const textMatch = { ...entry, id: 'text', title: 'Passagem', searchText: 'alfa beta' };
+    const index = [separateNames, textMatch];
+    expect(explorerEntries(index, { query: 'alfa beta' })).toEqual([textMatch]);
+    expect(explorerMatchKind(index, { query: 'alfa beta' })).toBe('text');
   });
   it('returns names before the passages that merely mention them', () => {
     const results = explorerEntries(discoveryIndex, { query: 'lula' });

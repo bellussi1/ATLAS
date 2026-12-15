@@ -1,8 +1,4 @@
-import {
-  type DiscoveryIndexEntry,
-  lexicalFallbackMatches,
-  nameMatchScore,
-} from './discovery-index';
+import { type DiscoveryIndexEntry, lexicalFallbackMatches, nameMatcher } from './discovery-index';
 import { catalogueUrl, explorerCatalogues } from './explorer-catalogues';
 export { explorerCatalogues, explorerGroups } from './explorer-catalogues';
 
@@ -54,7 +50,14 @@ const catalogueKinds: Record<string, string | readonly string[]> = {
 
 /** The catalogue that lists a record of this kind; records without one stay in the general index. */
 export function catalogueForKind(kind: string): string {
-  return Object.keys(catalogueKinds).find((path) => catalogueKinds[path] === kind) ?? 'entidades';
+  return (
+    Object.keys(catalogueKinds).find((path) => matchesKind(catalogueKinds[path], kind)) ??
+    'entidades'
+  );
+}
+
+function matchesKind(filter: string | readonly string[], kind: string): boolean {
+  return typeof filter === 'string' ? filter === kind : filter.includes(kind);
 }
 
 export interface ExplorerFilter {
@@ -108,8 +111,9 @@ export function explorerEntries(
   if (!terms.length) return base.sort(order);
   // Names first: a record that mentions the term in its text is not a search result while some
   // record carries the term as a title, alias or translated title.
+  const scoreName = nameMatcher(query);
   const named = base
-    .map((entry) => ({ entry, score: nameMatchScore(entry, query) }))
+    .map((entry) => ({ entry, score: scoreName(entry) }))
     .filter((match): match is { entry: DiscoveryIndexEntry; score: number } => match.score !== null)
     .sort((a, b) =>
       explicit
@@ -131,14 +135,12 @@ function explorerBase(
 ): DiscoveryIndexEntry[] {
   const catalogue = filter.catalogue ?? 'acervo';
   const kind = catalogueKinds[catalogue];
-  const kindMatches = (entryKind: string) =>
-    !kind || (Array.isArray(kind) ? kind.includes(entryKind) : entryKind === kind);
   return index.filter(
     (entry) =>
       (entry.kind === 'fonte'
         ? catalogue === 'fontes'
         : catalogue === 'acervo' || entry.path.startsWith('/verbete/')) &&
-      kindMatches(entry.kind) &&
+      (!kind || matchesKind(kind, entry.kind)) &&
       (!filter.kind || entry.kind === filter.kind) &&
       (!filter.state || entry.state === filter.state) &&
       (!filter.layer || explorerContentGroup(entry.kind) === filter.layer) &&
@@ -155,7 +157,8 @@ export function explorerMatchKind(
   const terms = normalizeExplorerQuery(query).split(/\s+/).filter(Boolean);
   if (!terms.length) return 'name';
   const base = explorerBase(index, filter);
-  if (base.some((entry) => nameMatchScore(entry, query) !== null)) return 'name';
+  const scoreName = nameMatcher(query);
+  if (base.some((entry) => scoreName(entry) !== null)) return 'name';
   if (lexicalFallbackMatches(base, query).length > 0) return 'text';
   return base.some((entry) => terms.every((term) => entry.searchText.includes(term)))
     ? 'text'
@@ -167,7 +170,14 @@ export function explorerLayerCounts(
   catalogue: string,
   query = '',
 ) {
-  const entries = explorerEntries(index, { catalogue, query });
+  // Each layer can fall back to passages even when another layer has a title match.
+  if (query.trim()) {
+    return explorerLayers.map((layer) => ({
+      ...layer,
+      count: explorerEntries(index, { catalogue, query, layer: layer.id }).length,
+    }));
+  }
+  const entries = explorerBase(index, { catalogue });
   return explorerLayers.map((layer) => ({
     ...layer,
     count: layer.id

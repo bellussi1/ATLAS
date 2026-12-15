@@ -241,46 +241,55 @@ function searchContent(values: unknown[]): string {
   );
 }
 
-/**
- * Name text of a record: its title, aliases and approved translated titles. Search matches names,
- * not the narrative or the relations that mention them.
- */
-export function recordName(
-  entry: Pick<DiscoveryIndexEntry, 'title' | 'aliases' | 'translations'>,
-): string {
-  return normalize(
-    [
-      entry.title,
-      ...entry.aliases,
-      ...(entry.translations ?? []).map((translation) => translation.text.title),
-    ].join(' '),
-  );
+type NamedEntry = Pick<DiscoveryIndexEntry, 'title' | 'aliases' | 'translations'>;
+
+interface SearchName {
+  phrase: string;
+  words: string[];
 }
 
-/**
- * How well the query names a record: `0` exact title, `1` title prefix, `2` exact alias or
- * translated title, `3` alias prefix and `4` a name that only contains the terms. `null` means the
- * query is not a name of this record.
- */
-export function nameMatchScore(
-  entry: Pick<DiscoveryIndexEntry, 'title' | 'aliases' | 'translations'>,
-  query: string,
-): number | null {
-  const terms = normalize(query).trim().split(/\s+/).filter(Boolean);
-  if (!terms.length) return null;
-  const name = recordName(entry);
-  if (!terms.every((term) => name.includes(term))) return null;
-  const phrase = terms.join(' ');
-  const titles = [
-    entry.title,
-    ...(entry.translations ?? []).map((translation) => translation.text.title),
-  ].map(normalize);
-  const aliases = entry.aliases.map(normalize);
-  if (titles.some((title) => title === phrase)) return 0;
-  if (titles.some((title) => title.startsWith(phrase))) return 1;
-  if (aliases.some((alias) => alias === phrase)) return 2;
-  if (aliases.some((alias) => alias.startsWith(phrase))) return 3;
-  return 4;
+const preparedNames = new WeakMap<NamedEntry, { titles: SearchName[]; aliases: SearchName[] }>();
+
+function prepareName(value: string): SearchName {
+  const phrase = normalize(value)
+    .replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ')
+    .trim();
+  return { phrase, words: phrase ? phrase.split(' ') : [] };
+}
+
+function namesOf(entry: NamedEntry) {
+  const cached = preparedNames.get(entry);
+  if (cached) return cached;
+  const names = {
+    titles: [
+      entry.title,
+      ...(entry.translations ?? []).map((translation) => translation.text.title),
+    ].map(prepareName),
+    aliases: entry.aliases.map(prepareName),
+  };
+  preparedNames.set(entry, names);
+  return names;
+}
+
+/** Exact names lead, followed by phrase prefixes and then word prefixes within one name. */
+export function nameMatcher(query: string): (entry: NamedEntry) => number | null {
+  const { phrase, words } = prepareName(query);
+  if (!words.length) return () => null;
+
+  const exact = (name: SearchName) => name.phrase === phrase;
+  const prefix = (name: SearchName) => name.phrase.startsWith(phrase);
+  const containsWords = (name: SearchName) =>
+    words.every((term) => name.words.some((word) => word.startsWith(term)));
+
+  return (entry) => {
+    const { titles, aliases } = namesOf(entry);
+    if (titles.some(exact)) return 0;
+    if (aliases.some(exact)) return 1;
+    if (titles.some(prefix)) return 2;
+    if (aliases.some(prefix)) return 3;
+    if (titles.some(containsWords) || aliases.some(containsWords)) return 4;
+    return null;
+  };
 }
 
 export function buildDiscoveryIndex(
