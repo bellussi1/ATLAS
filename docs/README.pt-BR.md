@@ -48,6 +48,8 @@ Erros, fontes faltando e sugestões são bem-vindos (veja [Contribuir](#contribu
 
 ## O que é
 
+O ATLAS é uma enciclopédia visual, gratuita e de código aberto para estudantes, professores e leitores independentes que querem explorar história, política, economia e sociedade em português. Leituras guiadas, mapas históricos e um grafo interativo ajudam a investigar como pessoas, ideias, obras e acontecimentos se conectam. As referências aparecem junto das afirmações, com distinção entre fatos documentados, teses de autores, interpretações e controvérsias. Assim, o leitor pode comparar perspectivas e verificar as evidências por conta própria.
+
 O ATLAS não organiza o conhecimento em artigos isolados. Cada grande tema é uma leitura contínua, e as palavras, retratos, linhas do tempo e grafos abrem novos caminhos sem tirar você do contexto.
 
 |                                     |                                                                                                                              |
