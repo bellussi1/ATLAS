@@ -1,5 +1,5 @@
 Status: atual
-Última verificação: 14/12/2026
+Última verificação: 15/12/2026
 
 # Contexto vivo do ATLAS
 
@@ -19,7 +19,7 @@ Estado corrente. [Histórico](archive/2026-11/active-context-history.md) · [Dec
 
 ## Verificações
 
-- Build com 2.171 rotas pré-renderizadas. Lint, typecheck, 632 testes Angular, 313 de conteúdo, 118 de ingestão e 42 do RAG passaram. Nove testes de grafo passaram após o piloto. 231 E2E passaram com três workers. Com seis, o verify falhou no INP de Marxismo.
+- **15/12:** build com 2.171 rotas, typecheck, ESLint e Prettier dos arquivos alterados, 25 testes unitários e 232 E2E com seis workers passaram. INP de laboratório em Marxismo 152 ms e Liberalismo 112 ms. A animação da ficha usa keyframes globais para evitar recálculo de estilos ao fechar. O menu responde à largura disponível. O verify completo não foi repetido.
 
 ## Pendências
 
