@@ -121,3 +121,33 @@ Pré-requisitos no workspace ATLAS:
 ## Decisão arquitetural (ADR-001)
 
 Ver [`docs/architecture/ADR-001-BUSCA-SEMANTICA-E-RAG.md`](../../docs/architecture/ADR-001-BUSCA-SEMANTICA-E-RAG.md): o site público do ATLAS permanece **static-first e sem texto gerado por LLM**, mantendo a suíte `atlas-rag` como infraestrutura local/CI de avaliação e mineração curada, e priorizando como próxima melhoria zero-custo no app a evolução lexical BM25 sem *stop words*.
+
+## Graphify local
+
+O [Graphify](https://github.com/Graphify-Labs/graphify) consulta uma projeção experimental do acervo. Execute na raiz em PowerShell com Python 3.12 e uv. O ambiente fica em generated e não participa do build Angular.
+
+~~~powershell
+uv venv --python 3.12 generated/graphify-env
+$env:PATH = "$pwd/generated/graphify-env/Scripts;$env:PATH"
+$env:PYTHONPATH = "$pwd/experiments/rag/src"
+uv pip install --python generated/graphify-env/Scripts/python.exe 'graphifyy[mcp,ollama]==0.9.130' 'networkx==3.7' 'igraph==1.0.0' 'leidenalg==0.12.0' 'mcp==2.3.0' scipy pytest
+python -m atlas_rag.mining.graphify_export --local --leiden
+graphify path "Hayek" "Keynes" --graph generated/graphify/local/graph.json --directed
+graphify-mcp --graph generated/graphify/local/graph.json
+~~~
+
+O último comando inicia o servidor por stdio para um cliente MCP. O arquivo generated/graphify/local/index.html abre offline. Sem --local, o exportador lê o release fixado e grava em generated/graphify/pinned. Sem --leiden, usa Louvain.
+
+O JSON mantém direção e relações paralelas. EXTRACTED indica transcrição do acervo, sem atribuir certeza histórica. A análise de comunidades usa pares únicos sem direção e sem peso, exclui links editoriais e enciclopédicos e inclui isolados. No manifesto bbb938cc em 14/12/2026, Leiden obteve modularidade 0,5025 em 39 grupos e Louvain 0,4915 em 38. A comparação usa semente 42 e não valida categorias históricas.
+
+### Propostas editoriais
+
+Coloque apenas trechos públicos em generated/graphify/pilot. Para reproduzir o controle de duplicatas, use o contexto da relação de Hayek com Keynes em hayek.md e o modelo já disponível no Ollama local.
+
+~~~powershell
+$env:OLLAMA_HOST = "http://127.0.0.1:11434"
+graphify extract generated/graphify/pilot --backend ollama --model gemma2:9b-instruct-q4_K_M --max-concurrency 1 --no-gitignore
+python -m atlas_rag.mining.graphify_export --local --leiden --extracted generated/graphify/pilot/graphify-out/graph.json
+~~~
+
+Somente --extracted atualiza review.json. Confira os hashes da entrada e do manifesto antes da revisão. Quando sourceDirected for falso, a ordem dos extremos não estabelece direção. A fila exige correspondência única e proveniência, descarta pares existentes em qualquer sentido e mantém ok nulo. Isso também pode excluir novas interpretações de pares conhecidos. Revise a fonte, a relação e a direção manualmente. O piloto recuperou duas entidades e rejeitou a única proposta por duplicidade. A amostra não mede precisão ou cobertura.
