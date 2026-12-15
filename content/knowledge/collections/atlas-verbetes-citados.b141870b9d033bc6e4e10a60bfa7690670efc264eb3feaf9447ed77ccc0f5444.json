@@ -4,7 +4,7 @@
   "title": "Verbetes citados: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-14",
   "entityIds": [
     "wiki-topic-1871",
     "wiki-topic-1945",
@@ -60663,6 +60663,27 @@
       "title": "Milovan Djilas papers, 1931–1989",
       "url": "https://oac.cdlib.org/findaid/ark:/13030/kt0x0nd95v",
       "edition": "Inventário da coleção, Hoover Institution Library & Archives",
+      "publicationDate": null
+    },
+    {
+      "id": "src-cepal-prebisch-perfil",
+      "title": "Raúl Prebisch",
+      "url": "https://www.cepal.org/es/profile/38",
+      "edition": "CEPAL, perfil institucional",
+      "publicationDate": null
+    },
+    {
+      "id": "src-camara-mulheres-ivete",
+      "title": "Mulheres na política",
+      "url": "https://www2.camara.leg.br/a-camara/visiteacamara/cultura-na-camara/copy_of_museu/publicacoes/arquivos-pdf/mulheres_na_politica-PDF%20novo.pdf/view",
+      "edition": "Câmara dos Deputados, Museu da Câmara",
+      "publicationDate": null
+    },
+    {
+      "id": "src-hayek-economica-1931",
+      "title": "Reflections on the Pure Theory of Money of Mr. J. M. Keynes",
+      "url": "https://doi.org/10.2307/2548035",
+      "edition": "F. A. von Hayek, Economica, n. 33, agosto de 1931",
       "publicationDate": null
     }
   ],
@@ -137827,6 +137848,27 @@
       "locator": "Biographical Note, trajetória de 1954 a 1957",
       "accessedAt": "2026-12-03",
       "note": "O inventário descreve a expulsão de Đilas do partido, o julgamento e a circulação de seu manuscrito no exterior."
+    },
+    {
+      "id": "ev-cepal-prebisch-perfil",
+      "sourceId": "src-cepal-prebisch-perfil",
+      "locator": "Secretario Ejecutivo, mandato de maio de 1950 a julho de 1963.",
+      "accessedAt": "2026-12-14",
+      "note": null
+    },
+    {
+      "id": "ev-camara-mulheres-ivete",
+      "sourceId": "src-camara-mulheres-ivete",
+      "locator": "Cronologia, eleição de Ivete Vargas em 3 de outubro de 1950.",
+      "accessedAt": "2026-12-14",
+      "note": null
+    },
+    {
+      "id": "ev-hayek-economica-1931",
+      "sourceId": "src-hayek-economica-1931",
+      "locator": "Sumário do número 33, artigo 3, p. 270–295.",
+      "accessedAt": "2026-12-14",
+      "note": null
     }
   ],
   "citations": [
@@ -350732,12 +350774,17 @@
       "fromEntityId": "wiki-topic-raul-prebisch",
       "toEntityId": "wiki-topic-comissao-economica-para-a-america-latina-e-o-caribe",
       "type": "documented-association",
-      "label": "fundou",
-      "reverseLabel": "foi fundado por",
-      "context": "Raúl Prebisch foi fundador da CEPAL.",
-      "temporalExtent": null,
-      "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-topic-comissao-economica-para-a-america-latina-e-o-caribe-rel-001"],
+      "label": "foi secretário-executivo de",
+      "reverseLabel": "teve como secretário-executivo",
+      "context": "[conferência de IA] Raúl Prebisch exerceu a secretaria executiva da CEPAL de maio de 1950 a julho de 1963.",
+      "temporalExtent": {
+        "startYear": 1950,
+        "endYear": 1963,
+        "precision": "range",
+        "label": "1950–1963"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-cepal-prebisch-perfil"],
       "editorialStatus": "pending",
       "provenance": {
         "source": "wikipedia",
@@ -374605,12 +374652,12 @@
       "fromEntityId": "wiki-topic-ivete-vargas",
       "toEntityId": "wiki-topic-getulio-vargas",
       "type": "documented-association",
-      "label": "foi irmão de",
-      "reverseLabel": "teve como sobrinha",
-      "context": "[conferência de IA] Seu avô materno foi Viriato Dornelles Vargas, irmão de Getúlio Vargas, que foi ministro do Tribunal de Contas do Rio Grande do Sul.",
+      "label": "era sobrinha-neta de",
+      "reverseLabel": "era tio-avô de",
+      "context": "[conferência de IA] Ivete Vargas era neta de Viriato Vargas, irmão de Getúlio Vargas.",
       "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-ivete-vargas-002"],
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-topic-ivete-vargas-002", "ev-camara-mulheres-ivete"],
       "editorialStatus": "pending",
       "provenance": {
         "source": "wikipedia",
@@ -403129,6 +403176,24 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-politico-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-hayek-keynes-economica-1931",
+      "fromEntityId": "person-friedrich-hayek",
+      "toEntityId": "wiki-topic-john-maynard-keynes",
+      "type": "documented-association",
+      "label": "analisou a teoria monetária de",
+      "reverseLabel": "teve sua teoria monetária analisada por",
+      "context": "[conferência de IA] Em agosto de 1931, Friedrich Hayek publicou na revista Economica uma análise da teoria monetária de John Maynard Keynes.",
+      "temporalExtent": {
+        "startYear": 1931,
+        "endYear": 1931,
+        "precision": "year",
+        "label": "agosto de 1931"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-hayek-economica-1931"],
       "editorialStatus": "pending"
     }
   ],
