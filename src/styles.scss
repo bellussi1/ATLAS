@@ -179,7 +179,7 @@ html {
 }
 /*
  * Reading panel (knowledge-context). From 64rem it sits at the right edge and pushes the page
- * aside while open, so it never covers text; the page eases back when the panel closes. Below
+ * aside in one layout pass. Animating body padding reflows long readings on every frame. Below
  * that the panel takes the full width and the page slides out to the left instead.
  */
 .atlas-context-pane {
@@ -203,9 +203,6 @@ html {
   pointer-events: none;
 }
 @media (min-width: 64rem) {
-  body {
-    transition: padding-inline-end var(--motion-standard) var(--ease-out);
-  }
   html.atlas-panel-open body {
     padding-inline-end: var(--atlas-panel-width, clamp(22rem, 32vw, 30rem));
   }
@@ -226,7 +223,6 @@ html {
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  body,
   app-root {
     transition: none;
   }
@@ -234,6 +230,19 @@ html {
 @media (prefers-reduced-motion: no-preference) {
   .atlas-context-pane {
     animation: atlas-pane-in var(--motion-standard) var(--ease-out) both;
+  }
+}
+/* Keep the keyframes mounted. Removing them with the dialog invalidates styles across the reading. */
+@keyframes atlas-sheet-lay {
+  from {
+    opacity: 0.4;
+    translate: 1.2rem 0.8rem;
+    rotate: 1.2deg;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+    rotate: 0deg;
   }
 }
 @keyframes atlas-pane-in {

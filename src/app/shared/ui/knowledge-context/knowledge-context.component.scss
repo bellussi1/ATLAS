@@ -52,19 +52,7 @@
 }
 @media (prefers-reduced-motion: no-preference) {
   .sheet {
-    animation: sheet-lay var(--motion-standard) var(--ease-out) both;
-  }
-}
-@keyframes sheet-lay {
-  from {
-    opacity: 0.4;
-    translate: 1.2rem 0.8rem;
-    rotate: 1.2deg;
-  }
-  to {
-    opacity: 1;
-    translate: 0 0;
-    rotate: 0deg;
+    animation: atlas-sheet-lay var(--motion-standard) var(--ease-out) both;
   }
 }
 :host([data-tone='person']) {
