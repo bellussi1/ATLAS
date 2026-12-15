@@ -807,7 +807,6 @@ export class WorldMapPageComponent {
         this.resizeObserver = new ResizeObserver(() => this.scheduleLayoutMeasure());
         this.resizeObserver.observe(stage);
       }
-      this.repository.warmReading(true);
       this.schedulePaint();
     });
 

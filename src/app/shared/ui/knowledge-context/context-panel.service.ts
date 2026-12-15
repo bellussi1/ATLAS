@@ -109,24 +109,28 @@ export class ContextPanelService {
       }
       const win = this.window;
       if (!narrow && win && savedScrollY !== undefined) {
+        // Router scroll restoration can land after the first frame when unwinding sheets.
+        // Yield immediately if the reader starts a new action or leaves this page.
+        const url = win.location.href;
+        const guard = new AbortController();
+        const cancel = () => guard.abort();
+        for (const event of ['wheel', 'touchstart', 'pointerdown', 'keydown']) {
+          win.addEventListener(event, cancel, {
+            capture: true,
+            passive: true,
+            signal: guard.signal,
+          });
+        }
         const restoreScroll = () => {
+          if (guard.signal.aborted || this.ref || win.location.href !== url) return;
           if (Math.abs(win.scrollY - savedScrollY) > 1) {
             win.scrollTo({ top: savedScrollY, behavior: 'instant' });
           }
         };
-        const body = win.document.body;
-        const onTransitionEnd = (event: TransitionEvent) => {
-          if (event.target === body && event.propertyName === 'padding-inline-end') {
-            body.removeEventListener('transitionend', onTransitionEnd);
-            win.clearTimeout(fallbackTimer);
-            restoreScroll();
-          }
-        };
-        const fallbackTimer = win.setTimeout(() => {
-          body?.removeEventListener('transitionend', onTransitionEnd);
+        win.setTimeout(() => {
           restoreScroll();
+          cancel();
         }, 400);
-        body?.addEventListener('transitionend', onTransitionEnd);
         if (typeof win.requestAnimationFrame === 'function') {
           win.requestAnimationFrame(restoreScroll);
         } else {

@@ -4,16 +4,16 @@
   "slug": "da-ditadura-a-constituicao",
   "kind": "historico",
   "title": "Da ditadura à Constituição: do AI-5 à Constituinte de 1987",
-  "question": "Como o Brasil passou do regime de exceção de 1968 à Constituição mais participativa de sua história, vinte anos depois?",
+  "question": "Como o Brasil passou dos poderes de exceção do AI-5 à Constituinte de 1987–1988, que recebeu emendas populares?",
   "deck": "Do AI-5 à Lei da Anistia, às Diretas Já e à Assembleia Nacional Constituinte, seis paradas acompanham o fechamento e a reabertura da vida política brasileira.",
   "summary": "O percurso segue o endurecimento do regime militar com o Ato Institucional nº 5, a abertura e a anistia de 1979, a campanha pelas eleições diretas de 1983 e 1984 e a Constituinte instalada em fevereiro de 1987, que recebeu emendas populares e produziu a Constituição de 1988.",
-  "updatedAt": "2026-11-29",
-  "version": "1.0.1",
+  "updatedAt": "2026-12-14",
+  "version": "1.0.2",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29. Em 14/12/2026, conferência das fontes sobre oposição partidária, Diretas Já e participação popular na Constituinte. Sem revisão humana. Publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -33,14 +33,14 @@
     {
       "id": "leitura-oposicao-institucional",
       "title": "A oposição permitida pelo regime",
-      "reason": "Examina a atuação do MDB para entender o espaço de disputa eleitoral que subsistiu sob a ditadura.",
+      "reason": "Examina como o MDB disputou eleições como partido de oposição no sistema bipartidário da ditadura.",
       "question": "Que possibilidades e limites uma oposição legal encontrava sob um regime autoritário?",
       "destination": {
         "type": "leitura",
         "slug": "movimento-democratico-brasileiro"
       },
       "sourceIds": [
-        "src-dc-ai5"
+        "src-dc-fgv-mdb"
       ]
     },
     {
@@ -52,7 +52,7 @@
         "type": "leitura",
         "slug": "lei-da-anistia"
       },
-      "justification": "Primeiro passo institucional da abertura.",
+      "justification": "Mostra uma medida institucional da abertura.",
       "sourceIds": [
         "src-dc-lei-anistia"
       ]
@@ -60,7 +60,7 @@
     {
       "id": "leitura-diretas-ja",
       "title": "Diretas Já (1983–1984): a rua contra o colégio eleitoral",
-      "reason": "Examina a campanha que levou milhões às ruas pela eleição direta para presidente e a derrota da emenda Dante de Oliveira no Congresso, seguida da eleição indireta de Tancredo Neves.",
+      "reason": "Acompanha os comícios pelo voto direto e a votação de abril de 1984, quando a proposta de Dante de Oliveira ficou abaixo do mínimo de votos exigido na Câmara. Tancredo Neves foi eleito indiretamente em janeiro de 1985.",
       "question": "O que a campanha das Diretas mudou mesmo sem aprovar a emenda?",
       "destination": {
         "type": "leitura",
@@ -68,35 +68,36 @@
       },
       "justification": "Mostra a mobilização popular que pressionou a transição.",
       "sourceIds": [
-        "src-dc-ec26"
+        "src-dc-camara-diretas"
       ]
     },
     {
       "id": "leitura-redemocratizacao",
       "title": "Da campanha eleitoral à transição institucional",
-      "reason": "Distingue a mobilização pelas eleições diretas dos mecanismos institucionais pelos quais foi convocada a Constituinte.",
-      "question": "Como a demanda por eleição direta se relaciona com a mudança constitucional posterior?",
+      "reason": "A campanha reivindicava o voto direto para presidente. Em 1985, a Emenda Constitucional nº 26 convocou deputados e senadores para se reunirem em Assembleia Nacional Constituinte.",
+      "question": "O que a proposta das Diretas Já pretendia mudar e o que a emenda de 1985 determinou?",
       "destination": {
         "type": "leitura",
         "slug": "redemocratizacao-do-brasil"
       },
       "sourceIds": [
+        "src-dc-camara-diretas",
         "src-dc-ec26"
       ]
     },
     {
       "id": "leitura-constituinte",
-      "title": "Constituinte de 1987: a nova ordem",
-      "reason": "Acompanha a Assembleia Nacional Constituinte, convocada pela Emenda Constitucional nº 26 de 1985 e instalada em fevereiro de 1987, que reuniu 559 parlamentares, recebeu emendas populares e promulgou a Constituição de 1988.",
-      "question": "Que heranças da ditadura a Constituição de 1988 rompeu e quais conservou?",
+      "title": "Constituinte de 1987–1988",
+      "reason": "A Assembleia instalada em fevereiro de 1987 reuniu 559 parlamentares e recebeu emendas populares. A Emenda Popular 021, sobre participação popular, recebeu 336.047 assinaturas.",
+      "question": "Como entidades da sociedade civil apresentaram propostas à Constituinte?",
       "destination": {
         "type": "leitura",
         "slug": "constituinte-de-1987"
       },
-      "justification": "Fecha com a refundação constitucional.",
+      "justification": "Fecha o percurso com um registro da participação popular na elaboração da Constituição de 1988.",
       "sourceIds": [
-        "src-dc-ec26",
-        "src-dc-constituicao-1988"
+        "src-dc-camara-constituinte",
+        "src-dc-camara-emenda-popular-021"
       ]
     }
   ],
@@ -169,6 +170,26 @@
       "id": "src-dc-constituicao-1988",
       "title": "Brasil — Constituição da República Federativa do Brasil de 1988 (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+      "id": "src-dc-fgv-mdb",
+      "title": "Atlas Histórico do Brasil (FGV) — Movimento Democrático Brasileiro (MDB)",
+      "url": "https://atlas.fgv.br/verbete/6020"
+    },
+    {
+      "id": "src-dc-camara-diretas",
+      "title": "Câmara dos Deputados — Diretas Já, 30 anos do movimento",
+      "url": "https://www2.camara.leg.br/atividade-legislativa/plenario/discursos/escrevendohistoria/diretas-ja"
+    },
+    {
+      "id": "src-dc-camara-constituinte",
+      "title": "Câmara dos Deputados — 30 anos da Constituinte",
+      "url": "https://www.camara.leg.br/internet/agencia/infograficos-html5/constituinte/index.html"
+    },
+    {
+      "id": "src-dc-camara-emenda-popular-021",
+      "title": "Arquivo Histórico da Câmara dos Deputados — Emenda Popular 021, Participação Popular",
+      "url": "https://arquivohistorico.camara.leg.br/index.php/emenda-popular-021-participacao-popular"
     }
   ]
 }

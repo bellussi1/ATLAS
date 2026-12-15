@@ -3,6 +3,7 @@
  * the page content (--grid-max with the gutter) and keeps one fixed height on every route.
  */
 :host {
+  container: site-header / inline-size;
   --header-bar: 3.5rem;
   position: sticky;
   inset-block-start: 0;
@@ -453,7 +454,8 @@
   }
 }
 /* Below this width the links and the search no longer fit one row: they move to the menu. */
-@media (max-width: 75rem) {
+// The docked reading panel shares the viewport. Measure the header inside its gutters.
+@container site-header (max-width: 67.5rem) {
   .menu-toggle {
     display: inline-flex;
   }

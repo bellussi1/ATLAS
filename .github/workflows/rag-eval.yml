@@ -41,7 +41,7 @@ jobs:
       - name: Instalar dependências Python (CPU CI)
         run: |
           uv venv experiments/rag/.venv --python 3.12
-          uv pip install --python experiments/rag/.venv numpy scipy rank-bm25 httpx pydantic pytest
+          uv pip install --python experiments/rag/.venv numpy scipy 'networkx>=3.2,<4' rank-bm25 httpx pydantic pytest
           uv pip install --python experiments/rag/.venv torch --index-url https://download.pytorch.org/whl/cpu
           uv pip install --python experiments/rag/.venv transformers sentence-transformers accelerate
           uv pip install --python experiments/rag/.venv -e experiments/rag --no-deps

@@ -137,6 +137,24 @@ test('the graph loads the network bundle without the search and adjacency indexe
   ).toBe(true);
 });
 
+test('opening the map does not prefetch the reading or full bundle', async ({ page }) => {
+  const pointer = await loadPointer();
+  const requests = new Set<string>();
+  page.on('request', (request) => requests.add(new URL(request.url()).pathname.split('/').at(-1)!));
+  await page.goto('/mapa');
+  await expect(page.locator('canvas.globe-canvas')).toBeVisible();
+  if (pointer.networkBundle) {
+    await expect.poll(() => requests.has(`${pointer.networkBundle.sha256}.json`)).toBe(true);
+    await page.getByRole('button', { name: /Surpreenda-me/i }).click();
+    await expect(
+      page.locator('#map-study-desk').getByRole('link', { name: /Abrir verbete/i }),
+    ).toBeVisible();
+    for (const entry of [pointer.readingBundle, pointer.bundle]) {
+      if (entry) expect(requests.has(`${entry.sha256}.json`)).toBe(false);
+    }
+  }
+});
+
 test('SSR hydrates through the pinned release without duplicate HTTP', async ({ page }) => {
   const resources: string[] = [];
   page.on('request', (request) => {

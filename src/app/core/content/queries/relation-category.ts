@@ -118,12 +118,20 @@ function fromOverride(id: string): RelationCategory | null | undefined {
  * from the network and map views. The underlying record is preserved in the content graph.
  */
 export function classifyRelation(relation: ClassifiableRelation): RelationCategory | null {
+  // Navigation and kinship must never inherit political categories from an older snapshot.
+  if (omittedTypes.has(relation.type)) return null;
+  const label = relation.label.trim().toLocaleLowerCase('pt-BR');
+  if (relation.type === 'documented-association') {
+    if (/^(era|foi) (sobrinh[oa]-net[oa]|ti[oa]-av[ôó]) de$/.test(label)) return null;
+    if (/^foi secretári[oa]-executiv[oa] de$/.test(label))
+      return { family: 'participation', reverse: false };
+    if (/^foi decretad[oa] .+ anos depois de$/.test(label))
+      return { family: 'continuity', reverse: true };
+  }
   const override = fromOverride(relation.id);
   if (override !== undefined) return override;
   const byType = familyByType[relation.type];
   if (byType) return byType;
-  if (omittedTypes.has(relation.type)) return null;
-  const label = relation.label.trim().toLocaleLowerCase('pt-BR');
   // Wikidata P737 ("influenced by") is published as a catalogue association.
   if (relation.provenance?.url?.includes('#P737') || /-p737-/i.test(relation.id))
     return { family: 'influenced', reverse: true };

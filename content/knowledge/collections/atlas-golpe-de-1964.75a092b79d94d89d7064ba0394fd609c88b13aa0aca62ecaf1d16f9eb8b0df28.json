@@ -4,7 +4,7 @@
   "title": "Golpe de 1964: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-14",
   "entityIds": [
     "wiki-topic-los-angeles-times",
     "wiki-topic-oscar-niemeyer",
@@ -1204,10 +1204,13 @@
     {
       "id": "claim-wiki-topic-ato-institucional-n-5-004",
       "entityId": "wiki-topic-ato-institucional-n-5",
-      "text": "Relação com Golpe de Estado no Brasil em 1964: endurecimento institucional posterior ao.",
+      "text": "O AI-5 foi decretado em 1968, quatro anos depois do golpe de 1964.",
       "classification": "documented-fact",
       "editorialStatus": "pending",
-      "citationIds": ["cit-wiki-topic-ato-institucional-n-5-004"]
+      "citationIds": [
+        "cit-wiki-topic-ato-institucional-n-5-004",
+        "cit-wiki-topic-ato-institucional-n-5-001"
+      ]
     },
     {
       "id": "claim-wiki-topic-ato-institucional-n-5-005",
@@ -1994,13 +1997,16 @@
       "id": "rel-exp-wiki-topic-ato-institucional-n-5-wiki-topic-golpe-de-estado-no-brasil-em-1964",
       "fromEntityId": "wiki-topic-ato-institucional-n-5",
       "toEntityId": "wiki-topic-golpe-de-estado-no-brasil-em-1964",
-      "type": "influenced",
-      "label": "endureceu",
-      "reverseLabel": "foi endurecido por",
-      "context": "[conferência de IA] Relação com Golpe de Estado no Brasil em 1964: endurecimento institucional posterior ao.",
+      "type": "documented-association",
+      "label": "foi decretado quatro anos depois de",
+      "reverseLabel": "ocorreu quatro anos antes de",
+      "context": "[conferência de IA] O AI-5 foi decretado em 1968, quatro anos depois do golpe de 1964.",
       "temporalExtent": null,
       "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-ato-institucional-n-5-004"],
+      "evidenceIds": [
+        "ev-wiki-topic-ato-institucional-n-5-004",
+        "ev-wiki-topic-ato-institucional-n-5-001"
+      ],
       "editorialStatus": "pending",
       "provenance": {
         "source": "wikipedia",
@@ -2012,10 +2018,10 @@
       "id": "rel-exp-wiki-topic-ato-institucional-n-5-wiki-topic-golpe-de-estado",
       "fromEntityId": "wiki-topic-ato-institucional-n-5",
       "toEntityId": "wiki-topic-golpe-de-estado",
-      "type": "influenced",
-      "label": "endureceu",
-      "reverseLabel": "foi endurecido por",
-      "context": "[conferência de IA] Relação com Golpe de Estado no Brasil em 1964: endurecimento institucional posterior ao.",
+      "type": "editorial-link",
+      "label": "remete ao conceito de",
+      "reverseLabel": "é um conceito para contextualizar",
+      "context": "[conferência de IA] O golpe de 1964 antecedeu o AI-5. A ligação com o conceito geral serve apenas para orientar a leitura.",
       "temporalExtent": null,
       "uncertainty": "moderate",
       "evidenceIds": ["ev-wiki-topic-ato-institucional-n-5-004"],

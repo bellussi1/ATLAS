@@ -1,23 +1,15 @@
-import { readFile, writeFile } from 'node:fs/promises';
+import { writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 
-const stats = JSON.parse(await readFile('generated/home-stats.json', 'utf8'));
-let release = null;
-try {
-  release = JSON.parse(await readFile('generated/content-cache/pointer.json', 'utf8')).release;
-} catch {}
+import { releaseHealth } from './content/release-health.mjs';
 
 const health = {
   status: 'ok',
   builtAt: new Date().toISOString(),
-  release,
-  entities: stats.counts.entities,
-  relations: stats.counts.relations,
-  sources: stats.counts.sources,
-  readings: stats.counts.readings,
+  ...(await releaseHealth()),
 };
 
 await writeFile(resolve('dist/atlas/browser/health.json'), `${JSON.stringify(health, null, 2)}\n`);
 console.log(
-  `Health: ${health.entities} entidades, ${health.relations} relações, release ${release ?? 'local'}.`,
+  `Health: ${health.entities} entidades, ${health.relations} relações, release ${health.release}.`,
 );

@@ -8,6 +8,26 @@ const relation = (type: string, label: string, url?: string) => ({
 });
 
 describe('classifyRelation', () => {
+  it('keeps earlier model decisions from overriding corrections to the source graph', () => {
+    const ai5 = 'rel-exp-wiki-topic-ato-institucional-n-5-wiki-topic-golpe-de-estado';
+    const association = (id: string, label: string) =>
+      classifyRelation({ id, type: 'documented-association', label });
+    expect(classifyRelation({ id: ai5, type: 'editorial-link', label: 'remete a' })).toBeNull();
+    expect(association(ai5 + '-no-brasil-em-1964', 'foi decretado quatro anos depois de')).toEqual({
+      family: 'continuity',
+      reverse: true,
+    });
+    expect(
+      association(
+        'rel-exp-wiki-topic-ivete-vargas-wiki-topic-getulio-vargas',
+        'era sobrinha-neta de',
+      ),
+    ).toBeNull();
+    expect(association('rel-prebisch', 'foi secretário-executivo de')?.family).toBe(
+      'participation',
+    );
+  });
+
   it('keeps specific types in their family', () => {
     expect(classifyRelation(relation('influenced_by', 'foi influenciado por'))).toEqual({
       family: 'influenced',

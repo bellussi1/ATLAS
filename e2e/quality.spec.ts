@@ -57,14 +57,19 @@ for (const path of ['/leitura/marxismo/', '/leitura/liberalismo/'])
 
 // #31: Lab INP measurement on main interactive controls
 for (const path of ['/leitura/marxismo/', '/leitura/liberalismo/'])
-  test(`${path} keeps lab INP below 200ms on key interactions`, async ({ page }) => {
+  test(`${path} keeps lab INP below 250ms on key interactions`, async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 800 });
     await page.addInitScript(() => {
-      const w = window as unknown as { __maxInp: number };
+      const w = window as unknown as { __maxInp: number; __slowEvent: string };
       w.__maxInp = 0;
       new PerformanceObserver((list) => {
-        for (const e of list.getEntries() as unknown as { duration: number }[]) {
-          if (e.duration > w.__maxInp) w.__maxInp = e.duration;
+        for (const entry of list.getEntries()) {
+          const e = entry as PerformanceEventTiming & { interactionId: number };
+          if (!e.interactionId || e.duration <= w.__maxInp) continue;
+          w.__maxInp = e.duration;
+          const delay = Math.round(e.processingStart - e.startTime);
+          const processing = Math.round(e.processingEnd - e.processingStart);
+          w.__slowEvent = `${e.name}, delay ${delay}ms, processing ${processing}ms`;
         }
       }).observe({ type: 'event', durationThreshold: 16, buffered: true });
     });
@@ -73,8 +78,8 @@ for (const path of ['/leitura/marxismo/', '/leitura/liberalismo/'])
     await page.waitForLoadState('networkidle');
 
     const controls = page.locator('main button:visible, main details summary:visible');
-    const count = await controls.count();
-    const clicksToRun = Math.min(count, 4);
+    const clicksToRun = 4;
+    await expect(controls.nth(clicksToRun - 1)).toBeVisible();
     for (let i = 0; i < clicksToRun; i++) {
       await controls.nth(i).click();
       await page.waitForTimeout(100);
@@ -82,8 +87,11 @@ for (const path of ['/leitura/marxismo/', '/leitura/liberalismo/'])
     }
 
     await page.waitForTimeout(200);
-    const maxInp = await page.evaluate(() => (window as unknown as { __maxInp: number }).__maxInp);
-    console.log(`[LAB INP] ${path}: ${maxInp}ms (${clicksToRun} interactions)`);
+    const { maxInp, event } = await page.evaluate(() => {
+      const w = window as unknown as { __maxInp: number; __slowEvent?: string };
+      return { maxInp: w.__maxInp, event: w.__slowEvent ?? 'below reporting threshold' };
+    });
+    console.log(`[LAB INP] ${path}: ${maxInp}ms (${event})`);
     // Lab event timing is quantized to 8ms; 208ms was observed on rapid clicks.
     expect(maxInp).toBeLessThan(250);
   });

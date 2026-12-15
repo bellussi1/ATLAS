@@ -37,6 +37,8 @@
 
 ## Why
 
+ATLAS is a free, open-source visual encyclopedia for students, teachers, and independent readers who want to explore history, politics, economics, and society in Portuguese. Guided readings, historical maps, and an interactive graph help readers trace connections between people, ideas, works, and events. Citations appear alongside claims so readers can compare perspectives and check the evidence for themselves.
+
 Encyclopedic text tends to blend documented fact, attributed thesis and interpretation in one paragraph. Knowledge graphs that keep them apart are rarely readable by non-specialists. ATLAS aims at both: a reading experience for students and curious readers, backed by typed data a developer can audit.
 
 Every claim is a record with its own citation and one of these classes:

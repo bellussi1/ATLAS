@@ -151,7 +151,7 @@ async function openPanel(page: Page, width: number) {
   await trigger.scrollIntoViewIfNeeded();
   await trigger.click();
   await expect(page.getByRole('dialog')).toBeVisible();
-  // Let the page finish easing into place before measuring.
+  // Let the panel finish sliding into place before measuring.
   await page.waitForTimeout(400);
   return (await page.getByRole('dialog').boundingBox())!;
 }
@@ -162,14 +162,31 @@ test('a docked panel pushes the text aside instead of covering it', async ({ pag
     const text = await reading(page);
     expect(text.right).toBeLessThanOrEqual(Math.round(panel.x) + 1);
     expect(text.overflow).toBe(0);
+    await expect(page.locator('.site-header .menu-toggle')).toBeVisible();
+    // Reflowing the entire reading on each animation frame stalls keyboard input.
+    const transitions = await page.evaluate(() => getComputedStyle(document.body).transition);
+    expect(transitions).not.toContain('padding');
     await page.keyboard.press('Escape');
     await expect(page.getByRole('dialog')).toHaveCount(0);
+    if (width === 1440) await expect(page.locator('.site-header .nav')).toBeVisible();
     await expect
       .poll(() =>
         page.evaluate(() => document.documentElement.classList.contains('atlas-panel-open')),
       )
       .toBe(false);
   }
+});
+
+test('closing a docked panel respects the next scroll from the reader', async ({ page }) => {
+  await openPanel(page, 1440);
+  await page.keyboard.press('Escape');
+  await expect(page.getByRole('dialog')).toHaveCount(0);
+  const start = await page.evaluate(() => window.scrollY);
+  await page.mouse.wheel(0, 500);
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBeGreaterThan(start);
+  // Check again after the late router restoration window.
+  await page.waitForTimeout(450);
+  expect(await page.evaluate(() => window.scrollY)).toBeGreaterThan(start);
 });
 
 test('below 64rem the panel takes the full width and the page slides out to the left', async ({

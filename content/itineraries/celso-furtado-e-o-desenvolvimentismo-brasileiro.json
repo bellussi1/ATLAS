@@ -7,53 +7,84 @@
   "question": "Como o estruturalismo da CEPAL e a obra de Celso Furtado moldaram o planejamento econômico no Brasil?",
   "deck": "De Raúl Prebisch a Celso Furtado, ao desenvolvimentismo e a João Goulart, quatro paradas ligam teoria periférica e política de Estado.",
   "summary": "O percurso parte da formulação centro-periferia de Raúl Prebisch na CEPAL, acompanha a obra e a atuação de Celso Furtado na SUDENE, examina o desenvolvimentismo e chega ao Plano Trienal no governo João Goulart.",
-  "updatedAt": "2026-12-01",
-  "version": "1.0.0",
+  "updatedAt": "2026-12-14",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Celso Furtado, Raúl Prebisch, desenvolvimentismo e João Goulart. Aguarda revisão humana."
+    "notes": "[conferência de IA] Fontes das quatro paradas conferidas em 14/12/2026, incluindo o texto de Prebisch de 1949 e a síntese do Plano Trienal de 1962. Aguarda revisão humana."
   },
   "stops": [
     {
       "id": "leitura-prebisch",
       "title": "Raúl Prebisch e a CEPAL",
-      "reason": "Apresenta a crítica à deterioração dos termos de troca entre centro e periferia.",
+      "reason": "Apresenta a tese de Prebisch de que a queda, no longo prazo, do preço dos produtos primários em relação aos manufaturados reforçava a desigualdade entre o centro industrializado e a periferia exportadora.",
       "question": "Por que Prebisch defendia a industrialização na América Latina?",
       "destination": { "type": "verbete", "slug": "raul-prebisch" },
       "justification": "Abre pela base teórica cepalina.",
-      "sourceIds": []
+      "sourceIds": ["src-cf-prebisch-1949"]
     },
     {
       "id": "leitura-furtado",
       "title": "Celso Furtado",
-      "reason": "Examina Formação Econômica do Brasil e a criação da SUDENE.",
+      "reason": "Examina Formação Econômica do Brasil, publicado em 1959, e a atuação de Furtado como primeiro superintendente da Sudene, instituída no mesmo ano.",
       "question": "Como Furtado explicou o subdesenvolvimento como processo histórico?",
       "destination": { "type": "leitura", "slug": "celso-furtado" },
-      "justification": "Centraliza o principal economista desenvolvimentista brasileiro.",
-      "sourceIds": []
+      "justification": "Liga a interpretação histórica da economia brasileira à experiência de planejamento regional.",
+      "sourceIds": ["src-cf-abl-bibliografia", "src-cf-sudene"]
     },
     {
       "id": "leitura-desenvolvimentismo",
       "title": "Desenvolvimentismo",
-      "reason": "Situa a estratégia de substituição de importações e planejamento estatal.",
-      "question": "Quais foram os avanços e limites do modelo desenvolvimentista?",
+      "reason": "Usa o Programa de Metas de Juscelino Kubitschek para mostrar como o planejamento estatal incentivou a produção no país de bens antes importados, como os automóveis.",
+      "question": "Como a substituição de importações orientou as prioridades de investimento do Programa de Metas?",
       "destination": { "type": "verbete", "slug": "desenvolvimentismo" },
       "justification": "Dá o enquadramento econômico e político.",
-      "sourceIds": []
+      "sourceIds": ["src-cf-fgv-programa-de-metas"]
     },
     {
       "id": "leitura-goulart",
       "title": "João Goulart e as reformas de base",
-      "reason": "Acompanha o Plano Trienal e a crise política que levou ao golpe de 1964.",
-      "question": "Por que o projeto reformista enfrentou resistência antes de 1964?",
+      "reason": "Examina a tentativa do governo João Goulart de reduzir a inflação e manter o crescimento com o Plano Trienal, em meio às disputas sobre salários e reformas de base.",
+      "question": "Que conflitos dificultaram a execução do Plano Trienal?",
       "destination": { "type": "verbete", "slug": "joao-goulart" },
       "justification": "Fecha com o teste político do planejamento econômico.",
-      "sourceIds": []
+      "sourceIds": ["src-cf-plano-trienal", "src-cf-fgv-goulart"]
     }
   ],
   "branches": [],
   "connections": [],
-  "sources": []
+  "sources": [
+    {
+      "id": "src-cf-prebisch-1949",
+      "title": "Raúl Prebisch — El desarrollo económico de la América Latina y algunos de sus principales problemas (1949, edição CEPAL de 2012)",
+      "url": "https://www.cepal.org/es/publicaciones/40010-desarrollo-economico-la-america-latina-algunos-sus-principales-problemas"
+    },
+    {
+      "id": "src-cf-abl-bibliografia",
+      "title": "Academia Brasileira de Letras — Celso Furtado, bibliografia",
+      "url": "https://www.academia.org.br/academicos/celso-furtado/bibliografia"
+    },
+    {
+      "id": "src-cf-sudene",
+      "title": "Sudene — Celso Furtado",
+      "url": "https://procondel.sudene.gov.br/CelsoFurtado.aspx"
+    },
+    {
+      "id": "src-cf-fgv-programa-de-metas",
+      "title": "Atlas Histórico do Brasil (FGV) — Programa de Metas",
+      "url": "https://atlas.fgv.br/verbete/6321"
+    },
+    {
+      "id": "src-cf-plano-trienal",
+      "title": "Presidência da República — Plano Trienal de Desenvolvimento Econômico e Social, 1963–1965 (síntese, 1962)",
+      "url": "https://bibliotecadigital.gestao.gov.br/bitstream/777/15/1/Presidencia%20da%20Republica%20Plano%20Trienal%201963-65_PDF_OCR.pdf#page=9"
+    },
+    {
+      "id": "src-cf-fgv-goulart",
+      "title": "FGV CPDOC — João Goulart",
+      "url": "https://cpdoc.fgv.br/biografias/joao-goulart"
+    }
+  ]
 }

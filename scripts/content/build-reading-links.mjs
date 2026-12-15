@@ -17,6 +17,8 @@ import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
 import { readSourceGraph } from './source-graph.mjs';
+import { authorshipKindViolations, temporalInfluenceViolations } from './graph-invariants.mjs';
+import { readingCandidates, continuityQuestion } from './reading-candidates.mjs';
 
 const { readingRegistry, isUnlistedReading } =
   await import('../../src/app/core/content/editorial/public-readings.ts');
@@ -48,8 +50,6 @@ const WEAK_TYPES = new Set(['encyclopedic-link', 'editorial-link', 'related_to']
 
 const QUESTIONS = {
   divergencia: (source, target) => `Em que ponto ${target} e ${source} se separam?`,
-  continuidade: (source, target) =>
-    `O que passa de ${source} para ${target}, e o que muda no caminho?`,
   aprofundamento: (source, target) =>
     `Que contexto ${target} acrescenta ao que se leu em ${source}?`,
 };
@@ -64,8 +64,9 @@ for (const entry of await readdir(pagesDir, { withFileTypes: true })) {
   let page;
   try {
     page = JSON.parse(await readFile(new URL(`${entry.name}/page.json`, pagesDir), 'utf8'));
-  } catch {
-    continue;
+  } catch (error) {
+    if (error.code === 'ENOENT') continue;
+    throw error;
   }
   if (!registryTitle.has(page.slug)) continue;
   let rootEntityId = null;
@@ -87,15 +88,19 @@ readings.sort((a, b) => a.slug.localeCompare(b.slug, 'pt-BR'));
 
 // ── Knowledge graph ────────────────────────────────────────────────────────────────────────────
 const graph = await readSourceGraph();
+const flagged = new Set([
+  ...authorshipKindViolations(graph),
+  ...temporalInfluenceViolations(graph),
+]);
 const entityTitle = new Map();
 const relationByPair = new Map();
 for (const atlas of Object.values(graph.atlases)) {
   for (const entity of atlas.entities ?? []) entityTitle.set(entity.id, entity.title);
   for (const relation of atlas.relations ?? []) {
+    if (flagged.has(relation.id) || !relation.evidenceIds?.length || WEAK_TYPES.has(relation.type))
+      continue;
     const key = [relation.fromEntityId, relation.toEntityId].sort().join('|');
-    const known = relationByPair.get(key);
-    if (!known || (WEAK_TYPES.has(known.type) && !WEAK_TYPES.has(relation.type)))
-      relationByPair.set(key, relation);
+    if (!relationByPair.has(key)) relationByPair.set(key, relation);
   }
 }
 
@@ -117,14 +122,18 @@ function evidenceFor(source, target) {
     const relation = relationByPair.get(
       [source.rootEntityId, target.rootEntityId].sort().join('|'),
     );
-    if (relation && !WEAK_TYPES.has(relation.type)) {
+    if (relation) {
       const from = entityTitle.get(relation.fromEntityId);
       const to = entityTitle.get(relation.toEntityId);
       if (from && to && relation.label)
         options.push({
           score: 3,
           relation: RELATION_BY_GRAPH_TYPE[relation.type] ?? 'aprofundamento',
-          reason: `No acervo, ${from} ${relation.label} ${to}.`,
+          question:
+            RELATION_BY_GRAPH_TYPE[relation.type] === 'continuidade'
+              ? continuityQuestion(relation, from, to)
+              : undefined,
+          reason: `${from} ${relation.label} ${to}.`,
         });
     }
   }
@@ -148,13 +157,14 @@ function evidenceFor(source, target) {
 }
 
 const derived = {};
+const neighbours = readingCandidates(listed, relationByPair.values());
 for (const source of listed) {
   const taken = new Set([
     source.slug,
     ...(curated.get(source.slug)?.connections ?? []).map((c) => c.slug),
   ]);
   const candidates = [];
-  for (const target of listed) {
+  for (const target of neighbours.get(source)) {
     if (taken.has(target.slug)) continue;
     const evidence = evidenceFor(source, target);
     if (!evidence) continue;
@@ -169,7 +179,7 @@ for (const source of listed) {
     return {
       slug: target.slug,
       relation: evidence.relation,
-      question: QUESTIONS[evidence.relation](source.title, target.title),
+      question: evidence.question ?? QUESTIONS[evidence.relation](source.title, target.title),
       reason: evidence.reason,
     };
   });

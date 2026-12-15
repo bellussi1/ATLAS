@@ -8,6 +8,12 @@ import {
 } from './export-release-notes.mjs';
 
 describe('export-release-notes', () => {
+  it('links GitHub readers to the portal with the query and fragment intact', () => {
+    const item = { text: 'Ver ficha', route: '/grafos?no=marx#fontes' };
+    const body = formatReleaseBody({ summary: '', sections: [{ title: 'Grafo', items: [item] }] });
+    assert.ok(body.includes('[Abrir](https://atlas.bellussi.dev/grafos?no=marx#fontes)'));
+  });
+
   it('formats title and markdown body in the standard editorial changelog structure', () => {
     const entry = {
       version: 'v0.9.0',
