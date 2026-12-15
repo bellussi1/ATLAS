@@ -23,6 +23,58 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.28.0',
+    date: '15/12/2026',
+    isoDate: '2026-12-15',
+    title: 'Busca no acervo, fichas de leitura e fontes dos itinerários',
+    summary:
+      'A busca distingue nomes de menções no texto. As fichas de leitura fecham mais rápido e dois itinerários sobre o Brasil ganharam referências em cada etapa revisada.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.28.0',
+    sections: [
+      {
+        title: 'Exploração do acervo',
+        items: [
+          {
+            scope: 'Busca',
+            text: 'A busca prioriza nomes e nomes alternativos. Cada camada conta seus resultados e procura menções no texto quando não encontra um nome correspondente.',
+            route: '/acervo',
+          },
+          {
+            scope: 'Mapa',
+            text: 'O mapa abre sem baixar antecipadamente o pacote de leituras.',
+            route: '/mapa',
+          },
+          {
+            scope: 'Grafo',
+            text: 'O grafo corrige conexões sobre o AI-5, Ivete Vargas e Raúl Prebisch e documenta a análise que Friedrich Hayek publicou em 1931 sobre a teoria monetária de John Maynard Keynes.',
+            route: '/grafos',
+          },
+        ],
+      },
+      {
+        title: 'Leituras e itinerários',
+        items: [
+          {
+            scope: 'Fichas',
+            text: 'O menu se ajusta ao espaço ao lado da ficha aberta. Ao fechar a ficha, a leitura volta ao ponto anterior e respeita uma nova rolagem do leitor.',
+            route: '/leitura/marxismo',
+          },
+          {
+            scope: 'Recomendações',
+            text: 'As sugestões de leitura preservam a direção das relações históricas entre os temas.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Fontes',
+            text: 'Os itinerários sobre Celso Furtado e a passagem da ditadura à Constituição de 1988 agora indicam fontes para as etapas revisadas.',
+            route: '/itinerarios',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.27.1',
     date: '04/12/2026',
     isoDate: '2026-12-04',
