@@ -14,6 +14,8 @@ Construir plataforma educacional pública, gratuita, interativa e rigorosa sobre
 
 - **Angular 21**, standalone components, Signals, `@if`/`@for`, SCSS (Tailwind configurado) e saída static-first com prerender público. Nunca introduzir React, Next.js ou Fastify.
 - **Conteúdo e R2:** Zod em `src/app/core/content/models/content-schema.ts`; `content:publish` publica objetos imutáveis `c/<sha256>.json` e `m/<sha256>.<ext>` no bucket público `atlas-public` (`pointer.json` único mutável); `prebuild` (`content:fetch`) baixa para `generated/content-cache` validando SHA-256; `atlas-drafts` é privado. Credenciais ficam só em `~/.atlas/r2.env` ou env vars, nunca no repositório, bundle ou logs.
+- **Conteúdo sempre do R2:** imagens, dados, JSONs, textos e conexões que o app consome vêm do release público; não importar JSON editorial no bundle nem pôr conteúdo em `public/`.
+- **Chamadas pagas de IA:** só com aprovação humana e teto de gasto, com `--dry-run` antes. Downloads da Wikimedia: um processo por vez, com `WIKIMEDIA_CONTACT` (o gargalo é o 429).
 - **Traducao e Wikimedia:** traduções PT-BR/EN em `content/translations` (fallback `pt-BR`); scripts Wikimedia compartilham `scripts/ingestion/wikimedia` e a UI lê apenas metadados do release R2.
 
 ## Desenvolvimento e verificações
@@ -41,6 +43,8 @@ Use Node.js 24 e npm 11; rode as checagens pertinentes após mudanças e reporte
 
 - **Critério de aceite UI (v2):** seguir integralmente `.agents/skills/atlas-editorial-geometrico/SKILL.md` (três registros leitura/mesa/cartaz, selos perfurados, carimbos, linguagem de jornal/editorial, geometria, brasilidade e referência afro-brasileira, retícula e cores vivas de pigmentos); rejeitar dashboards genéricos, tema escuro uniforme e cards repetitivos. Referências visuais ficam em `.agents/skills/atlas-editorial-geometrico/references/` (`telas-aprovadas/` e `feira-afro/`, que não são ativos publicáveis).
 - **Verificação visual:** após alterar UI, inspecionar a captura renderizada comparada a `telas-aprovadas/` antes de declarar pronto.
+- **Motion:** todo elemento interativo ou seção, novo ou revisado, responde a hover, clique, mudança de estado e scroll (tokens `--motion-*`/`--ease-out`, `atlas-press`, `appReveal`), dentro dos limites do §10 do `PAGE_STANDARD.md`, inclusive `prefers-reduced-motion`.
+- **Rolagem horizontal:** nunca scroll nu; usar `app-card-carousel` (setas, progresso, arraste, teclado e detalhes expansíveis).
 - **Voz e fontes:** seguir [`docs/design/GUIA-DE-VOZ.md`](docs/design/GUIA-DE-VOZ.md) (prosa não fala do projeto; atribuição, licença e fontes confiáveis no selo/área de fontes; jamais inventar fonte, data ou citação).
 - **Revisão por IA:** autorizada quando a humana não for viável (`review: { by: 'ai', model, stage, verdict, reviewedAt }` + `[conferência de IA]`); nunca alegar revisão/`ok` humano; publicação é decisão humana.
 
